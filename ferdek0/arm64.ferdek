@@ -234,6 +234,16 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO w, linia
             W MORDĘ JEŻA g_e("add x0, x0, #2")
         JAK JE "FunctionCall"
             W MORDĘ JEŻA g_wywolanie(w[1], w[2], linia)
+        JAK JE "ArrayLiteral"
+            W MORDĘ JEŻA g_tablica(w[1], linia)
+        JAK JE "ArrayAccess"
+            W MORDĘ JEŻA g_wyrazenie(w[1], linia)
+            W MORDĘ JEŻA g_poloz()
+            W MORDĘ JEŻA g_wyrazenie(w[2], linia)
+            W MORDĘ JEŻA g_e("mov x1, x0")
+            W MORDĘ JEŻA g_zdejmij("x0")
+            W MORDĘ JEŻA g_ustaw_miejsce(linia)
+            W MORDĘ JEŻA g_e("bl _r_indeks")
         A JAK NIC Z TEGO
             O KARWASZ TWARZ POWIEM PANU TAK "ferdek0 jeszcze nie umie: {w[0]} ({plik_programu}, linia {linia})"
     KONIEC GADANIA
@@ -318,6 +328,19 @@ DO WIDZENIA PANU
 RYM CYM CYM Wywołanie funkcji programu: argumenty po kolei na stos, potem do x0..x7
 ALE WIE PAN JA ZASADNICZO g_wywolanie
 NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO nazwa, argumenty, linia
+    RYM CYM CYM wbudowane: nazwa -> procedura runtime'u z jednym argumentem
+    CYCU PRZYNIEŚ NO wbudowane
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWÓRZ SZAFKĘ()
+    O KURDE MAM POMYSŁA wbudowane["ILE NA WERSALCE"] A PROSZĘ BARDZO "_r_dlugosc" NO I GITARA
+    NO JAK NIE JAK TAK W MORDĘ JEŻA CZY W SZAFCE(wbudowane, nazwa) PIWO I TELEWIZOR TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA CZY W SZAFCE(funkcje_programu, nazwa)
+        NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(argumenty) PAN TU NIE MIESZKASZ 1
+            O KARWASZ TWARZ POWIEM PANU TAK "{nazwa} oczekuje 1 argumentu ({plik_programu}, linia {linia})"
+        DO CHAŁUPY ALE JUŻ
+        W MORDĘ JEŻA g_wyrazenie(argumenty[0], linia)
+        W MORDĘ JEŻA g_ustaw_miejsce(linia)
+        W MORDĘ JEŻA g_e("bl " BABKA DAWAJ RENTĘ wbudowane[nazwa])
+        I JA INFORMUJĘ ŻE WYCHODZĘ
+    DO CHAŁUPY ALE JUŻ
     NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA CZY W SZAFCE(funkcje_programu, nazwa)
         O KARWASZ TWARZ POWIEM PANU TAK "ferdek0 jeszcze nie zna funkcji {nazwa} ({plik_programu}, linia {linia})"
     DO CHAŁUPY ALE JUŻ
@@ -399,8 +422,31 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO s
             W MORDĘ JEŻA g_postaw(koniec)
         JAK JE "For"
             W MORDĘ JEŻA g_petla_od_do(s)
+        JAK JE "ForEach"
+            W MORDĘ JEŻA g_petla_z(s)
         JAK JE "FunctionCallStmt"
             W MORDĘ JEŻA g_wywolanie(s[2], s[3], l)
+        JAK JE "FunctionCallWithAssign"
+            W MORDĘ JEŻA g_wywolanie(s[3], s[4], l)
+            W MORDĘ JEŻA g_zapisz_zmienna(s[2])
+        JAK JE "ArrayDecl"
+            W MORDĘ JEŻA g_tablica(s[3], l)
+            W MORDĘ JEŻA g_zapisz_zmienna(s[2])
+        JAK JE "ArrayAssign"
+            RYM CYM CYM najpierw wartość, potem pojemnik i indeks (jak w interpreterze)
+            NO JAK NIE JAK TAK s[2][0] PAN TU NIE MIESZKASZ "ArrayAccess"
+                O KARWASZ TWARZ POWIEM PANU TAK "Nieprawidłowe przypisanie do tablicy ({plik_programu}, linia {l})"
+            DO CHAŁUPY ALE JUŻ
+            W MORDĘ JEŻA g_wyrazenie(s[3], l)
+            W MORDĘ JEŻA g_poloz()
+            W MORDĘ JEŻA g_wyrazenie(s[2][1], l)
+            W MORDĘ JEŻA g_poloz()
+            W MORDĘ JEŻA g_wyrazenie(s[2][2], l)
+            W MORDĘ JEŻA g_e("mov x1, x0")
+            W MORDĘ JEŻA g_zdejmij("x0")
+            W MORDĘ JEŻA g_zdejmij("x2")
+            W MORDĘ JEŻA g_ustaw_miejsce(l)
+            W MORDĘ JEŻA g_e("bl _r_ustaw")
         JAK JE "Return"
             NO JAK NIE JAK TAK s[2] TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
                 W MORDĘ JEŻA g_e("mov x0, #0")
@@ -484,6 +530,69 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO s
     W MORDĘ JEŻA g_postaw(koniec)
 DO WIDZENIA PANU
 
+RYM CYM CYM Nowa tablica z wyrażeń: wartości po kolei na stos, potem tablica i zdejmowanie od końca
+ALE WIE PAN JA ZASADNICZO g_tablica
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO elementy, linia
+    CYCU PRZYNIEŚ NO n
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ILE NA WERSALCE(elementy)
+    NO JAK NIE JAK TAK n GRUBA ŚWINIA 4000
+        O KARWASZ TWARZ POWIEM PANU TAK "ferdek0 jeszcze nie umie tablic z ponad 4000 elementów w kodzie ({plik_programu}, linia {linia})"
+    DO CHAŁUPY ALE JUŻ
+    KRĘCI CEMENT BETONIARA x Z elementy
+        W MORDĘ JEŻA g_wyrazenie(x, linia)
+        W MORDĘ JEŻA g_poloz()
+    A ROBIĆ NI MA KOMU
+    W MORDĘ JEŻA g_e(POWIEM PANU TAK "mov x0, #{n}")
+    W MORDĘ JEŻA g_e("bl _r_nowa_tablica")
+    CYCU PRZYNIEŚ NO i
+    TO NIE SĄ TANIE RZECZY n
+    CHLUŚNIEM BO UŚNIEM i GRUBA ŚWINIA 0
+        W MORDĘ JEŻA g_zdejmij("x1")
+        W MORDĘ JEŻA g_e(POWIEM PANU TAK "str x1, [x0, #{8 ROZDUPCĘ BANK i}]")
+        ULEJ 1 Z i
+    A ROBIĆ NI MA KOMU
+DO WIDZENIA PANU
+
+RYM CYM CYM KRĘCI CEMENT BETONIARA x Z kolekcja: tablica (długość czytana w każdym obrocie) albo tekst (znak po znaku);
+RYM CYM CYM kolekcja i indeks w ukrytych zmiennych, continue idzie do kroku
+ALE WIE PAN JA ZASADNICZO g_petla_z
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO s
+    CYCU PRZYNIEŚ NO l, zm
+    TO NIE SĄ TANIE RZECZY [s[1], s[2]]
+    CYCU PRZYNIEŚ NO kol, idx
+    TO NIE SĄ TANIE RZECZY [POWIEM PANU TAK "(kolekcja {licznik_etykiet})", POWIEM PANU TAK "(indeks {licznik_etykiet})"]
+    W MORDĘ JEŻA g_zarezerwuj(kol)
+    W MORDĘ JEŻA g_zarezerwuj(idx)
+    W MORDĘ JEŻA g_wyrazenie(s[3], l)
+    W MORDĘ JEŻA g_ustaw_miejsce(l)
+    W MORDĘ JEŻA g_e("bl _r_do_petli")
+    W MORDĘ JEŻA g_zapisz_zmienna(kol)
+    W MORDĘ JEŻA g_e("mov x0, #1")
+    W MORDĘ JEŻA g_zapisz_zmienna(idx)
+    CYCU PRZYNIEŚ NO poczatek, dalej, koniec
+    TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA g_etykieta(), W MORDĘ JEŻA g_etykieta(), W MORDĘ JEŻA g_etykieta()]
+    W MORDĘ JEŻA g_postaw(poczatek)
+    W MORDĘ JEŻA g_czytaj_zmienna(kol)
+    W MORDĘ JEŻA g_e("bl _r_dlugosc")
+    W MORDĘ JEŻA g_e("mov x1, x0")
+    W MORDĘ JEŻA g_czytaj_zmienna(idx)
+    W MORDĘ JEŻA g_e("cmp x0, x1")
+    W MORDĘ JEŻA g_e(POWIEM PANU TAK "b.ge {koniec}")
+    W MORDĘ JEŻA g_e("mov x1, x0")
+    W MORDĘ JEŻA g_czytaj_zmienna(kol)
+    W MORDĘ JEŻA g_e("bl _r_indeks")
+    W MORDĘ JEŻA g_zapisz_zmienna(zm)
+    O KURDE MAM POMYSŁA petle A PROSZĘ BARDZO W MORDĘ JEŻA POŁÓŻ NA WERSALCE(petle, [dalej, koniec]) NO I GITARA
+    W MORDĘ JEŻA g_blok(s[4])
+    O KURDE MAM POMYSŁA petle A PROSZĘ BARDZO W MORDĘ JEŻA WYTNIJ Z WERSALKI(petle, 0, W MORDĘ JEŻA ILE NA WERSALCE(petle) PASZOŁ WON 1) NO I GITARA
+    W MORDĘ JEŻA g_postaw(dalej)
+    W MORDĘ JEŻA g_czytaj_zmienna(idx)
+    W MORDĘ JEŻA g_e("add x0, x0, #2")
+    W MORDĘ JEŻA g_zapisz_zmienna(idx)
+    W MORDĘ JEŻA g_e(POWIEM PANU TAK "b {poczatek}")
+    W MORDĘ JEŻA g_postaw(koniec)
+DO WIDZENIA PANU
+
 RYM CYM CYM Ukryta zmienna: w funkcji dostaje miejsce w ramce (rezerwacja przed generowaniem ciała), w programie - globalna
 ALE WIE PAN JA ZASADNICZO g_zarezerwuj
 NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO nazwa
@@ -502,7 +611,7 @@ ALE WIE PAN JA ZASADNICZO g_zbierz_lokalne
 NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO blok_f, wynik
     KRĘCI CEMENT BETONIARA s Z blok_f
         CO TO JE s[0]
-            JAK JE "VarDecl", "ConstDecl", "ArrayDecl"
+            JAK JE "VarDecl", "ConstDecl", "ArrayDecl", "FunctionCallWithAssign"
                 W MORDĘ JEŻA g_dodaj_lokalna(wynik, s[2])
             JAK JE "If"
                 W MORDĘ JEŻA g_zbierz_lokalne(s[3], wynik)
@@ -553,7 +662,7 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO blok_f
             JAK JE "For"
                 DOLEJ 1 BABKA DAWAJ RENTĘ W MORDĘ JEŻA g_ile_petli_od_do(s[6]) DO n
             JAK JE "ForEach"
-                DOLEJ W MORDĘ JEŻA g_ile_petli_od_do(s[4]) DO n
+                DOLEJ 1 BABKA DAWAJ RENTĘ W MORDĘ JEŻA g_ile_petli_od_do(s[4]) DO n
             JAK JE "Try"
                 DOLEJ W MORDĘ JEŻA g_ile_petli_od_do(s[2]) BABKA DAWAJ RENTĘ W MORDĘ JEŻA g_ile_petli_od_do(s[4]) BABKA DAWAJ RENTĘ W MORDĘ JEŻA g_ile_petli_od_do(s[5]) DO n
         KONIEC GADANIA

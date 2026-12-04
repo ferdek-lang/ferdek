@@ -79,8 +79,9 @@ run_compiled = @fail=0; for t in $(1); do \
 
 # ferdek0 (kompilator Ferdka w Ferdku, ARM64 macOS): te programy kompiluje do natywnej binarki i daje
 # wyjście z tests/expected (bez linii "Piwo dla Pana"). Lista rośnie razem z ferdek0.
-FERDEK0_TESTS = examples/hello examples/fizzbuzz examples/operations examples/simple_compile \
-	$(addprefix tests/integration/features/,else_if logic polskie_nazwy scopes test_interpreter variables)
+FERDEK0_TESTS = $(addprefix examples/,hello fizzbuzz operations simple_compile bubble_sort selection_sort) \
+	$(addprefix tests/integration/features/,else_if logic polskie_nazwy scopes test_interpreter variables \
+	  arrays co_to_je functions logika_leniwa print) tests/integration/stdlib/test_dodaj_inline
 test-ferdek0: build
 	@if [ "$$(uname -s)-$$(uname -m)" != "Darwin-arm64" ]; then echo "--- ferdek0: tylko macOS ARM64, pomijam"; exit 0; fi; \
 	fail=0; for t in $(FERDEK0_TESTS); do \
