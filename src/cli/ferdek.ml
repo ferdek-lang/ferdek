@@ -245,7 +245,10 @@ let fmt_check filename =
   let once = Formatter.format src in
   let tmp = Filename.concat (Filename.dirname filename) (".fmt_check_" ^ Filename.basename filename) in
   Out_channel.with_open_bin tmp (fun oc -> output_string oc once);
-  let ast f = match parse_file f with Ok a -> Some (Ast.string_of_program a) | Error _ -> None in
+  (* Zmienne pomocnicze parsera mają w nazwie numer linii ("(rozpakowane 709)", "(para 818)",
+     "(co to je 12)") - po zwinięciu pustych linii numer się przesuwa, choć program jest ten sam *)
+  let bez_linii t = Str.global_replace (Str.regexp "(\\(rozpakowane\\|para\\|co to je\\) [0-9]+)") "(\\1)" t in
+  let ast f = match parse_file f with Ok a -> Some (bez_linii (Ast.string_of_program a)) | Error _ -> None in
   let same_ast = ast filename = ast tmp in
   (try Sys.remove tmp with _ -> ());
   let stable = Formatter.format once = once in
