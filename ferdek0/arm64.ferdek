@@ -31,6 +31,8 @@ CYCU PRZYNIEŚ NO przechwycone
 TO NIE SĄ TANIE RZECZY W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
 CYCU PRZYNIEŚ NO wartosci_funkcji
 TO NIE SĄ TANIE RZECZY W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+CYCU PRZYNIEŚ NO enumy
+TO NIE SĄ TANIE RZECZY W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
 CYCU PRZYNIEŚ NO klasy, metoda_pola, dynamiczna
 TO NIE SĄ TANIE RZECZY [W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM, W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM, GÓWNO PRAWDA]
 CYCU PRZYNIEŚ NO kod, dane, licznik_etykiet, teksty, globalne, funkcje_programu
@@ -61,6 +63,20 @@ TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA g_wbudowane()
 
 ALE WIE PAN JA ZASADNICZO g_e
 NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO linia_asm
+    RYM CYM CYM ldur/stur sięgają tylko 256 bajtów - dalsze miejsca w ramce przez x16
+    NO JAK NIE JAK TAK (W MORDĘ JEŻA ZACZYNA SIĘ OD(linia_asm, "ldur ") ALBO JUTRO U ADWOKATA W MORDĘ JEŻA ZACZYNA SIĘ OD(linia_asm, "stur ")) PIWO I TELEWIZOR W MORDĘ JEŻA CZY SIEDZI NA KANAPIE(linia_asm, "[x29, #-")
+        CYCU PRZYNIEŚ NO czesci
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA PRZESUŃ NA KANAPIE(linia_asm, "[x29, #-")
+        CYCU PRZYNIEŚ NO n
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ZRÓB DŁUGI(W MORDĘ JEŻA PRZESUŃ NA KANAPIE(czesci[1], "]")[0])
+        NO JAK NIE JAK TAK n GRUBA ŚWINIA 256
+            W MORDĘ JEŻA DODAJ(kod, POWIEM PANU TAK "    sub x16, x29, #{n}")
+            CYCU PRZYNIEŚ NO rozkaz
+            TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK W MORDĘ JEŻA ZACZYNA SIĘ OD(linia_asm, "ldur ") A PROSZĘ BARDZO "ldr" A DUPA TAM "str"
+            W MORDĘ JEŻA DODAJ(kod, "    " BABKA DAWAJ RENTĘ rozkaz BABKA DAWAJ RENTĘ W MORDĘ JEŻA POTNIJ KANAPĘ(czesci[0], 4, W MORDĘ JEŻA ILE MIEJSCA NA KANAPIE(czesci[0])) BABKA DAWAJ RENTĘ "[x16]")
+            I JA INFORMUJĘ ŻE WYCHODZĘ
+        DO CHAŁUPY ALE JUŻ
+    DO CHAŁUPY ALE JUŻ
     W MORDĘ JEŻA DODAJ(kod, "    " BABKA DAWAJ RENTĘ linia_asm)
 DO WIDZENIA PANU
 
@@ -381,6 +397,8 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO w, linia
             W MORDĘ JEŻA g_tablica(w[1], linia)
         JAK JE "Checked"
             W MORDĘ JEŻA g_wywolanie("R_SPRAWDZ_TYP", [w[1], ["StringLiteral", w[2]], ["StringLiteral", w[3]]], linia)
+        JAK JE "NewStruct", "NewUnion"
+            W MORDĘ JEŻA g_nowy_obiekt(w[1], [], linia)
         JAK JE "NewObject"
             W MORDĘ JEŻA g_nowy_obiekt(w[1], w[2], linia)
         JAK JE "Conditional"
@@ -1120,16 +1138,10 @@ DO WIDZENIA PANU
 
 RYM CYM CYM ŁAPANIE: rekord obsługi na stercie [poprzedni, sp, x29, adres łapania] na szczycie łańcucha _r_obsluga.
 RYM CYM CYM _r_rzuc zdejmuje go i skacze do łapania z wartością w x0 (błąd wykonania: tekst komunikatu).
-RYM CYM CYM ponytail: NA KONIEC tylko po zwykłym wyjściu i po łapaniu - nie przy wyjątku z łapania ani przy return
-ALE WIE PAN JA ZASADNICZO g_proba
-NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO s
-    CYCU PRZYNIEŚ NO l
-    TO NIE SĄ TANIE RZECZY s[1]
-    CYCU PRZYNIEŚ NO zm
-    TO NIE SĄ TANIE RZECZY "(proba " BABKA DAWAJ RENTĘ licznik_etykiet BABKA DAWAJ RENTĘ ")"
-    W MORDĘ JEŻA g_zarezerwuj(zm)
-    CYCU PRZYNIEŚ NO lap, koniec
-    TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA g_etykieta(), W MORDĘ JEŻA g_etykieta()]
+RYM CYM CYM NA KONIEC (sprzątanie) wykonuje się przy każdym wyjściu: zwykłym, po wyjątku z ŁAPANIA albo bez łapania
+RYM CYM CYM (potem wyjątek leci dalej) i przy return/break/continue (g_wyjdz_z_prob).
+ALE WIE PAN JA ZASADNICZO g_obsluga
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO zm, lap
     W MORDĘ JEŻA g_e("mov x0, #32")
     W MORDĘ JEŻA g_e("bl _r_przydziel")
     W MORDĘ JEŻA g_adres("x9", "_r_obsluga")
@@ -1142,34 +1154,86 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO s
     W MORDĘ JEŻA g_e("str x11, [x0, #24]")
     W MORDĘ JEŻA g_e("str x0, [x9]")
     W MORDĘ JEŻA g_zapisz_zmienna(zm)
-    O KURDE MAM POMYSŁA proby A PROSZĘ BARDZO W MORDĘ JEŻA POŁÓŻ NA WERSALCE(proby, zm) NO I GITARA
-    W MORDĘ JEŻA g_blok(s[2])
-    O KURDE MAM POMYSŁA proby A PROSZĘ BARDZO W MORDĘ JEŻA WYTNIJ Z WERSALKI(proby, 0, W MORDĘ JEŻA ILE NA WERSALCE(proby) PASZOŁ WON 1) NO I GITARA
+DO WIDZENIA PANU
+
+RYM CYM CYM Zdjęcie obsługi zapisanej w zmiennej (wraca poprzednia)
+ALE WIE PAN JA ZASADNICZO g_zdejmij_obsluge
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO zm
     W MORDĘ JEŻA g_czytaj_zmienna(zm)
     W MORDĘ JEŻA g_e("ldr x10, [x0]")
     W MORDĘ JEŻA g_adres("x9", "_r_obsluga")
     W MORDĘ JEŻA g_e("str x10, [x9]")
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO g_z_proba
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO zm, sprzatanie, blok
+    O KURDE MAM POMYSŁA proby A PROSZĘ BARDZO W MORDĘ JEŻA POŁÓŻ NA WERSALCE(proby, [zm, sprzatanie]) NO I GITARA
+    W MORDĘ JEŻA g_blok(blok)
+    O KURDE MAM POMYSŁA proby A PROSZĘ BARDZO W MORDĘ JEŻA WYTNIJ Z WERSALKI(proby, 0, W MORDĘ JEŻA ILE NA WERSALCE(proby) PASZOŁ WON 1) NO I GITARA
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO g_proba
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO s
+    CYCU PRZYNIEŚ NO n
+    TO NIE SĄ TANIE RZECZY licznik_etykiet
+    CYCU PRZYNIEŚ NO h1, h2, wyj
+    TO NIE SĄ TANIE RZECZY [POWIEM PANU TAK "(proba {n})", POWIEM PANU TAK "(lapanie {n})", POWIEM PANU TAK "(wyjatek {n})"]
+    W MORDĘ JEŻA g_zarezerwuj(h1)
+    W MORDĘ JEŻA g_zarezerwuj(h2)
+    W MORDĘ JEŻA g_zarezerwuj(wyj)
+    CYCU PRZYNIEŚ NO sprzatanie
+    TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK s[5] TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM ALBO JUTRO U ADWOKATA W MORDĘ JEŻA ILE NA WERSALCE(s[5]) TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0 A PROSZĘ BARDZO W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM A DUPA TAM s[5]
+    CYCU PRZYNIEŚ NO lap, sprzataj_wyjatek, koniec
+    TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA g_etykieta(), W MORDĘ JEŻA g_etykieta(), W MORDĘ JEŻA g_etykieta()]
+    W MORDĘ JEŻA g_obsluga(h1, lap)
+    W MORDĘ JEŻA g_z_proba(h1, sprzatanie, s[2])
+    W MORDĘ JEŻA g_zdejmij_obsluge(h1)
     W MORDĘ JEŻA g_e(POWIEM PANU TAK "b {koniec}")
     W MORDĘ JEŻA g_postaw(lap)
+    RYM CYM CYM łapanie (obsługa h1 już zdjęta); przy sprzątaniu wyjątek z łapania też trzeba złapać na chwilę
+    NO JAK NIE JAK TAK sprzatanie PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        W MORDĘ JEŻA g_poloz()
+        W MORDĘ JEŻA g_obsluga(h2, sprzataj_wyjatek)
+        W MORDĘ JEŻA g_zdejmij("x0")
+    DO CHAŁUPY ALE JUŻ
     NO JAK NIE JAK TAK s[3] PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
         W MORDĘ JEŻA g_zapisz_zmienna(s[3])
     DO CHAŁUPY ALE JUŻ
-    W MORDĘ JEŻA g_blok(s[4])
+    NO JAK NIE JAK TAK sprzatanie PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        W MORDĘ JEŻA g_z_proba(h2, sprzatanie, s[4])
+        W MORDĘ JEŻA g_zdejmij_obsluge(h2)
+        W MORDĘ JEŻA g_e(POWIEM PANU TAK "b {koniec}")
+        W MORDĘ JEŻA g_postaw(sprzataj_wyjatek)
+        W MORDĘ JEŻA g_zapisz_zmienna(wyj)
+        W MORDĘ JEŻA g_blok(sprzatanie)
+        W MORDĘ JEŻA g_czytaj_zmienna(wyj)
+        W MORDĘ JEŻA g_e("bl _r_rzuc")
+    A DUPA TAM
+        W MORDĘ JEŻA g_blok(s[4])
+    DO CHAŁUPY ALE JUŻ
     W MORDĘ JEŻA g_postaw(koniec)
-    NO JAK NIE JAK TAK s[5] PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
-        W MORDĘ JEŻA g_blok(s[5])
+    NO JAK NIE JAK TAK sprzatanie PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        W MORDĘ JEŻA g_blok(sprzatanie)
     DO CHAŁUPY ALE JUŻ
 DO WIDZENIA PANU
 
-RYM CYM CYM Wyjście z ŁAPAŃ głębszych niż poziom: obsługa wraca do tej sprzed najbardziej zewnętrznego z nich
+RYM CYM CYM Wyjście z ŁAPAŃ głębszych niż poziom (return/break/continue): od najgłębszego - zdjęcie obsługi
+RYM CYM CYM i sprzątanie (kompilowane jakby tamtych łapań już nie było)
 ALE WIE PAN JA ZASADNICZO g_zdejmij_proby
 NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO poziom
-    NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(proby) GRUBA ŚWINIA poziom
-        W MORDĘ JEŻA g_czytaj_zmienna(proby[poziom])
-        W MORDĘ JEŻA g_e("ldr x10, [x0]")
-        W MORDĘ JEŻA g_adres("x9", "_r_obsluga")
-        W MORDĘ JEŻA g_e("str x10, [x9]")
-    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO wszystkie
+    TO NIE SĄ TANIE RZECZY proby
+    CYCU PRZYNIEŚ NO i
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ILE NA WERSALCE(wszystkie) PASZOŁ WON 1
+    CHLUŚNIEM BO UŚNIEM i JA JESTEM PONAD TO poziom
+        O KURDE MAM POMYSŁA proby A PROSZĘ BARDZO W MORDĘ JEŻA WYTNIJ Z WERSALKI(wszystkie, 0, i) NO I GITARA
+        W MORDĘ JEŻA g_zdejmij_obsluge(wszystkie[i][0])
+        NO JAK NIE JAK TAK wszystkie[i][1] PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+            W MORDĘ JEŻA g_blok(wszystkie[i][1])
+        DO CHAŁUPY ALE JUŻ
+        ULEJ 1 Z i
+    A ROBIĆ NI MA KOMU
+    O KURDE MAM POMYSŁA proby A PROSZĘ BARDZO wszystkie NO I GITARA
 DO WIDZENIA PANU
 
 RYM CYM CYM Ukryta zmienna: w funkcji dostaje miejsce w ramce (rezerwacja przed generowaniem ciała), w programie - globalna
@@ -1177,6 +1241,9 @@ ALE WIE PAN JA ZASADNICZO g_zarezerwuj
 NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO nazwa
     RYM CYM CYM następne wolne miejsce z zapasu policzonego w funkcja (dwa na każdą pętlę OD..DO)
     NO JAK NIE JAK TAK lokalne PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        NO JAK NIE JAK TAK lokalne["(zapas)"] JA JESTEM PONAD TO lokalne["(koniec zapasu)"]
+            O KARWASZ TWARZ "ferdek0: za mało miejsca na ukryte zmienne w funkcji (" BABKA DAWAJ RENTĘ plik_programu BABKA DAWAJ RENTĘ ")"
+        DO CHAŁUPY ALE JUŻ
         O KURDE MAM POMYSŁA lokalne[nazwa] A PROSZĘ BARDZO lokalne["(zapas)"] NO I GITARA
         DOLEJ 1 DO lokalne["(zapas)"]
     DO CHAŁUPY ALE JUŻ
@@ -1247,7 +1314,7 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO blok_f
             JAK JE "ForEach"
                 DOLEJ 1 BABKA DAWAJ RENTĘ W MORDĘ JEŻA g_ile_petli_od_do(s[4]) DO n
             JAK JE "Try"
-                DOLEJ 1 BABKA DAWAJ RENTĘ W MORDĘ JEŻA g_ile_petli_od_do(s[2]) BABKA DAWAJ RENTĘ W MORDĘ JEŻA g_ile_petli_od_do(s[4]) BABKA DAWAJ RENTĘ W MORDĘ JEŻA g_ile_petli_od_do(s[5]) DO n
+                DOLEJ 2 BABKA DAWAJ RENTĘ W MORDĘ JEŻA g_ile_petli_od_do(s[2]) BABKA DAWAJ RENTĘ W MORDĘ JEŻA g_ile_petli_od_do(s[4]) BABKA DAWAJ RENTĘ W MORDĘ JEŻA g_ile_petli_od_do(s[5]) DO n
         KONIEC GADANIA
     A ROBIĆ NI MA KOMU
     I JA INFORMUJĘ ŻE WYCHODZĘ n
@@ -1271,10 +1338,12 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO f
     RYM CYM CYM ukryte zmienne pętli OD..DO: nazwy z licznikiem etykiet - przewidujemy je, licząc etykiety tak samo
     RYM CYM CYM jak petla_od_do; prościej: miejsca na zapas, nazwy dopisywane przy pierwszym użyciu
     CYCU PRZYNIEŚ NO zapas
-    TO NIE SĄ TANIE RZECZY 2 ROZDUPCĘ BANK W MORDĘ JEŻA g_ile_petli_od_do(cialo)
+    RYM CYM CYM + 32 na zapas: sprzątanie (NA KONIEC) kompiluje się raz na każde wyjście z ŁAPANIA
+    TO NIE SĄ TANIE RZECZY 2 ROZDUPCĘ BANK W MORDĘ JEŻA g_ile_petli_od_do(cialo) BABKA DAWAJ RENTĘ 32
     CYCU PRZYNIEŚ NO miejsc
     TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ILE NA WERSALCE(W MORDĘ JEŻA WSZYSTKIE SZUFLADKI(lokalne)) BABKA DAWAJ RENTĘ zapas
     O KURDE MAM POMYSŁA lokalne["(zapas)"] A PROSZĘ BARDZO W MORDĘ JEŻA ILE NA WERSALCE(W MORDĘ JEŻA WSZYSTKIE SZUFLADKI(lokalne)) NO I GITARA
+    O KURDE MAM POMYSŁA lokalne["(koniec zapasu)"] A PROSZĘ BARDZO miejsc NO I GITARA
     CYCU PRZYNIEŚ NO ramka
     TO NIE SĄ TANIE RZECZY ((miejsc BABKA DAWAJ RENTĘ 2) ROZDUPCĘ BANK 8 BABKA DAWAJ RENTĘ 15) MUSZĘ DO SRACZA 16 ROZDUPCĘ BANK 16
     W MORDĘ JEŻA DODAJ(kod, "")
@@ -1392,10 +1461,14 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO k
     RYM CYM CYM wartość klasy (rodzaj 7); metody (rodzaj 6) związuje z obiektem konstruktor
     CYCU PRZYNIEŚ NO sk
     TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA g_symbol(nazwa)
+    RYM CYM CYM tekst nazwy najpierw - trafia do danych osobno, nie w środek obiektu klasy
+    CYCU PRZYNIEŚ NO opis
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA g_tekst_w_danych("<class " BABKA DAWAJ RENTĘ nazwa BABKA DAWAJ RENTĘ ">")
     W MORDĘ JEŻA DODAJ(dane, ".p2align 3")
     W MORDĘ JEŻA DODAJ(dane, "Lklasa_" BABKA DAWAJ RENTĘ sk BABKA DAWAJ RENTĘ ":")
-    W MORDĘ JEŻA DODAJ(dane, "    .quad 263")
+    W MORDĘ JEŻA DODAJ(dane, "    .quad 519")
     W MORDĘ JEŻA DODAJ(dane, "    .quad _k_" BABKA DAWAJ RENTĘ sk)
+    W MORDĘ JEŻA DODAJ(dane, "    .quad " BABKA DAWAJ RENTĘ opis)
     RYM CYM CYM konstruktor: argumenty x0..x6, liczba w x8
     O KURDE MAM POMYSŁA lokalne A PROSZĘ BARDZO W MORDĘ JEŻA OTWÓRZ SZAFKĘ() NO I GITARA
     W MORDĘ JEŻA DODAJ(kod, "")
@@ -1470,6 +1543,7 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO program, plik, runtime, rt, plik_rt
     O KURDE MAM POMYSŁA licznik_etykiet A PROSZĘ BARDZO 0 NO I GITARA
     O KURDE MAM POMYSŁA lambdy A PROSZĘ BARDZO W MORDĘ JEŻA NOWA_LISTA() NO I GITARA
     O KURDE MAM POMYSŁA klasy A PROSZĘ BARDZO W MORDĘ JEŻA OTWÓRZ SZAFKĘ() NO I GITARA
+    O KURDE MAM POMYSŁA enumy A PROSZĘ BARDZO W MORDĘ JEŻA NOWA_LISTA() NO I GITARA
     O KURDE MAM POMYSŁA wartosci_funkcji A PROSZĘ BARDZO W MORDĘ JEŻA OTWÓRZ SZAFKĘ() NO I GITARA
     RYM CYM CYM funkcje znane od początku (można wołać przed deklaracją)
     KRĘCI CEMENT BETONIARA d Z program[1]
@@ -1477,6 +1551,13 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO program, plik, runtime, rt, plik_rt
             O KURDE MAM POMYSŁA funkcje_programu[d[1][1]] A PROSZĘ BARDZO d[1] NO I GITARA
         AAA TO ZMIENIA POSTAĆ RZECZY d[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "ClassDecl"
             O KURDE MAM POMYSŁA klasy[d[1]] A PROSZĘ BARDZO d NO I GITARA
+        AAA TO ZMIENIA POSTAĆ RZECZY d[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "StructDecl"
+            RYM CYM CYM struktura: klasa bez metod; unia: tylko pierwsze pole dostaje wartość (jak w interpreterze)
+            O KURDE MAM POMYSŁA klasy[d[1]] A PROSZĘ BARDZO ["ClassDecl", d[1], W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM, d[2], []] NO I GITARA
+        AAA TO ZMIENIA POSTAĆ RZECZY d[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "UnionDecl"
+            O KURDE MAM POMYSŁA klasy[d[1]] A PROSZĘ BARDZO ["ClassDecl", d[1], W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM, W MORDĘ JEŻA WYTNIJ Z WERSALKI(d[2], 0, NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(d[2]) GRUBA ŚWINIA 0 A PROSZĘ BARDZO 1 A DUPA TAM 0), []] NO I GITARA
+        AAA TO ZMIENIA POSTAĆ RZECZY d[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "EnumDecl"
+            W MORDĘ JEŻA DODAJ(enumy, d)
         AAA TO ZMIENIA POSTAĆ RZECZY d[0] PAN TU NIE MIESZKASZ "Statement" PIWO I TELEWIZOR d[0] PAN TU NIE MIESZKASZ "File"
             O KARWASZ TWARZ POWIEM PANU TAK "ferdek0 jeszcze nie umie: {d[0]} ({plik})"
         DO CHAŁUPY ALE JUŻ
@@ -1489,6 +1570,19 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO program, plik, runtime, rt, plik_rt
     W MORDĘ JEŻA g_e("mov x29, sp")
     W MORDĘ JEŻA g_adres("x9", "_r_argc")
     W MORDĘ JEŻA g_e("stp x0, x1, [x9]")
+    RYM CYM CYM wartości list (enum) znane od początku programu: kolejne liczby od 0 albo od podanej
+    KRĘCI CEMENT BETONIARA d Z W MORDĘ JEŻA JAKO_TABLICA(enumy)
+        CYCU PRZYNIEŚ NO nast
+        TO NIE SĄ TANIE RZECZY 0
+        KRĘCI CEMENT BETONIARA v Z d[2]
+            NO JAK NIE JAK TAK v[2]
+                O KURDE MAM POMYSŁA nast A PROSZĘ BARDZO v[1] NO I GITARA
+            DO CHAŁUPY ALE JUŻ
+            W MORDĘ JEŻA g_zaladuj("x0", nast, A ŻEBYŚ PAN WIEDZIAŁ)
+            W MORDĘ JEŻA g_zapisz_zmienna(v[0])
+            DOLEJ 1 DO nast
+        A ROBIĆ NI MA KOMU
+    A ROBIĆ NI MA KOMU
     O KURDE MAM POMYSŁA lokalne A PROSZĘ BARDZO W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM NO I GITARA
     KRĘCI CEMENT BETONIARA d Z program[1]
         NO JAK NIE JAK TAK d[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "Statement"
@@ -1503,8 +1597,8 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO program, plik, runtime, rt, plik_rt
     KRĘCI CEMENT BETONIARA d Z program[1]
         NO JAK NIE JAK TAK d[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "FunctionDecl"
             W MORDĘ JEŻA g_funkcja(d[1])
-        AAA TO ZMIENIA POSTAĆ RZECZY d[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "ClassDecl"
-            W MORDĘ JEŻA g_klasa(d)
+        AAA TO ZMIENIA POSTAĆ RZECZY d[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "ClassDecl" ALBO JUTRO U ADWOKATA d[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "StructDecl" ALBO JUTRO U ADWOKATA d[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "UnionDecl"
+            W MORDĘ JEŻA g_klasa(klasy[d[1]])
         AAA TO ZMIENIA POSTAĆ RZECZY d[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "File"
             O KURDE MAM POMYSŁA plik_programu A PROSZĘ BARDZO d[1] NO I GITARA
         DO CHAŁUPY ALE JUŻ

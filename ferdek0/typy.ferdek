@@ -3,7 +3,7 @@ CO JEST KURDE
 RYM CYM CYM ferdek0: zmienna zadeklarowana z typem (CYCU PRZYNIEŚ NO x TO JE LICZBA SYNEK ...) ma go na zawsze - każde
 RYM CYM CYM późniejsze ustawienie (przypisanie, wczytanie, pętla, AFERA JEST, zmienna łapania) dostaje to samo
 RYM CYM CYM sprawdzenie (Checked). Ten sam przebieg co Type_checks w interpreterze: deklaracja lokalna przesłania globalną,
-RYM CYM CYM w metodzie globalne typy nie sięgają. ponytail: bez wnętrz lambd (interpreter je przepisuje).
+RYM CYM CYM w metodzie globalne typy nie sięgają. W lambdzie: typy otoczenia (bez przesłoniętych) plus jej własne.
 
 O KOGO MOJE PIĘKNE OCZY WIDZĄ lista
 
@@ -96,7 +96,39 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO typy, blok
     CYCU PRZYNIEŚ NO w
     TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA NOWA_LISTA()
     KRĘCI CEMENT BETONIARA s Z blok
-        W MORDĘ JEŻA DODAJ(w, W MORDĘ JEŻA przepisz(typy, s))
+        W MORDĘ JEŻA DODAJ(w, W MORDĘ JEŻA lambdy_w(typy, W MORDĘ JEŻA przepisz(typy, s)))
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA JAKO_TABLICA(w)
+DO WIDZENIA PANU
+
+RYM CYM CYM Lambdy w drzewie instrukcji: ich ciała przepisane typami widocznymi w środku
+ALE WIE PAN JA ZASADNICZO lambdy_w
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO typy, x
+    NO JAK NIE JAK TAK W MORDĘ JEŻA CO TO ZA TYP(x) PAN TU NIE MIESZKASZ "TABLICA" ALBO JUTRO U ADWOKATA W MORDĘ JEŻA ILE NA WERSALCE(x) TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0
+        I JA INFORMUJĘ ŻE WYCHODZĘ x
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK x[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "Lambda"
+        CYCU PRZYNIEŚ NO lokalne
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWÓRZ SZAFKĘ()
+        KRĘCI CEMENT BETONIARA p Z x[1]
+            O KURDE MAM POMYSŁA lokalne[p] A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+        A ROBIĆ NI MA KOMU
+        W MORDĘ JEŻA deklaracje_w_bloku(x[2], lokalne)
+        CYCU PRZYNIEŚ NO wewnatrz
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWÓRZ SZAFKĘ()
+        KRĘCI CEMENT BETONIARA n Z W MORDĘ JEŻA WSZYSTKIE SZUFLADKI(typy)
+            NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA CZY W SZAFCE(lokalne, n)
+                O KURDE MAM POMYSŁA wewnatrz[n] A PROSZĘ BARDZO typy[n] NO I GITARA
+            DO CHAŁUPY ALE JUŻ
+        A ROBIĆ NI MA KOMU
+        W MORDĘ JEŻA typy_w_bloku(x[2], wewnatrz)
+        I JA INFORMUJĘ ŻE WYCHODZĘ ["Lambda", x[1], W MORDĘ JEŻA przepisz_blok(wewnatrz, x[2])]
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO w
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA NOWA_LISTA()
+    KRĘCI CEMENT BETONIARA y Z x
+        W MORDĘ JEŻA DODAJ(w, W MORDĘ JEŻA lambdy_w(typy, y))
     A ROBIĆ NI MA KOMU
     I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA JAKO_TABLICA(w)
 DO WIDZENIA PANU
@@ -177,7 +209,7 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO program
     KRĘCI CEMENT BETONIARA d Z program[1]
         CO TO JE d[0]
             JAK JE "Statement"
-                W MORDĘ JEŻA DODAJ(wynik, ["Statement", W MORDĘ JEŻA przepisz(globalne, d[1])])
+                W MORDĘ JEŻA DODAJ(wynik, ["Statement", W MORDĘ JEŻA lambdy_w(globalne, W MORDĘ JEŻA przepisz(globalne, d[1]))])
             JAK JE "FunctionDecl"
                 W MORDĘ JEŻA DODAJ(wynik, ["FunctionDecl", W MORDĘ JEŻA funkcja_z_typami(d[1], globalne, GÓWNO PRAWDA)])
             JAK JE "ClassDecl"
