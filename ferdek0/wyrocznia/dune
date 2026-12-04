@@ -1,0 +1,4 @@
+; Tymczasowe narzędzie do porównania leksera ferdek0 z oryginałem
+(executable
+ (name tokeny_ocaml)
+ (libraries ferdek_lib))
