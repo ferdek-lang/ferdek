@@ -36,6 +36,8 @@
 ### Language
 - Bytes and text: `KANAPA Z BAJTÓW(tablica)` makes text from bytes (up to the first 0 byte, the way names
   are padded in binary files) and `BAJTY Z KANAPY(tekst)` gives the UTF-8 bytes of a text.
+- New stdlib module `KLAMOTY/PIWNICA_3D` holds the whole DOOM engine and game (`GRAJ_W_PIWNICY`,
+  `ZRZUT_PIWNICY`); `examples/graphics_doom.ferdek` only reads its arguments and calls it.
 - PIWNICA reads levels (`MAPA_Z_PIWNICY`: vertices, lines, sides, sectors, things, segs, subsectors,
   BSP nodes), wall textures built from patches (`TEKSTURA_Z_PIWNICY`, `SPIS_TEKSTUR`) and flats
   (`PODŁOGA_Z_PIWNICY`); checked against an independent decoder on Freedoom. `examples/graphics_doom.ferdek`

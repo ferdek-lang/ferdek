@@ -388,6 +388,10 @@ SECTIONS = [
         "SPIS_TEKSTUR(wad)": "PIWNICA: nazwa tekstury -> {szerokosc, wysokosc, latki: [{x, y, nazwa}]}",
         "WYNIEŚ_WPIS(wad, numer)": "PIWNICA: zawartość wpisu numer n (kolejność z pliku) jako tablica bajtów",
     }),
+    ("PIWNICA_3D - DOOM (import KLAMOTY/PIWNICA_3D)", {
+        "GRAJ_W_PIWNICY(ścieżka, mapa)": "PIWNICA_3D: gra w oknie na poziomie z pliku WAD (DOOM, Freedoom); mapa \"\" - pierwsza w pliku",
+        "ZRZUT_PIWNICY(ścieżka, mapa, prefiks, x, y, kąt)": "PIWNICA_3D: widok i mapa z góry do plików prefiks_3d.ppm i prefiks_mapa.ppm, bez okna; x null - z miejsca startu",
+    }),
     ("BABKA - testy (import BABKA)", {
         "TAK JEST I KROPKA(warunek)": "BABKA: asercja prawdy",
         "GUZIK PRAWDA(warunek)": "BABKA: asercja fałszu",
@@ -474,7 +478,7 @@ def docs():
         "> Wygenerowane przez `scripts/gen_keywords.py` z leksera - nie edytuj ręcznie.",
         "",
         "Każde słowo z polskimi znakami można też napisać bez nich (np. `ZROB DLUGI` = `ZRÓB DŁUGI`).",
-        "Funkcje z sekcji SKRZYNKA, KLATKA, PIWNICA i BABKA wymagają importu modułu, reszta jest wbudowana.",
+        "Funkcje z sekcji SKRZYNKA, KLATKA, PIWNICA, PIWNICA_3D i BABKA wymagają importu modułu, reszta jest wbudowana.",
         "Przykładowe programy: katalog [`examples/`](../examples).",
         "",
         "## Wartości i liczby",
