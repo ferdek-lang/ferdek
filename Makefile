@@ -86,13 +86,22 @@ FERDEK0_TESTS = $(addprefix examples/,hello fizzbuzz operations simple_compile b
 	  petla_lokalna puste_linie) \
 	$(addprefix tests/integration/stdlib/,test_dodaj_inline test_szafka test_wersalka)
 F0 = _build/ferdek0
-ferdek0-bootstrap: build
-	@if [ "$$(uname -s)-$$(uname -m)" != "Darwin-arm64" ]; then echo "--- ferdek0: tylko macOS ARM64, pomijam"; exit 0; fi; \
-	mkdir -p $(F0) && \
+F0_LD = ld -arch arm64 -lSystem -syslibroot "$$(xcrun --show-sdk-path)" -e _main
+F0_ARM = [ "$$(uname -s)-$$(uname -m)" = "Darwin-arm64" ] || { echo "--- ferdek0: tylko macOS ARM64, pomijam"; exit 0; }
+# Kompilator z ziarna (ferdek0/ziarno/ferdek0.s - ferdek0 skompilowany sobą): tylko as i ld, bez OCamla.
+# Bootstrap: ziarno kompiluje ferdek0 do f1, f1 do f2; f1.s = f2.s (punkt stały) i f2.s = ziarno (ziarno aktualne).
+ferdek0-bootstrap:
+	@$(F0_ARM); mkdir -p $(F0) && \
+	as -arch arm64 -o $(F0)/z0.o ferdek0/ziarno/ferdek0.s && $(F0_LD) -o $(F0)/z0 $(F0)/z0.o && \
+	$(F0)/z0 ferdek0/ferdek0.ferdek $(F0)/f1 && $(F0)/f1 ferdek0/ferdek0.ferdek $(F0)/f2 && \
+	cmp $(F0)/f1.s $(F0)/f2.s && echo "--- ferdek0: bootstrap z ziarna OK (f1 = f2)" && \
+	{ cmp -s $(F0)/f2.s ferdek0/ziarno/ferdek0.s || { echo "--- ferdek0: ziarno nieaktualne - make ferdek0-ziarno"; exit 1; }; }
+# Nowe ziarno po zmianach w ferdek0. Przez interpreter, bo stare ziarno może nie znać tego, czego używa nowy kod.
+ferdek0-ziarno: build
+	@$(F0_ARM); mkdir -p $(F0) && \
 	$(FERDEK) ferdek0/ferdek0.ferdek ferdek0/ferdek0.ferdek $(F0)/f0 && \
-	$(F0)/f0 ferdek0/ferdek0.ferdek $(F0)/f1 && \
-	$(F0)/f1 ferdek0/ferdek0.ferdek $(F0)/f2 && \
-	cmp $(F0)/f1.s $(F0)/f2.s && echo "--- ferdek0: bootstrap OK (f1 = f2)"
+	$(F0)/f0 ferdek0/ferdek0.ferdek $(F0)/f1 && $(F0)/f1 ferdek0/ferdek0.ferdek $(F0)/f2 && \
+	cmp $(F0)/f1.s $(F0)/f2.s && cp $(F0)/f2.s ferdek0/ziarno/ferdek0.s && echo "--- ferdek0: nowe ziarno"
 test-ferdek0: ferdek0-bootstrap
 	@if [ "$$(uname -s)-$$(uname -m)" != "Darwin-arm64" ]; then exit 0; fi; \
 	fail=0; for t in $(FERDEK0_TESTS); do \
