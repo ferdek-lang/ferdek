@@ -36,6 +36,12 @@
 ### Language
 - Bytes and text: `KANAPA Z BAJTÓW(tablica)` makes text from bytes (up to the first 0 byte, the way names
   are padded in binary files) and `BAJTY Z KANAPY(tekst)` gives the UTF-8 bytes of a text.
+- PIWNICA reads levels (`MAPA_Z_PIWNICY`: vertices, lines, sides, sectors, things, segs, subsectors,
+  BSP nodes), wall textures built from patches (`TEKSTURA_Z_PIWNICY`, `SPIS_TEKSTUR`) and flats
+  (`PODŁOGA_Z_PIWNICY`); checked against an independent decoder on Freedoom. `examples/graphics_doom.ferdek`
+  walks through a level: BSP front to back, textured walls, floors, ceilings and sky, COLORMAP lighting,
+  collisions and steps; Tab shows the map from above. No monsters or items (sprites), no see-through
+  middle textures. With a third argument it writes both views to PPM files instead of opening a window.
 - New stdlib module `KLAMOTY/PIWNICA` reads WAD files (DOOM): directory, lumps as bytes, the palette and
   pictures (`OBRAZEK_Z_PIWNICY`, `NAMALUJ_OBRAZEK`). Checked against Freedoom's `TITLEPIC`, a sprite and a
   wall patch. `playground/przyklady/piwnica.ferdek` writes a small WAD and shows a picture from it; with

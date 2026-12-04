@@ -1,0 +1,689 @@
+CO JEST KURDE
+
+RYM CYM CYM Piwnica 3D: poziom z pliku WAD (DOOM, Freedoom) oglądany z oczu gracza i z góry.
+RYM CYM CYM
+RYM CYM CYM   ferdek examples/graphics_doom.ferdek freedoom1.wad [E1M1] [zrzut]
+RYM CYM CYM
+RYM CYM CYM Strzałki albo W/S/A/D: chodzenie i obracanie, Tab: mapa z góry, Esc: koniec.
+RYM CYM CYM Z trzecim argumentem program nie otwiera okna, tylko zapisuje obie klatki do zrzut_3d.ppm i zrzut_mapa.ppm.
+RYM CYM CYM
+RYM CYM CYM Jak to rysuje: drzewo BSP z pliku podaje odcinki ścian od najbliższego do najdalszego. Każdy odcinek
+RYM CYM CYM rysujemy kolumnami: kawałek sufitu, ściana z tekstury, kawałek podłogi. Kolumna zakryta pełną
+RYM CYM CYM ścianą jest skończona; przy przejściu do innego sektora zapamiętujemy, ile z niej jeszcze widać
+RYM CYM CYM (gora[x]..dol[x]), i dalsze odcinki dorysowują tylko to. Tak samo robi silnik DOOM-a.
+RYM CYM CYM Bez potworów i przedmiotów (sprite'ów) i bez przezroczystych krat na przejściach.
+
+O KOGO MOJE PIĘKNE OCZY WIDZĄ KLAMOTY/PIWNICA
+O KOGO MOJE PIĘKNE OCZY WIDZĄ KLAMOTY/SKRZYNKA
+
+TO JE NA AMEN SZER
+TO NIE SĄ TANIE RZECZY 160
+TO JE NA AMEN WYS
+TO NIE SĄ TANIE RZECZY 100
+RYM CYM CYM Ogniskowa: pół szerokości ekranu to kąt widzenia 90 stopni
+TO JE NA AMEN F
+TO NIE SĄ TANIE RZECZY 80.0
+TO JE NA AMEN BLISKO
+TO NIE SĄ TANIE RZECZY 4.0
+
+CYCU PRZYNIEŚ NO argumenty
+TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA CO PAN PRZYNIÓSŁ()
+NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(argumenty) ŁYSA PAŁA 1
+    O KARWASZ TWARZ "Podaj plik WAD: ferdek examples/graphics_doom.ferdek freedoom1.wad [E1M1]"
+DO CHAŁUPY ALE JUŻ
+AFERA JEST wad W MORDĘ JEŻA OTWÓRZ_PIWNICĘ(argumenty[0])
+CYCU PRZYNIEŚ NO nazwa_mapy
+TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK W MORDĘ JEŻA CZY_W_PIWNICY(wad, "E1M1") A PROSZĘ BARDZO "E1M1" A DUPA TAM "MAP01"
+NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(argumenty) GRUBA ŚWINIA 1
+    O KURDE MAM POMYSŁA nazwa_mapy A PROSZĘ BARDZO argumenty[1] NO I GITARA
+DO CHAŁUPY ALE JUŻ
+CYCU PRZYNIEŚ NO zrzut
+TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ILE NA WERSALCE(argumenty) GRUBA ŚWINIA 2
+AFERA JEST mapa W MORDĘ JEŻA MAPA_Z_PIWNICY(wad, nazwa_mapy)
+AFERA JEST paleta W MORDĘ JEŻA PALETA_Z_PIWNICY(wad, 0)
+
+RYM CYM CYM COLORMAP: 32 poziomy jasności, cm[poziom][kolor] to ten sam kolor przyciemniony
+CYCU PRZYNIEŚ NO cm
+TO NIE SĄ TANIE RZECZY []
+CYCU PRZYNIEŚ NO cm_bajty
+TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA WYNIEŚ_Z_PIWNICY(wad, "COLORMAP")
+KRĘCI CEMENT BETONIARA i OD 0 DO 31
+    O KURDE MAM POMYSŁA cm A PROSZĘ BARDZO W MORDĘ JEŻA POŁÓŻ NA WERSALCE(cm, W MORDĘ JEŻA WYTNIJ Z WERSALKI(cm_bajty, i ROZDUPCĘ BANK 256, i ROZDUPCĘ BANK 256 BABKA DAWAJ RENTĘ 256)) NO I GITARA
+A ROBIĆ NI MA KOMU
+
+RYM CYM CYM Tablica n zer (bez dokładania po jednym elemencie)
+ALE WIE PAN JA ZASADNICZO zera
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO n
+    I JA INFORMUJĘ ŻE WYCHODZĘ WYPIERDZIELAJ PAN NA POZYCJĘ W MORDĘ JEŻA TABLICA 2D(1, n)[0]
+DO WIDZENIA PANU
+
+RYM CYM CYM Odcinki ścian rozłożone na osobne tablice liczb: tak rysowanie nie szuka pól w szafkach
+CYCU PRZYNIEŚ NO ile_odc
+TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ILE NA WERSALCE(mapa.odcinki)
+AFERA JEST OX1 W MORDĘ JEŻA zera(ile_odc)
+AFERA JEST OY1 W MORDĘ JEŻA zera(ile_odc)
+AFERA JEST OX2 W MORDĘ JEŻA zera(ile_odc)
+AFERA JEST OY2 W MORDĘ JEŻA zera(ile_odc)
+AFERA JEST ODLUG W MORDĘ JEŻA zera(ile_odc)
+AFERA JEST OU W MORDĘ JEŻA zera(ile_odc)
+AFERA JEST OPRZOD W MORDĘ JEŻA zera(ile_odc)
+AFERA JEST OTYL W MORDĘ JEŻA zera(ile_odc)
+AFERA JEST OSTRONA W MORDĘ JEŻA zera(ile_odc)
+AFERA JEST OFLAGI W MORDĘ JEŻA zera(ile_odc)
+KRĘCI CEMENT BETONIARA i, o Z mapa.odcinki
+    CYCU PRZYNIEŚ NO a, b
+    TO NIE SĄ TANIE RZECZY [mapa.wierzcholki[o.od], mapa.wierzcholki[o.do]]
+    CYCU PRZYNIEŚ NO linia
+    TO NIE SĄ TANIE RZECZY mapa.linie[o.linia]
+    CYCU PRZYNIEŚ NO przod, tyl
+    TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK o.strona TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0 A PROSZĘ BARDZO [linia.prawa, linia.lewa] A DUPA TAM [linia.lewa, linia.prawa]
+    CYCU PRZYNIEŚ NO dx, dy
+    TO NIE SĄ TANIE RZECZY [b.x PASZOŁ WON a.x, b.y PASZOŁ WON a.y]
+    O KURDE MAM POMYSŁA OX1[i] A PROSZĘ BARDZO a.x NO I GITARA
+    O KURDE MAM POMYSŁA OY1[i] A PROSZĘ BARDZO a.y NO I GITARA
+    O KURDE MAM POMYSŁA OX2[i] A PROSZĘ BARDZO b.x NO I GITARA
+    O KURDE MAM POMYSŁA OY2[i] A PROSZĘ BARDZO b.y NO I GITARA
+    O KURDE MAM POMYSŁA ODLUG[i] A PROSZĘ BARDZO W MORDĘ JEŻA PIERWIASTEK ZE SKRZYNKI(1.0 ROZDUPCĘ BANK dx ROZDUPCĘ BANK dx BABKA DAWAJ RENTĘ dy ROZDUPCĘ BANK dy) NO I GITARA
+    O KURDE MAM POMYSŁA OU[i] A PROSZĘ BARDZO o.przesuniecie BABKA DAWAJ RENTĘ mapa.strony[przod]["przesuniecie_x"] NO I GITARA
+    O KURDE MAM POMYSŁA OPRZOD[i] A PROSZĘ BARDZO mapa.strony[przod]["sektor"] NO I GITARA
+    O KURDE MAM POMYSŁA OTYL[i] A PROSZĘ BARDZO NO JAK NIE JAK TAK tyl JA JESTEM PONAD TO 0 A PROSZĘ BARDZO mapa.strony[tyl]["sektor"] A DUPA TAM -1 NO I GITARA
+    O KURDE MAM POMYSŁA OSTRONA[i] A PROSZĘ BARDZO przod NO I GITARA
+    O KURDE MAM POMYSŁA OFLAGI[i] A PROSZĘ BARDZO linia.flagi NO I GITARA
+A ROBIĆ NI MA KOMU
+
+RYM CYM CYM Tekstury ścian i podłóg wczytywane przy pierwszym użyciu. Ściana trzymana kolumnami: kolumny[u][v]
+AFERA JEST sciany W MORDĘ JEŻA OTWÓRZ SZAFKĘ()
+AFERA JEST podlogi W MORDĘ JEŻA OTWÓRZ SZAFKĘ()
+
+ALE WIE PAN JA ZASADNICZO sciana
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO nazwa
+    NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA CZY W SZAFCE(sciany, nazwa)
+        CYCU PRZYNIEŚ NO t
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA TEKSTURA_Z_PIWNICY(wad, nazwa)
+        CYCU PRZYNIEŚ NO kolumny
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA TABLICA 2D(t.szerokosc, t.wysokosc)
+        KRĘCI CEMENT BETONIARA y, wiersz Z t.piksele
+            KRĘCI CEMENT BETONIARA x, c Z wiersz
+                RYM CYM CYM przezroczyste dziury w pełnej ścianie: kolor 0 (czarny)
+                O KURDE MAM POMYSŁA kolumny[x][y] A PROSZĘ BARDZO NO JAK NIE JAK TAK c ŁYSA PAŁA 0 A PROSZĘ BARDZO 0 A DUPA TAM c NO I GITARA
+            A ROBIĆ NI MA KOMU
+        A ROBIĆ NI MA KOMU
+        O KURDE MAM POMYSŁA sciany[nazwa] A PROSZĘ BARDZO W MORDĘ JEŻA OTWÓRZ SZAFKĘ("szer", t.szerokosc, "wys", t.wysokosc, "kolumny", kolumny) NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ sciany[nazwa]
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO podloga
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO nazwa
+    NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA CZY W SZAFCE(podlogi, nazwa)
+        O KURDE MAM POMYSŁA podlogi[nazwa] A PROSZĘ BARDZO W MORDĘ JEŻA PODŁOGA_Z_PIWNICY(wad, nazwa)["piksele"] NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ podlogi[nazwa]
+DO WIDZENIA PANU
+
+RYM CYM CYM Niebo: tekstura SKY1 (albo SKY1 z DOOM II), rozciągnięta na górną część ekranu
+CYCU PRZYNIEŚ NO niebo
+TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA sciana("SKY1")
+
+RYM CYM CYM Ekran: tablica SZER x WYS kolorów, do okna albo do pliku dopiero na końcu klatki
+AFERA JEST ekran W MORDĘ JEŻA zera(SZER ROZDUPCĘ BANK WYS)
+AFERA JEST gora W MORDĘ JEŻA zera(SZER)
+AFERA JEST dol W MORDĘ JEŻA zera(SZER)
+AFERA JEST pelne W MORDĘ JEŻA zera(SZER)
+CYCU PRZYNIEŚ NO ile_pelnych
+TO NIE SĄ TANIE RZECZY 0
+
+RYM CYM CYM Gracz
+CYCU PRZYNIEŚ NO px
+TO NIE SĄ TANIE RZECZY 0.0
+CYCU PRZYNIEŚ NO py
+TO NIE SĄ TANIE RZECZY 0.0
+CYCU PRZYNIEŚ NO kat
+TO NIE SĄ TANIE RZECZY 0.0
+CYCU PRZYNIEŚ NO oko
+TO NIE SĄ TANIE RZECZY 41.0
+CYCU PRZYNIEŚ NO kc
+TO NIE SĄ TANIE RZECZY 1.0
+CYCU PRZYNIEŚ NO ks
+TO NIE SĄ TANIE RZECZY 0.0
+KRĘCI CEMENT BETONIARA r Z mapa.rzeczy
+    NO JAK NIE JAK TAK r.typ TO PANU SIĘ CHCE WTEDY KIEDY MNIE 1
+        O KURDE MAM POMYSŁA px A PROSZĘ BARDZO 1.0 ROZDUPCĘ BANK r.x NO I GITARA
+        O KURDE MAM POMYSŁA py A PROSZĘ BARDZO 1.0 ROZDUPCĘ BANK r.y NO I GITARA
+        O KURDE MAM POMYSŁA kat A PROSZĘ BARDZO r.kat ROZDUPCĘ BANK W MORDĘ JEŻA ILE W SKRZYNCE() MUSZĘ DO SRACZA 180.0 NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+A ROBIĆ NI MA KOMU
+CYCU PRZYNIEŚ NO KORZEN
+TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ILE NA WERSALCE(mapa.wezly) PASZOŁ WON 1
+
+RYM CYM CYM Po której stronie podziału węzła leży punkt: 0 - prawej (przód), 1 - lewej
+ALE WIE PAN JA ZASADNICZO strona_wezla
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO w, x, y
+    I JA INFORMUJĘ ŻE WYCHODZĘ NO JAK NIE JAK TAK (y PASZOŁ WON w.y) ROZDUPCĘ BANK w.dx ŁYSA PAŁA w.dy ROZDUPCĘ BANK (x PASZOŁ WON w.x) A PROSZĘ BARDZO 0 A DUPA TAM 1
+DO WIDZENIA PANU
+
+RYM CYM CYM Sektor, w którym stoi punkt: zejście po drzewie do podsektora
+ALE WIE PAN JA ZASADNICZO sektor_pod
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO x, y
+    CYCU PRZYNIEŚ NO n
+    TO NIE SĄ TANIE RZECZY KORZEN
+    CHLUŚNIEM BO UŚNIEM n ŁYSA PAŁA 32768
+        CYCU PRZYNIEŚ NO w
+        TO NIE SĄ TANIE RZECZY mapa.wezly[n]
+        O KURDE MAM POMYSŁA n A PROSZĘ BARDZO NO JAK NIE JAK TAK W MORDĘ JEŻA strona_wezla(w, x, y) TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0 A PROSZĘ BARDZO w.prawy A DUPA TAM w.lewy NO I GITARA
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ OPRZOD[mapa.podsektory[n PASZOŁ WON 32768]["pierwszy"]]
+DO WIDZENIA PANU
+
+RYM CYM CYM Zaokrąglenie w górę (ZRÓB DŁUGI obcina w stronę zera)
+ALE WIE PAN JA ZASADNICZO wgore
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO v
+    CYCU PRZYNIEŚ NO n
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ZRÓB DŁUGI(v)
+    I JA INFORMUJĘ ŻE WYCHODZĘ NO JAK NIE JAK TAK v GRUBA ŚWINIA n A PROSZĘ BARDZO n BABKA DAWAJ RENTĘ 1 A DUPA TAM n
+DO WIDZENIA PANU
+
+RYM CYM CYM Poziom ciemności 0-31 dla światła sektora i odległości
+ALE WIE PAN JA ZASADNICZO ciemnosc
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO swiatlo, z
+    CYCU PRZYNIEŚ NO c
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ZRÓB DŁUGI((255 PASZOŁ WON swiatlo) MUSZĘ DO SRACZA 8.0 BABKA DAWAJ RENTĘ z MUSZĘ DO SRACZA 96.0 PASZOŁ WON 3)
+    NO JAK NIE JAK TAK c ŁYSA PAŁA 0
+        I JA INFORMUJĘ ŻE WYCHODZĘ 0
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ NO JAK NIE JAK TAK c GRUBA ŚWINIA 31 A PROSZĘ BARDZO 31 A DUPA TAM c
+DO WIDZENIA PANU
+
+RYM CYM CYM Kawałek kolumny x od wiersza a do b: podłoga albo sufit na wysokości h, z tekstury nazwa
+ALE WIE PAN JA ZASADNICZO plaszczyzna
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO x, a, b, h, nazwa, swiatlo
+    NO JAK NIE JAK TAK a GRUBA ŚWINIA b
+        I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK nazwa TO PANU SIĘ CHCE WTEDY KIEDY MNIE "F_SKY1"
+        RYM CYM CYM niebo: kolumna zależy od kierunku patrzenia (cztery powtórzenia na pełny obrót)
+        CYCU PRZYNIEŚ NO u
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ZRÓB DŁUGI((kat BABKA DAWAJ RENTĘ (SZER MUSZĘ DO SRACZA 2 PASZOŁ WON x) MUSZĘ DO SRACZA F) ROZDUPCĘ BANK 162.97) WSZYSTKO MUSI BYĆ 255
+        CYCU PRZYNIEŚ NO kol
+        TO NIE SĄ TANIE RZECZY niebo.kolumny[u PROSZĘ MNIE NATYCHMIAST OPUŚCIĆ niebo.szer]
+        KRĘCI CEMENT BETONIARA y OD a DO b
+            O KURDE MAM POMYSŁA ekran[y ROZDUPCĘ BANK SZER BABKA DAWAJ RENTĘ x] A PROSZĘ BARDZO kol[(y ROZDUPCĘ BANK 100 MUSZĘ DO SRACZA WYS) PROSZĘ MNIE NATYCHMIAST OPUŚCIĆ niebo.wys] NO I GITARA
+        A ROBIĆ NI MA KOMU
+        I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO flat
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA podloga(nazwa)
+    CYCU PRZYNIEŚ NO dh
+    TO NIE SĄ TANIE RZECZY (h PASZOŁ WON oko) ROZDUPCĘ BANK F
+    RYM CYM CYM promień przez środek piksela; boczne przesunięcie na jednostkę odległości
+    CYCU PRZYNIEŚ NO bok
+    TO NIE SĄ TANIE RZECZY (x BABKA DAWAJ RENTĘ 0.5 PASZOŁ WON SZER MUSZĘ DO SRACZA 2) MUSZĘ DO SRACZA F
+    CYCU PRZYNIEŚ NO kx, ky
+    TO NIE SĄ TANIE RZECZY [kc BABKA DAWAJ RENTĘ ks ROZDUPCĘ BANK bok, ks PASZOŁ WON kc ROZDUPCĘ BANK bok]
+    KRĘCI CEMENT BETONIARA y OD a DO b
+        CYCU PRZYNIEŚ NO mian
+        TO NIE SĄ TANIE RZECZY WYS MUSZĘ DO SRACZA 2 PASZOŁ WON y PASZOŁ WON 0.5
+        CYCU PRZYNIEŚ NO z
+        TO NIE SĄ TANIE RZECZY dh MUSZĘ DO SRACZA mian
+        NO JAK NIE JAK TAK z GRUBA ŚWINIA 0
+            CYCU PRZYNIEŚ NO wx, wy
+            TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA ZRÓB DŁUGI(px BABKA DAWAJ RENTĘ kx ROZDUPCĘ BANK z), W MORDĘ JEŻA ZRÓB DŁUGI(py BABKA DAWAJ RENTĘ ky ROZDUPCĘ BANK z)]
+            O KURDE MAM POMYSŁA ekran[y ROZDUPCĘ BANK SZER BABKA DAWAJ RENTĘ x] A PROSZĘ BARDZO cm[W MORDĘ JEŻA ciemnosc(swiatlo, z)][flat[(0 PASZOŁ WON wy) WSZYSTKO MUSI BYĆ 63][wx WSZYSTKO MUSI BYĆ 63]] NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+DO WIDZENIA PANU
+
+RYM CYM CYM Kawałek ściany w kolumnie x od wiersza a do b; gora_tekstury - wysokość w świecie, na której jest wiersz 0 tekstury
+ALE WIE PAN JA ZASADNICZO kawalek_sciany
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO x, a, b, nazwa, u, z, gora_tekstury, swiatlo
+    NO JAK NIE JAK TAK a GRUBA ŚWINIA b ALBO JUTRO U ADWOKATA nazwa TO PANU SIĘ CHCE WTEDY KIEDY MNIE "-"
+        I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO t
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA sciana(nazwa)
+    CYCU PRZYNIEŚ NO kol
+    TO NIE SĄ TANIE RZECZY t.kolumny[((W MORDĘ JEŻA ZRÓB DŁUGI(u) PROSZĘ MNIE NATYCHMIAST OPUŚCIĆ t.szer) BABKA DAWAJ RENTĘ t.szer) PROSZĘ MNIE NATYCHMIAST OPUŚCIĆ t.szer]
+    CYCU PRZYNIEŚ NO mapa_kolorow
+    TO NIE SĄ TANIE RZECZY cm[W MORDĘ JEŻA ciemnosc(swiatlo, z)]
+    CYCU PRZYNIEŚ NO krok
+    TO NIE SĄ TANIE RZECZY z MUSZĘ DO SRACZA F
+    RYM CYM CYM v rośnie w dół tekstury; + 4096 trzyma je nad zerem dla reszty z dzielenia
+    CYCU PRZYNIEŚ NO v
+    TO NIE SĄ TANIE RZECZY gora_tekstury PASZOŁ WON oko PASZOŁ WON (WYS MUSZĘ DO SRACZA 2 PASZOŁ WON a PASZOŁ WON 0.5) ROZDUPCĘ BANK krok BABKA DAWAJ RENTĘ 4096
+    KRĘCI CEMENT BETONIARA y OD a DO b
+        O KURDE MAM POMYSŁA ekran[y ROZDUPCĘ BANK SZER BABKA DAWAJ RENTĘ x] A PROSZĘ BARDZO mapa_kolorow[kol[W MORDĘ JEŻA ZRÓB DŁUGI(v) PROSZĘ MNIE NATYCHMIAST OPUŚCIĆ t.wys]] NO I GITARA
+        DOLEJ krok DO v
+    A ROBIĆ NI MA KOMU
+DO WIDZENIA PANU
+
+RYM CYM CYM Jeden odcinek ściany: przejście do układu gracza (z - w głąb, xr - w prawo), obcięcie
+RYM CYM CYM tego, co za plecami, rzut na ekran i rysowanie kolumnami
+ALE WIE PAN JA ZASADNICZO odcinek
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO s
+    CYCU PRZYNIEŚ NO dx1, dy1, dx2, dy2
+    TO NIE SĄ TANIE RZECZY [OX1[s] PASZOŁ WON px, OY1[s] PASZOŁ WON py, OX2[s] PASZOŁ WON px, OY2[s] PASZOŁ WON py]
+    CYCU PRZYNIEŚ NO z1, z2
+    TO NIE SĄ TANIE RZECZY [dx1 ROZDUPCĘ BANK kc BABKA DAWAJ RENTĘ dy1 ROZDUPCĘ BANK ks, dx2 ROZDUPCĘ BANK kc BABKA DAWAJ RENTĘ dy2 ROZDUPCĘ BANK ks]
+    NO JAK NIE JAK TAK z1 ŁYSA PAŁA BLISKO PIWO I TELEWIZOR z2 ŁYSA PAŁA BLISKO
+        I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO r1, r2
+    TO NIE SĄ TANIE RZECZY [dx1 ROZDUPCĘ BANK ks PASZOŁ WON dy1 ROZDUPCĘ BANK kc, dx2 ROZDUPCĘ BANK ks PASZOŁ WON dy2 ROZDUPCĘ BANK kc]
+    CYCU PRZYNIEŚ NO u1, u2
+    TO NIE SĄ TANIE RZECZY [OU[s], OU[s] BABKA DAWAJ RENTĘ ODLUG[s]]
+    NO JAK NIE JAK TAK z1 ŁYSA PAŁA BLISKO
+        CYCU PRZYNIEŚ NO t
+        TO NIE SĄ TANIE RZECZY (BLISKO PASZOŁ WON z1) MUSZĘ DO SRACZA (z2 PASZOŁ WON z1)
+        CYCU PRZYNIEŚ NO r1, u1, z1
+        TO NIE SĄ TANIE RZECZY [r1 BABKA DAWAJ RENTĘ t ROZDUPCĘ BANK (r2 PASZOŁ WON r1), u1 BABKA DAWAJ RENTĘ t ROZDUPCĘ BANK (u2 PASZOŁ WON u1), BLISKO]
+    AAA TO ZMIENIA POSTAĆ RZECZY z2 ŁYSA PAŁA BLISKO
+        CYCU PRZYNIEŚ NO t
+        TO NIE SĄ TANIE RZECZY (BLISKO PASZOŁ WON z1) MUSZĘ DO SRACZA (z2 PASZOŁ WON z1)
+        CYCU PRZYNIEŚ NO r2, u2, z2
+        TO NIE SĄ TANIE RZECZY [r1 BABKA DAWAJ RENTĘ t ROZDUPCĘ BANK (r2 PASZOŁ WON r1), u1 BABKA DAWAJ RENTĘ t ROZDUPCĘ BANK (u2 PASZOŁ WON u1), BLISKO]
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO sx1, sx2
+    TO NIE SĄ TANIE RZECZY [SZER MUSZĘ DO SRACZA 2 BABKA DAWAJ RENTĘ r1 ROZDUPCĘ BANK F MUSZĘ DO SRACZA z1, SZER MUSZĘ DO SRACZA 2 BABKA DAWAJ RENTĘ r2 ROZDUPCĘ BANK F MUSZĘ DO SRACZA z2]
+    RYM CYM CYM widziany od tyłu (albo z boku): nic do rysowania
+    NO JAK NIE JAK TAK sx2 PASZOŁ WON sx1 ŁYSA PAŁA 0.001
+        I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO c1, c2
+    TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA wgore(sx1 PASZOŁ WON 0.5), W MORDĘ JEŻA wgore(sx2 PASZOŁ WON 0.5) PASZOŁ WON 1]
+    NO JAK NIE JAK TAK c1 ŁYSA PAŁA 0
+        O KURDE MAM POMYSŁA c1 A PROSZĘ BARDZO 0 NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK c2 JA JESTEM PONAD TO SZER
+        O KURDE MAM POMYSŁA c2 A PROSZĘ BARDZO SZER PASZOŁ WON 1 NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK c1 GRUBA ŚWINIA c2
+        I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+    DO CHAŁUPY ALE JUŻ
+
+    CYCU PRZYNIEŚ NO przod
+    TO NIE SĄ TANIE RZECZY mapa.sektory[OPRZOD[s]]
+    CYCU PRZYNIEŚ NO strona
+    TO NIE SĄ TANIE RZECZY mapa.strony[OSTRONA[s]]
+    CYCU PRZYNIEŚ NO fs, fp, swiatlo, flagi
+    TO NIE SĄ TANIE RZECZY [przod.sufit, przod.podloga, przod.swiatlo, OFLAGI[s]]
+    CYCU PRZYNIEŚ NO bs, bp, gorna, dolna, tyl_niebo
+    TO NIE SĄ TANIE RZECZY [fs, fp, GÓWNO PRAWDA, GÓWNO PRAWDA, GÓWNO PRAWDA]
+    CYCU PRZYNIEŚ NO dwustronna
+    TO NIE SĄ TANIE RZECZY OTYL[s] JA JESTEM PONAD TO 0
+    NO JAK NIE JAK TAK dwustronna
+        CYCU PRZYNIEŚ NO tyl
+        TO NIE SĄ TANIE RZECZY mapa.sektory[OTYL[s]]
+        O KURDE MAM POMYSŁA bs A PROSZĘ BARDZO tyl.sufit NO I GITARA
+        O KURDE MAM POMYSŁA bp A PROSZĘ BARDZO tyl.podloga NO I GITARA
+        RYM CYM CYM między dwoma kawałkami nieba nie ma górnej ściany
+        O KURDE MAM POMYSŁA tyl_niebo A PROSZĘ BARDZO tyl.sufit_tekstura TO PANU SIĘ CHCE WTEDY KIEDY MNIE "F_SKY1" PIWO I TELEWIZOR przod.sufit_tekstura TO PANU SIĘ CHCE WTEDY KIEDY MNIE "F_SKY1" NO I GITARA
+        O KURDE MAM POMYSŁA gorna A PROSZĘ BARDZO bs ŁYSA PAŁA fs PIWO I TELEWIZOR TAK BYĆ NIE BĘDZIE tyl_niebo NO I GITARA
+        O KURDE MAM POMYSŁA dolna A PROSZĘ BARDZO bp GRUBA ŚWINIA fp NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    RYM CYM CYM Gdzie tekstura zaczyna się w pionie (przyklejenie do sufitu albo podłogi zależy od flag linii)
+    CYCU PRZYNIEŚ NO dy
+    TO NIE SĄ TANIE RZECZY strona.przesuniecie_y
+    CYCU PRZYNIEŚ NO g_srodek
+    TO NIE SĄ TANIE RZECZY fs BABKA DAWAJ RENTĘ dy
+    NO JAK NIE JAK TAK (flagi WSZYSTKO MUSI BYĆ 16) GRUBA ŚWINIA 0 PIWO I TELEWIZOR strona.srodek PAN TU NIE MIESZKASZ "-"
+        O KURDE MAM POMYSŁA g_srodek A PROSZĘ BARDZO fp BABKA DAWAJ RENTĘ W MORDĘ JEŻA sciana(strona.srodek)["wys"] BABKA DAWAJ RENTĘ dy NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO g_gora
+    TO NIE SĄ TANIE RZECZY fs BABKA DAWAJ RENTĘ dy
+    NO JAK NIE JAK TAK gorna PIWO I TELEWIZOR (flagi WSZYSTKO MUSI BYĆ 8) TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0 PIWO I TELEWIZOR strona.gora PAN TU NIE MIESZKASZ "-"
+        O KURDE MAM POMYSŁA g_gora A PROSZĘ BARDZO bs BABKA DAWAJ RENTĘ W MORDĘ JEŻA sciana(strona.gora)["wys"] BABKA DAWAJ RENTĘ dy NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO g_dol
+    TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK (flagi WSZYSTKO MUSI BYĆ 16) GRUBA ŚWINIA 0 A PROSZĘ BARDZO fs BABKA DAWAJ RENTĘ dy A DUPA TAM bp BABKA DAWAJ RENTĘ dy
+
+    RYM CYM CYM 1/z i u/z zmieniają się liniowo wzdłuż ekranu - z nich prawdziwe z i u w każdej kolumnie
+    CYCU PRZYNIEŚ NO iz1, iz2, uz1, uz2
+    TO NIE SĄ TANIE RZECZY [1.0 MUSZĘ DO SRACZA z1, 1.0 MUSZĘ DO SRACZA z2, u1 MUSZĘ DO SRACZA z1, u2 MUSZĘ DO SRACZA z2]
+    CYCU PRZYNIEŚ NO srodek_ekranu
+    TO NIE SĄ TANIE RZECZY WYS MUSZĘ DO SRACZA 2
+    KRĘCI CEMENT BETONIARA x OD c1 DO c2
+        NO JAK NIE JAK TAK pelne[x] TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0
+            CYCU PRZYNIEŚ NO t
+            TO NIE SĄ TANIE RZECZY (x BABKA DAWAJ RENTĘ 0.5 PASZOŁ WON sx1) MUSZĘ DO SRACZA (sx2 PASZOŁ WON sx1)
+            CYCU PRZYNIEŚ NO iz
+            TO NIE SĄ TANIE RZECZY iz1 BABKA DAWAJ RENTĘ t ROZDUPCĘ BANK (iz2 PASZOŁ WON iz1)
+            CYCU PRZYNIEŚ NO z
+            TO NIE SĄ TANIE RZECZY 1.0 MUSZĘ DO SRACZA iz
+            CYCU PRZYNIEŚ NO u
+            TO NIE SĄ TANIE RZECZY (uz1 BABKA DAWAJ RENTĘ t ROZDUPCĘ BANK (uz2 PASZOŁ WON uz1)) ROZDUPCĘ BANK z
+            CYCU PRZYNIEŚ NO skala
+            TO NIE SĄ TANIE RZECZY F ROZDUPCĘ BANK iz
+            CYCU PRZYNIEŚ NO g, d
+            TO NIE SĄ TANIE RZECZY [gora[x], dol[x]]
+            RYM CYM CYM pierwszy wiersz ściany i ostatni wiersz nad podłogą, przycięte do tego, co jeszcze widać
+            CYCU PRZYNIEŚ NO wg
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA wgore(srodek_ekranu PASZOŁ WON (fs PASZOŁ WON oko) ROZDUPCĘ BANK skala PASZOŁ WON 0.5)
+            CYCU PRZYNIEŚ NO wd
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA wgore(srodek_ekranu PASZOŁ WON (fp PASZOŁ WON oko) ROZDUPCĘ BANK skala PASZOŁ WON 0.5) PASZOŁ WON 1
+            NO JAK NIE JAK TAK wg ŁYSA PAŁA g
+                O KURDE MAM POMYSŁA wg A PROSZĘ BARDZO g NO I GITARA
+            DO CHAŁUPY ALE JUŻ
+            NO JAK NIE JAK TAK wg GRUBA ŚWINIA d BABKA DAWAJ RENTĘ 1
+                O KURDE MAM POMYSŁA wg A PROSZĘ BARDZO d BABKA DAWAJ RENTĘ 1 NO I GITARA
+            DO CHAŁUPY ALE JUŻ
+            NO JAK NIE JAK TAK wd GRUBA ŚWINIA d
+                O KURDE MAM POMYSŁA wd A PROSZĘ BARDZO d NO I GITARA
+            DO CHAŁUPY ALE JUŻ
+            NO JAK NIE JAK TAK wd ŁYSA PAŁA g PASZOŁ WON 1
+                O KURDE MAM POMYSŁA wd A PROSZĘ BARDZO g PASZOŁ WON 1 NO I GITARA
+            DO CHAŁUPY ALE JUŻ
+            W MORDĘ JEŻA plaszczyzna(x, g, wg PASZOŁ WON 1, fs, przod.sufit_tekstura, swiatlo)
+            W MORDĘ JEŻA plaszczyzna(x, wd BABKA DAWAJ RENTĘ 1, d, fp, przod.podloga_tekstura, swiatlo)
+            NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE dwustronna
+                W MORDĘ JEŻA kawalek_sciany(x, wg, wd, strona.srodek, u, z, g_srodek, swiatlo)
+                O KURDE MAM POMYSŁA pelne[x] A PROSZĘ BARDZO 1 NO I GITARA
+                DOLEJ 1 DO ile_pelnych
+            A DUPA TAM
+                RYM CYM CYM przejście: górna ściana nad nim, dolna pod nim, a przez środek widać dalej
+                CYCU PRZYNIEŚ NO ng, nd
+                TO NIE SĄ TANIE RZECZY [wg, wd]
+                NO JAK NIE JAK TAK gorna
+                    O KURDE MAM POMYSŁA ng A PROSZĘ BARDZO W MORDĘ JEŻA wgore(srodek_ekranu PASZOŁ WON (bs PASZOŁ WON oko) ROZDUPCĘ BANK skala PASZOŁ WON 0.5) NO I GITARA
+                    NO JAK NIE JAK TAK ng GRUBA ŚWINIA wd BABKA DAWAJ RENTĘ 1
+                        O KURDE MAM POMYSŁA ng A PROSZĘ BARDZO wd BABKA DAWAJ RENTĘ 1 NO I GITARA
+                    DO CHAŁUPY ALE JUŻ
+                    NO JAK NIE JAK TAK ng ŁYSA PAŁA wg
+                        O KURDE MAM POMYSŁA ng A PROSZĘ BARDZO wg NO I GITARA
+                    DO CHAŁUPY ALE JUŻ
+                    W MORDĘ JEŻA kawalek_sciany(x, wg, ng PASZOŁ WON 1, strona.gora, u, z, g_gora, swiatlo)
+                AAA TO ZMIENIA POSTAĆ RZECZY tyl_niebo
+                    RYM CYM CYM niebo nad przejściem dorysuje sektor za nim
+                    O KURDE MAM POMYSŁA ng A PROSZĘ BARDZO g NO I GITARA
+                DO CHAŁUPY ALE JUŻ
+                NO JAK NIE JAK TAK dolna
+                    O KURDE MAM POMYSŁA nd A PROSZĘ BARDZO W MORDĘ JEŻA wgore(srodek_ekranu PASZOŁ WON (bp PASZOŁ WON oko) ROZDUPCĘ BANK skala PASZOŁ WON 0.5) PASZOŁ WON 1 NO I GITARA
+                    NO JAK NIE JAK TAK nd ŁYSA PAŁA ng PASZOŁ WON 1
+                        O KURDE MAM POMYSŁA nd A PROSZĘ BARDZO ng PASZOŁ WON 1 NO I GITARA
+                    DO CHAŁUPY ALE JUŻ
+                    NO JAK NIE JAK TAK nd GRUBA ŚWINIA wd
+                        O KURDE MAM POMYSŁA nd A PROSZĘ BARDZO wd NO I GITARA
+                    DO CHAŁUPY ALE JUŻ
+                    W MORDĘ JEŻA kawalek_sciany(x, nd BABKA DAWAJ RENTĘ 1, wd, strona.dol, u, z, g_dol, swiatlo)
+                DO CHAŁUPY ALE JUŻ
+                O KURDE MAM POMYSŁA gora[x] A PROSZĘ BARDZO ng NO I GITARA
+                O KURDE MAM POMYSŁA dol[x] A PROSZĘ BARDZO nd NO I GITARA
+                NO JAK NIE JAK TAK ng GRUBA ŚWINIA nd
+                    O KURDE MAM POMYSŁA pelne[x] A PROSZĘ BARDZO 1 NO I GITARA
+                    DOLEJ 1 DO ile_pelnych
+                DO CHAŁUPY ALE JUŻ
+            DO CHAŁUPY ALE JUŻ
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+DO WIDZENIA PANU
+
+RYM CYM CYM Drzewo BSP: najpierw strona podziału, po której stoi gracz, potem druga
+ALE WIE PAN JA ZASADNICZO wezel
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO n
+    NO JAK NIE JAK TAK ile_pelnych JA JESTEM PONAD TO SZER
+        I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK n JA JESTEM PONAD TO 32768
+        CYCU PRZYNIEŚ NO p
+        TO NIE SĄ TANIE RZECZY mapa.podsektory[n PASZOŁ WON 32768]
+        KRĘCI CEMENT BETONIARA s OD p.pierwszy DO p.pierwszy BABKA DAWAJ RENTĘ p.ile PASZOŁ WON 1
+            W MORDĘ JEŻA odcinek(s)
+        A ROBIĆ NI MA KOMU
+        I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO w
+    TO NIE SĄ TANIE RZECZY mapa.wezly[n]
+    NO JAK NIE JAK TAK W MORDĘ JEŻA strona_wezla(w, px, py) TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0
+        W MORDĘ JEŻA wezel(w.prawy)
+        W MORDĘ JEŻA wezel(w.lewy)
+    A DUPA TAM
+        W MORDĘ JEŻA wezel(w.lewy)
+        W MORDĘ JEŻA wezel(w.prawy)
+    DO CHAŁUPY ALE JUŻ
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO widok_3d
+    KRĘCI CEMENT BETONIARA x OD 0 DO SZER PASZOŁ WON 1
+        O KURDE MAM POMYSŁA gora[x] A PROSZĘ BARDZO 0 NO I GITARA
+        O KURDE MAM POMYSŁA dol[x] A PROSZĘ BARDZO WYS PASZOŁ WON 1 NO I GITARA
+        O KURDE MAM POMYSŁA pelne[x] A PROSZĘ BARDZO 0 NO I GITARA
+    A ROBIĆ NI MA KOMU
+    O KURDE MAM POMYSŁA ile_pelnych A PROSZĘ BARDZO 0 NO I GITARA
+    O KURDE MAM POMYSŁA kc A PROSZĘ BARDZO W MORDĘ JEŻA COSINUS ZE SKRZYNKI(kat) NO I GITARA
+    O KURDE MAM POMYSŁA ks A PROSZĘ BARDZO W MORDĘ JEŻA SINUS ZE SKRZYNKI(kat) NO I GITARA
+    O KURDE MAM POMYSŁA oko A PROSZĘ BARDZO mapa.sektory[W MORDĘ JEŻA sektor_pod(px, py)]["podloga"] BABKA DAWAJ RENTĘ 41.0 NO I GITARA
+    W MORDĘ JEŻA wezel(KORZEN)
+DO WIDZENIA PANU
+
+RYM CYM CYM Mapa z góry: linia Bresenhamem do tablicy ekranu
+ALE WIE PAN JA ZASADNICZO kreska
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO x0, y0, x1, y1, kolor
+    CYCU PRZYNIEŚ NO dx, dy
+    TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA MODUŁ ZE SKRZYNKI(x1 PASZOŁ WON x0), 0 PASZOŁ WON W MORDĘ JEŻA MODUŁ ZE SKRZYNKI(y1 PASZOŁ WON y0)]
+    CYCU PRZYNIEŚ NO sx, sy
+    TO NIE SĄ TANIE RZECZY [NO JAK NIE JAK TAK x0 ŁYSA PAŁA x1 A PROSZĘ BARDZO 1 A DUPA TAM -1, NO JAK NIE JAK TAK y0 ŁYSA PAŁA y1 A PROSZĘ BARDZO 1 A DUPA TAM -1]
+    CYCU PRZYNIEŚ NO blad
+    TO NIE SĄ TANIE RZECZY dx BABKA DAWAJ RENTĘ dy
+    KRĘCI CEMENT BETONIARA krok OD 0 DO 1000
+        NO JAK NIE JAK TAK x0 JA JESTEM PONAD TO 0 PIWO I TELEWIZOR x0 ŁYSA PAŁA SZER PIWO I TELEWIZOR y0 JA JESTEM PONAD TO 0 PIWO I TELEWIZOR y0 ŁYSA PAŁA WYS
+            O KURDE MAM POMYSŁA ekran[y0 ROZDUPCĘ BANK SZER BABKA DAWAJ RENTĘ x0] A PROSZĘ BARDZO kolor NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+        NO JAK NIE JAK TAK x0 TO PANU SIĘ CHCE WTEDY KIEDY MNIE x1 PIWO I TELEWIZOR y0 TO PANU SIĘ CHCE WTEDY KIEDY MNIE y1
+            A POCAŁUJCIE MNIE WSZYSCY W DUPĘ
+        DO CHAŁUPY ALE JUŻ
+        CYCU PRZYNIEŚ NO e2
+        TO NIE SĄ TANIE RZECZY 2 ROZDUPCĘ BANK blad
+        NO JAK NIE JAK TAK e2 JA JESTEM PONAD TO dy
+            DOLEJ dy DO blad
+            DOLEJ sx DO x0
+        DO CHAŁUPY ALE JUŻ
+        NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE e2 GRUBA ŚWINIA dx
+            DOLEJ dx DO blad
+            DOLEJ sy DO y0
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+DO WIDZENIA PANU
+
+RYM CYM CYM Granice poziomu - mapa z góry mieści cały poziom na ekranie
+CYCU PRZYNIEŚ NO min_x
+TO NIE SĄ TANIE RZECZY 100000
+CYCU PRZYNIEŚ NO max_x
+TO NIE SĄ TANIE RZECZY -100000
+CYCU PRZYNIEŚ NO min_y
+TO NIE SĄ TANIE RZECZY 100000
+CYCU PRZYNIEŚ NO max_y
+TO NIE SĄ TANIE RZECZY -100000
+KRĘCI CEMENT BETONIARA v Z mapa.wierzcholki
+    O KURDE MAM POMYSŁA min_x A PROSZĘ BARDZO W MORDĘ JEŻA MNIEJSZA ZE SKRZYNEK(min_x, v.x) NO I GITARA
+    O KURDE MAM POMYSŁA max_x A PROSZĘ BARDZO W MORDĘ JEŻA WIĘKSZA ZE SKRZYNEK(max_x, v.x) NO I GITARA
+    O KURDE MAM POMYSŁA min_y A PROSZĘ BARDZO W MORDĘ JEŻA MNIEJSZA ZE SKRZYNEK(min_y, v.y) NO I GITARA
+    O KURDE MAM POMYSŁA max_y A PROSZĘ BARDZO W MORDĘ JEŻA WIĘKSZA ZE SKRZYNEK(max_y, v.y) NO I GITARA
+A ROBIĆ NI MA KOMU
+AFERA JEST skala_mapy W MORDĘ JEŻA MNIEJSZA ZE SKRZYNEK((SZER PASZOŁ WON 4) MUSZĘ DO SRACZA (1.0 ROZDUPCĘ BANK (max_x PASZOŁ WON min_x)), (WYS PASZOŁ WON 4) MUSZĘ DO SRACZA (1.0 ROZDUPCĘ BANK (max_y PASZOŁ WON min_y)))
+
+ALE WIE PAN JA ZASADNICZO na_mape_x
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO x
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA ZRÓB DŁUGI(2 BABKA DAWAJ RENTĘ (x PASZOŁ WON min_x) ROZDUPCĘ BANK skala_mapy)
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO na_mape_y
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO y
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA ZRÓB DŁUGI(WYS PASZOŁ WON 3 PASZOŁ WON (y PASZOŁ WON min_y) ROZDUPCĘ BANK skala_mapy)
+DO WIDZENIA PANU
+
+RYM CYM CYM Kolory jak w DOOM-ie: czerwona pełna ściana, brązowa zmiana podłogi, żółta zmiana sufitu, szara reszta
+ALE WIE PAN JA ZASADNICZO widok_mapy
+    KRĘCI CEMENT BETONIARA i OD 0 DO SZER ROZDUPCĘ BANK WYS PASZOŁ WON 1
+        O KURDE MAM POMYSŁA ekran[i] A PROSZĘ BARDZO 0 NO I GITARA
+    A ROBIĆ NI MA KOMU
+    KRĘCI CEMENT BETONIARA l Z mapa.linie
+        CYCU PRZYNIEŚ NO a, b
+        TO NIE SĄ TANIE RZECZY [mapa.wierzcholki[l.od], mapa.wierzcholki[l.do]]
+        CYCU PRZYNIEŚ NO kolor
+        TO NIE SĄ TANIE RZECZY 176
+        NO JAK NIE JAK TAK l.lewa JA JESTEM PONAD TO 0
+            CYCU PRZYNIEŚ NO s1, s2
+            TO NIE SĄ TANIE RZECZY [mapa.sektory[mapa.strony[l.prawa]["sektor"]], mapa.sektory[mapa.strony[l.lewa]["sektor"]]]
+            O KURDE MAM POMYSŁA kolor A PROSZĘ BARDZO NO JAK NIE JAK TAK s1.podloga PAN TU NIE MIESZKASZ s2.podloga A PROSZĘ BARDZO 64 A DUPA TAM NO JAK NIE JAK TAK s1.sufit PAN TU NIE MIESZKASZ s2.sufit A PROSZĘ BARDZO 231 A DUPA TAM 99 NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+        W MORDĘ JEŻA kreska(W MORDĘ JEŻA na_mape_x(a.x), W MORDĘ JEŻA na_mape_y(a.y), W MORDĘ JEŻA na_mape_x(b.x), W MORDĘ JEŻA na_mape_y(b.y), kolor)
+    A ROBIĆ NI MA KOMU
+    RYM CYM CYM gracz: biała strzałka w kierunku patrzenia
+    CYCU PRZYNIEŚ NO gx, gy
+    TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA na_mape_x(px), W MORDĘ JEŻA na_mape_y(py)]
+    CYCU PRZYNIEŚ NO dl
+    TO NIE SĄ TANIE RZECZY 6.0
+    W MORDĘ JEŻA kreska(gx, gy, W MORDĘ JEŻA ZRÓB DŁUGI(gx BABKA DAWAJ RENTĘ dl ROZDUPCĘ BANK W MORDĘ JEŻA COSINUS ZE SKRZYNKI(kat)), W MORDĘ JEŻA ZRÓB DŁUGI(gy PASZOŁ WON dl ROZDUPCĘ BANK W MORDĘ JEŻA SINUS ZE SKRZYNKI(kat)), 4)
+    W MORDĘ JEŻA kreska(gx PASZOŁ WON 1, gy, gx BABKA DAWAJ RENTĘ 1, gy, 4)
+    W MORDĘ JEŻA kreska(gx, gy PASZOŁ WON 1, gx, gy BABKA DAWAJ RENTĘ 1, 4)
+DO WIDZENIA PANU
+
+RYM CYM CYM Klatka do okna
+ALE WIE PAN JA ZASADNICZO pokaz
+    KRĘCI CEMENT BETONIARA y OD 0 DO WYS PASZOŁ WON 1
+        CYCU PRZYNIEŚ NO p
+        TO NIE SĄ TANIE RZECZY y ROZDUPCĘ BANK SZER
+        KRĘCI CEMENT BETONIARA x OD 0 DO SZER PASZOŁ WON 1
+            W MORDĘ JEŻA PIKSEL_MALUJ(x, y, ekran[p BABKA DAWAJ RENTĘ x])
+        A ROBIĆ NI MA KOMU
+    A ROBIĆ NI MA KOMU
+    W MORDĘ JEŻA EKRAN_ODSWIEZ()
+DO WIDZENIA PANU
+
+RYM CYM CYM Klatka do pliku PPM (obrazek RGB, otwiera go większość przeglądarek grafiki)
+ALE WIE PAN JA ZASADNICZO do_pliku
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO sciezka
+    CYCU PRZYNIEŚ NO rgb
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA zera(SZER ROZDUPCĘ BANK WYS ROZDUPCĘ BANK 3)
+    KRĘCI CEMENT BETONIARA i, c Z ekran
+        KRĘCI CEMENT BETONIARA k OD 0 DO 2
+            O KURDE MAM POMYSŁA rgb[i ROZDUPCĘ BANK 3 BABKA DAWAJ RENTĘ k] A PROSZĘ BARDZO paleta[c ROZDUPCĘ BANK 3 BABKA DAWAJ RENTĘ k] NO I GITARA
+        A ROBIĆ NI MA KOMU
+    A ROBIĆ NI MA KOMU
+    CYCU PRZYNIEŚ NO plik
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWORZ(sciezka, "wb")
+    W MORDĘ JEŻA PISZ(plik, POWIEM PANU TAK "P6\n{SZER} {WYS}\n255\n")
+    W MORDĘ JEŻA PISZ(plik, rgb)
+    W MORDĘ JEŻA ZAMKNIJ(plik)
+    PANIE SENSACJA REWELACJA "Zapisano " BABKA DAWAJ RENTĘ sciezka
+DO WIDZENIA PANU
+
+RYM CYM CYM Czy można przejść z (x0, y0) do (x1, y1): nie przez pełną ścianę, nie na za wysoki stopień,
+RYM CYM CYM nie pod za niski sufit
+ALE WIE PAN JA ZASADNICZO przejscie
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO x0, y0, x1, y1
+    KRĘCI CEMENT BETONIARA l Z mapa.linie
+        CYCU PRZYNIEŚ NO a, b
+        TO NIE SĄ TANIE RZECZY [mapa.wierzcholki[l.od], mapa.wierzcholki[l.do]]
+        CYCU PRZYNIEŚ NO ex, ey
+        TO NIE SĄ TANIE RZECZY [b.x PASZOŁ WON a.x, b.y PASZOŁ WON a.y]
+        RYM CYM CYM czy oba odcinki się przecinają: każdy ma końce drugiego po różnych stronach
+        CYCU PRZYNIEŚ NO s0, s1
+        TO NIE SĄ TANIE RZECZY [ex ROZDUPCĘ BANK (y0 PASZOŁ WON a.y) PASZOŁ WON ey ROZDUPCĘ BANK (x0 PASZOŁ WON a.x), ex ROZDUPCĘ BANK (y1 PASZOŁ WON a.y) PASZOŁ WON ey ROZDUPCĘ BANK (x1 PASZOŁ WON a.x)]
+        NO JAK NIE JAK TAK (s0 ŁYSA PAŁA 0) PAN TU NIE MIESZKASZ (s1 ŁYSA PAŁA 0)
+            CYCU PRZYNIEŚ NO mx, my
+            TO NIE SĄ TANIE RZECZY [x1 PASZOŁ WON x0, y1 PASZOŁ WON y0]
+            CYCU PRZYNIEŚ NO q0, q1
+            TO NIE SĄ TANIE RZECZY [mx ROZDUPCĘ BANK (a.y PASZOŁ WON y0) PASZOŁ WON my ROZDUPCĘ BANK (a.x PASZOŁ WON x0), mx ROZDUPCĘ BANK (b.y PASZOŁ WON y0) PASZOŁ WON my ROZDUPCĘ BANK (b.x PASZOŁ WON x0)]
+            NO JAK NIE JAK TAK (q0 ŁYSA PAŁA 0) PAN TU NIE MIESZKASZ (q1 ŁYSA PAŁA 0)
+                NO JAK NIE JAK TAK l.lewa ŁYSA PAŁA 0 ALBO JUTRO U ADWOKATA (l.flagi WSZYSTKO MUSI BYĆ 1) GRUBA ŚWINIA 0
+                    I JA INFORMUJĘ ŻE WYCHODZĘ GÓWNO PRAWDA
+                DO CHAŁUPY ALE JUŻ
+                CYCU PRZYNIEŚ NO s1, s2
+                TO NIE SĄ TANIE RZECZY [mapa.sektory[mapa.strony[l.prawa]["sektor"]], mapa.sektory[mapa.strony[l.lewa]["sektor"]]]
+                CYCU PRZYNIEŚ NO podl, suf
+                TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA WIĘKSZA ZE SKRZYNEK(s1.podloga, s2.podloga), W MORDĘ JEŻA MNIEJSZA ZE SKRZYNEK(s1.sufit, s2.sufit)]
+                NO JAK NIE JAK TAK podl PASZOŁ WON (oko PASZOŁ WON 41) GRUBA ŚWINIA 24 ALBO JUTRO U ADWOKATA suf PASZOŁ WON podl ŁYSA PAŁA 56
+                    I JA INFORMUJĘ ŻE WYCHODZĘ GÓWNO PRAWDA
+                DO CHAŁUPY ALE JUŻ
+            DO CHAŁUPY ALE JUŻ
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ A ŻEBYŚ PAN WIEDZIAŁ
+DO WIDZENIA PANU
+
+NO JAK NIE JAK TAK zrzut
+    W MORDĘ JEŻA widok_3d()
+    W MORDĘ JEŻA do_pliku(argumenty[2] BABKA DAWAJ RENTĘ "_3d.ppm")
+    W MORDĘ JEŻA widok_mapy()
+    W MORDĘ JEŻA do_pliku(argumenty[2] BABKA DAWAJ RENTĘ "_mapa.ppm")
+A DUPA TAM
+
+    W MORDĘ JEŻA OKNO_OTWORZ(SZER, WYS, "Piwnica 3D: " BABKA DAWAJ RENTĘ nazwa_mapy)
+    W MORDĘ JEŻA PALETA_USTAW(paleta)
+    CYCU PRZYNIEŚ NO krok, obrot
+    TO NIE SĄ TANIE RZECZY [0, 0]
+    CYCU PRZYNIEŚ NO gramy, z_gory
+    TO NIE SĄ TANIE RZECZY [A ŻEBYŚ PAN WIEDZIAŁ, GÓWNO PRAWDA]
+    CYCU PRZYNIEŚ NO trzeba_rysowac
+    TO NIE SĄ TANIE RZECZY A ŻEBYŚ PAN WIEDZIAŁ
+
+    RYM CYM CYM Najwyżej 100000 obiegów, żeby program sam się kiedyś skończył
+    KRĘCI CEMENT BETONIARA obieg OD 1 DO 100000
+        O KURDE MAM POMYSŁA z A PROSZĘ BARDZO W MORDĘ JEŻA ZDARZENIE_CZEKAJ() NO I GITARA
+        CHLUŚNIEM BO UŚNIEM z[0] GRUBA ŚWINIA 0
+            CYCU PRZYNIEŚ NO ile
+            TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK z[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE 1 A PROSZĘ BARDZO 1 A DUPA TAM 0
+            NO JAK NIE JAK TAK z[0] ŁYSA PAŁA 3
+                CO TO JE z[1]
+                    JAK JE 65362, 119
+                        O KURDE MAM POMYSŁA krok A PROSZĘ BARDZO ile NO I GITARA
+                    JAK JE 65364, 115
+                        O KURDE MAM POMYSŁA krok A PROSZĘ BARDZO 0 PASZOŁ WON ile NO I GITARA
+                    JAK JE 65361, 97
+                        O KURDE MAM POMYSŁA obrot A PROSZĘ BARDZO ile NO I GITARA
+                    JAK JE 65363, 100
+                        O KURDE MAM POMYSŁA obrot A PROSZĘ BARDZO 0 PASZOŁ WON ile NO I GITARA
+                    JAK JE 65289
+                        NO JAK NIE JAK TAK ile TO PANU SIĘ CHCE WTEDY KIEDY MNIE 1
+                            O KURDE MAM POMYSŁA z_gory A PROSZĘ BARDZO TAK BYĆ NIE BĘDZIE z_gory NO I GITARA
+                            O KURDE MAM POMYSŁA trzeba_rysowac A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+                        DO CHAŁUPY ALE JUŻ
+                    JAK JE 65307
+                        O KURDE MAM POMYSŁA gramy A PROSZĘ BARDZO GÓWNO PRAWDA NO I GITARA
+                KONIEC GADANIA
+            DO CHAŁUPY ALE JUŻ
+            O KURDE MAM POMYSŁA z A PROSZĘ BARDZO W MORDĘ JEŻA ZDARZENIE_CZEKAJ() NO I GITARA
+        A ROBIĆ NI MA KOMU
+        NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE gramy
+            A POCAŁUJCIE MNIE WSZYSCY W DUPĘ
+        DO CHAŁUPY ALE JUŻ
+
+        NO JAK NIE JAK TAK obrot PAN TU NIE MIESZKASZ 0 ALBO JUTRO U ADWOKATA krok PAN TU NIE MIESZKASZ 0
+            DOLEJ obrot ROZDUPCĘ BANK 0.12 DO kat
+            RYM CYM CYM ruch osobno wzdłuż x i y - przy ścianie można się po niej ślizgać
+            CYCU PRZYNIEŚ NO nx, ny
+            TO NIE SĄ TANIE RZECZY [px BABKA DAWAJ RENTĘ W MORDĘ JEŻA COSINUS ZE SKRZYNKI(kat) ROZDUPCĘ BANK 24 ROZDUPCĘ BANK krok, py BABKA DAWAJ RENTĘ W MORDĘ JEŻA SINUS ZE SKRZYNKI(kat) ROZDUPCĘ BANK 24 ROZDUPCĘ BANK krok]
+            NO JAK NIE JAK TAK W MORDĘ JEŻA przejscie(px, py, nx, py)
+                O KURDE MAM POMYSŁA px A PROSZĘ BARDZO nx NO I GITARA
+            DO CHAŁUPY ALE JUŻ
+            NO JAK NIE JAK TAK W MORDĘ JEŻA przejscie(px, py, px, ny)
+                O KURDE MAM POMYSŁA py A PROSZĘ BARDZO ny NO I GITARA
+            DO CHAŁUPY ALE JUŻ
+            O KURDE MAM POMYSŁA trzeba_rysowac A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+        NO JAK NIE JAK TAK trzeba_rysowac
+            NO JAK NIE JAK TAK z_gory
+                W MORDĘ JEŻA widok_mapy()
+            A DUPA TAM
+                W MORDĘ JEŻA widok_3d()
+            DO CHAŁUPY ALE JUŻ
+            W MORDĘ JEŻA pokaz()
+            O KURDE MAM POMYSŁA trzeba_rysowac A PROSZĘ BARDZO GÓWNO PRAWDA NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+        W MORDĘ JEŻA TRZEBA SPAĆ(10)
+    A ROBIĆ NI MA KOMU
+
+    W MORDĘ JEŻA OKNO_ZAMKNIJ()
+DO CHAŁUPY ALE JUŻ
+W MORDĘ JEŻA ZAMKNIJ_PIWNICĘ(wad)
+MOJA NOGA JUŻ TUTAJ NIE POSTANIE
