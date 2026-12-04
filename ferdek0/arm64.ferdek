@@ -22,8 +22,28 @@ TO NIE SĄ TANIE RZECZY 4
 CYCU PRZYNIEŚ NO kod, dane, licznik_etykiet, teksty, globalne, funkcje_programu
 TO NIE SĄ TANIE RZECZY [W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM, W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM, 0, W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM, W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM, W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM]
 RYM CYM CYM Bieżąca funkcja: lokalne (nazwa -> numer miejsca w ramce) albo null w programie głównym; pętle: [etykieta dalej, etykieta koniec]
-CYCU PRZYNIEŚ NO lokalne, petle, plik_programu
-TO NIE SĄ TANIE RZECZY [W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM, [], ""]
+CYCU PRZYNIEŚ NO lokalne, petle, plik_programu, w_runtime
+TO NIE SĄ TANIE RZECZY [W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM, [], "", GÓWNO PRAWDA]
+
+RYM CYM CYM Wbudowane funkcje: nazwa w Ferdku -> [symbol, liczba argumentów]. Prymitywy R_* to procedury runtime'u
+RYM CYM CYM w asemblerze (tylko dla rt.ferdek), reszta to funkcje z rt.ferdek.
+ALE WIE PAN JA ZASADNICZO g_wbudowane
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    CYCU PRZYNIEŚ NO w
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWÓRZ SZAFKĘ()
+    KRĘCI CEMENT BETONIARA x Z [["ILE NA WERSALCE", "_r_dlugosc", 1], ["R_DLUGOSC", "_r_dlugosc", 1], ["R_NOWY", "_r_R_NOWY", 2], ["R_RODZAJ", "_r_R_RODZAJ", 1], ["R_POLE", "_r_R_POLE", 2], ["R_USTAW_POLE", "_r_R_USTAW_POLE", 3], ["R_BLAD", "_r_blad_tu", 1], ["POŁÓŻ NA WERSALCE", "rt_poloz", 2], ["ZDEJMIJ Z WERSALKI", "rt_zdejmij", 1], ["WYTNIJ Z WERSALKI", "rt_wytnij", 3], ["ZESTAW WERSALKI", "rt_zestaw", 2], ["WŁÓŻ DO SZAFKI", "rt_wloz", 3], ["WYJMIJ Z SZAFKI", "rt_wyjmij", 2], ["CZY W SZAFCE", "rt_czy_w_szafce", 2], ["WYRZUĆ ZE SZAFKI", "rt_wyrzuc", 2], ["WSZYSTKIE SZUFLADKI", "rt_szufladki", 1], ["WSZYSTKIE RZECZY", "rt_rzeczy", 1], ["ILE W SZAFCE", "rt_ile_w_szafce", 1]]
+        CYCU PRZYNIEŚ NO sym
+        TO NIE SĄ TANIE RZECZY x[1]
+        NO JAK NIE JAK TAK W MORDĘ JEŻA ZACZYNA SIĘ OD(sym, "rt_")
+            O KURDE MAM POMYSŁA sym A PROSZĘ BARDZO "_f_" BABKA DAWAJ RENTĘ sym NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+        O KURDE MAM POMYSŁA w[x[0]] A PROSZĘ BARDZO [sym, x[2]] NO I GITARA
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ w
+DO WIDZENIA PANU
+
+CYCU PRZYNIEŚ NO wbudowane
+TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA g_wbudowane()
 
 ALE WIE PAN JA ZASADNICZO g_e
 NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO linia_asm
@@ -50,7 +70,7 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO nazwa
     CYCU PRZYNIEŚ NO hex
     TO NIE SĄ TANIE RZECZY "0123456789ABCDEF"
     KRĘCI CEMENT BETONIARA c Z W MORDĘ JEŻA BAJTY Z KANAPY(nazwa)
-        NO JAK NIE JAK TAK (c JA JESTEM PONAD TO 48 PIWO I TELEWIZOR c ŁYSA PAŁA 58) ALBO JUTRO U ADWOKATA (c JA JESTEM PONAD TO 65 PIWO I TELEWIZOR c ŁYSA PAŁA 91) ALBO JUTRO U ADWOKATA (c JA JESTEM PONAD TO 97 PIWO I TELEWIZOR c ŁYSA PAŁA 123)
+        NO JAK NIE JAK TAK (c JA JESTEM PONAD TO 48 PIWO I TELEWIZOR c ŁYSA PAŁA 58) ALBO JUTRO U ADWOKATA (c JA JESTEM PONAD TO 65 PIWO I TELEWIZOR c ŁYSA PAŁA 91) ALBO JUTRO U ADWOKATA (c JA JESTEM PONAD TO 97 PIWO I TELEWIZOR c ŁYSA PAŁA 123) ALBO JUTRO U ADWOKATA c TO PANU SIĘ CHCE WTEDY KIEDY MNIE 95
             W MORDĘ JEŻA DODAJ(wynik, c)
         A DUPA TAM
             W MORDĘ JEŻA DODAJ(wynik, 95)
@@ -169,6 +189,10 @@ DO WIDZENIA PANU
 RYM CYM CYM Miejsce w programie dla błędów z runtime'u (_r_miejsce = tekst "plik, linia N"); x0 i x1 zostają
 ALE WIE PAN JA ZASADNICZO g_ustaw_miejsce
 NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO linia
+    RYM CYM CYM w rt.ferdek miejsce zostaje to z programu (wywołanie wbudowanej funkcji)
+    NO JAK NIE JAK TAK w_runtime
+        I JA INFORMUJĘ ŻE WYCHODZĘ
+    DO CHAŁUPY ALE JUŻ
     W MORDĘ JEŻA g_adres("x9", W MORDĘ JEŻA g_tekst_w_danych(POWIEM PANU TAK "{plik_programu}, linia {linia}"))
     W MORDĘ JEŻA g_adres("x10", "_r_miejsce")
     W MORDĘ JEŻA g_e("str x9, [x10]")
@@ -328,17 +352,19 @@ DO WIDZENIA PANU
 RYM CYM CYM Wywołanie funkcji programu: argumenty po kolei na stos, potem do x0..x7
 ALE WIE PAN JA ZASADNICZO g_wywolanie
 NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO nazwa, argumenty, linia
-    RYM CYM CYM wbudowane: nazwa -> procedura runtime'u z jednym argumentem
-    CYCU PRZYNIEŚ NO wbudowane
-    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWÓRZ SZAFKĘ()
-    O KURDE MAM POMYSŁA wbudowane["ILE NA WERSALCE"] A PROSZĘ BARDZO "_r_dlugosc" NO I GITARA
+    NO JAK NIE JAK TAK nazwa TO PANU SIĘ CHCE WTEDY KIEDY MNIE "OTWÓRZ SZAFKĘ" PIWO I TELEWIZOR TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA CZY W SZAFCE(funkcje_programu, nazwa)
+        W MORDĘ JEŻA g_otworz_szafke(argumenty, linia)
+        I JA INFORMUJĘ ŻE WYCHODZĘ
+    DO CHAŁUPY ALE JUŻ
     NO JAK NIE JAK TAK W MORDĘ JEŻA CZY W SZAFCE(wbudowane, nazwa) PIWO I TELEWIZOR TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA CZY W SZAFCE(funkcje_programu, nazwa)
-        NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(argumenty) PAN TU NIE MIESZKASZ 1
-            O KARWASZ TWARZ POWIEM PANU TAK "{nazwa} oczekuje 1 argumentu ({plik_programu}, linia {linia})"
+        CYCU PRZYNIEŚ NO b
+        TO NIE SĄ TANIE RZECZY wbudowane[nazwa]
+        NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(argumenty) PAN TU NIE MIESZKASZ b[1]
+            O KARWASZ TWARZ POWIEM PANU TAK "{nazwa} oczekuje {b[1]} argumentów, podano {W MORDĘ JEŻA ILE NA WERSALCE(argumenty)} ({plik_programu}, linia {linia})"
         DO CHAŁUPY ALE JUŻ
-        W MORDĘ JEŻA g_wyrazenie(argumenty[0], linia)
+        W MORDĘ JEŻA g_argumenty(argumenty, linia)
         W MORDĘ JEŻA g_ustaw_miejsce(linia)
-        W MORDĘ JEŻA g_e("bl " BABKA DAWAJ RENTĘ wbudowane[nazwa])
+        W MORDĘ JEŻA g_e("bl " BABKA DAWAJ RENTĘ b[0])
         I JA INFORMUJĘ ŻE WYCHODZĘ
     DO CHAŁUPY ALE JUŻ
     NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA CZY W SZAFCE(funkcje_programu, nazwa)
@@ -354,17 +380,49 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO nazwa, argumenty, linia
     NO JAK NIE JAK TAK n GRUBA ŚWINIA 8
         O KARWASZ TWARZ POWIEM PANU TAK "ferdek0 jeszcze nie umie wywołać funkcji z więcej niż 8 argumentami ({nazwa}, linia {linia})"
     DO CHAŁUPY ALE JUŻ
+    W MORDĘ JEŻA g_argumenty(argumenty, linia)
+    W MORDĘ JEŻA g_e("bl _f_" BABKA DAWAJ RENTĘ W MORDĘ JEŻA g_symbol(nazwa))
+DO WIDZENIA PANU
+
+RYM CYM CYM Argumenty po kolei na stos, potem do x0..x7
+ALE WIE PAN JA ZASADNICZO g_argumenty
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO argumenty, linia
     KRĘCI CEMENT BETONIARA a Z argumenty
         W MORDĘ JEŻA g_wyrazenie(a, linia)
         W MORDĘ JEŻA g_poloz()
     A ROBIĆ NI MA KOMU
     CYCU PRZYNIEŚ NO i
-    TO NIE SĄ TANIE RZECZY n PASZOŁ WON 1
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ILE NA WERSALCE(argumenty) PASZOŁ WON 1
     CHLUŚNIEM BO UŚNIEM i JA JESTEM PONAD TO 0
         W MORDĘ JEŻA g_zdejmij(POWIEM PANU TAK "x{i}")
         ULEJ 1 Z i
     A ROBIĆ NI MA KOMU
-    W MORDĘ JEŻA g_e("bl _f_" BABKA DAWAJ RENTĘ W MORDĘ JEŻA g_symbol(nazwa))
+DO WIDZENIA PANU
+
+RYM CYM CYM OTWÓRZ SZAFKĘ(k1, v1, ...): pusta szafka, potem WŁÓŻ DO SZAFKI dla każdej pary
+ALE WIE PAN JA ZASADNICZO g_otworz_szafke
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO argumenty, linia
+    CYCU PRZYNIEŚ NO n
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ILE NA WERSALCE(argumenty)
+    NO JAK NIE JAK TAK n PROSZĘ MNIE NATYCHMIAST OPUŚCIĆ 2 PAN TU NIE MIESZKASZ 0
+        O KARWASZ TWARZ POWIEM PANU TAK "OTWÓRZ SZAFKĘ: potrzebne pary klucz, wartość ({plik_programu}, linia {linia})"
+    DO CHAŁUPY ALE JUŻ
+    W MORDĘ JEŻA g_e("bl _f_rt_szafka")
+    W MORDĘ JEŻA g_poloz()
+    CYCU PRZYNIEŚ NO i
+    TO NIE SĄ TANIE RZECZY 0
+    CHLUŚNIEM BO UŚNIEM i ŁYSA PAŁA n
+        W MORDĘ JEŻA g_wyrazenie(argumenty[i], linia)
+        W MORDĘ JEŻA g_poloz()
+        W MORDĘ JEŻA g_wyrazenie(argumenty[i BABKA DAWAJ RENTĘ 1], linia)
+        W MORDĘ JEŻA g_e("mov x2, x0")
+        W MORDĘ JEŻA g_zdejmij("x1")
+        W MORDĘ JEŻA g_e("ldr x0, [sp]")
+        W MORDĘ JEŻA g_ustaw_miejsce(linia)
+        W MORDĘ JEŻA g_e("bl _f_rt_wloz")
+        DOLEJ 2 DO i
+    A ROBIĆ NI MA KOMU
+    W MORDĘ JEŻA g_zdejmij("x0")
 DO WIDZENIA PANU
 
 RYM CYM CYM ============ instrukcje ============
@@ -714,7 +772,7 @@ RYM CYM CYM ============ program ============
 
 ALE WIE PAN JA ZASADNICZO GENERUJ_ARM64
 NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
-NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO program, plik, runtime
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO program, plik, runtime, rt, plik_rt
     O KURDE MAM POMYSŁA kod A PROSZĘ BARDZO W MORDĘ JEŻA NOWA_LISTA() NO I GITARA
     O KURDE MAM POMYSŁA dane A PROSZĘ BARDZO W MORDĘ JEŻA NOWA_LISTA() NO I GITARA
     O KURDE MAM POMYSŁA teksty A PROSZĘ BARDZO W MORDĘ JEŻA OTWÓRZ SZAFKĘ() NO I GITARA
@@ -726,7 +784,7 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO program, plik, runtime
     KRĘCI CEMENT BETONIARA d Z program[1]
         NO JAK NIE JAK TAK d[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "FunctionDecl"
             O KURDE MAM POMYSŁA funkcje_programu[d[1][1]] A PROSZĘ BARDZO d[1] NO I GITARA
-        AAA TO ZMIENIA POSTAĆ RZECZY d[0] PAN TU NIE MIESZKASZ "Statement"
+        AAA TO ZMIENIA POSTAĆ RZECZY d[0] PAN TU NIE MIESZKASZ "Statement" PIWO I TELEWIZOR d[0] PAN TU NIE MIESZKASZ "File"
             O KARWASZ TWARZ POWIEM PANU TAK "ferdek0 jeszcze nie umie: {d[0]} ({plik})"
         DO CHAŁUPY ALE JUŻ
     A ROBIĆ NI MA KOMU
@@ -740,6 +798,8 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO program, plik, runtime
     KRĘCI CEMENT BETONIARA d Z program[1]
         NO JAK NIE JAK TAK d[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "Statement"
             W MORDĘ JEŻA g_instrukcja(d[1])
+        AAA TO ZMIENIA POSTAĆ RZECZY d[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "File"
+            O KURDE MAM POMYSŁA plik_programu A PROSZĘ BARDZO d[1] NO I GITARA
         DO CHAŁUPY ALE JUŻ
     A ROBIĆ NI MA KOMU
     W MORDĘ JEŻA g_e("mov x0, #0")
@@ -748,8 +808,21 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO program, plik, runtime
     KRĘCI CEMENT BETONIARA d Z program[1]
         NO JAK NIE JAK TAK d[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "FunctionDecl"
             W MORDĘ JEŻA g_funkcja(d[1])
+        AAA TO ZMIENIA POSTAĆ RZECZY d[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "File"
+            O KURDE MAM POMYSŁA plik_programu A PROSZĘ BARDZO d[1] NO I GITARA
         DO CHAŁUPY ALE JUŻ
     A ROBIĆ NI MA KOMU
+    RYM CYM CYM runtime w Ferdku: jego funkcje widzą tylko siebie (nazwy programu mogłyby je przesłonić)
+    O KURDE MAM POMYSŁA funkcje_programu A PROSZĘ BARDZO W MORDĘ JEŻA OTWÓRZ SZAFKĘ() NO I GITARA
+    KRĘCI CEMENT BETONIARA d Z rt[1]
+        O KURDE MAM POMYSŁA funkcje_programu[d[1][1]] A PROSZĘ BARDZO d[1] NO I GITARA
+    A ROBIĆ NI MA KOMU
+    O KURDE MAM POMYSŁA plik_programu A PROSZĘ BARDZO plik_rt NO I GITARA
+    O KURDE MAM POMYSŁA w_runtime A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+    KRĘCI CEMENT BETONIARA d Z rt[1]
+        W MORDĘ JEŻA g_funkcja(d[1])
+    A ROBIĆ NI MA KOMU
+    O KURDE MAM POMYSŁA w_runtime A PROSZĘ BARDZO GÓWNO PRAWDA NO I GITARA
     W MORDĘ JEŻA DODAJ(kod, "")
     W MORDĘ JEŻA DODAJ(kod, runtime)
     W MORDĘ JEŻA DODAJ(kod, ".section __DATA,__data")

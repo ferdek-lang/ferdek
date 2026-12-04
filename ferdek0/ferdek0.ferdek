@@ -21,14 +21,81 @@ TO NIE SĄ TANIE RZECZY argumenty[0]
 CYCU PRZYNIEŚ NO wyjscie
 TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(argumenty) GRUBA ŚWINIA 1 A PROSZĘ BARDZO argumenty[1] A DUPA TAM "a.out"
 
-CYCU PRZYNIEŚ NO plik
-TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWORZ(wejscie, "rb")
-CYCU PRZYNIEŚ NO tekst
-TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA KANAPA Z BAJTÓW(W MORDĘ JEŻA CZYTAJ(plik, 100000000))
-W MORDĘ JEŻA ZAMKNIJ(plik)
+RYM CYM CYM Program z importami: moduł wklejany raz, w miejscu pierwszego importu (jak w interpreterze - wspólne
+RYM CYM CYM zmienne globalne). Szukany obok importującego pliku, potem w stdlib/KLAMOTY. Przed deklaracjami modułu
+RYM CYM CYM znacznik ["File", ścieżka] - generator podaje w błędach właściwy plik.
+CYCU PRZYNIEŚ NO zaladowane
+TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWÓRZ SZAFKĘ()
+
+ALE WIE PAN JA ZASADNICZO wczytaj
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO sciezka
+    CYCU PRZYNIEŚ NO f
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWORZ(sciezka, "rb")
+    CYCU PRZYNIEŚ NO t
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA KANAPA Z BAJTÓW(W MORDĘ JEŻA CZYTAJ(f, 100000000))
+    W MORDĘ JEŻA ZAMKNIJ(f)
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA PARSUJ(W MORDĘ JEŻA LEKSUJ(t), sciezka)
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO katalog
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO sciezka
+    CYCU PRZYNIEŚ NO b
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA BAJTY Z KANAPY(sciezka)
+    CYCU PRZYNIEŚ NO i
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ILE NA WERSALCE(b) PASZOŁ WON 1
+    CHLUŚNIEM BO UŚNIEM i JA JESTEM PONAD TO 0 PIWO I TELEWIZOR b[i] PAN TU NIE MIESZKASZ 47
+        ULEJ 1 Z i
+    A ROBIĆ NI MA KOMU
+    NO JAK NIE JAK TAK i ŁYSA PAŁA 0
+        I JA INFORMUJĘ ŻE WYCHODZĘ ""
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA KANAPA Z BAJTÓW(W MORDĘ JEŻA WYTNIJ Z WERSALKI(b, 0, i BABKA DAWAJ RENTĘ 1))
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO znajdz_modul
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO nazwa, skad
+    CYCU PRZYNIEŚ NO krotka
+    TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK W MORDĘ JEŻA ZACZYNA SIĘ OD(nazwa, "KLAMOTY/") A PROSZĘ BARDZO W MORDĘ JEŻA KANAPA Z BAJTÓW(W MORDĘ JEŻA WYTNIJ Z WERSALKI(W MORDĘ JEŻA BAJTY Z KANAPY(nazwa), 8, W MORDĘ JEŻA ILE NA WERSALCE(W MORDĘ JEŻA BAJTY Z KANAPY(nazwa)))) A DUPA TAM nazwa
+    KRĘCI CEMENT BETONIARA p Z [W MORDĘ JEŻA katalog(skad) BABKA DAWAJ RENTĘ nazwa BABKA DAWAJ RENTĘ ".ferdek", "stdlib/KLAMOTY/" BABKA DAWAJ RENTĘ krotka BABKA DAWAJ RENTĘ "/" BABKA DAWAJ RENTĘ krotka BABKA DAWAJ RENTĘ ".ferdek", "stdlib/KLAMOTY/" BABKA DAWAJ RENTĘ krotka BABKA DAWAJ RENTĘ ".ferdek"]
+        NO JAK NIE JAK TAK W MORDĘ JEŻA CZY KIBEL ZAJĘTY(p)
+            I JA INFORMUJĘ ŻE WYCHODZĘ p
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    O KARWASZ TWARZ POWIEM PANU TAK "Nie ma takiego modułu: {nazwa} ({skad})"
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO dolacz
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO sciezka, wynik
+    W MORDĘ JEŻA DODAJ(wynik, ["File", sciezka])
+    KRĘCI CEMENT BETONIARA d Z W MORDĘ JEŻA wczytaj(sciezka)[1]
+        NO JAK NIE JAK TAK d[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "Import"
+            CYCU PRZYNIEŚ NO m
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA znajdz_modul(d[1], sciezka)
+            NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA CZY W SZAFCE(zaladowane, m)
+                O KURDE MAM POMYSŁA zaladowane[m] A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+                W MORDĘ JEŻA dolacz(m, wynik)
+                W MORDĘ JEŻA DODAJ(wynik, ["File", sciezka])
+            DO CHAŁUPY ALE JUŻ
+        A DUPA TAM
+            W MORDĘ JEŻA DODAJ(wynik, d)
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+DO WIDZENIA PANU
+
+CYCU PRZYNIEŚ NO deklaracje
+TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA NOWA_LISTA()
+O KURDE MAM POMYSŁA zaladowane[wejscie] A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+W MORDĘ JEŻA dolacz(wejscie, deklaracje)
+
+RYM CYM CYM runtime w Ferdku leży obok kompilatora
+CYCU PRZYNIEŚ NO sciezka_rt
+TO NIE SĄ TANIE RZECZY "ferdek0/rt.ferdek"
 
 CYCU PRZYNIEŚ NO asm
-TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA GENERUJ_ARM64(W MORDĘ JEŻA PARSUJ(W MORDĘ JEŻA LEKSUJ(tekst), wejscie), wejscie, W MORDĘ JEŻA RUNTIME_ARM64())
+TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA GENERUJ_ARM64(["Program", W MORDĘ JEŻA JAKO_TABLICA(deklaracje)], wejscie, W MORDĘ JEŻA RUNTIME_ARM64(), W MORDĘ JEŻA wczytaj(sciezka_rt), sciezka_rt)
 CYCU PRZYNIEŚ NO plik_s
 TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWORZ(wyjscie BABKA DAWAJ RENTĘ ".s", "wb")
 W MORDĘ JEŻA PISZ(plik_s, asm)
