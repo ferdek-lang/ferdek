@@ -1,0 +1,47 @@
+CO JEST KURDE
+
+RYM CYM CYM ferdek0 - kompilator Ferdka napisany w Ferdku. Program -> asembler ARM64 -> binarka (systemowe as i ld).
+RYM CYM CYM
+RYM CYM CYM   ferdek ferdek0/ferdek0.ferdek program.ferdek [binarka]
+RYM CYM CYM
+RYM CYM CYM Obok binarki zostaje binarka.s (asembler). Na razie podzbiór języka - patrz arm64.ferdek.
+
+O KOGO MOJE PIĘKNE OCZY WIDZĄ lekser
+O KOGO MOJE PIĘKNE OCZY WIDZĄ parser
+O KOGO MOJE PIĘKNE OCZY WIDZĄ arm64
+O KOGO MOJE PIĘKNE OCZY WIDZĄ runtime_arm64
+
+CYCU PRZYNIEŚ NO argumenty
+TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA CO PAN PRZYNIÓSŁ()
+NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(argumenty) ŁYSA PAŁA 1
+    O KARWASZ TWARZ "Użycie: ferdek ferdek0/ferdek0.ferdek program.ferdek [binarka]"
+DO CHAŁUPY ALE JUŻ
+CYCU PRZYNIEŚ NO wejscie
+TO NIE SĄ TANIE RZECZY argumenty[0]
+CYCU PRZYNIEŚ NO wyjscie
+TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(argumenty) GRUBA ŚWINIA 1 A PROSZĘ BARDZO argumenty[1] A DUPA TAM "a.out"
+
+CYCU PRZYNIEŚ NO plik
+TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWORZ(wejscie, "rb")
+CYCU PRZYNIEŚ NO tekst
+TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA KANAPA Z BAJTÓW(W MORDĘ JEŻA CZYTAJ(plik, 100000000))
+W MORDĘ JEŻA ZAMKNIJ(plik)
+
+CYCU PRZYNIEŚ NO asm
+TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA GENERUJ_ARM64(W MORDĘ JEŻA PARSUJ(W MORDĘ JEŻA LEKSUJ(tekst), wejscie), wejscie, W MORDĘ JEŻA RUNTIME_ARM64())
+CYCU PRZYNIEŚ NO plik_s
+TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWORZ(wyjscie BABKA DAWAJ RENTĘ ".s", "wb")
+W MORDĘ JEŻA PISZ(plik_s, asm)
+W MORDĘ JEŻA ZAMKNIJ(plik_s)
+
+RYM CYM CYM as i ld z systemu; wynik "OK" albo komunikaty narzędzi
+CYCU PRZYNIEŚ NO s, o
+TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA OPAKUJ W GAZETĘ(wyjscie BABKA DAWAJ RENTĘ ".s"), W MORDĘ JEŻA OPAKUJ W GAZETĘ(wyjscie BABKA DAWAJ RENTĘ ".o")]
+CYCU PRZYNIEŚ NO wynik
+TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA SYSTEM(POWIEM PANU TAK "as -arch arm64 -o {o} {s} 2>&1 && ld -arch arm64 -o {W MORDĘ JEŻA OPAKUJ W GAZETĘ(wyjscie)} {o} -lSystem -syslibroot \"$(xcrun --show-sdk-path)\" -e _main 2>&1 && rm -f {o} && echo OK")
+NO JAK NIE JAK TAK W MORDĘ JEŻA ZACZYNA SIĘ OD(wynik, "OK")
+    W MORDĘ JEŻA ZAMYKAM INTERES(0)
+DO CHAŁUPY ALE JUŻ
+PANIE SENSACJA REWELACJA wynik
+W MORDĘ JEŻA ZAMYKAM INTERES(1)
+MOJA NOGA JUŻ TUTAJ NIE POSTANIE

@@ -77,6 +77,21 @@ run_compiled = @fail=0; for t in $(1); do \
 	  else echo OK; fi; \
 	done; [ $$fail -eq 0 ] || { echo "Padło testów kompilatora: $$fail"; exit 1; }
 
+# ferdek0 (kompilator Ferdka w Ferdku, ARM64 macOS): te programy kompiluje do natywnej binarki i daje
+# wyjście z tests/expected (bez linii "Piwo dla Pana"). Lista rośnie razem z ferdek0.
+FERDEK0_TESTS = examples/hello examples/fizzbuzz examples/operations examples/simple_compile \
+	$(addprefix tests/integration/features/,else_if logic polskie_nazwy scopes test_interpreter variables)
+test-ferdek0: build
+	@if [ "$$(uname -s)-$$(uname -m)" != "Darwin-arm64" ]; then echo "--- ferdek0: tylko macOS ARM64, pomijam"; exit 0; fi; \
+	fail=0; for t in $(FERDEK0_TESTS); do \
+	  printf -- "--- [ferdek0] %s: " $$t; $(oczekiwane) \
+	  if ! $(FERDEK) ferdek0/ferdek0.ferdek $$t.ferdek _build/ferdek0_t > _build/ferdek0_t.log 2>&1; then \
+	    echo "FAIL (kompilacja)"; tail -3 _build/ferdek0_t.log; fail=$$((fail+1)); \
+	  else _build/ferdek0_t > _build/ferdek0_t.out 2>&1 < /dev/null; \
+	    if ! grep -v "Piwo dla Pana" $$exp | diff -u - _build/ferdek0_t.out > _build/ferdek0_t.diff; then \
+	      echo "FAIL (inne wyjście)"; head -20 _build/ferdek0_t.diff; fail=$$((fail+1)); else echo OK; fi; fi; \
+	done; [ $$fail -eq 0 ] || { echo "Padło testów ferdek0: $$fail"; exit 1; }
+
 # Testy jednostkowe
 test-unit:
 	dune build @runtest
@@ -91,7 +106,7 @@ test-examples: build
 	$(call run_ferdek,$(EXAMPLE_TESTS))
 
 # Wszystkie testy
-test: test-unit test-repl test-errors test-check test-docs test-runner test-fmt test-lsp test-tutorial test-debug test-dap test-runtime test-graphics test-args test-input test-patterns
+test: test-unit test-ferdek0 test-repl test-errors test-check test-docs test-runner test-fmt test-lsp test-tutorial test-debug test-dap test-runtime test-graphics test-args test-input test-patterns
 	$(call run_ferdek,$(ALL_TESTS))
 	$(call run_compiled,$(COMPILED_TESTS))
 
@@ -106,7 +121,7 @@ test-fuzz: build
 	python3 scripts/fuzz_parity.py $(FUZZ_COUNT) $(FUZZ_SEED)
 
 # ferdek --fmt: dla każdego programu w repo formatowanie nie zmienia AST i jest stabilne
-FMT_FILES = $(wildcard examples/*.ferdek tests/integration/*/*.ferdek tests/integration/features/moduly/*.ferdek \
+FMT_FILES = $(wildcard examples/*.ferdek ferdek0/*.ferdek tests/integration/*/*.ferdek tests/integration/features/moduly/*.ferdek \
 	stdlib/KLAMOTY/*.ferdek stdlib/KLAMOTY/BABKA/*.ferdek tests/errors/*.ferdek tests/check/*.ferdek tests/ferdek_test/*/*.ferdek)
 test-fmt: build
 	@fail=0; for f in $(FMT_FILES); do $(FERDEK) --fmt-check $$f || fail=$$((fail+1)); done; \
