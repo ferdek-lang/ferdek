@@ -1142,16 +1142,19 @@ RYM CYM CYM NA KONIEC (sprzątanie) wykonuje się przy każdym wyjściu: zwykły
 RYM CYM CYM (potem wyjątek leci dalej) i przy return/break/continue (g_wyjdz_z_prob).
 ALE WIE PAN JA ZASADNICZO g_obsluga
 NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO zm, lap
-    W MORDĘ JEŻA g_e("mov x0, #32")
+    RYM CYM CYM rekord: nagłówek (rodzaj 9, 4 pola), poprzedni, sp, x29, adres łapania
+    W MORDĘ JEŻA g_e("mov x0, #40")
     W MORDĘ JEŻA g_e("bl _r_przydziel")
+    W MORDĘ JEŻA g_e("mov x12, #1033")
+    W MORDĘ JEŻA g_e("str x12, [x0]")
     W MORDĘ JEŻA g_adres("x9", "_r_obsluga")
     W MORDĘ JEŻA g_e("ldr x10, [x9]")
-    W MORDĘ JEŻA g_e("str x10, [x0]")
+    W MORDĘ JEŻA g_e("str x10, [x0, #8]")
     W MORDĘ JEŻA g_e("mov x11, sp")
-    W MORDĘ JEŻA g_e("str x11, [x0, #8]")
-    W MORDĘ JEŻA g_e("str x29, [x0, #16]")
+    W MORDĘ JEŻA g_e("str x11, [x0, #16]")
+    W MORDĘ JEŻA g_e("str x29, [x0, #24]")
     W MORDĘ JEŻA g_e(POWIEM PANU TAK "adr x11, {lap}")
-    W MORDĘ JEŻA g_e("str x11, [x0, #24]")
+    W MORDĘ JEŻA g_e("str x11, [x0, #32]")
     W MORDĘ JEŻA g_e("str x0, [x9]")
     W MORDĘ JEŻA g_zapisz_zmienna(zm)
 DO WIDZENIA PANU
@@ -1160,7 +1163,7 @@ RYM CYM CYM Zdjęcie obsługi zapisanej w zmiennej (wraca poprzednia)
 ALE WIE PAN JA ZASADNICZO g_zdejmij_obsluge
 NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO zm
     W MORDĘ JEŻA g_czytaj_zmienna(zm)
-    W MORDĘ JEŻA g_e("ldr x10, [x0]")
+    W MORDĘ JEŻA g_e("ldr x10, [x0, #8]")
     W MORDĘ JEŻA g_adres("x9", "_r_obsluga")
     W MORDĘ JEŻA g_e("str x10, [x9]")
 DO WIDZENIA PANU
@@ -1570,6 +1573,9 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO program, plik, runtime, rt, plik_rt
     W MORDĘ JEŻA g_e("mov x29, sp")
     W MORDĘ JEŻA g_adres("x9", "_r_argc")
     W MORDĘ JEŻA g_e("stp x0, x1, [x9]")
+    RYM CYM CYM dno stosu dla odśmiecacza
+    W MORDĘ JEŻA g_adres("x9", "_r_stos_dno")
+    W MORDĘ JEŻA g_e("str x29, [x9]")
     RYM CYM CYM wartości list (enum) znane od początku programu: kolejne liczby od 0 albo od podanej
     KRĘCI CEMENT BETONIARA d Z W MORDĘ JEŻA JAKO_TABLICA(enumy)
         CYCU PRZYNIEŚ NO nast
@@ -1643,6 +1649,9 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO program, plik, runtime, rt, plik_rt
     KRĘCI CEMENT BETONIARA l Z W MORDĘ JEŻA JAKO_TABLICA(dane)
         W MORDĘ JEŻA DODAJ(kod, l)
     A ROBIĆ NI MA KOMU
+    RYM CYM CYM koniec danych programu - do tego miejsca odśmiecacz szuka korzeni
+    W MORDĘ JEŻA DODAJ(kod, ".p2align 3")
+    W MORDĘ JEŻA DODAJ(kod, "_r_dane_do: .quad 0")
     I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA POSKŁADAJ KANAPĘ(W MORDĘ JEŻA JAKO_TABLICA(kod), "\n") BABKA DAWAJ RENTĘ "\n"
 DO WIDZENIA PANU
 

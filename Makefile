@@ -127,6 +127,15 @@ test-ferdek0: ferdek0-bootstrap
 	      echo "FAIL (inne wyjście)"; head -20 $(F0)/t.diff; fail=$$((fail+1)); else echo OK; fi; fi; \
 	done; [ $$fail -eq 0 ] || { echo "Padło testów ferdek0: $$fail"; exit 1; }
 
+# Odśmiecacz ferdek0 pod stresem (FERDEK_GC_STRESS: odśmiecanie co 4 KB): te same programy, to samo wyjście
+test-ferdek0-gc: ferdek0-bootstrap
+	@if [ "$$(uname -s)-$$(uname -m)" != "Darwin-arm64" ]; then exit 0; fi; \
+	fail=0; for t in $(FERDEK0_TESTS); do \
+	  $(oczekiwane) $(F0)/f2 $$t.ferdek $(F0)/t > /dev/null 2>&1 && \
+	  FERDEK_GC_STRESS=1 $(F0)/t > $(F0)/t.out 2>&1 < /dev/null; \
+	  grep -v "Piwo dla Pana" $$exp | diff -q - $(F0)/t.out > /dev/null || { echo "FAIL (GC) $$t"; fail=$$((fail+1)); }; \
+	done; [ $$fail -eq 0 ] && echo "--- ferdek0: odśmiecacz pod stresem OK" || { echo "Padło: $$fail"; exit 1; }
+
 # Testy jednostkowe
 test-unit:
 	dune build @runtest

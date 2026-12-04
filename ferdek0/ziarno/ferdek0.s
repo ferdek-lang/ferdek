@@ -7,6 +7,9 @@ _main:
     adrp x9, _r_argc@PAGE
     add x9, x9, _r_argc@PAGEOFF
     stp x0, x1, [x9]
+    adrp x9, _r_stos_dno@PAGE
+    add x9, x9, _r_stos_dno@PAGEOFF
+    str x29, [x9]
     mov x0, #4
     bl _r_prawda
     cbz x0, L1
@@ -48048,28 +48051,28 @@ _f_g_obsluga:
     ldr x0, [sp], #16
     mov x8, #1
     bl _f_g_e
-    adrp x0, Ltekst1135@PAGE
-    add x0, x0, Ltekst1135@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst1587@PAGE
     add x0, x0, Ltekst1587@PAGEOFF
     str x0, [sp, #-16]!
-    ldr x1, [sp], #16
     ldr x0, [sp], #16
-    mov x8, #2
-    bl _f_g_adres
+    mov x8, #1
+    bl _f_g_e
     adrp x0, Ltekst1588@PAGE
     add x0, x0, Ltekst1588@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     mov x8, #1
     bl _f_g_e
+    adrp x0, Ltekst1135@PAGE
+    add x0, x0, Ltekst1135@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst1589@PAGE
     add x0, x0, Ltekst1589@PAGEOFF
     str x0, [sp, #-16]!
+    ldr x1, [sp], #16
     ldr x0, [sp], #16
-    mov x8, #1
-    bl _f_g_e
+    mov x8, #2
+    bl _f_g_adres
     adrp x0, Ltekst1590@PAGE
     add x0, x0, Ltekst1590@PAGEOFF
     str x0, [sp, #-16]!
@@ -48091,6 +48094,18 @@ _f_g_obsluga:
     adrp x0, Ltekst1593@PAGE
     add x0, x0, Ltekst1593@PAGEOFF
     str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    mov x8, #1
+    bl _f_g_e
+    adrp x0, Ltekst1594@PAGE
+    add x0, x0, Ltekst1594@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    mov x8, #1
+    bl _f_g_e
+    adrp x0, Ltekst1595@PAGE
+    add x0, x0, Ltekst1595@PAGEOFF
+    str x0, [sp, #-16]!
     ldur x0, [x29, #-16]
     mov x1, x0
     ldr x0, [sp], #16
@@ -48100,8 +48115,8 @@ _f_g_obsluga:
     sub x0, x0, #1
     b L2370
 L2369:
-    adrp x9, Ltekst1594@PAGE
-    add x9, x9, Ltekst1594@PAGEOFF
+    adrp x9, Ltekst1596@PAGE
+    add x9, x9, Ltekst1596@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -48111,8 +48126,8 @@ L2370:
     ldr x0, [sp], #16
     mov x8, #1
     bl _f_g_e
-    adrp x0, Ltekst1595@PAGE
-    add x0, x0, Ltekst1595@PAGEOFF
+    adrp x0, Ltekst1597@PAGE
+    add x0, x0, Ltekst1597@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     mov x8, #1
@@ -48184,8 +48199,8 @@ _f_g_zdejmij_obsluge:
     ldr x0, [sp], #16
     mov x8, #1
     bl _f_g_czytaj_zmienna
-    adrp x0, Ltekst1596@PAGE
-    add x0, x0, Ltekst1596@PAGEOFF
+    adrp x0, Ltekst1598@PAGE
+    add x0, x0, Ltekst1598@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     mov x8, #1
@@ -48193,15 +48208,15 @@ _f_g_zdejmij_obsluge:
     adrp x0, Ltekst1135@PAGE
     add x0, x0, Ltekst1135@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1587@PAGE
-    add x0, x0, Ltekst1587@PAGEOFF
+    adrp x0, Ltekst1589@PAGE
+    add x0, x0, Ltekst1589@PAGEOFF
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
     mov x8, #2
     bl _f_g_adres
-    adrp x0, Ltekst1597@PAGE
-    add x0, x0, Ltekst1597@PAGEOFF
+    adrp x0, Ltekst1599@PAGE
+    add x0, x0, Ltekst1599@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     mov x8, #1
@@ -48280,8 +48295,8 @@ _f_g_z_proba:
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
-    adrp x9, Ltekst1598@PAGE
-    add x9, x9, Ltekst1598@PAGEOFF
+    adrp x9, Ltekst1600@PAGE
+    add x9, x9, Ltekst1600@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -48305,8 +48320,8 @@ _f_g_z_proba:
     ldr x0, [x9]
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
-    adrp x9, Ltekst1599@PAGE
-    add x9, x9, Ltekst1599@PAGEOFF
+    adrp x9, Ltekst1601@PAGE
+    add x9, x9, Ltekst1601@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -48321,8 +48336,8 @@ _f_g_z_proba:
     add x0, x0, #1
     b L2372
 L2371:
-    adrp x9, Ltekst1599@PAGE
-    add x9, x9, Ltekst1599@PAGEOFF
+    adrp x9, Ltekst1601@PAGE
+    add x9, x9, Ltekst1601@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -48333,8 +48348,8 @@ L2372:
     ldr x2, [sp], #16
     ldr x1, [sp], #16
     ldr x0, [sp], #16
-    adrp x9, Ltekst1599@PAGE
-    add x9, x9, Ltekst1599@PAGEOFF
+    adrp x9, Ltekst1601@PAGE
+    add x9, x9, Ltekst1601@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -48420,8 +48435,8 @@ _f_g_proba:
     mov x0, #4
     bl _r_prawda
     cbz x0, L2373
-    adrp x0, Ltekst1600@PAGE
-    add x0, x0, Ltekst1600@PAGEOFF
+    adrp x0, Ltekst1602@PAGE
+    add x0, x0, Ltekst1602@PAGEOFF
     str x0, [sp, #-16]!
     ldur x0, [x29, #-32]
     mov x1, x0
@@ -48432,8 +48447,8 @@ _f_g_proba:
     sub x0, x0, #1
     b L2376
 L2375:
-    adrp x9, Ltekst1601@PAGE
-    add x9, x9, Ltekst1601@PAGEOFF
+    adrp x9, Ltekst1603@PAGE
+    add x9, x9, Ltekst1603@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -48450,16 +48465,16 @@ L2376:
     sub x0, x0, #1
     b L2378
 L2377:
-    adrp x9, Ltekst1601@PAGE
-    add x9, x9, Ltekst1601@PAGEOFF
+    adrp x9, Ltekst1603@PAGE
+    add x9, x9, Ltekst1603@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_dodaj
 L2378:
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1602@PAGE
-    add x0, x0, Ltekst1602@PAGEOFF
+    adrp x0, Ltekst1604@PAGE
+    add x0, x0, Ltekst1604@PAGEOFF
     str x0, [sp, #-16]!
     ldur x0, [x29, #-32]
     mov x1, x0
@@ -48470,8 +48485,8 @@ L2378:
     sub x0, x0, #1
     b L2380
 L2379:
-    adrp x9, Ltekst1601@PAGE
-    add x9, x9, Ltekst1601@PAGEOFF
+    adrp x9, Ltekst1603@PAGE
+    add x9, x9, Ltekst1603@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -48488,16 +48503,16 @@ L2380:
     sub x0, x0, #1
     b L2382
 L2381:
-    adrp x9, Ltekst1601@PAGE
-    add x9, x9, Ltekst1601@PAGEOFF
+    adrp x9, Ltekst1603@PAGE
+    add x9, x9, Ltekst1603@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_dodaj
 L2382:
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1603@PAGE
-    add x0, x0, Ltekst1603@PAGEOFF
+    adrp x0, Ltekst1605@PAGE
+    add x0, x0, Ltekst1605@PAGEOFF
     str x0, [sp, #-16]!
     ldur x0, [x29, #-32]
     mov x1, x0
@@ -48508,8 +48523,8 @@ L2382:
     sub x0, x0, #1
     b L2384
 L2383:
-    adrp x9, Ltekst1601@PAGE
-    add x9, x9, Ltekst1601@PAGEOFF
+    adrp x9, Ltekst1603@PAGE
+    add x9, x9, Ltekst1603@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -48526,8 +48541,8 @@ L2384:
     sub x0, x0, #1
     b L2386
 L2385:
-    adrp x9, Ltekst1601@PAGE
-    add x9, x9, Ltekst1601@PAGEOFF
+    adrp x9, Ltekst1603@PAGE
+    add x9, x9, Ltekst1603@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -48548,8 +48563,8 @@ L2386:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1601@PAGE
-    add x9, x9, Ltekst1601@PAGEOFF
+    adrp x9, Ltekst1603@PAGE
+    add x9, x9, Ltekst1603@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -48560,8 +48575,8 @@ L2386:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1601@PAGE
-    add x9, x9, Ltekst1601@PAGEOFF
+    adrp x9, Ltekst1603@PAGE
+    add x9, x9, Ltekst1603@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -48572,8 +48587,8 @@ L2386:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1601@PAGE
-    add x9, x9, Ltekst1601@PAGEOFF
+    adrp x9, Ltekst1603@PAGE
+    add x9, x9, Ltekst1603@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -48602,8 +48617,8 @@ L2374:
     movz x0, #11
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1604@PAGE
-    add x9, x9, Ltekst1604@PAGEOFF
+    adrp x9, Ltekst1606@PAGE
+    add x9, x9, Ltekst1606@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -48621,8 +48636,8 @@ L2374:
     b L2391
 L2390:
     mov x2, #1
-    adrp x9, Ltekst1604@PAGE
-    add x9, x9, Ltekst1604@PAGEOFF
+    adrp x9, Ltekst1606@PAGE
+    add x9, x9, Ltekst1606@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -48639,16 +48654,16 @@ L2391:
     movz x0, #11
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1604@PAGE
-    add x9, x9, Ltekst1604@PAGEOFF
+    adrp x9, Ltekst1606@PAGE
+    add x9, x9, Ltekst1606@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_indeks
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
-    adrp x9, Ltekst1604@PAGE
-    add x9, x9, Ltekst1604@PAGEOFF
+    adrp x9, Ltekst1606@PAGE
+    add x9, x9, Ltekst1606@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -48666,8 +48681,8 @@ L2391:
     b L2393
 L2392:
     mov x2, #1
-    adrp x9, Ltekst1604@PAGE
-    add x9, x9, Ltekst1604@PAGEOFF
+    adrp x9, Ltekst1606@PAGE
+    add x9, x9, Ltekst1606@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -48691,8 +48706,8 @@ L2387:
     movz x0, #11
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1604@PAGE
-    add x9, x9, Ltekst1604@PAGEOFF
+    adrp x9, Ltekst1606@PAGE
+    add x9, x9, Ltekst1606@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -48725,8 +48740,8 @@ L2388:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1605@PAGE
-    add x9, x9, Ltekst1605@PAGEOFF
+    adrp x9, Ltekst1607@PAGE
+    add x9, x9, Ltekst1607@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -48737,8 +48752,8 @@ L2388:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1605@PAGE
-    add x9, x9, Ltekst1605@PAGEOFF
+    adrp x9, Ltekst1607@PAGE
+    add x9, x9, Ltekst1607@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -48749,8 +48764,8 @@ L2388:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1605@PAGE
-    add x9, x9, Ltekst1605@PAGEOFF
+    adrp x9, Ltekst1607@PAGE
+    add x9, x9, Ltekst1607@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -48776,8 +48791,8 @@ L2395:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1606@PAGE
-    add x9, x9, Ltekst1606@PAGEOFF
+    adrp x9, Ltekst1608@PAGE
+    add x9, x9, Ltekst1608@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -48805,8 +48820,8 @@ L2395:
     sub x0, x0, #1
     b L2397
 L2396:
-    adrp x9, Ltekst1607@PAGE
-    add x9, x9, Ltekst1607@PAGEOFF
+    adrp x9, Ltekst1609@PAGE
+    add x9, x9, Ltekst1609@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -48835,8 +48850,8 @@ L2397:
     b L2401
 L2400:
     mov x2, #1
-    adrp x9, Ltekst1608@PAGE
-    add x9, x9, Ltekst1608@PAGEOFF
+    adrp x9, Ltekst1610@PAGE
+    add x9, x9, Ltekst1610@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -48872,8 +48887,8 @@ L2399:
     movz x0, #7
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1609@PAGE
-    add x9, x9, Ltekst1609@PAGEOFF
+    adrp x9, Ltekst1611@PAGE
+    add x9, x9, Ltekst1611@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -48891,8 +48906,8 @@ L2399:
     b L2405
 L2404:
     mov x2, #1
-    adrp x9, Ltekst1609@PAGE
-    add x9, x9, Ltekst1609@PAGEOFF
+    adrp x9, Ltekst1611@PAGE
+    add x9, x9, Ltekst1611@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -48909,8 +48924,8 @@ L2405:
     movz x0, #7
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1610@PAGE
-    add x9, x9, Ltekst1610@PAGEOFF
+    adrp x9, Ltekst1612@PAGE
+    add x9, x9, Ltekst1612@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -48936,8 +48951,8 @@ L2403:
     b L2409
 L2408:
     mov x2, #1
-    adrp x9, Ltekst1611@PAGE
-    add x9, x9, Ltekst1611@PAGEOFF
+    adrp x9, Ltekst1613@PAGE
+    add x9, x9, Ltekst1613@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -48958,8 +48973,8 @@ L2409:
     movz x0, #9
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1612@PAGE
-    add x9, x9, Ltekst1612@PAGEOFF
+    adrp x9, Ltekst1614@PAGE
+    add x9, x9, Ltekst1614@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -48987,8 +49002,8 @@ L2409:
     sub x0, x0, #1
     b L2411
 L2410:
-    adrp x9, Ltekst1613@PAGE
-    add x9, x9, Ltekst1613@PAGEOFF
+    adrp x9, Ltekst1615@PAGE
+    add x9, x9, Ltekst1615@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -49031,8 +49046,8 @@ L2406:
     movz x0, #9
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1614@PAGE
-    add x9, x9, Ltekst1614@PAGEOFF
+    adrp x9, Ltekst1616@PAGE
+    add x9, x9, Ltekst1616@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -49061,8 +49076,8 @@ L2407:
     b L2415
 L2414:
     mov x2, #1
-    adrp x9, Ltekst1615@PAGE
-    add x9, x9, Ltekst1615@PAGEOFF
+    adrp x9, Ltekst1617@PAGE
+    add x9, x9, Ltekst1617@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -49144,8 +49159,8 @@ _f_g_zdejmij_proby:
     ldur x0, [x29, #-32]
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
-    adrp x9, Ltekst1616@PAGE
-    add x9, x9, Ltekst1616@PAGEOFF
+    adrp x9, Ltekst1618@PAGE
+    add x9, x9, Ltekst1618@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -49160,8 +49175,8 @@ _f_g_zdejmij_proby:
     add x0, x0, #1
     b L2417
 L2416:
-    adrp x9, Ltekst1616@PAGE
-    add x9, x9, Ltekst1616@PAGEOFF
+    adrp x9, Ltekst1618@PAGE
+    add x9, x9, Ltekst1618@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -49184,8 +49199,8 @@ L2418:
     b L2421
 L2420:
     mov x2, #0
-    adrp x9, Ltekst1617@PAGE
-    add x9, x9, Ltekst1617@PAGEOFF
+    adrp x9, Ltekst1619@PAGE
+    add x9, x9, Ltekst1619@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -49206,8 +49221,8 @@ L2421:
     ldr x2, [sp], #16
     ldr x1, [sp], #16
     ldr x0, [sp], #16
-    adrp x9, Ltekst1618@PAGE
-    add x9, x9, Ltekst1618@PAGEOFF
+    adrp x9, Ltekst1620@PAGE
+    add x9, x9, Ltekst1620@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -49220,8 +49235,8 @@ L2421:
     ldur x0, [x29, #-40]
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1619@PAGE
-    add x9, x9, Ltekst1619@PAGEOFF
+    adrp x9, Ltekst1621@PAGE
+    add x9, x9, Ltekst1621@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -49230,8 +49245,8 @@ L2421:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1619@PAGE
-    add x9, x9, Ltekst1619@PAGEOFF
+    adrp x9, Ltekst1621@PAGE
+    add x9, x9, Ltekst1621@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -49245,8 +49260,8 @@ L2421:
     ldur x0, [x29, #-40]
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1620@PAGE
-    add x9, x9, Ltekst1620@PAGEOFF
+    adrp x9, Ltekst1622@PAGE
+    add x9, x9, Ltekst1622@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -49255,8 +49270,8 @@ L2421:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1620@PAGE
-    add x9, x9, Ltekst1620@PAGEOFF
+    adrp x9, Ltekst1622@PAGE
+    add x9, x9, Ltekst1622@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -49274,8 +49289,8 @@ L2421:
     b L2425
 L2424:
     mov x2, #1
-    adrp x9, Ltekst1620@PAGE
-    add x9, x9, Ltekst1620@PAGEOFF
+    adrp x9, Ltekst1622@PAGE
+    add x9, x9, Ltekst1622@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -49292,8 +49307,8 @@ L2425:
     ldur x0, [x29, #-40]
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1621@PAGE
-    add x9, x9, Ltekst1621@PAGEOFF
+    adrp x9, Ltekst1623@PAGE
+    add x9, x9, Ltekst1623@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -49302,8 +49317,8 @@ L2425:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1621@PAGE
-    add x9, x9, Ltekst1621@PAGEOFF
+    adrp x9, Ltekst1623@PAGE
+    add x9, x9, Ltekst1623@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -49326,8 +49341,8 @@ L2423:
     add x0, x0, #1
     b L2427
 L2426:
-    adrp x9, Ltekst1622@PAGE
-    add x9, x9, Ltekst1622@PAGEOFF
+    adrp x9, Ltekst1624@PAGE
+    add x9, x9, Ltekst1624@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -49408,8 +49423,8 @@ _f_g_zarezerwuj:
     b L2431
 L2430:
     mov x2, #1
-    adrp x9, Ltekst1623@PAGE
-    add x9, x9, Ltekst1623@PAGEOFF
+    adrp x9, Ltekst1625@PAGE
+    add x9, x9, Ltekst1625@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -49425,12 +49440,12 @@ L2431:
     add x9, x9, _g_lokalne@PAGEOFF
     ldr x0, [x9]
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1624@PAGE
-    add x0, x0, Ltekst1624@PAGEOFF
+    adrp x0, Ltekst1626@PAGE
+    add x0, x0, Ltekst1626@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1625@PAGE
-    add x9, x9, Ltekst1625@PAGEOFF
+    adrp x9, Ltekst1627@PAGE
+    add x9, x9, Ltekst1627@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -49440,12 +49455,12 @@ L2431:
     add x9, x9, _g_lokalne@PAGEOFF
     ldr x0, [x9]
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1626@PAGE
-    add x0, x0, Ltekst1626@PAGEOFF
+    adrp x0, Ltekst1628@PAGE
+    add x0, x0, Ltekst1628@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1625@PAGE
-    add x9, x9, Ltekst1625@PAGEOFF
+    adrp x9, Ltekst1627@PAGE
+    add x9, x9, Ltekst1627@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -49461,8 +49476,8 @@ L2431:
     b L2435
 L2434:
     mov x2, #0
-    adrp x9, Ltekst1625@PAGE
-    add x9, x9, Ltekst1625@PAGEOFF
+    adrp x9, Ltekst1627@PAGE
+    add x9, x9, Ltekst1627@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -49474,8 +49489,8 @@ L2434:
 L2435:
     bl _r_prawda
     cbz x0, L2432
-    adrp x0, Ltekst1627@PAGE
-    add x0, x0, Ltekst1627@PAGEOFF
+    adrp x0, Ltekst1629@PAGE
+    add x0, x0, Ltekst1629@PAGEOFF
     str x0, [sp, #-16]!
     adrp x9, _g_plik_programu@PAGE
     add x9, x9, _g_plik_programu@PAGEOFF
@@ -49488,8 +49503,8 @@ L2435:
     sub x0, x0, #1
     b L2437
 L2436:
-    adrp x9, Ltekst1628@PAGE
-    add x9, x9, Ltekst1628@PAGEOFF
+    adrp x9, Ltekst1630@PAGE
+    add x9, x9, Ltekst1630@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -49506,15 +49521,15 @@ L2437:
     sub x0, x0, #1
     b L2439
 L2438:
-    adrp x9, Ltekst1628@PAGE
-    add x9, x9, Ltekst1628@PAGEOFF
+    adrp x9, Ltekst1630@PAGE
+    add x9, x9, Ltekst1630@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_dodaj
 L2439:
-    adrp x9, Ltekst1628@PAGE
-    add x9, x9, Ltekst1628@PAGEOFF
+    adrp x9, Ltekst1630@PAGE
+    add x9, x9, Ltekst1630@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -49526,12 +49541,12 @@ L2433:
     add x9, x9, _g_lokalne@PAGEOFF
     ldr x0, [x9]
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1624@PAGE
-    add x0, x0, Ltekst1624@PAGEOFF
+    adrp x0, Ltekst1626@PAGE
+    add x0, x0, Ltekst1626@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1629@PAGE
-    add x9, x9, Ltekst1629@PAGEOFF
+    adrp x9, Ltekst1631@PAGE
+    add x9, x9, Ltekst1631@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -49545,8 +49560,8 @@ L2433:
     mov x1, x0
     ldr x0, [sp], #16
     ldr x2, [sp], #16
-    adrp x9, Ltekst1629@PAGE
-    add x9, x9, Ltekst1629@PAGEOFF
+    adrp x9, Ltekst1631@PAGE
+    add x9, x9, Ltekst1631@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -49555,12 +49570,12 @@ L2433:
     add x9, x9, _g_lokalne@PAGEOFF
     ldr x0, [x9]
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1624@PAGE
-    add x0, x0, Ltekst1624@PAGEOFF
+    adrp x0, Ltekst1626@PAGE
+    add x0, x0, Ltekst1626@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1630@PAGE
-    add x9, x9, Ltekst1630@PAGEOFF
+    adrp x9, Ltekst1632@PAGE
+    add x9, x9, Ltekst1632@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -49575,8 +49590,8 @@ L2433:
     sub x0, x0, #1
     b L2441
 L2440:
-    adrp x9, Ltekst1630@PAGE
-    add x9, x9, Ltekst1630@PAGEOFF
+    adrp x9, Ltekst1632@PAGE
+    add x9, x9, Ltekst1632@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -49587,13 +49602,13 @@ L2441:
     add x9, x9, _g_lokalne@PAGEOFF
     ldr x0, [x9]
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1624@PAGE
-    add x0, x0, Ltekst1624@PAGEOFF
+    adrp x0, Ltekst1626@PAGE
+    add x0, x0, Ltekst1626@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
     ldr x2, [sp], #16
-    adrp x9, Ltekst1630@PAGE
-    add x9, x9, Ltekst1630@PAGEOFF
+    adrp x9, Ltekst1632@PAGE
+    add x9, x9, Ltekst1632@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -49664,8 +49679,8 @@ _f_g_zbierz_lokalne:
     stur x8, [x29, #-24]
     stur x9, [x29, #-32]
     ldur x0, [x29, #-8]
-    adrp x9, Ltekst1631@PAGE
-    add x9, x9, Ltekst1631@PAGEOFF
+    adrp x9, Ltekst1633@PAGE
+    add x9, x9, Ltekst1633@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -49692,8 +49707,8 @@ L2442:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1632@PAGE
-    add x9, x9, Ltekst1632@PAGEOFF
+    adrp x9, Ltekst1634@PAGE
+    add x9, x9, Ltekst1634@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -49714,8 +49729,8 @@ L2442:
     b L2453
 L2452:
     mov x2, #1
-    adrp x9, Ltekst1633@PAGE
-    add x9, x9, Ltekst1633@PAGEOFF
+    adrp x9, Ltekst1635@PAGE
+    add x9, x9, Ltekst1635@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -49742,8 +49757,8 @@ L2453:
     b L2455
 L2454:
     mov x2, #1
-    adrp x9, Ltekst1633@PAGE
-    add x9, x9, Ltekst1633@PAGEOFF
+    adrp x9, Ltekst1635@PAGE
+    add x9, x9, Ltekst1635@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -49774,8 +49789,8 @@ L2451:
     b L2457
 L2456:
     mov x2, #1
-    adrp x9, Ltekst1633@PAGE
-    add x9, x9, Ltekst1633@PAGEOFF
+    adrp x9, Ltekst1635@PAGE
+    add x9, x9, Ltekst1635@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -49806,8 +49821,8 @@ L2450:
     b L2459
 L2458:
     mov x2, #1
-    adrp x9, Ltekst1633@PAGE
-    add x9, x9, Ltekst1633@PAGEOFF
+    adrp x9, Ltekst1635@PAGE
+    add x9, x9, Ltekst1635@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -49830,8 +49845,8 @@ L2449:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1634@PAGE
-    add x9, x9, Ltekst1634@PAGEOFF
+    adrp x9, Ltekst1636@PAGE
+    add x9, x9, Ltekst1636@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -49858,8 +49873,8 @@ L2447:
     b L2463
 L2462:
     mov x2, #1
-    adrp x9, Ltekst1635@PAGE
-    add x9, x9, Ltekst1635@PAGEOFF
+    adrp x9, Ltekst1637@PAGE
+    add x9, x9, Ltekst1637@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -49876,8 +49891,8 @@ L2463:
     movz x0, #7
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1636@PAGE
-    add x9, x9, Ltekst1636@PAGEOFF
+    adrp x9, Ltekst1638@PAGE
+    add x9, x9, Ltekst1638@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -49894,8 +49909,8 @@ L2463:
     movz x0, #9
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1637@PAGE
-    add x9, x9, Ltekst1637@PAGEOFF
+    adrp x9, Ltekst1639@PAGE
+    add x9, x9, Ltekst1639@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -49913,8 +49928,8 @@ L2463:
     b L2467
 L2466:
     mov x2, #1
-    adrp x9, Ltekst1637@PAGE
-    add x9, x9, Ltekst1637@PAGEOFF
+    adrp x9, Ltekst1639@PAGE
+    add x9, x9, Ltekst1639@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -49931,8 +49946,8 @@ L2467:
     movz x0, #9
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1638@PAGE
-    add x9, x9, Ltekst1638@PAGEOFF
+    adrp x9, Ltekst1640@PAGE
+    add x9, x9, Ltekst1640@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -49964,8 +49979,8 @@ L2460:
     b L2471
 L2470:
     mov x2, #1
-    adrp x9, Ltekst1639@PAGE
-    add x9, x9, Ltekst1639@PAGEOFF
+    adrp x9, Ltekst1641@PAGE
+    add x9, x9, Ltekst1641@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -49982,8 +49997,8 @@ L2471:
     movz x0, #7
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1640@PAGE
-    add x9, x9, Ltekst1640@PAGEOFF
+    adrp x9, Ltekst1642@PAGE
+    add x9, x9, Ltekst1642@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50012,8 +50027,8 @@ L2468:
     b L2475
 L2474:
     mov x2, #1
-    adrp x9, Ltekst1641@PAGE
-    add x9, x9, Ltekst1641@PAGEOFF
+    adrp x9, Ltekst1643@PAGE
+    add x9, x9, Ltekst1643@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50041,8 +50056,8 @@ L2475:
     b L2480
 L2479:
     mov x2, #1
-    adrp x9, Ltekst1642@PAGE
-    add x9, x9, Ltekst1642@PAGEOFF
+    adrp x9, Ltekst1644@PAGE
+    add x9, x9, Ltekst1644@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50063,8 +50078,8 @@ L2480:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1642@PAGE
-    add x9, x9, Ltekst1642@PAGEOFF
+    adrp x9, Ltekst1644@PAGE
+    add x9, x9, Ltekst1644@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50072,8 +50087,8 @@ L2480:
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
-    adrp x9, Ltekst1642@PAGE
-    add x9, x9, Ltekst1642@PAGEOFF
+    adrp x9, Ltekst1644@PAGE
+    add x9, x9, Ltekst1644@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50095,8 +50110,8 @@ L2478:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1643@PAGE
-    add x9, x9, Ltekst1643@PAGEOFF
+    adrp x9, Ltekst1645@PAGE
+    add x9, x9, Ltekst1645@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50114,8 +50129,8 @@ L2477:
     movz x0, #13
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1644@PAGE
-    add x9, x9, Ltekst1644@PAGEOFF
+    adrp x9, Ltekst1646@PAGE
+    add x9, x9, Ltekst1646@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50144,8 +50159,8 @@ L2472:
     b L2484
 L2483:
     mov x2, #1
-    adrp x9, Ltekst1645@PAGE
-    add x9, x9, Ltekst1645@PAGEOFF
+    adrp x9, Ltekst1647@PAGE
+    add x9, x9, Ltekst1647@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50173,8 +50188,8 @@ L2484:
     b L2489
 L2488:
     mov x2, #1
-    adrp x9, Ltekst1646@PAGE
-    add x9, x9, Ltekst1646@PAGEOFF
+    adrp x9, Ltekst1648@PAGE
+    add x9, x9, Ltekst1648@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50195,8 +50210,8 @@ L2489:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1646@PAGE
-    add x9, x9, Ltekst1646@PAGEOFF
+    adrp x9, Ltekst1648@PAGE
+    add x9, x9, Ltekst1648@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50204,8 +50219,8 @@ L2489:
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
-    adrp x9, Ltekst1646@PAGE
-    add x9, x9, Ltekst1646@PAGEOFF
+    adrp x9, Ltekst1648@PAGE
+    add x9, x9, Ltekst1648@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50227,8 +50242,8 @@ L2487:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1647@PAGE
-    add x9, x9, Ltekst1647@PAGEOFF
+    adrp x9, Ltekst1649@PAGE
+    add x9, x9, Ltekst1649@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50246,8 +50261,8 @@ L2486:
     movz x0, #9
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1648@PAGE
-    add x9, x9, Ltekst1648@PAGEOFF
+    adrp x9, Ltekst1650@PAGE
+    add x9, x9, Ltekst1650@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50276,8 +50291,8 @@ L2481:
     b L2493
 L2492:
     mov x2, #1
-    adrp x9, Ltekst1649@PAGE
-    add x9, x9, Ltekst1649@PAGEOFF
+    adrp x9, Ltekst1651@PAGE
+    add x9, x9, Ltekst1651@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50294,8 +50309,8 @@ L2493:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1650@PAGE
-    add x9, x9, Ltekst1650@PAGEOFF
+    adrp x9, Ltekst1652@PAGE
+    add x9, x9, Ltekst1652@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50314,8 +50329,8 @@ L2493:
     movz x0, #7
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1651@PAGE
-    add x9, x9, Ltekst1651@PAGEOFF
+    adrp x9, Ltekst1653@PAGE
+    add x9, x9, Ltekst1653@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50330,8 +50345,8 @@ L2493:
     movz x0, #9
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1652@PAGE
-    add x9, x9, Ltekst1652@PAGEOFF
+    adrp x9, Ltekst1654@PAGE
+    add x9, x9, Ltekst1654@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50348,8 +50363,8 @@ L2493:
     movz x0, #11
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1653@PAGE
-    add x9, x9, Ltekst1653@PAGEOFF
+    adrp x9, Ltekst1655@PAGE
+    add x9, x9, Ltekst1655@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50438,8 +50453,8 @@ _f_g_dodaj_lokalna:
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
-    adrp x9, Ltekst1654@PAGE
-    add x9, x9, Ltekst1654@PAGEOFF
+    adrp x9, Ltekst1656@PAGE
+    add x9, x9, Ltekst1656@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50453,16 +50468,16 @@ _f_g_dodaj_lokalna:
     ldur x0, [x29, #-8]
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
-    adrp x9, Ltekst1655@PAGE
-    add x9, x9, Ltekst1655@PAGEOFF
+    adrp x9, Ltekst1657@PAGE
+    add x9, x9, Ltekst1657@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _f_rt_szufladki
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
-    adrp x9, Ltekst1655@PAGE
-    add x9, x9, Ltekst1655@PAGEOFF
+    adrp x9, Ltekst1657@PAGE
+    add x9, x9, Ltekst1657@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50474,8 +50489,8 @@ _f_g_dodaj_lokalna:
     mov x1, x0
     ldr x0, [sp], #16
     ldr x2, [sp], #16
-    adrp x9, Ltekst1655@PAGE
-    add x9, x9, Ltekst1655@PAGEOFF
+    adrp x9, Ltekst1657@PAGE
+    add x9, x9, Ltekst1657@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50547,8 +50562,8 @@ _f_g_ile_petli_od_do:
     movz x0, #1
     stur x0, [x29, #-32]
     ldur x0, [x29, #-8]
-    adrp x9, Ltekst1656@PAGE
-    add x9, x9, Ltekst1656@PAGEOFF
+    adrp x9, Ltekst1658@PAGE
+    add x9, x9, Ltekst1658@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50575,8 +50590,8 @@ L2496:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1657@PAGE
-    add x9, x9, Ltekst1657@PAGEOFF
+    adrp x9, Ltekst1659@PAGE
+    add x9, x9, Ltekst1659@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50597,8 +50612,8 @@ L2496:
     b L2504
 L2503:
     mov x2, #1
-    adrp x9, Ltekst1658@PAGE
-    add x9, x9, Ltekst1658@PAGEOFF
+    adrp x9, Ltekst1660@PAGE
+    add x9, x9, Ltekst1660@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50617,8 +50632,8 @@ L2504:
     movz x0, #7
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1659@PAGE
-    add x9, x9, Ltekst1659@PAGEOFF
+    adrp x9, Ltekst1661@PAGE
+    add x9, x9, Ltekst1661@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50635,8 +50650,8 @@ L2504:
     sub x0, x0, #1
     b L2506
 L2505:
-    adrp x9, Ltekst1659@PAGE
-    add x9, x9, Ltekst1659@PAGEOFF
+    adrp x9, Ltekst1661@PAGE
+    add x9, x9, Ltekst1661@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50648,8 +50663,8 @@ L2506:
     movz x0, #9
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1660@PAGE
-    add x9, x9, Ltekst1660@PAGEOFF
+    adrp x9, Ltekst1662@PAGE
+    add x9, x9, Ltekst1662@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50667,8 +50682,8 @@ L2506:
     b L2510
 L2509:
     mov x2, #1
-    adrp x9, Ltekst1660@PAGE
-    add x9, x9, Ltekst1660@PAGEOFF
+    adrp x9, Ltekst1662@PAGE
+    add x9, x9, Ltekst1662@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50687,8 +50702,8 @@ L2510:
     movz x0, #9
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1661@PAGE
-    add x9, x9, Ltekst1661@PAGEOFF
+    adrp x9, Ltekst1663@PAGE
+    add x9, x9, Ltekst1663@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50705,8 +50720,8 @@ L2510:
     sub x0, x0, #1
     b L2512
 L2511:
-    adrp x9, Ltekst1661@PAGE
-    add x9, x9, Ltekst1661@PAGEOFF
+    adrp x9, Ltekst1663@PAGE
+    add x9, x9, Ltekst1663@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50733,8 +50748,8 @@ L2501:
     b L2516
 L2515:
     mov x2, #1
-    adrp x9, Ltekst1662@PAGE
-    add x9, x9, Ltekst1662@PAGEOFF
+    adrp x9, Ltekst1664@PAGE
+    add x9, x9, Ltekst1664@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50753,8 +50768,8 @@ L2516:
     movz x0, #7
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1663@PAGE
-    add x9, x9, Ltekst1663@PAGEOFF
+    adrp x9, Ltekst1665@PAGE
+    add x9, x9, Ltekst1665@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50771,8 +50786,8 @@ L2516:
     sub x0, x0, #1
     b L2518
 L2517:
-    adrp x9, Ltekst1663@PAGE
-    add x9, x9, Ltekst1663@PAGEOFF
+    adrp x9, Ltekst1665@PAGE
+    add x9, x9, Ltekst1665@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50796,8 +50811,8 @@ L2513:
     b L2522
 L2521:
     mov x2, #1
-    adrp x9, Ltekst1664@PAGE
-    add x9, x9, Ltekst1664@PAGEOFF
+    adrp x9, Ltekst1666@PAGE
+    add x9, x9, Ltekst1666@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50818,8 +50833,8 @@ L2522:
     movz x0, #13
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1665@PAGE
-    add x9, x9, Ltekst1665@PAGEOFF
+    adrp x9, Ltekst1667@PAGE
+    add x9, x9, Ltekst1667@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50836,8 +50851,8 @@ L2522:
     sub x0, x0, #1
     b L2524
 L2523:
-    adrp x9, Ltekst1665@PAGE
-    add x9, x9, Ltekst1665@PAGEOFF
+    adrp x9, Ltekst1667@PAGE
+    add x9, x9, Ltekst1667@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50851,8 +50866,8 @@ L2524:
     sub x0, x0, #1
     b L2526
 L2525:
-    adrp x9, Ltekst1665@PAGE
-    add x9, x9, Ltekst1665@PAGEOFF
+    adrp x9, Ltekst1667@PAGE
+    add x9, x9, Ltekst1667@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50876,8 +50891,8 @@ L2519:
     b L2530
 L2529:
     mov x2, #1
-    adrp x9, Ltekst1666@PAGE
-    add x9, x9, Ltekst1666@PAGEOFF
+    adrp x9, Ltekst1668@PAGE
+    add x9, x9, Ltekst1668@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50898,8 +50913,8 @@ L2530:
     movz x0, #9
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1667@PAGE
-    add x9, x9, Ltekst1667@PAGEOFF
+    adrp x9, Ltekst1669@PAGE
+    add x9, x9, Ltekst1669@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50916,8 +50931,8 @@ L2530:
     sub x0, x0, #1
     b L2532
 L2531:
-    adrp x9, Ltekst1667@PAGE
-    add x9, x9, Ltekst1667@PAGEOFF
+    adrp x9, Ltekst1669@PAGE
+    add x9, x9, Ltekst1669@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50931,8 +50946,8 @@ L2532:
     sub x0, x0, #1
     b L2534
 L2533:
-    adrp x9, Ltekst1667@PAGE
-    add x9, x9, Ltekst1667@PAGEOFF
+    adrp x9, Ltekst1669@PAGE
+    add x9, x9, Ltekst1669@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50956,8 +50971,8 @@ L2527:
     b L2538
 L2537:
     mov x2, #1
-    adrp x9, Ltekst1668@PAGE
-    add x9, x9, Ltekst1668@PAGEOFF
+    adrp x9, Ltekst1670@PAGE
+    add x9, x9, Ltekst1670@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50978,8 +50993,8 @@ L2538:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1669@PAGE
-    add x9, x9, Ltekst1669@PAGEOFF
+    adrp x9, Ltekst1671@PAGE
+    add x9, x9, Ltekst1671@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -50996,8 +51011,8 @@ L2538:
     sub x0, x0, #1
     b L2540
 L2539:
-    adrp x9, Ltekst1669@PAGE
-    add x9, x9, Ltekst1669@PAGEOFF
+    adrp x9, Ltekst1671@PAGE
+    add x9, x9, Ltekst1671@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -51009,8 +51024,8 @@ L2540:
     movz x0, #9
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1669@PAGE
-    add x9, x9, Ltekst1669@PAGEOFF
+    adrp x9, Ltekst1671@PAGE
+    add x9, x9, Ltekst1671@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -51027,8 +51042,8 @@ L2540:
     sub x0, x0, #1
     b L2542
 L2541:
-    adrp x9, Ltekst1669@PAGE
-    add x9, x9, Ltekst1669@PAGEOFF
+    adrp x9, Ltekst1671@PAGE
+    add x9, x9, Ltekst1671@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -51040,8 +51055,8 @@ L2542:
     movz x0, #11
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1669@PAGE
-    add x9, x9, Ltekst1669@PAGEOFF
+    adrp x9, Ltekst1671@PAGE
+    add x9, x9, Ltekst1671@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -51058,8 +51073,8 @@ L2542:
     sub x0, x0, #1
     b L2544
 L2543:
-    adrp x9, Ltekst1669@PAGE
-    add x9, x9, Ltekst1669@PAGEOFF
+    adrp x9, Ltekst1671@PAGE
+    add x9, x9, Ltekst1671@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -51073,8 +51088,8 @@ L2544:
     sub x0, x0, #1
     b L2546
 L2545:
-    adrp x9, Ltekst1669@PAGE
-    add x9, x9, Ltekst1669@PAGEOFF
+    adrp x9, Ltekst1671@PAGE
+    add x9, x9, Ltekst1671@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -51218,8 +51233,8 @@ _f_g_funkcja:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1670@PAGE
-    add x9, x9, Ltekst1670@PAGEOFF
+    adrp x9, Ltekst1672@PAGE
+    add x9, x9, Ltekst1672@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -51230,8 +51245,8 @@ _f_g_funkcja:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1670@PAGE
-    add x9, x9, Ltekst1670@PAGEOFF
+    adrp x9, Ltekst1672@PAGE
+    add x9, x9, Ltekst1672@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -51242,8 +51257,8 @@ _f_g_funkcja:
     movz x0, #11
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1670@PAGE
-    add x9, x9, Ltekst1670@PAGEOFF
+    adrp x9, Ltekst1672@PAGE
+    add x9, x9, Ltekst1672@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -51263,8 +51278,8 @@ _f_g_funkcja:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1670@PAGE
-    add x9, x9, Ltekst1670@PAGEOFF
+    adrp x9, Ltekst1672@PAGE
+    add x9, x9, Ltekst1672@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -51275,8 +51290,8 @@ _f_g_funkcja:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1670@PAGE
-    add x9, x9, Ltekst1670@PAGEOFF
+    adrp x9, Ltekst1672@PAGE
+    add x9, x9, Ltekst1672@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -51287,8 +51302,8 @@ _f_g_funkcja:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1670@PAGE
-    add x9, x9, Ltekst1670@PAGEOFF
+    adrp x9, Ltekst1672@PAGE
+    add x9, x9, Ltekst1672@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -51300,8 +51315,8 @@ L2548:
     ldur x0, [x29, #-8]
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
-    adrp x9, Ltekst1671@PAGE
-    add x9, x9, Ltekst1671@PAGEOFF
+    adrp x9, Ltekst1673@PAGE
+    add x9, x9, Ltekst1673@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -51319,8 +51334,8 @@ L2548:
     b L2552
 L2551:
     mov x2, #0
-    adrp x9, Ltekst1671@PAGE
-    add x9, x9, Ltekst1671@PAGEOFF
+    adrp x9, Ltekst1673@PAGE
+    add x9, x9, Ltekst1673@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -51337,8 +51352,8 @@ L2552:
     movz x0, #17
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1671@PAGE
-    add x9, x9, Ltekst1671@PAGEOFF
+    adrp x9, Ltekst1673@PAGE
+    add x9, x9, Ltekst1673@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -51360,8 +51375,8 @@ L2550:
     add x9, x9, _g_proby@PAGEOFF
     str x0, [x9]
     ldur x0, [x29, #-48]
-    adrp x9, Ltekst1672@PAGE
-    add x9, x9, Ltekst1672@PAGEOFF
+    adrp x9, Ltekst1674@PAGE
+    add x9, x9, Ltekst1674@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -51400,8 +51415,8 @@ L2555:
     add x9, x9, _g_lokalne@PAGEOFF
     ldr x0, [x9]
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1673@PAGE
-    add x0, x0, Ltekst1673@PAGEOFF
+    adrp x0, Ltekst1675@PAGE
+    add x0, x0, Ltekst1675@PAGEOFF
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
@@ -51445,8 +51460,8 @@ L2555:
     add x0, x0, #1
     b L2557
 L2556:
-    adrp x9, Ltekst1674@PAGE
-    add x9, x9, Ltekst1674@PAGEOFF
+    adrp x9, Ltekst1676@PAGE
+    add x9, x9, Ltekst1676@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -51463,8 +51478,8 @@ L2557:
     sub x0, x0, #1
     b L2559
 L2558:
-    adrp x9, Ltekst1674@PAGE
-    add x9, x9, Ltekst1674@PAGEOFF
+    adrp x9, Ltekst1676@PAGE
+    add x9, x9, Ltekst1676@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -51476,16 +51491,16 @@ L2559:
     ldr x0, [x9]
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
-    adrp x9, Ltekst1675@PAGE
-    add x9, x9, Ltekst1675@PAGEOFF
+    adrp x9, Ltekst1677@PAGE
+    add x9, x9, Ltekst1677@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _f_rt_szufladki
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
-    adrp x9, Ltekst1675@PAGE
-    add x9, x9, Ltekst1675@PAGEOFF
+    adrp x9, Ltekst1677@PAGE
+    add x9, x9, Ltekst1677@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -51500,8 +51515,8 @@ L2559:
     sub x0, x0, #1
     b L2561
 L2560:
-    adrp x9, Ltekst1675@PAGE
-    add x9, x9, Ltekst1675@PAGEOFF
+    adrp x9, Ltekst1677@PAGE
+    add x9, x9, Ltekst1677@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -51513,37 +51528,20 @@ L2561:
     ldr x0, [x9]
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
-    adrp x9, Ltekst1676@PAGE
-    add x9, x9, Ltekst1676@PAGEOFF
+    adrp x9, Ltekst1678@PAGE
+    add x9, x9, Ltekst1678@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _f_rt_szufladki
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
-    adrp x9, Ltekst1676@PAGE
-    add x9, x9, Ltekst1676@PAGEOFF
+    adrp x9, Ltekst1678@PAGE
+    add x9, x9, Ltekst1678@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_dlugosc
-    str x0, [sp, #-16]!
-    adrp x9, _g_lokalne@PAGE
-    add x9, x9, _g_lokalne@PAGEOFF
-    ldr x0, [x9]
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1624@PAGE
-    add x0, x0, Ltekst1624@PAGEOFF
-    mov x1, x0
-    ldr x0, [sp], #16
-    ldr x2, [sp], #16
-    adrp x9, Ltekst1676@PAGE
-    add x9, x9, Ltekst1676@PAGEOFF
-    adrp x10, _r_miejsce@PAGE
-    add x10, x10, _r_miejsce@PAGEOFF
-    str x9, [x10]
-    bl _r_ustaw
-    ldur x0, [x29, #-88]
     str x0, [sp, #-16]!
     adrp x9, _g_lokalne@PAGE
     add x9, x9, _g_lokalne@PAGEOFF
@@ -51554,8 +51552,25 @@ L2561:
     mov x1, x0
     ldr x0, [sp], #16
     ldr x2, [sp], #16
-    adrp x9, Ltekst1677@PAGE
-    add x9, x9, Ltekst1677@PAGEOFF
+    adrp x9, Ltekst1678@PAGE
+    add x9, x9, Ltekst1678@PAGEOFF
+    adrp x10, _r_miejsce@PAGE
+    add x10, x10, _r_miejsce@PAGEOFF
+    str x9, [x10]
+    bl _r_ustaw
+    ldur x0, [x29, #-88]
+    str x0, [sp, #-16]!
+    adrp x9, _g_lokalne@PAGE
+    add x9, x9, _g_lokalne@PAGEOFF
+    ldr x0, [x9]
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1628@PAGE
+    add x0, x0, Ltekst1628@PAGEOFF
+    mov x1, x0
+    ldr x0, [sp], #16
+    ldr x2, [sp], #16
+    adrp x9, Ltekst1679@PAGE
+    add x9, x9, Ltekst1679@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -51571,8 +51586,8 @@ L2561:
     sub x0, x0, #1
     b L2563
 L2562:
-    adrp x9, Ltekst1678@PAGE
-    add x9, x9, Ltekst1678@PAGEOFF
+    adrp x9, Ltekst1680@PAGE
+    add x9, x9, Ltekst1680@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -51590,8 +51605,8 @@ L2563:
     add x0, x0, #1
     b L2565
 L2564:
-    adrp x9, Ltekst1678@PAGE
-    add x9, x9, Ltekst1678@PAGEOFF
+    adrp x9, Ltekst1680@PAGE
+    add x9, x9, Ltekst1680@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -51608,8 +51623,8 @@ L2565:
     sub x0, x0, #1
     b L2567
 L2566:
-    adrp x9, Ltekst1678@PAGE
-    add x9, x9, Ltekst1678@PAGEOFF
+    adrp x9, Ltekst1680@PAGE
+    add x9, x9, Ltekst1680@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -51623,8 +51638,8 @@ L2567:
     tbz x9, #0, L2568
     cmp x1, #1
     b.ne L2570
-    adrp x9, Ltekst1678@PAGE
-    add x9, x9, Ltekst1678@PAGEOFF
+    adrp x9, Ltekst1680@PAGE
+    add x9, x9, Ltekst1680@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -51639,8 +51654,8 @@ L2570:
     orr x0, x0, #1
     b L2569
 L2568:
-    adrp x9, Ltekst1678@PAGE
-    add x9, x9, Ltekst1678@PAGEOFF
+    adrp x9, Ltekst1680@PAGE
+    add x9, x9, Ltekst1680@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -51659,8 +51674,8 @@ L2569:
     add x0, x0, #1
     b L2572
 L2571:
-    adrp x9, Ltekst1678@PAGE
-    add x9, x9, Ltekst1678@PAGEOFF
+    adrp x9, Ltekst1680@PAGE
+    add x9, x9, Ltekst1680@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -51683,8 +51698,8 @@ L2572:
     add x9, x9, _g_kod@PAGEOFF
     ldr x0, [x9]
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
@@ -51693,8 +51708,8 @@ L2572:
     ldur x0, [x29, #-8]
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
-    adrp x9, Ltekst1680@PAGE
-    add x9, x9, Ltekst1680@PAGEOFF
+    adrp x9, Ltekst1682@PAGE
+    add x9, x9, Ltekst1682@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -51712,8 +51727,8 @@ L2572:
     b L2576
 L2575:
     mov x2, #0
-    adrp x9, Ltekst1680@PAGE
-    add x9, x9, Ltekst1680@PAGEOFF
+    adrp x9, Ltekst1682@PAGE
+    add x9, x9, Ltekst1682@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -51730,8 +51745,8 @@ L2576:
     movz x0, #15
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1680@PAGE
-    add x9, x9, Ltekst1680@PAGEOFF
+    adrp x9, Ltekst1682@PAGE
+    add x9, x9, Ltekst1682@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -51754,8 +51769,8 @@ L2573:
     sub x0, x0, #1
     b L2578
 L2577:
-    adrp x9, Ltekst1680@PAGE
-    add x9, x9, Ltekst1680@PAGEOFF
+    adrp x9, Ltekst1682@PAGE
+    add x9, x9, Ltekst1682@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -51766,20 +51781,20 @@ L2574:
     ldr x0, [sp], #16
     mov x8, #1
     bl _f_g_postaw
-    adrp x0, Ltekst1681@PAGE
-    add x0, x0, Ltekst1681@PAGEOFF
-    str x0, [sp, #-16]!
-    ldr x0, [sp], #16
-    mov x8, #1
-    bl _f_g_e
-    adrp x0, Ltekst1682@PAGE
-    add x0, x0, Ltekst1682@PAGEOFF
-    str x0, [sp, #-16]!
-    ldr x0, [sp], #16
-    mov x8, #1
-    bl _f_g_e
     adrp x0, Ltekst1683@PAGE
     add x0, x0, Ltekst1683@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    mov x8, #1
+    bl _f_g_e
+    adrp x0, Ltekst1684@PAGE
+    add x0, x0, Ltekst1684@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    mov x8, #1
+    bl _f_g_e
+    adrp x0, Ltekst1685@PAGE
+    add x0, x0, Ltekst1685@PAGEOFF
     str x0, [sp, #-16]!
     ldur x0, [x29, #-96]
     mov x1, x0
@@ -51790,8 +51805,8 @@ L2574:
     sub x0, x0, #1
     b L2580
 L2579:
-    adrp x9, Ltekst1684@PAGE
-    add x9, x9, Ltekst1684@PAGEOFF
+    adrp x9, Ltekst1686@PAGE
+    add x9, x9, Ltekst1686@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -51814,8 +51829,8 @@ L2580:
     add x0, x0, #1
     b L2582
 L2581:
-    adrp x9, Ltekst1685@PAGE
-    add x9, x9, Ltekst1685@PAGEOFF
+    adrp x9, Ltekst1687@PAGE
+    add x9, x9, Ltekst1687@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -51840,8 +51855,8 @@ L2586:
     cmp x1, x2
     b.gt L2585
 L2584L:
-    adrp x0, Ltekst1686@PAGE
-    add x0, x0, Ltekst1686@PAGEOFF
+    adrp x0, Ltekst1688@PAGE
+    add x0, x0, Ltekst1688@PAGEOFF
     str x0, [sp, #-16]!
     movz x0, #17
     str x0, [sp, #-16]!
@@ -51856,8 +51871,8 @@ L2584L:
     sub x0, x0, #1
     b L2588
 L2587:
-    adrp x9, Ltekst1687@PAGE
-    add x9, x9, Ltekst1687@PAGEOFF
+    adrp x9, Ltekst1689@PAGE
+    add x9, x9, Ltekst1689@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -51873,8 +51888,8 @@ L2588:
     add x0, x0, #1
     b L2590
 L2589:
-    adrp x9, Ltekst1687@PAGE
-    add x9, x9, Ltekst1687@PAGEOFF
+    adrp x9, Ltekst1689@PAGE
+    add x9, x9, Ltekst1689@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -51889,8 +51904,8 @@ L2590:
     sub x0, x0, #1
     b L2592
 L2591:
-    adrp x9, Ltekst1687@PAGE
-    add x9, x9, Ltekst1687@PAGEOFF
+    adrp x9, Ltekst1689@PAGE
+    add x9, x9, Ltekst1689@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -51907,8 +51922,8 @@ L2592:
     sub x0, x0, #1
     b L2594
 L2593:
-    adrp x9, Ltekst1687@PAGE
-    add x9, x9, Ltekst1687@PAGEOFF
+    adrp x9, Ltekst1689@PAGE
+    add x9, x9, Ltekst1689@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -51935,14 +51950,14 @@ L2585:
     ldur x0, [x29, #-112]
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
-    adrp x9, Ltekst1688@PAGE
-    add x9, x9, Ltekst1688@PAGEOFF
+    adrp x9, Ltekst1690@PAGE
+    add x9, x9, Ltekst1690@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _f_rt_szufladki
-    adrp x9, Ltekst1688@PAGE
-    add x9, x9, Ltekst1688@PAGEOFF
+    adrp x9, Ltekst1690@PAGE
+    add x9, x9, Ltekst1690@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -51966,15 +51981,15 @@ L2597:
     ldur x0, [x29, #-120]
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1688@PAGE
-    add x9, x9, Ltekst1688@PAGEOFF
+    adrp x9, Ltekst1690@PAGE
+    add x9, x9, Ltekst1690@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_indeks
     stur x0, [x29, #-72]
-    adrp x0, Ltekst1689@PAGE
-    add x0, x0, Ltekst1689@PAGEOFF
+    adrp x0, Ltekst1691@PAGE
+    add x0, x0, Ltekst1691@PAGEOFF
     str x0, [sp, #-16]!
     ldur x0, [x29, #-120]
     mov x1, x0
@@ -51985,16 +52000,16 @@ L2597:
     sub x0, x0, #1
     b L2601
 L2600:
-    adrp x9, Ltekst1690@PAGE
-    add x9, x9, Ltekst1690@PAGEOFF
+    adrp x9, Ltekst1692@PAGE
+    add x9, x9, Ltekst1692@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_dodaj
 L2601:
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1691@PAGE
-    add x0, x0, Ltekst1691@PAGEOFF
+    adrp x0, Ltekst1693@PAGE
+    add x0, x0, Ltekst1693@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
@@ -52003,8 +52018,8 @@ L2601:
     sub x0, x0, #1
     b L2603
 L2602:
-    adrp x9, Ltekst1690@PAGE
-    add x9, x9, Ltekst1690@PAGEOFF
+    adrp x9, Ltekst1692@PAGE
+    add x9, x9, Ltekst1692@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52020,8 +52035,8 @@ L2603:
     ldur x0, [x29, #-72]
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1690@PAGE
-    add x9, x9, Ltekst1690@PAGEOFF
+    adrp x9, Ltekst1692@PAGE
+    add x9, x9, Ltekst1692@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52036,8 +52051,8 @@ L2603:
     sub x0, x0, #1
     b L2605
 L2604:
-    adrp x9, Ltekst1690@PAGE
-    add x9, x9, Ltekst1690@PAGEOFF
+    adrp x9, Ltekst1692@PAGE
+    add x9, x9, Ltekst1692@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52053,8 +52068,8 @@ L2605:
     add x0, x0, #1
     b L2607
 L2606:
-    adrp x9, Ltekst1690@PAGE
-    add x9, x9, Ltekst1690@PAGEOFF
+    adrp x9, Ltekst1692@PAGE
+    add x9, x9, Ltekst1692@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52069,8 +52084,8 @@ L2607:
     sub x0, x0, #1
     b L2609
 L2608:
-    adrp x9, Ltekst1690@PAGE
-    add x9, x9, Ltekst1690@PAGEOFF
+    adrp x9, Ltekst1692@PAGE
+    add x9, x9, Ltekst1692@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52087,8 +52102,8 @@ L2609:
     sub x0, x0, #1
     b L2611
 L2610:
-    adrp x9, Ltekst1690@PAGE
-    add x9, x9, Ltekst1690@PAGEOFF
+    adrp x9, Ltekst1692@PAGE
+    add x9, x9, Ltekst1692@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52107,8 +52122,8 @@ L2599:
     b L2596
 L2595:
 L2596:
-    adrp x0, Ltekst1692@PAGE
-    add x0, x0, Ltekst1692@PAGEOFF
+    adrp x0, Ltekst1694@PAGE
+    add x0, x0, Ltekst1694@PAGEOFF
     str x0, [sp, #-16]!
     movz x0, #17
     str x0, [sp, #-16]!
@@ -52116,12 +52131,12 @@ L2596:
     add x9, x9, _g_lokalne@PAGEOFF
     ldr x0, [x9]
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1673@PAGE
-    add x0, x0, Ltekst1673@PAGEOFF
+    adrp x0, Ltekst1675@PAGE
+    add x0, x0, Ltekst1675@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1693@PAGE
-    add x9, x9, Ltekst1693@PAGEOFF
+    adrp x9, Ltekst1695@PAGE
+    add x9, x9, Ltekst1695@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52136,8 +52151,8 @@ L2596:
     sub x0, x0, #1
     b L2613
 L2612:
-    adrp x9, Ltekst1693@PAGE
-    add x9, x9, Ltekst1693@PAGEOFF
+    adrp x9, Ltekst1695@PAGE
+    add x9, x9, Ltekst1695@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52153,8 +52168,8 @@ L2613:
     add x0, x0, #1
     b L2615
 L2614:
-    adrp x9, Ltekst1693@PAGE
-    add x9, x9, Ltekst1693@PAGEOFF
+    adrp x9, Ltekst1695@PAGE
+    add x9, x9, Ltekst1695@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52169,8 +52184,8 @@ L2615:
     sub x0, x0, #1
     b L2617
 L2616:
-    adrp x9, Ltekst1693@PAGE
-    add x9, x9, Ltekst1693@PAGEOFF
+    adrp x9, Ltekst1695@PAGE
+    add x9, x9, Ltekst1695@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52187,8 +52202,8 @@ L2617:
     sub x0, x0, #1
     b L2619
 L2618:
-    adrp x9, Ltekst1693@PAGE
-    add x9, x9, Ltekst1693@PAGEOFF
+    adrp x9, Ltekst1695@PAGE
+    add x9, x9, Ltekst1695@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52198,8 +52213,8 @@ L2619:
     ldr x0, [sp], #16
     mov x8, #1
     bl _f_g_e
-    adrp x0, Ltekst1694@PAGE
-    add x0, x0, Ltekst1694@PAGEOFF
+    adrp x0, Ltekst1696@PAGE
+    add x0, x0, Ltekst1696@PAGEOFF
     str x0, [sp, #-16]!
     movz x0, #17
     str x0, [sp, #-16]!
@@ -52211,8 +52226,8 @@ L2619:
     add x0, x0, Ltekst1121@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1695@PAGE
-    add x9, x9, Ltekst1695@PAGEOFF
+    adrp x9, Ltekst1697@PAGE
+    add x9, x9, Ltekst1697@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52227,8 +52242,8 @@ L2619:
     sub x0, x0, #1
     b L2621
 L2620:
-    adrp x9, Ltekst1695@PAGE
-    add x9, x9, Ltekst1695@PAGEOFF
+    adrp x9, Ltekst1697@PAGE
+    add x9, x9, Ltekst1697@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52244,8 +52259,8 @@ L2621:
     add x0, x0, #1
     b L2623
 L2622:
-    adrp x9, Ltekst1695@PAGE
-    add x9, x9, Ltekst1695@PAGEOFF
+    adrp x9, Ltekst1697@PAGE
+    add x9, x9, Ltekst1697@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52260,8 +52275,8 @@ L2623:
     sub x0, x0, #1
     b L2625
 L2624:
-    adrp x9, Ltekst1695@PAGE
-    add x9, x9, Ltekst1695@PAGEOFF
+    adrp x9, Ltekst1697@PAGE
+    add x9, x9, Ltekst1697@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52278,8 +52293,8 @@ L2625:
     sub x0, x0, #1
     b L2627
 L2626:
-    adrp x9, Ltekst1695@PAGE
-    add x9, x9, Ltekst1695@PAGEOFF
+    adrp x9, Ltekst1697@PAGE
+    add x9, x9, Ltekst1697@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52292,8 +52307,8 @@ L2627:
     ldur x0, [x29, #-48]
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
-    adrp x9, Ltekst1696@PAGE
-    add x9, x9, Ltekst1696@PAGEOFF
+    adrp x9, Ltekst1698@PAGE
+    add x9, x9, Ltekst1698@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52311,8 +52326,8 @@ L2627:
     b L2632
 L2631:
     mov x2, #0
-    adrp x9, Ltekst1696@PAGE
-    add x9, x9, Ltekst1696@PAGEOFF
+    adrp x9, Ltekst1698@PAGE
+    add x9, x9, Ltekst1698@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52329,8 +52344,8 @@ L2632:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1696@PAGE
-    add x9, x9, Ltekst1696@PAGEOFF
+    adrp x9, Ltekst1698@PAGE
+    add x9, x9, Ltekst1698@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52349,8 +52364,8 @@ L2632:
     b L2634
 L2633:
     mov x2, #1
-    adrp x9, Ltekst1696@PAGE
-    add x9, x9, Ltekst1696@PAGEOFF
+    adrp x9, Ltekst1698@PAGE
+    add x9, x9, Ltekst1698@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52375,8 +52390,8 @@ L2629:
     ldur x0, [x29, #-48]
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
-    adrp x9, Ltekst1697@PAGE
-    add x9, x9, Ltekst1697@PAGEOFF
+    adrp x9, Ltekst1699@PAGE
+    add x9, x9, Ltekst1699@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52391,8 +52406,8 @@ L2629:
     add x0, x0, #1
     b L2636
 L2635:
-    adrp x9, Ltekst1697@PAGE
-    add x9, x9, Ltekst1697@PAGEOFF
+    adrp x9, Ltekst1699@PAGE
+    add x9, x9, Ltekst1699@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52407,16 +52422,16 @@ L2636:
     movz x0, #13
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1698@PAGE
-    add x9, x9, Ltekst1698@PAGEOFF
+    adrp x9, Ltekst1700@PAGE
+    add x9, x9, Ltekst1700@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_indeks
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
-    adrp x9, Ltekst1698@PAGE
-    add x9, x9, Ltekst1698@PAGEOFF
+    adrp x9, Ltekst1700@PAGE
+    add x9, x9, Ltekst1700@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52429,8 +52444,8 @@ L2636:
     add x0, x0, #1
     b L2638
 L2637:
-    adrp x9, Ltekst1698@PAGE
-    add x9, x9, Ltekst1698@PAGEOFF
+    adrp x9, Ltekst1700@PAGE
+    add x9, x9, Ltekst1700@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52464,8 +52479,8 @@ L2638:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1699@PAGE
-    add x9, x9, Ltekst1699@PAGEOFF
+    adrp x9, Ltekst1701@PAGE
+    add x9, x9, Ltekst1701@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52476,8 +52491,8 @@ L2638:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1699@PAGE
-    add x9, x9, Ltekst1699@PAGEOFF
+    adrp x9, Ltekst1701@PAGE
+    add x9, x9, Ltekst1701@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52486,8 +52501,8 @@ L2638:
     b L2642
 L2641:
 L2642:
-    adrp x0, Ltekst1700@PAGE
-    add x0, x0, Ltekst1700@PAGEOFF
+    adrp x0, Ltekst1702@PAGE
+    add x0, x0, Ltekst1702@PAGEOFF
     str x0, [sp, #-16]!
     ldur x0, [x29, #-144]
     mov x1, x0
@@ -52498,8 +52513,8 @@ L2642:
     sub x0, x0, #1
     b L2644
 L2643:
-    adrp x9, Ltekst1701@PAGE
-    add x9, x9, Ltekst1701@PAGEOFF
+    adrp x9, Ltekst1703@PAGE
+    add x9, x9, Ltekst1703@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52521,8 +52536,8 @@ L2644:
     sub x0, x0, #1
     b L2646
 L2645:
-    adrp x9, Ltekst1702@PAGE
-    add x9, x9, Ltekst1702@PAGEOFF
+    adrp x9, Ltekst1704@PAGE
+    add x9, x9, Ltekst1704@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52532,8 +52547,8 @@ L2646:
     ldr x0, [sp], #16
     mov x8, #1
     bl _f_g_e
-    adrp x0, Ltekst1700@PAGE
-    add x0, x0, Ltekst1700@PAGEOFF
+    adrp x0, Ltekst1702@PAGE
+    add x0, x0, Ltekst1702@PAGEOFF
     str x0, [sp, #-16]!
     ldur x0, [x29, #-136]
     mov x1, x0
@@ -52544,8 +52559,8 @@ L2646:
     sub x0, x0, #1
     b L2648
 L2647:
-    adrp x9, Ltekst1703@PAGE
-    add x9, x9, Ltekst1703@PAGEOFF
+    adrp x9, Ltekst1705@PAGE
+    add x9, x9, Ltekst1705@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52555,8 +52570,8 @@ L2648:
     ldr x0, [sp], #16
     mov x8, #1
     bl _f_g_e
-    adrp x0, Ltekst1704@PAGE
-    add x0, x0, Ltekst1704@PAGEOFF
+    adrp x0, Ltekst1706@PAGE
+    add x0, x0, Ltekst1706@PAGEOFF
     str x0, [sp, #-16]!
     ldur x0, [x29, #-168]
     mov x1, x0
@@ -52567,8 +52582,8 @@ L2648:
     sub x0, x0, #1
     b L2650
 L2649:
-    adrp x9, Ltekst1705@PAGE
-    add x9, x9, Ltekst1705@PAGEOFF
+    adrp x9, Ltekst1707@PAGE
+    add x9, x9, Ltekst1707@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52583,14 +52598,14 @@ L2650:
     ldr x0, [sp], #16
     mov x8, #1
     bl _f_g_postaw
-    adrp x0, Ltekst1706@PAGE
-    add x0, x0, Ltekst1706@PAGEOFF
+    adrp x0, Ltekst1708@PAGE
+    add x0, x0, Ltekst1708@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     mov x8, #1
     bl _f_g_e
-    adrp x0, Ltekst1707@PAGE
-    add x0, x0, Ltekst1707@PAGEOFF
+    adrp x0, Ltekst1709@PAGE
+    add x0, x0, Ltekst1709@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     mov x8, #1
@@ -52610,8 +52625,8 @@ L2650:
     sub x0, x0, #1
     b L2652
 L2651:
-    adrp x9, Ltekst1708@PAGE
-    add x9, x9, Ltekst1708@PAGEOFF
+    adrp x9, Ltekst1710@PAGE
+    add x9, x9, Ltekst1710@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52628,8 +52643,8 @@ L2652:
     sub x0, x0, #1
     b L2654
 L2653:
-    adrp x9, Ltekst1708@PAGE
-    add x9, x9, Ltekst1708@PAGEOFF
+    adrp x9, Ltekst1710@PAGE
+    add x9, x9, Ltekst1710@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52652,8 +52667,8 @@ L2654:
     sub x0, x0, #1
     b L2656
 L2655:
-    adrp x9, Ltekst1708@PAGE
-    add x9, x9, Ltekst1708@PAGEOFF
+    adrp x9, Ltekst1710@PAGE
+    add x9, x9, Ltekst1710@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52670,8 +52685,8 @@ L2656:
     sub x0, x0, #1
     b L2658
 L2657:
-    adrp x9, Ltekst1708@PAGE
-    add x9, x9, Ltekst1708@PAGEOFF
+    adrp x9, Ltekst1710@PAGE
+    add x9, x9, Ltekst1710@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52711,14 +52726,14 @@ L2640:
     movz x0, #13
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1709@PAGE
-    add x9, x9, Ltekst1709@PAGEOFF
+    adrp x9, Ltekst1711@PAGE
+    add x9, x9, Ltekst1711@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_indeks
-    adrp x9, Ltekst1709@PAGE
-    add x9, x9, Ltekst1709@PAGEOFF
+    adrp x9, Ltekst1711@PAGE
+    add x9, x9, Ltekst1711@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52748,8 +52763,8 @@ L2662:
     ldur x0, [x29, #-192]
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1710@PAGE
-    add x9, x9, Ltekst1710@PAGEOFF
+    adrp x9, Ltekst1712@PAGE
+    add x9, x9, Ltekst1712@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52760,8 +52775,8 @@ L2662:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1710@PAGE
-    add x9, x9, Ltekst1710@PAGEOFF
+    adrp x9, Ltekst1712@PAGE
+    add x9, x9, Ltekst1712@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52777,8 +52792,8 @@ L2662:
     b L2665
 L2664:
     mov x2, #1
-    adrp x9, Ltekst1710@PAGE
-    add x9, x9, Ltekst1710@PAGEOFF
+    adrp x9, Ltekst1712@PAGE
+    add x9, x9, Ltekst1712@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52801,8 +52816,8 @@ L2665:
     sub x0, x0, #1
     b L2667
 L2666:
-    adrp x9, Ltekst1711@PAGE
-    add x9, x9, Ltekst1711@PAGEOFF
+    adrp x9, Ltekst1713@PAGE
+    add x9, x9, Ltekst1713@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52811,8 +52826,8 @@ L2667:
     stur x0, [x29, #-192]
     b L2662
 L2663:
-    adrp x0, Ltekst1712@PAGE
-    add x0, x0, Ltekst1712@PAGEOFF
+    adrp x0, Ltekst1714@PAGE
+    add x0, x0, Ltekst1714@PAGEOFF
     str x0, [sp, #-16]!
     movz x0, #17
     str x0, [sp, #-16]!
@@ -52820,12 +52835,12 @@ L2663:
     add x9, x9, _g_lokalne@PAGEOFF
     ldr x0, [x9]
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1673@PAGE
-    add x0, x0, Ltekst1673@PAGEOFF
+    adrp x0, Ltekst1675@PAGE
+    add x0, x0, Ltekst1675@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1713@PAGE
-    add x9, x9, Ltekst1713@PAGEOFF
+    adrp x9, Ltekst1715@PAGE
+    add x9, x9, Ltekst1715@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52840,8 +52855,8 @@ L2663:
     sub x0, x0, #1
     b L2669
 L2668:
-    adrp x9, Ltekst1713@PAGE
-    add x9, x9, Ltekst1713@PAGEOFF
+    adrp x9, Ltekst1715@PAGE
+    add x9, x9, Ltekst1715@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52857,8 +52872,8 @@ L2669:
     add x0, x0, #1
     b L2671
 L2670:
-    adrp x9, Ltekst1713@PAGE
-    add x9, x9, Ltekst1713@PAGEOFF
+    adrp x9, Ltekst1715@PAGE
+    add x9, x9, Ltekst1715@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52873,8 +52888,8 @@ L2671:
     sub x0, x0, #1
     b L2673
 L2672:
-    adrp x9, Ltekst1713@PAGE
-    add x9, x9, Ltekst1713@PAGEOFF
+    adrp x9, Ltekst1715@PAGE
+    add x9, x9, Ltekst1715@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52891,8 +52906,8 @@ L2673:
     sub x0, x0, #1
     b L2675
 L2674:
-    adrp x9, Ltekst1713@PAGE
-    add x9, x9, Ltekst1713@PAGEOFF
+    adrp x9, Ltekst1715@PAGE
+    add x9, x9, Ltekst1715@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52902,8 +52917,8 @@ L2675:
     ldr x0, [sp], #16
     mov x8, #1
     bl _f_g_e
-    adrp x0, Ltekst1700@PAGE
-    add x0, x0, Ltekst1700@PAGEOFF
+    adrp x0, Ltekst1702@PAGE
+    add x0, x0, Ltekst1702@PAGEOFF
     str x0, [sp, #-16]!
     ldur x0, [x29, #-192]
     str x0, [sp, #-16]!
@@ -52916,8 +52931,8 @@ L2675:
     add x0, x0, #1
     b L2677
 L2676:
-    adrp x9, Ltekst1714@PAGE
-    add x9, x9, Ltekst1714@PAGEOFF
+    adrp x9, Ltekst1716@PAGE
+    add x9, x9, Ltekst1716@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52932,8 +52947,8 @@ L2677:
     sub x0, x0, #1
     b L2679
 L2678:
-    adrp x9, Ltekst1714@PAGE
-    add x9, x9, Ltekst1714@PAGEOFF
+    adrp x9, Ltekst1716@PAGE
+    add x9, x9, Ltekst1716@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52955,8 +52970,8 @@ L2679:
     sub x0, x0, #1
     b L2681
 L2680:
-    adrp x9, Ltekst1715@PAGE
-    add x9, x9, Ltekst1715@PAGEOFF
+    adrp x9, Ltekst1717@PAGE
+    add x9, x9, Ltekst1717@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52971,8 +52986,8 @@ L2681:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1716@PAGE
-    add x9, x9, Ltekst1716@PAGEOFF
+    adrp x9, Ltekst1718@PAGE
+    add x9, x9, Ltekst1718@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -52989,8 +53004,8 @@ L2681:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1717@PAGE
-    add x9, x9, Ltekst1717@PAGEOFF
+    adrp x9, Ltekst1719@PAGE
+    add x9, x9, Ltekst1719@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -53097,8 +53112,8 @@ _f_g_sym_metody:
     stur x1, [x29, #-16]
     stur x8, [x29, #-24]
     stur x9, [x29, #-32]
-    adrp x0, Ltekst1718@PAGE
-    add x0, x0, Ltekst1718@PAGEOFF
+    adrp x0, Ltekst1720@PAGE
+    add x0, x0, Ltekst1720@PAGEOFF
     str x0, [sp, #-16]!
     ldur x0, [x29, #-8]
     str x0, [sp, #-16]!
@@ -53113,16 +53128,16 @@ _f_g_sym_metody:
     sub x0, x0, #1
     b L2683
 L2682:
-    adrp x9, Ltekst1719@PAGE
-    add x9, x9, Ltekst1719@PAGEOFF
+    adrp x9, Ltekst1721@PAGE
+    add x9, x9, Ltekst1721@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_dodaj
 L2683:
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1720@PAGE
-    add x0, x0, Ltekst1720@PAGEOFF
+    adrp x0, Ltekst1722@PAGE
+    add x0, x0, Ltekst1722@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
@@ -53131,8 +53146,8 @@ L2683:
     sub x0, x0, #1
     b L2685
 L2684:
-    adrp x9, Ltekst1719@PAGE
-    add x9, x9, Ltekst1719@PAGEOFF
+    adrp x9, Ltekst1721@PAGE
+    add x9, x9, Ltekst1721@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -53152,8 +53167,8 @@ L2685:
     sub x0, x0, #1
     b L2687
 L2686:
-    adrp x9, Ltekst1719@PAGE
-    add x9, x9, Ltekst1719@PAGEOFF
+    adrp x9, Ltekst1721@PAGE
+    add x9, x9, Ltekst1721@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -53218,8 +53233,8 @@ _f_g_rodowod:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1721@PAGE
-    add x9, x9, Ltekst1721@PAGEOFF
+    adrp x9, Ltekst1723@PAGE
+    add x9, x9, Ltekst1723@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -53237,8 +53252,8 @@ _f_g_rodowod:
     b L2691
 L2690:
     mov x2, #1
-    adrp x9, Ltekst1721@PAGE
-    add x9, x9, Ltekst1721@PAGEOFF
+    adrp x9, Ltekst1723@PAGE
+    add x9, x9, Ltekst1723@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -53271,8 +53286,8 @@ L2689:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1722@PAGE
-    add x9, x9, Ltekst1722@PAGEOFF
+    adrp x9, Ltekst1724@PAGE
+    add x9, x9, Ltekst1724@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -53280,8 +53295,8 @@ L2689:
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
-    adrp x9, Ltekst1722@PAGE
-    add x9, x9, Ltekst1722@PAGEOFF
+    adrp x9, Ltekst1724@PAGE
+    add x9, x9, Ltekst1724@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -53292,16 +53307,16 @@ L2689:
     add x0, x0, #2
     bl _r_prawda
     cbz x0, L2692
-    adrp x0, Ltekst1723@PAGE
-    add x0, x0, Ltekst1723@PAGEOFF
+    adrp x0, Ltekst1725@PAGE
+    add x0, x0, Ltekst1725@PAGEOFF
     str x0, [sp, #-16]!
     ldur x0, [x29, #-8]
     str x0, [sp, #-16]!
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1724@PAGE
-    add x9, x9, Ltekst1724@PAGEOFF
+    adrp x9, Ltekst1726@PAGE
+    add x9, x9, Ltekst1726@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -53314,8 +53329,8 @@ L2689:
     sub x0, x0, #1
     b L2695
 L2694:
-    adrp x9, Ltekst1724@PAGE
-    add x9, x9, Ltekst1724@PAGEOFF
+    adrp x9, Ltekst1726@PAGE
+    add x9, x9, Ltekst1726@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -53332,8 +53347,8 @@ L2695:
     sub x0, x0, #1
     b L2697
 L2696:
-    adrp x9, Ltekst1724@PAGE
-    add x9, x9, Ltekst1724@PAGEOFF
+    adrp x9, Ltekst1726@PAGE
+    add x9, x9, Ltekst1726@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -53351,8 +53366,8 @@ L2697:
     sub x0, x0, #1
     b L2699
 L2698:
-    adrp x9, Ltekst1724@PAGE
-    add x9, x9, Ltekst1724@PAGEOFF
+    adrp x9, Ltekst1726@PAGE
+    add x9, x9, Ltekst1726@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -53369,15 +53384,15 @@ L2699:
     sub x0, x0, #1
     b L2701
 L2700:
-    adrp x9, Ltekst1724@PAGE
-    add x9, x9, Ltekst1724@PAGEOFF
+    adrp x9, Ltekst1726@PAGE
+    add x9, x9, Ltekst1726@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_dodaj
 L2701:
-    adrp x9, Ltekst1724@PAGE
-    add x9, x9, Ltekst1724@PAGEOFF
+    adrp x9, Ltekst1726@PAGE
+    add x9, x9, Ltekst1726@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -53394,16 +53409,16 @@ L2693:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1725@PAGE
-    add x9, x9, Ltekst1725@PAGEOFF
+    adrp x9, Ltekst1727@PAGE
+    add x9, x9, Ltekst1727@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_indeks
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1725@PAGE
-    add x9, x9, Ltekst1725@PAGEOFF
+    adrp x9, Ltekst1727@PAGE
+    add x9, x9, Ltekst1727@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -53529,8 +53544,8 @@ _f_g_klasa:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1726@PAGE
-    add x9, x9, Ltekst1726@PAGEOFF
+    adrp x9, Ltekst1728@PAGE
+    add x9, x9, Ltekst1728@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -53554,8 +53569,8 @@ _f_g_klasa:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1726@PAGE
-    add x9, x9, Ltekst1726@PAGEOFF
+    adrp x9, Ltekst1728@PAGE
+    add x9, x9, Ltekst1728@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -53566,8 +53581,8 @@ _f_g_klasa:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1726@PAGE
-    add x9, x9, Ltekst1726@PAGEOFF
+    adrp x9, Ltekst1728@PAGE
+    add x9, x9, Ltekst1728@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -53585,8 +53600,8 @@ L2703:
     ldr x0, [sp], #16
     stur x0, [x29, #-64]
     ldur x0, [x29, #-48]
-    adrp x9, Ltekst1727@PAGE
-    add x9, x9, Ltekst1727@PAGEOFF
+    adrp x9, Ltekst1729@PAGE
+    add x9, x9, Ltekst1729@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -53610,14 +53625,14 @@ L2704:
     movz x0, #7
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1728@PAGE
-    add x9, x9, Ltekst1728@PAGEOFF
+    adrp x9, Ltekst1730@PAGE
+    add x9, x9, Ltekst1730@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_indeks
-    adrp x9, Ltekst1728@PAGE
-    add x9, x9, Ltekst1728@PAGEOFF
+    adrp x9, Ltekst1730@PAGE
+    add x9, x9, Ltekst1730@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -53636,8 +53651,8 @@ L2707:
     ldur x0, [x29, #-136]
     bl _r_indeks
     stur x0, [x29, #-80]
-    adrp x0, Ltekst1729@PAGE
-    add x0, x0, Ltekst1729@PAGEOFF
+    adrp x0, Ltekst1731@PAGE
+    add x0, x0, Ltekst1731@PAGEOFF
     str x0, [sp, #-16]!
     ldur x0, [x29, #-56]
     str x0, [sp, #-16]!
@@ -53646,8 +53661,8 @@ L2707:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1730@PAGE
-    add x9, x9, Ltekst1730@PAGEOFF
+    adrp x9, Ltekst1732@PAGE
+    add x9, x9, Ltekst1732@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -53655,8 +53670,8 @@ L2707:
     mov x1, x0
     ldr x0, [sp], #16
     ldr x2, [sp], #16
-    adrp x9, Ltekst1730@PAGE
-    add x9, x9, Ltekst1730@PAGEOFF
+    adrp x9, Ltekst1732@PAGE
+    add x9, x9, Ltekst1732@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -53672,14 +53687,14 @@ L2709:
     movz x0, #9
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1731@PAGE
-    add x9, x9, Ltekst1731@PAGEOFF
+    adrp x9, Ltekst1733@PAGE
+    add x9, x9, Ltekst1733@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_indeks
-    adrp x9, Ltekst1731@PAGE
-    add x9, x9, Ltekst1731@PAGEOFF
+    adrp x9, Ltekst1733@PAGE
+    add x9, x9, Ltekst1733@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -53698,8 +53713,8 @@ L2710:
     ldur x0, [x29, #-152]
     bl _r_indeks
     stur x0, [x29, #-88]
-    adrp x0, Ltekst1732@PAGE
-    add x0, x0, Ltekst1732@PAGEOFF
+    adrp x0, Ltekst1734@PAGE
+    add x0, x0, Ltekst1734@PAGEOFF
     str x0, [sp, #-16]!
     ldur x0, [x29, #-56]
     str x0, [sp, #-16]!
@@ -53708,8 +53723,8 @@ L2710:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1733@PAGE
-    add x9, x9, Ltekst1733@PAGEOFF
+    adrp x9, Ltekst1735@PAGE
+    add x9, x9, Ltekst1735@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -53717,8 +53732,8 @@ L2710:
     mov x1, x0
     ldr x0, [sp], #16
     ldr x2, [sp], #16
-    adrp x9, Ltekst1733@PAGE
-    add x9, x9, Ltekst1733@PAGEOFF
+    adrp x9, Ltekst1735@PAGE
+    add x9, x9, Ltekst1735@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -53728,8 +53743,8 @@ L2710:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1734@PAGE
-    add x9, x9, Ltekst1734@PAGEOFF
+    adrp x9, Ltekst1736@PAGE
+    add x9, x9, Ltekst1736@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -53740,8 +53755,8 @@ L2710:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1734@PAGE
-    add x9, x9, Ltekst1734@PAGEOFF
+    adrp x9, Ltekst1736@PAGE
+    add x9, x9, Ltekst1736@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -53759,8 +53774,8 @@ L2710:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1734@PAGE
-    add x9, x9, Ltekst1734@PAGEOFF
+    adrp x9, Ltekst1736@PAGE
+    add x9, x9, Ltekst1736@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -53768,8 +53783,8 @@ L2710:
     mov x1, x0
     ldr x0, [sp], #16
     ldr x2, [sp], #16
-    adrp x9, Ltekst1734@PAGE
-    add x9, x9, Ltekst1734@PAGEOFF
+    adrp x9, Ltekst1736@PAGE
+    add x9, x9, Ltekst1736@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -53791,14 +53806,14 @@ L2706:
     movz x0, #9
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1735@PAGE
-    add x9, x9, Ltekst1735@PAGEOFF
+    adrp x9, Ltekst1737@PAGE
+    add x9, x9, Ltekst1737@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_indeks
-    adrp x9, Ltekst1735@PAGE
-    add x9, x9, Ltekst1735@PAGEOFF
+    adrp x9, Ltekst1737@PAGE
+    add x9, x9, Ltekst1737@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -53833,8 +53848,8 @@ L2713:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1736@PAGE
-    add x9, x9, Ltekst1736@PAGEOFF
+    adrp x9, Ltekst1738@PAGE
+    add x9, x9, Ltekst1738@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -53853,8 +53868,8 @@ L2713:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1736@PAGE
-    add x9, x9, Ltekst1736@PAGEOFF
+    adrp x9, Ltekst1738@PAGE
+    add x9, x9, Ltekst1738@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -53862,8 +53877,8 @@ L2713:
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
-    adrp x9, Ltekst1736@PAGE
-    add x9, x9, Ltekst1736@PAGEOFF
+    adrp x9, Ltekst1738@PAGE
+    add x9, x9, Ltekst1738@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -53874,8 +53889,8 @@ L2713:
     movz x0, #7
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1736@PAGE
-    add x9, x9, Ltekst1736@PAGEOFF
+    adrp x9, Ltekst1738@PAGE
+    add x9, x9, Ltekst1738@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -53886,8 +53901,8 @@ L2713:
     movz x0, #9
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1736@PAGE
-    add x9, x9, Ltekst1736@PAGEOFF
+    adrp x9, Ltekst1738@PAGE
+    add x9, x9, Ltekst1738@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -53898,8 +53913,8 @@ L2713:
     movz x0, #11
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1736@PAGE
-    add x9, x9, Ltekst1736@PAGEOFF
+    adrp x9, Ltekst1738@PAGE
+    add x9, x9, Ltekst1738@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -53910,8 +53925,8 @@ L2713:
     movz x0, #13
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1736@PAGE
-    add x9, x9, Ltekst1736@PAGEOFF
+    adrp x9, Ltekst1738@PAGE
+    add x9, x9, Ltekst1738@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -53924,8 +53939,8 @@ L2713:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1736@PAGE
-    add x9, x9, Ltekst1736@PAGEOFF
+    adrp x9, Ltekst1738@PAGE
+    add x9, x9, Ltekst1738@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -53941,8 +53956,8 @@ L2713:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1736@PAGE
-    add x9, x9, Ltekst1736@PAGEOFF
+    adrp x9, Ltekst1738@PAGE
+    add x9, x9, Ltekst1738@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -53992,8 +54007,8 @@ L2715:
     mov x8, #1
     bl _f_g_symbol
     stur x0, [x29, #-96]
-    adrp x0, Ltekst1737@PAGE
-    add x0, x0, Ltekst1737@PAGEOFF
+    adrp x0, Ltekst1739@PAGE
+    add x0, x0, Ltekst1739@PAGEOFF
     str x0, [sp, #-16]!
     ldur x0, [x29, #-40]
     mov x1, x0
@@ -54004,8 +54019,8 @@ L2715:
     sub x0, x0, #1
     b L2717
 L2716:
-    adrp x9, Ltekst1738@PAGE
-    add x9, x9, Ltekst1738@PAGEOFF
+    adrp x9, Ltekst1740@PAGE
+    add x9, x9, Ltekst1740@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -54022,8 +54037,8 @@ L2717:
     sub x0, x0, #1
     b L2719
 L2718:
-    adrp x9, Ltekst1738@PAGE
-    add x9, x9, Ltekst1738@PAGEOFF
+    adrp x9, Ltekst1740@PAGE
+    add x9, x9, Ltekst1740@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -54061,8 +54076,8 @@ L2719:
     sub x0, x0, #1
     b L2721
 L2720:
-    adrp x9, Ltekst1739@PAGE
-    add x9, x9, Ltekst1739@PAGEOFF
+    adrp x9, Ltekst1741@PAGE
+    add x9, x9, Ltekst1741@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -54079,8 +54094,8 @@ L2721:
     sub x0, x0, #1
     b L2723
 L2722:
-    adrp x9, Ltekst1739@PAGE
-    add x9, x9, Ltekst1739@PAGEOFF
+    adrp x9, Ltekst1741@PAGE
+    add x9, x9, Ltekst1741@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -54095,8 +54110,8 @@ L2723:
     add x9, x9, _g_dane@PAGEOFF
     ldr x0, [x9]
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1740@PAGE
-    add x0, x0, Ltekst1740@PAGEOFF
+    adrp x0, Ltekst1742@PAGE
+    add x0, x0, Ltekst1742@PAGEOFF
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
@@ -54106,8 +54121,8 @@ L2723:
     add x9, x9, _g_dane@PAGEOFF
     ldr x0, [x9]
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1741@PAGE
-    add x0, x0, Ltekst1741@PAGEOFF
+    adrp x0, Ltekst1743@PAGE
+    add x0, x0, Ltekst1743@PAGEOFF
     str x0, [sp, #-16]!
     ldur x0, [x29, #-96]
     mov x1, x0
@@ -54118,8 +54133,8 @@ L2723:
     sub x0, x0, #1
     b L2725
 L2724:
-    adrp x9, Ltekst1742@PAGE
-    add x9, x9, Ltekst1742@PAGEOFF
+    adrp x9, Ltekst1744@PAGE
+    add x9, x9, Ltekst1744@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -54146,8 +54161,8 @@ L2725:
     sub x0, x0, #1
     b L2727
 L2726:
-    adrp x9, Ltekst1743@PAGE
-    add x9, x9, Ltekst1743@PAGEOFF
+    adrp x9, Ltekst1745@PAGE
+    add x9, x9, Ltekst1745@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -54179,15 +54194,15 @@ L2727:
     add x9, x9, _g_kod@PAGEOFF
     ldr x0, [x9]
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
     mov x8, #2
     bl _f_DODAJ
-    adrp x0, Ltekst1744@PAGE
-    add x0, x0, Ltekst1744@PAGEOFF
+    adrp x0, Ltekst1746@PAGE
+    add x0, x0, Ltekst1746@PAGEOFF
     str x0, [sp, #-16]!
     ldur x0, [x29, #-96]
     mov x1, x0
@@ -54198,8 +54213,8 @@ L2727:
     sub x0, x0, #1
     b L2729
 L2728:
-    adrp x9, Ltekst1745@PAGE
-    add x9, x9, Ltekst1745@PAGEOFF
+    adrp x9, Ltekst1747@PAGE
+    add x9, x9, Ltekst1747@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -54209,26 +54224,14 @@ L2729:
     ldr x0, [sp], #16
     mov x8, #1
     bl _f_g_postaw
-    adrp x0, Ltekst1681@PAGE
-    add x0, x0, Ltekst1681@PAGEOFF
+    adrp x0, Ltekst1683@PAGE
+    add x0, x0, Ltekst1683@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     mov x8, #1
     bl _f_g_e
-    adrp x0, Ltekst1682@PAGE
-    add x0, x0, Ltekst1682@PAGEOFF
-    str x0, [sp, #-16]!
-    ldr x0, [sp], #16
-    mov x8, #1
-    bl _f_g_e
-    adrp x0, Ltekst1746@PAGE
-    add x0, x0, Ltekst1746@PAGEOFF
-    str x0, [sp, #-16]!
-    ldr x0, [sp], #16
-    mov x8, #1
-    bl _f_g_e
-    adrp x0, Ltekst1747@PAGE
-    add x0, x0, Ltekst1747@PAGEOFF
+    adrp x0, Ltekst1684@PAGE
+    add x0, x0, Ltekst1684@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     mov x8, #1
@@ -54263,9 +54266,21 @@ L2729:
     ldr x0, [sp], #16
     mov x8, #1
     bl _f_g_e
+    adrp x0, Ltekst1753@PAGE
+    add x0, x0, Ltekst1753@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    mov x8, #1
+    bl _f_g_e
+    adrp x0, Ltekst1754@PAGE
+    add x0, x0, Ltekst1754@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    mov x8, #1
+    bl _f_g_e
     ldur x0, [x29, #-48]
-    adrp x9, Ltekst1753@PAGE
-    add x9, x9, Ltekst1753@PAGEOFF
+    adrp x9, Ltekst1755@PAGE
+    add x9, x9, Ltekst1755@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -54289,14 +54304,14 @@ L2730:
     movz x0, #7
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1754@PAGE
-    add x9, x9, Ltekst1754@PAGEOFF
+    adrp x9, Ltekst1756@PAGE
+    add x9, x9, Ltekst1756@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_indeks
-    adrp x9, Ltekst1754@PAGE
-    add x9, x9, Ltekst1754@PAGEOFF
+    adrp x9, Ltekst1756@PAGE
+    add x9, x9, Ltekst1756@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -54320,8 +54335,8 @@ L2733:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1755@PAGE
-    add x9, x9, Ltekst1755@PAGEOFF
+    adrp x9, Ltekst1757@PAGE
+    add x9, x9, Ltekst1757@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -54339,8 +54354,8 @@ L2733:
     ldr x0, [sp], #16
     mov x8, #1
     bl _f_g_e
-    adrp x0, Ltekst1756@PAGE
-    add x0, x0, Ltekst1756@PAGEOFF
+    adrp x0, Ltekst1758@PAGE
+    add x0, x0, Ltekst1758@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     mov x8, #1
@@ -54353,8 +54368,8 @@ L2733:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1757@PAGE
-    add x9, x9, Ltekst1757@PAGEOFF
+    adrp x9, Ltekst1759@PAGE
+    add x9, x9, Ltekst1759@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -54389,14 +54404,14 @@ L2732:
     ldur x0, [x29, #-64]
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
-    adrp x9, Ltekst1758@PAGE
-    add x9, x9, Ltekst1758@PAGEOFF
+    adrp x9, Ltekst1760@PAGE
+    add x9, x9, Ltekst1760@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _f_rt_szufladki
-    adrp x9, Ltekst1758@PAGE
-    add x9, x9, Ltekst1758@PAGEOFF
+    adrp x9, Ltekst1760@PAGE
+    add x9, x9, Ltekst1760@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -54415,8 +54430,8 @@ L2736:
     ldur x0, [x29, #-216]
     bl _r_indeks
     stur x0, [x29, #-88]
-    adrp x0, Ltekst1756@PAGE
-    add x0, x0, Ltekst1756@PAGEOFF
+    adrp x0, Ltekst1758@PAGE
+    add x0, x0, Ltekst1758@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     mov x8, #1
@@ -54429,8 +54444,8 @@ L2736:
     ldur x0, [x29, #-88]
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1759@PAGE
-    add x9, x9, Ltekst1759@PAGEOFF
+    adrp x9, Ltekst1761@PAGE
+    add x9, x9, Ltekst1761@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -54440,8 +54455,8 @@ L2736:
     ldr x0, [sp], #16
     mov x8, #2
     bl _f_g_adres
-    adrp x0, Ltekst1760@PAGE
-    add x0, x0, Ltekst1760@PAGEOFF
+    adrp x0, Ltekst1762@PAGE
+    add x0, x0, Ltekst1762@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     mov x8, #1
@@ -54452,8 +54467,8 @@ L2736:
     ldr x0, [sp], #16
     mov x8, #1
     bl _f_g_e
-    adrp x0, Ltekst1756@PAGE
-    add x0, x0, Ltekst1756@PAGEOFF
+    adrp x0, Ltekst1758@PAGE
+    add x0, x0, Ltekst1758@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     mov x8, #1
@@ -54490,28 +54505,16 @@ L2738:
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
-    adrp x9, Ltekst1761@PAGE
-    add x9, x9, Ltekst1761@PAGEOFF
+    adrp x9, Ltekst1763@PAGE
+    add x9, x9, Ltekst1763@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _f_rt_czy_w_szafce
     bl _r_prawda
     cbz x0, L2739
-    adrp x0, Ltekst1756@PAGE
-    add x0, x0, Ltekst1756@PAGEOFF
-    str x0, [sp, #-16]!
-    ldr x0, [sp], #16
-    mov x8, #1
-    bl _f_g_e
-    adrp x0, Ltekst1762@PAGE
-    add x0, x0, Ltekst1762@PAGEOFF
-    str x0, [sp, #-16]!
-    ldr x0, [sp], #16
-    mov x8, #1
-    bl _f_g_e
-    adrp x0, Ltekst1763@PAGE
-    add x0, x0, Ltekst1763@PAGEOFF
+    adrp x0, Ltekst1758@PAGE
+    add x0, x0, Ltekst1758@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     mov x8, #1
@@ -54528,6 +54531,18 @@ L2738:
     ldr x0, [sp], #16
     mov x8, #1
     bl _f_g_e
+    adrp x0, Ltekst1766@PAGE
+    add x0, x0, Ltekst1766@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    mov x8, #1
+    bl _f_g_e
+    adrp x0, Ltekst1767@PAGE
+    add x0, x0, Ltekst1767@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    mov x8, #1
+    bl _f_g_e
     adrp x0, Ltekst1307@PAGE
     add x0, x0, Ltekst1307@PAGEOFF
     str x0, [sp, #-16]!
@@ -54537,8 +54552,8 @@ L2738:
     add x0, x0, Ltekst57@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1766@PAGE
-    add x9, x9, Ltekst1766@PAGEOFF
+    adrp x9, Ltekst1768@PAGE
+    add x9, x9, Ltekst1768@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -54551,8 +54566,8 @@ L2738:
     sub x0, x0, #1
     b L2742
 L2741:
-    adrp x9, Ltekst1766@PAGE
-    add x9, x9, Ltekst1766@PAGEOFF
+    adrp x9, Ltekst1768@PAGE
+    add x9, x9, Ltekst1768@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -54567,14 +54582,14 @@ L2739:
     mov x8, #0
     bl _f_g_etykieta
     stur x0, [x29, #-112]
-    adrp x0, Ltekst1767@PAGE
-    add x0, x0, Ltekst1767@PAGEOFF
+    adrp x0, Ltekst1769@PAGE
+    add x0, x0, Ltekst1769@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     mov x8, #1
     bl _f_g_e
-    adrp x0, Ltekst1768@PAGE
-    add x0, x0, Ltekst1768@PAGEOFF
+    adrp x0, Ltekst1770@PAGE
+    add x0, x0, Ltekst1770@PAGEOFF
     str x0, [sp, #-16]!
     ldur x0, [x29, #-112]
     mov x1, x0
@@ -54585,8 +54600,8 @@ L2739:
     sub x0, x0, #1
     b L2744
 L2743:
-    adrp x9, Ltekst1769@PAGE
-    add x9, x9, Ltekst1769@PAGEOFF
+    adrp x9, Ltekst1771@PAGE
+    add x9, x9, Ltekst1771@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -54596,14 +54611,14 @@ L2744:
     ldr x0, [sp], #16
     mov x8, #1
     bl _f_g_e
-    adrp x0, Ltekst1706@PAGE
-    add x0, x0, Ltekst1706@PAGEOFF
+    adrp x0, Ltekst1708@PAGE
+    add x0, x0, Ltekst1708@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     mov x8, #1
     bl _f_g_e
-    adrp x0, Ltekst1707@PAGE
-    add x0, x0, Ltekst1707@PAGEOFF
+    adrp x0, Ltekst1709@PAGE
+    add x0, x0, Ltekst1709@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     mov x8, #1
@@ -54611,8 +54626,8 @@ L2744:
     adrp x0, Ltekst1128@PAGE
     add x0, x0, Ltekst1128@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1770@PAGE
-    add x0, x0, Ltekst1770@PAGEOFF
+    adrp x0, Ltekst1772@PAGE
+    add x0, x0, Ltekst1772@PAGEOFF
     str x0, [sp, #-16]!
     ldur x0, [x29, #-40]
     mov x1, x0
@@ -54623,16 +54638,16 @@ L2744:
     sub x0, x0, #1
     b L2746
 L2745:
-    adrp x9, Ltekst1771@PAGE
-    add x9, x9, Ltekst1771@PAGEOFF
+    adrp x9, Ltekst1773@PAGE
+    add x9, x9, Ltekst1773@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_dodaj
 L2746:
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1772@PAGE
-    add x0, x0, Ltekst1772@PAGEOFF
+    adrp x0, Ltekst1774@PAGE
+    add x0, x0, Ltekst1774@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
@@ -54641,8 +54656,8 @@ L2746:
     sub x0, x0, #1
     b L2748
 L2747:
-    adrp x9, Ltekst1771@PAGE
-    add x9, x9, Ltekst1771@PAGEOFF
+    adrp x9, Ltekst1773@PAGE
+    add x9, x9, Ltekst1773@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -54695,8 +54710,8 @@ L2748:
     mov x8, #1
     bl _f_g_postaw
 L2740:
-    adrp x0, Ltekst1756@PAGE
-    add x0, x0, Ltekst1756@PAGEOFF
+    adrp x0, Ltekst1758@PAGE
+    add x0, x0, Ltekst1758@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     mov x8, #1
@@ -54909,14 +54924,14 @@ _f_GENERUJ_ARM64:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1773@PAGE
-    add x9, x9, Ltekst1773@PAGEOFF
+    adrp x9, Ltekst1775@PAGE
+    add x9, x9, Ltekst1775@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_indeks
-    adrp x9, Ltekst1773@PAGE
-    add x9, x9, Ltekst1773@PAGEOFF
+    adrp x9, Ltekst1775@PAGE
+    add x9, x9, Ltekst1775@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -54940,8 +54955,8 @@ L2749:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1774@PAGE
-    add x9, x9, Ltekst1774@PAGEOFF
+    adrp x9, Ltekst1776@PAGE
+    add x9, x9, Ltekst1776@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -54960,8 +54975,8 @@ L2749:
     b L2755
 L2754:
     mov x2, #1
-    adrp x9, Ltekst1774@PAGE
-    add x9, x9, Ltekst1774@PAGEOFF
+    adrp x9, Ltekst1776@PAGE
+    add x9, x9, Ltekst1776@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -54978,8 +54993,8 @@ L2755:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1775@PAGE
-    add x9, x9, Ltekst1775@PAGEOFF
+    adrp x9, Ltekst1777@PAGE
+    add x9, x9, Ltekst1777@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -54994,8 +55009,8 @@ L2755:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1775@PAGE
-    add x9, x9, Ltekst1775@PAGEOFF
+    adrp x9, Ltekst1777@PAGE
+    add x9, x9, Ltekst1777@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55004,8 +55019,8 @@ L2755:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1775@PAGE
-    add x9, x9, Ltekst1775@PAGEOFF
+    adrp x9, Ltekst1777@PAGE
+    add x9, x9, Ltekst1777@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55013,8 +55028,8 @@ L2755:
     mov x1, x0
     ldr x0, [sp], #16
     ldr x2, [sp], #16
-    adrp x9, Ltekst1775@PAGE
-    add x9, x9, Ltekst1775@PAGEOFF
+    adrp x9, Ltekst1777@PAGE
+    add x9, x9, Ltekst1777@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55026,8 +55041,8 @@ L2752:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1776@PAGE
-    add x9, x9, Ltekst1776@PAGEOFF
+    adrp x9, Ltekst1778@PAGE
+    add x9, x9, Ltekst1778@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55046,8 +55061,8 @@ L2752:
     b L2759
 L2758:
     mov x2, #1
-    adrp x9, Ltekst1776@PAGE
-    add x9, x9, Ltekst1776@PAGEOFF
+    adrp x9, Ltekst1778@PAGE
+    add x9, x9, Ltekst1778@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55070,8 +55085,8 @@ L2759:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1777@PAGE
-    add x9, x9, Ltekst1777@PAGEOFF
+    adrp x9, Ltekst1779@PAGE
+    add x9, x9, Ltekst1779@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55079,8 +55094,8 @@ L2759:
     mov x1, x0
     ldr x0, [sp], #16
     ldr x2, [sp], #16
-    adrp x9, Ltekst1777@PAGE
-    add x9, x9, Ltekst1777@PAGEOFF
+    adrp x9, Ltekst1779@PAGE
+    add x9, x9, Ltekst1779@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55092,8 +55107,8 @@ L2756:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1778@PAGE
-    add x9, x9, Ltekst1778@PAGEOFF
+    adrp x9, Ltekst1780@PAGE
+    add x9, x9, Ltekst1780@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55112,8 +55127,8 @@ L2756:
     b L2763
 L2762:
     mov x2, #1
-    adrp x9, Ltekst1778@PAGE
-    add x9, x9, Ltekst1778@PAGEOFF
+    adrp x9, Ltekst1780@PAGE
+    add x9, x9, Ltekst1780@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55133,8 +55148,8 @@ L2763:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1779@PAGE
-    add x9, x9, Ltekst1779@PAGEOFF
+    adrp x9, Ltekst1781@PAGE
+    add x9, x9, Ltekst1781@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55147,8 +55162,8 @@ L2763:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1779@PAGE
-    add x9, x9, Ltekst1779@PAGEOFF
+    adrp x9, Ltekst1781@PAGE
+    add x9, x9, Ltekst1781@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55179,8 +55194,8 @@ L2763:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1779@PAGE
-    add x9, x9, Ltekst1779@PAGEOFF
+    adrp x9, Ltekst1781@PAGE
+    add x9, x9, Ltekst1781@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55188,8 +55203,8 @@ L2763:
     mov x1, x0
     ldr x0, [sp], #16
     ldr x2, [sp], #16
-    adrp x9, Ltekst1779@PAGE
-    add x9, x9, Ltekst1779@PAGEOFF
+    adrp x9, Ltekst1781@PAGE
+    add x9, x9, Ltekst1781@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55201,8 +55216,8 @@ L2760:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1780@PAGE
-    add x9, x9, Ltekst1780@PAGEOFF
+    adrp x9, Ltekst1782@PAGE
+    add x9, x9, Ltekst1782@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55221,8 +55236,8 @@ L2760:
     b L2767
 L2766:
     mov x2, #1
-    adrp x9, Ltekst1780@PAGE
-    add x9, x9, Ltekst1780@PAGEOFF
+    adrp x9, Ltekst1782@PAGE
+    add x9, x9, Ltekst1782@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55242,8 +55257,8 @@ L2767:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1781@PAGE
-    add x9, x9, Ltekst1781@PAGEOFF
+    adrp x9, Ltekst1783@PAGE
+    add x9, x9, Ltekst1783@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55256,8 +55271,8 @@ L2767:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1781@PAGE
-    add x9, x9, Ltekst1781@PAGEOFF
+    adrp x9, Ltekst1783@PAGE
+    add x9, x9, Ltekst1783@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55270,16 +55285,16 @@ L2767:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1781@PAGE
-    add x9, x9, Ltekst1781@PAGEOFF
+    adrp x9, Ltekst1783@PAGE
+    add x9, x9, Ltekst1783@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_indeks
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
-    adrp x9, Ltekst1781@PAGE
-    add x9, x9, Ltekst1781@PAGEOFF
+    adrp x9, Ltekst1783@PAGE
+    add x9, x9, Ltekst1783@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55297,8 +55312,8 @@ L2767:
     b L2771
 L2770:
     mov x2, #0
-    adrp x9, Ltekst1781@PAGE
-    add x9, x9, Ltekst1781@PAGEOFF
+    adrp x9, Ltekst1783@PAGE
+    add x9, x9, Ltekst1783@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55319,8 +55334,8 @@ L2769:
     ldr x2, [sp], #16
     ldr x1, [sp], #16
     ldr x0, [sp], #16
-    adrp x9, Ltekst1781@PAGE
-    add x9, x9, Ltekst1781@PAGEOFF
+    adrp x9, Ltekst1783@PAGE
+    add x9, x9, Ltekst1783@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55351,8 +55366,8 @@ L2769:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1781@PAGE
-    add x9, x9, Ltekst1781@PAGEOFF
+    adrp x9, Ltekst1783@PAGE
+    add x9, x9, Ltekst1783@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55360,8 +55375,8 @@ L2769:
     mov x1, x0
     ldr x0, [sp], #16
     ldr x2, [sp], #16
-    adrp x9, Ltekst1781@PAGE
-    add x9, x9, Ltekst1781@PAGEOFF
+    adrp x9, Ltekst1783@PAGE
+    add x9, x9, Ltekst1783@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55373,8 +55388,8 @@ L2764:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1782@PAGE
-    add x9, x9, Ltekst1782@PAGEOFF
+    adrp x9, Ltekst1784@PAGE
+    add x9, x9, Ltekst1784@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55393,8 +55408,8 @@ L2764:
     b L2775
 L2774:
     mov x2, #1
-    adrp x9, Ltekst1782@PAGE
-    add x9, x9, Ltekst1782@PAGEOFF
+    adrp x9, Ltekst1784@PAGE
+    add x9, x9, Ltekst1784@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55423,8 +55438,8 @@ L2772:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1783@PAGE
-    add x9, x9, Ltekst1783@PAGEOFF
+    adrp x9, Ltekst1785@PAGE
+    add x9, x9, Ltekst1785@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55443,8 +55458,8 @@ L2772:
     b L2780
 L2779:
     mov x2, #1
-    adrp x9, Ltekst1783@PAGE
-    add x9, x9, Ltekst1783@PAGEOFF
+    adrp x9, Ltekst1785@PAGE
+    add x9, x9, Ltekst1785@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55461,15 +55476,15 @@ L2780:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1783@PAGE
-    add x9, x9, Ltekst1783@PAGEOFF
+    adrp x9, Ltekst1785@PAGE
+    add x9, x9, Ltekst1785@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_indeks
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1784@PAGE
-    add x0, x0, Ltekst1784@PAGEOFF
+    adrp x0, Ltekst1786@PAGE
+    add x0, x0, Ltekst1786@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
@@ -55481,8 +55496,8 @@ L2780:
     b L2782
 L2781:
     mov x2, #1
-    adrp x9, Ltekst1783@PAGE
-    add x9, x9, Ltekst1783@PAGEOFF
+    adrp x9, Ltekst1785@PAGE
+    add x9, x9, Ltekst1785@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55506,8 +55521,8 @@ L2778:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1785@PAGE
-    add x9, x9, Ltekst1785@PAGEOFF
+    adrp x9, Ltekst1787@PAGE
+    add x9, x9, Ltekst1787@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55520,8 +55535,8 @@ L2778:
     sub x0, x0, #1
     b L2784
 L2783:
-    adrp x9, Ltekst1785@PAGE
-    add x9, x9, Ltekst1785@PAGEOFF
+    adrp x9, Ltekst1787@PAGE
+    add x9, x9, Ltekst1787@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55538,8 +55553,8 @@ L2784:
     sub x0, x0, #1
     b L2786
 L2785:
-    adrp x9, Ltekst1785@PAGE
-    add x9, x9, Ltekst1785@PAGEOFF
+    adrp x9, Ltekst1787@PAGE
+    add x9, x9, Ltekst1787@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55555,8 +55570,8 @@ L2786:
     sub x0, x0, #1
     b L2788
 L2787:
-    adrp x9, Ltekst1785@PAGE
-    add x9, x9, Ltekst1785@PAGEOFF
+    adrp x9, Ltekst1787@PAGE
+    add x9, x9, Ltekst1787@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55573,15 +55588,15 @@ L2788:
     sub x0, x0, #1
     b L2790
 L2789:
-    adrp x9, Ltekst1785@PAGE
-    add x9, x9, Ltekst1785@PAGEOFF
+    adrp x9, Ltekst1787@PAGE
+    add x9, x9, Ltekst1787@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_dodaj
 L2790:
-    adrp x9, Ltekst1785@PAGE
-    add x9, x9, Ltekst1785@PAGEOFF
+    adrp x9, Ltekst1787@PAGE
+    add x9, x9, Ltekst1787@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55604,55 +55619,16 @@ L2751:
     add x9, x9, _g_kod@PAGEOFF
     ldr x0, [x9]
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1786@PAGE
-    add x0, x0, Ltekst1786@PAGEOFF
-    str x0, [sp, #-16]!
-    ldr x1, [sp], #16
-    ldr x0, [sp], #16
-    mov x8, #2
-    bl _f_DODAJ
-    adrp x9, _g_kod@PAGE
-    add x9, x9, _g_kod@PAGEOFF
-    ldr x0, [x9]
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1787@PAGE
-    add x0, x0, Ltekst1787@PAGEOFF
-    str x0, [sp, #-16]!
-    ldr x1, [sp], #16
-    ldr x0, [sp], #16
-    mov x8, #2
-    bl _f_DODAJ
-    adrp x9, _g_kod@PAGE
-    add x9, x9, _g_kod@PAGEOFF
-    ldr x0, [x9]
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
-    str x0, [sp, #-16]!
-    ldr x1, [sp], #16
-    ldr x0, [sp], #16
-    mov x8, #2
-    bl _f_DODAJ
     adrp x0, Ltekst1788@PAGE
     add x0, x0, Ltekst1788@PAGEOFF
     str x0, [sp, #-16]!
+    ldr x1, [sp], #16
     ldr x0, [sp], #16
-    mov x8, #1
-    bl _f_g_postaw
-    adrp x0, Ltekst1681@PAGE
-    add x0, x0, Ltekst1681@PAGEOFF
-    str x0, [sp, #-16]!
-    ldr x0, [sp], #16
-    mov x8, #1
-    bl _f_g_e
-    adrp x0, Ltekst1682@PAGE
-    add x0, x0, Ltekst1682@PAGEOFF
-    str x0, [sp, #-16]!
-    ldr x0, [sp], #16
-    mov x8, #1
-    bl _f_g_e
-    adrp x0, Ltekst1135@PAGE
-    add x0, x0, Ltekst1135@PAGEOFF
+    mov x8, #2
+    bl _f_DODAJ
+    adrp x9, _g_kod@PAGE
+    add x9, x9, _g_kod@PAGEOFF
+    ldr x0, [x9]
     str x0, [sp, #-16]!
     adrp x0, Ltekst1789@PAGE
     add x0, x0, Ltekst1789@PAGEOFF
@@ -55660,9 +55636,64 @@ L2751:
     ldr x1, [sp], #16
     ldr x0, [sp], #16
     mov x8, #2
-    bl _f_g_adres
+    bl _f_DODAJ
+    adrp x9, _g_kod@PAGE
+    add x9, x9, _g_kod@PAGEOFF
+    ldr x0, [x9]
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_DODAJ
     adrp x0, Ltekst1790@PAGE
     add x0, x0, Ltekst1790@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    mov x8, #1
+    bl _f_g_postaw
+    adrp x0, Ltekst1683@PAGE
+    add x0, x0, Ltekst1683@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    mov x8, #1
+    bl _f_g_e
+    adrp x0, Ltekst1684@PAGE
+    add x0, x0, Ltekst1684@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    mov x8, #1
+    bl _f_g_e
+    adrp x0, Ltekst1135@PAGE
+    add x0, x0, Ltekst1135@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1791@PAGE
+    add x0, x0, Ltekst1791@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_g_adres
+    adrp x0, Ltekst1792@PAGE
+    add x0, x0, Ltekst1792@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    mov x8, #1
+    bl _f_g_e
+    adrp x0, Ltekst1135@PAGE
+    add x0, x0, Ltekst1135@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1793@PAGE
+    add x0, x0, Ltekst1793@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_g_adres
+    adrp x0, Ltekst1794@PAGE
+    add x0, x0, Ltekst1794@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     mov x8, #1
@@ -55674,8 +55705,8 @@ L2751:
     ldr x0, [sp], #16
     mov x8, #1
     bl _f_JAKO_TABLICA
-    adrp x9, Ltekst1791@PAGE
-    add x9, x9, Ltekst1791@PAGEOFF
+    adrp x9, Ltekst1795@PAGE
+    add x9, x9, Ltekst1795@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55701,14 +55732,14 @@ L2791:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1792@PAGE
-    add x9, x9, Ltekst1792@PAGEOFF
+    adrp x9, Ltekst1796@PAGE
+    add x9, x9, Ltekst1796@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_indeks
-    adrp x9, Ltekst1792@PAGE
-    add x9, x9, Ltekst1792@PAGEOFF
+    adrp x9, Ltekst1796@PAGE
+    add x9, x9, Ltekst1796@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55732,8 +55763,8 @@ L2794:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1793@PAGE
-    add x9, x9, Ltekst1793@PAGEOFF
+    adrp x9, Ltekst1797@PAGE
+    add x9, x9, Ltekst1797@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55745,8 +55776,8 @@ L2794:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1794@PAGE
-    add x9, x9, Ltekst1794@PAGEOFF
+    adrp x9, Ltekst1798@PAGE
+    add x9, x9, Ltekst1798@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55772,8 +55803,8 @@ L2798:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1795@PAGE
-    add x9, x9, Ltekst1795@PAGEOFF
+    adrp x9, Ltekst1799@PAGE
+    add x9, x9, Ltekst1799@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55793,8 +55824,8 @@ L2798:
     sub x0, x0, #1
     b L2800
 L2799:
-    adrp x9, Ltekst1796@PAGE
-    add x9, x9, Ltekst1796@PAGEOFF
+    adrp x9, Ltekst1800@PAGE
+    add x9, x9, Ltekst1800@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55822,14 +55853,14 @@ L2793:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1797@PAGE
-    add x9, x9, Ltekst1797@PAGEOFF
+    adrp x9, Ltekst1801@PAGE
+    add x9, x9, Ltekst1801@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_indeks
-    adrp x9, Ltekst1797@PAGE
-    add x9, x9, Ltekst1797@PAGEOFF
+    adrp x9, Ltekst1801@PAGE
+    add x9, x9, Ltekst1801@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55853,8 +55884,8 @@ L2801:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1798@PAGE
-    add x9, x9, Ltekst1798@PAGEOFF
+    adrp x9, Ltekst1802@PAGE
+    add x9, x9, Ltekst1802@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55873,8 +55904,8 @@ L2801:
     b L2807
 L2806:
     mov x2, #1
-    adrp x9, Ltekst1798@PAGE
-    add x9, x9, Ltekst1798@PAGEOFF
+    adrp x9, Ltekst1802@PAGE
+    add x9, x9, Ltekst1802@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55891,8 +55922,8 @@ L2807:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1799@PAGE
-    add x9, x9, Ltekst1799@PAGEOFF
+    adrp x9, Ltekst1803@PAGE
+    add x9, x9, Ltekst1803@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55908,15 +55939,15 @@ L2804:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1800@PAGE
-    add x9, x9, Ltekst1800@PAGEOFF
+    adrp x9, Ltekst1804@PAGE
+    add x9, x9, Ltekst1804@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_indeks
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1784@PAGE
-    add x0, x0, Ltekst1784@PAGEOFF
+    adrp x0, Ltekst1786@PAGE
+    add x0, x0, Ltekst1786@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
@@ -55928,8 +55959,8 @@ L2804:
     b L2811
 L2810:
     mov x2, #1
-    adrp x9, Ltekst1800@PAGE
-    add x9, x9, Ltekst1800@PAGEOFF
+    adrp x9, Ltekst1804@PAGE
+    add x9, x9, Ltekst1804@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55946,8 +55977,8 @@ L2811:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1801@PAGE
-    add x9, x9, Ltekst1801@PAGEOFF
+    adrp x9, Ltekst1805@PAGE
+    add x9, x9, Ltekst1805@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -55988,14 +56019,14 @@ L2803:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1802@PAGE
-    add x9, x9, Ltekst1802@PAGEOFF
+    adrp x9, Ltekst1806@PAGE
+    add x9, x9, Ltekst1806@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_indeks
-    adrp x9, Ltekst1802@PAGE
-    add x9, x9, Ltekst1802@PAGEOFF
+    adrp x9, Ltekst1806@PAGE
+    add x9, x9, Ltekst1806@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -56019,8 +56050,8 @@ L2812:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1803@PAGE
-    add x9, x9, Ltekst1803@PAGEOFF
+    adrp x9, Ltekst1807@PAGE
+    add x9, x9, Ltekst1807@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -56039,8 +56070,8 @@ L2812:
     b L2818
 L2817:
     mov x2, #1
-    adrp x9, Ltekst1803@PAGE
-    add x9, x9, Ltekst1803@PAGEOFF
+    adrp x9, Ltekst1807@PAGE
+    add x9, x9, Ltekst1807@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -56057,8 +56088,8 @@ L2818:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1804@PAGE
-    add x9, x9, Ltekst1804@PAGEOFF
+    adrp x9, Ltekst1808@PAGE
+    add x9, x9, Ltekst1808@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -56074,8 +56105,8 @@ L2815:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1805@PAGE
-    add x9, x9, Ltekst1805@PAGEOFF
+    adrp x9, Ltekst1809@PAGE
+    add x9, x9, Ltekst1809@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -56094,8 +56125,8 @@ L2815:
     b L2824
 L2823:
     mov x2, #1
-    adrp x9, Ltekst1805@PAGE
-    add x9, x9, Ltekst1805@PAGEOFF
+    adrp x9, Ltekst1809@PAGE
+    add x9, x9, Ltekst1809@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -56112,8 +56143,8 @@ L2824:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1805@PAGE
-    add x9, x9, Ltekst1805@PAGEOFF
+    adrp x9, Ltekst1809@PAGE
+    add x9, x9, Ltekst1809@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -56132,8 +56163,8 @@ L2824:
     b L2826
 L2825:
     mov x2, #1
-    adrp x9, Ltekst1805@PAGE
-    add x9, x9, Ltekst1805@PAGEOFF
+    adrp x9, Ltekst1809@PAGE
+    add x9, x9, Ltekst1809@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -56154,8 +56185,8 @@ L2822:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1805@PAGE
-    add x9, x9, Ltekst1805@PAGEOFF
+    adrp x9, Ltekst1809@PAGE
+    add x9, x9, Ltekst1809@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -56174,8 +56205,8 @@ L2822:
     b L2828
 L2827:
     mov x2, #1
-    adrp x9, Ltekst1805@PAGE
-    add x9, x9, Ltekst1805@PAGEOFF
+    adrp x9, Ltekst1809@PAGE
+    add x9, x9, Ltekst1809@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -56200,16 +56231,16 @@ L2821:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1806@PAGE
-    add x9, x9, Ltekst1806@PAGEOFF
+    adrp x9, Ltekst1810@PAGE
+    add x9, x9, Ltekst1810@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_indeks
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1806@PAGE
-    add x9, x9, Ltekst1806@PAGEOFF
+    adrp x9, Ltekst1810@PAGE
+    add x9, x9, Ltekst1810@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -56225,15 +56256,15 @@ L2819:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1807@PAGE
-    add x9, x9, Ltekst1807@PAGEOFF
+    adrp x9, Ltekst1811@PAGE
+    add x9, x9, Ltekst1811@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_indeks
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1784@PAGE
-    add x0, x0, Ltekst1784@PAGEOFF
+    adrp x0, Ltekst1786@PAGE
+    add x0, x0, Ltekst1786@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
@@ -56245,8 +56276,8 @@ L2819:
     b L2832
 L2831:
     mov x2, #1
-    adrp x9, Ltekst1807@PAGE
-    add x9, x9, Ltekst1807@PAGEOFF
+    adrp x9, Ltekst1811@PAGE
+    add x9, x9, Ltekst1811@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -56263,8 +56294,8 @@ L2832:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1808@PAGE
-    add x9, x9, Ltekst1808@PAGEOFF
+    adrp x9, Ltekst1812@PAGE
+    add x9, x9, Ltekst1812@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -56294,14 +56325,14 @@ L2814:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1809@PAGE
-    add x9, x9, Ltekst1809@PAGEOFF
+    adrp x9, Ltekst1813@PAGE
+    add x9, x9, Ltekst1813@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_indeks
-    adrp x9, Ltekst1809@PAGE
-    add x9, x9, Ltekst1809@PAGEOFF
+    adrp x9, Ltekst1813@PAGE
+    add x9, x9, Ltekst1813@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -56325,8 +56356,8 @@ L2833:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1810@PAGE
-    add x9, x9, Ltekst1810@PAGEOFF
+    adrp x9, Ltekst1814@PAGE
+    add x9, x9, Ltekst1814@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -56341,8 +56372,8 @@ L2833:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1810@PAGE
-    add x9, x9, Ltekst1810@PAGEOFF
+    adrp x9, Ltekst1814@PAGE
+    add x9, x9, Ltekst1814@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -56351,8 +56382,8 @@ L2833:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1810@PAGE
-    add x9, x9, Ltekst1810@PAGEOFF
+    adrp x9, Ltekst1814@PAGE
+    add x9, x9, Ltekst1814@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -56360,8 +56391,8 @@ L2833:
     mov x1, x0
     ldr x0, [sp], #16
     ldr x2, [sp], #16
-    adrp x9, Ltekst1810@PAGE
-    add x9, x9, Ltekst1810@PAGEOFF
+    adrp x9, Ltekst1814@PAGE
+    add x9, x9, Ltekst1814@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -56385,14 +56416,14 @@ L2835:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1811@PAGE
-    add x9, x9, Ltekst1811@PAGEOFF
+    adrp x9, Ltekst1815@PAGE
+    add x9, x9, Ltekst1815@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_indeks
-    adrp x9, Ltekst1811@PAGE
-    add x9, x9, Ltekst1811@PAGEOFF
+    adrp x9, Ltekst1815@PAGE
+    add x9, x9, Ltekst1815@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -56416,8 +56447,8 @@ L2836:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1812@PAGE
-    add x9, x9, Ltekst1812@PAGEOFF
+    adrp x9, Ltekst1816@PAGE
+    add x9, x9, Ltekst1816@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -56449,8 +56480,8 @@ L2839:
     add x0, x0, Ltekst472@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1813@PAGE
-    add x9, x9, Ltekst1813@PAGEOFF
+    adrp x9, Ltekst1817@PAGE
+    add x9, x9, Ltekst1817@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -56466,8 +56497,8 @@ L2839:
     b L2842
 L2841:
     mov x2, #0
-    adrp x9, Ltekst1813@PAGE
-    add x9, x9, Ltekst1813@PAGEOFF
+    adrp x9, Ltekst1817@PAGE
+    add x9, x9, Ltekst1817@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -56487,8 +56518,8 @@ L2842:
     add x0, x0, Ltekst470@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1814@PAGE
-    add x9, x9, Ltekst1814@PAGEOFF
+    adrp x9, Ltekst1818@PAGE
+    add x9, x9, Ltekst1818@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -56497,8 +56528,8 @@ L2842:
     ldur x0, [x29, #-88]
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1814@PAGE
-    add x9, x9, Ltekst1814@PAGEOFF
+    adrp x9, Ltekst1818@PAGE
+    add x9, x9, Ltekst1818@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -56522,8 +56553,8 @@ L2842:
     movz x0, #19
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1815@PAGE
-    add x9, x9, Ltekst1815@PAGEOFF
+    adrp x9, Ltekst1819@PAGE
+    add x9, x9, Ltekst1819@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -56532,14 +56563,14 @@ L2842:
     ldur x0, [x29, #-104]
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
-    adrp x9, Ltekst1815@PAGE
-    add x9, x9, Ltekst1815@PAGEOFF
+    adrp x9, Ltekst1819@PAGE
+    add x9, x9, Ltekst1819@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _f_rt_szufladki
-    adrp x9, Ltekst1815@PAGE
-    add x9, x9, Ltekst1815@PAGEOFF
+    adrp x9, Ltekst1819@PAGE
+    add x9, x9, Ltekst1819@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -56565,8 +56596,8 @@ L2845:
     ldur x0, [x29, #-112]
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1815@PAGE
-    add x9, x9, Ltekst1815@PAGEOFF
+    adrp x9, Ltekst1819@PAGE
+    add x9, x9, Ltekst1819@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -56582,8 +56613,8 @@ L2845:
     mov x1, x0
     ldr x0, [sp], #16
     ldr x2, [sp], #16
-    adrp x9, Ltekst1816@PAGE
-    add x9, x9, Ltekst1816@PAGEOFF
+    adrp x9, Ltekst1820@PAGE
+    add x9, x9, Ltekst1820@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -56604,8 +56635,8 @@ L2844:
     movz x0, #21
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst1817@PAGE
-    add x9, x9, Ltekst1817@PAGEOFF
+    adrp x9, Ltekst1821@PAGE
+    add x9, x9, Ltekst1821@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -56641,8 +56672,8 @@ L2844:
     sub x0, x0, #1
     b L2849
 L2848:
-    adrp x9, Ltekst1818@PAGE
-    add x9, x9, Ltekst1818@PAGEOFF
+    adrp x9, Ltekst1822@PAGE
+    add x9, x9, Ltekst1822@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -56676,8 +56707,8 @@ L2840:
     add x9, x9, _g_kod@PAGEOFF
     ldr x0, [x9]
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1819@PAGE
-    add x0, x0, Ltekst1819@PAGEOFF
+    adrp x0, Ltekst1823@PAGE
+    add x0, x0, Ltekst1823@PAGEOFF
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
@@ -56688,14 +56719,14 @@ L2840:
     ldr x0, [x9]
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
-    adrp x9, Ltekst1820@PAGE
-    add x9, x9, Ltekst1820@PAGEOFF
+    adrp x9, Ltekst1824@PAGE
+    add x9, x9, Ltekst1824@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _f_rt_szufladki
-    adrp x9, Ltekst1820@PAGE
-    add x9, x9, Ltekst1820@PAGEOFF
+    adrp x9, Ltekst1824@PAGE
+    add x9, x9, Ltekst1824@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -56736,8 +56767,8 @@ L2850:
     str x0, [sp, #-16]!
     ldur x0, [x29, #-128]
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1821@PAGE
-    add x0, x0, Ltekst1821@PAGEOFF
+    adrp x0, Ltekst1825@PAGE
+    add x0, x0, Ltekst1825@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
@@ -56746,8 +56777,8 @@ L2850:
     sub x0, x0, #1
     b L2854
 L2853:
-    adrp x9, Ltekst1822@PAGE
-    add x9, x9, Ltekst1822@PAGEOFF
+    adrp x9, Ltekst1826@PAGE
+    add x9, x9, Ltekst1826@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -56773,8 +56804,8 @@ L2852:
     ldr x0, [sp], #16
     mov x8, #1
     bl _f_JAKO_TABLICA
-    adrp x9, Ltekst1823@PAGE
-    add x9, x9, Ltekst1823@PAGEOFF
+    adrp x9, Ltekst1827@PAGE
+    add x9, x9, Ltekst1827@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -56820,24 +56851,46 @@ L2857:
     add x9, x9, _g_kod@PAGEOFF
     ldr x0, [x9]
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1097@PAGE
+    add x0, x0, Ltekst1097@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_DODAJ
+    adrp x9, _g_kod@PAGE
+    add x9, x9, _g_kod@PAGEOFF
+    ldr x0, [x9]
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1828@PAGE
+    add x0, x0, Ltekst1828@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_DODAJ
+    adrp x9, _g_kod@PAGE
+    add x9, x9, _g_kod@PAGEOFF
+    ldr x0, [x9]
+    str x0, [sp, #-16]!
     ldr x0, [sp], #16
     mov x8, #1
     bl _f_JAKO_TABLICA
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1824@PAGE
-    add x0, x0, Ltekst1824@PAGEOFF
+    adrp x0, Ltekst1829@PAGE
+    add x0, x0, Ltekst1829@PAGEOFF
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
-    adrp x9, Ltekst1825@PAGE
-    add x9, x9, Ltekst1825@PAGEOFF
+    adrp x9, Ltekst1830@PAGE
+    add x9, x9, Ltekst1830@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _f_rt_poskladaj
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1824@PAGE
-    add x0, x0, Ltekst1824@PAGEOFF
+    adrp x0, Ltekst1829@PAGE
+    add x0, x0, Ltekst1829@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
@@ -56846,8 +56899,8 @@ L2857:
     sub x0, x0, #1
     b L2859
 L2858:
-    adrp x9, Ltekst1825@PAGE
-    add x9, x9, Ltekst1825@PAGEOFF
+    adrp x9, Ltekst1830@PAGE
+    add x9, x9, Ltekst1830@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -56904,32 +56957,14 @@ _f_RUNTIME_ARM64:
     str xzr, [x16]
     stur x8, [x29, #-8]
     stur x9, [x29, #-16]
-    adrp x0, Ltekst1826@PAGE
-    add x0, x0, Ltekst1826@PAGEOFF
+    adrp x0, Ltekst1831@PAGE
+    add x0, x0, Ltekst1831@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1786@PAGE
-    add x0, x0, Ltekst1786@PAGEOFF
+    adrp x0, Ltekst1788@PAGE
+    add x0, x0, Ltekst1788@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst0@PAGE
     add x0, x0, Ltekst0@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1827@PAGE
-    add x0, x0, Ltekst1827@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1828@PAGE
-    add x0, x0, Ltekst1828@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1829@PAGE
-    add x0, x0, Ltekst1829@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1830@PAGE
-    add x0, x0, Ltekst1830@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1831@PAGE
-    add x0, x0, Ltekst1831@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1832@PAGE
     add x0, x0, Ltekst1832@PAGEOFF
@@ -56951,6 +56986,9 @@ _f_RUNTIME_ARM64:
     str x0, [sp, #-16]!
     adrp x0, Ltekst1838@PAGE
     add x0, x0, Ltekst1838@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1839@PAGE
     add x0, x0, Ltekst1839@PAGEOFF
@@ -56982,12 +57020,6 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst1848@PAGE
     add x0, x0, Ltekst1848@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1831@PAGE
-    add x0, x0, Ltekst1831@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1832@PAGE
-    add x0, x0, Ltekst1832@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst1849@PAGE
     add x0, x0, Ltekst1849@PAGEOFF
     str x0, [sp, #-16]!
@@ -57000,14 +57032,11 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst1852@PAGE
     add x0, x0, Ltekst1852@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst0@PAGE
-    add x0, x0, Ltekst0@PAGEOFF
+    adrp x0, Ltekst1847@PAGE
+    add x0, x0, Ltekst1847@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1853@PAGE
     add x0, x0, Ltekst1853@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1854@PAGE
     add x0, x0, Ltekst1854@PAGEOFF
@@ -57030,23 +57059,14 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst1860@PAGE
     add x0, x0, Ltekst1860@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst0@PAGE
-    add x0, x0, Ltekst0@PAGEOFF
+    adrp x0, Ltekst1850@PAGE
+    add x0, x0, Ltekst1850@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1861@PAGE
     add x0, x0, Ltekst1861@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst1862@PAGE
     add x0, x0, Ltekst1862@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1836@PAGE
-    add x0, x0, Ltekst1836@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1837@PAGE
-    add x0, x0, Ltekst1837@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1863@PAGE
     add x0, x0, Ltekst1863@PAGEOFF
@@ -57072,9 +57092,6 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst1870@PAGE
     add x0, x0, Ltekst1870@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1846@PAGE
-    add x0, x0, Ltekst1846@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst1871@PAGE
     add x0, x0, Ltekst1871@PAGEOFF
     str x0, [sp, #-16]!
@@ -57084,41 +57101,26 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst1873@PAGE
     add x0, x0, Ltekst1873@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1867@PAGE
+    add x0, x0, Ltekst1867@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst1874@PAGE
     add x0, x0, Ltekst1874@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1875@PAGE
     add x0, x0, Ltekst1875@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1851@PAGE
-    add x0, x0, Ltekst1851@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst1876@PAGE
     add x0, x0, Ltekst1876@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1848@PAGE
-    add x0, x0, Ltekst1848@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst0@PAGE
-    add x0, x0, Ltekst0@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst1877@PAGE
     add x0, x0, Ltekst1877@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1878@PAGE
     add x0, x0, Ltekst1878@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1879@PAGE
     add x0, x0, Ltekst1879@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1837@PAGE
-    add x0, x0, Ltekst1837@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1880@PAGE
     add x0, x0, Ltekst1880@PAGEOFF
@@ -57131,6 +57133,9 @@ _f_RUNTIME_ARM64:
     str x0, [sp, #-16]!
     adrp x0, Ltekst1883@PAGE
     add x0, x0, Ltekst1883@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1844@PAGE
+    add x0, x0, Ltekst1844@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1884@PAGE
     add x0, x0, Ltekst1884@PAGEOFF
@@ -57159,6 +57164,15 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst1892@PAGE
     add x0, x0, Ltekst1892@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1846@PAGE
+    add x0, x0, Ltekst1846@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1847@PAGE
+    add x0, x0, Ltekst1847@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1850@PAGE
+    add x0, x0, Ltekst1850@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst1893@PAGE
     add x0, x0, Ltekst1893@PAGEOFF
     str x0, [sp, #-16]!
@@ -57170,9 +57184,6 @@ _f_RUNTIME_ARM64:
     str x0, [sp, #-16]!
     adrp x0, Ltekst1896@PAGE
     add x0, x0, Ltekst1896@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1892@PAGE
-    add x0, x0, Ltekst1892@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1897@PAGE
     add x0, x0, Ltekst1897@PAGEOFF
@@ -57186,17 +57197,8 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst1900@PAGE
     add x0, x0, Ltekst1900@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst0@PAGE
-    add x0, x0, Ltekst0@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst1901@PAGE
     add x0, x0, Ltekst1901@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1902@PAGE
     add x0, x0, Ltekst1902@PAGEOFF
@@ -57222,29 +57224,26 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst1909@PAGE
     add x0, x0, Ltekst1909@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst1910@PAGE
     add x0, x0, Ltekst1910@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst0@PAGE
-    add x0, x0, Ltekst0@PAGEOFF
+    adrp x0, Ltekst1886@PAGE
+    add x0, x0, Ltekst1886@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1911@PAGE
     add x0, x0, Ltekst1911@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst1912@PAGE
     add x0, x0, Ltekst1912@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst0@PAGE
+    add x0, x0, Ltekst0@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst1913@PAGE
     add x0, x0, Ltekst1913@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1914@PAGE
     add x0, x0, Ltekst1914@PAGEOFF
@@ -57252,17 +57251,29 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst1915@PAGE
     add x0, x0, Ltekst1915@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1841@PAGE
+    add x0, x0, Ltekst1841@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst1916@PAGE
     add x0, x0, Ltekst1916@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1917@PAGE
     add x0, x0, Ltekst1917@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst1918@PAGE
     add x0, x0, Ltekst1918@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1897@PAGE
+    add x0, x0, Ltekst1897@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1919@PAGE
+    add x0, x0, Ltekst1919@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1845@PAGE
+    add x0, x0, Ltekst1845@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1846@PAGE
+    add x0, x0, Ltekst1846@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1919@PAGE
     add x0, x0, Ltekst1919@PAGEOFF
@@ -57270,17 +57281,23 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst1920@PAGE
     add x0, x0, Ltekst1920@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1917@PAGE
+    add x0, x0, Ltekst1917@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst1921@PAGE
     add x0, x0, Ltekst1921@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1922@PAGE
     add x0, x0, Ltekst1922@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1919@PAGE
+    add x0, x0, Ltekst1919@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst1923@PAGE
     add x0, x0, Ltekst1923@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1917@PAGE
+    add x0, x0, Ltekst1917@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1924@PAGE
     add x0, x0, Ltekst1924@PAGEOFF
@@ -57288,14 +57305,11 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst1925@PAGE
     add x0, x0, Ltekst1925@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
+    adrp x0, Ltekst1919@PAGE
+    add x0, x0, Ltekst1919@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1926@PAGE
     add x0, x0, Ltekst1926@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1907@PAGE
-    add x0, x0, Ltekst1907@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1927@PAGE
     add x0, x0, Ltekst1927@PAGEOFF
@@ -57318,41 +57332,47 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst1933@PAGE
     add x0, x0, Ltekst1933@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1930@PAGE
-    add x0, x0, Ltekst1930@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst1934@PAGE
     add x0, x0, Ltekst1934@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1932@PAGE
-    add x0, x0, Ltekst1932@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1908@PAGE
-    add x0, x0, Ltekst1908@PAGEOFF
+    adrp x0, Ltekst1854@PAGE
+    add x0, x0, Ltekst1854@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1935@PAGE
     add x0, x0, Ltekst1935@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst1936@PAGE
     add x0, x0, Ltekst1936@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1854@PAGE
+    add x0, x0, Ltekst1854@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1937@PAGE
     add x0, x0, Ltekst1937@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst0@PAGE
+    add x0, x0, Ltekst0@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst1938@PAGE
     add x0, x0, Ltekst1938@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1915@PAGE
+    add x0, x0, Ltekst1915@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1841@PAGE
+    add x0, x0, Ltekst1841@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1939@PAGE
     add x0, x0, Ltekst1939@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1940@PAGE
     add x0, x0, Ltekst1940@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1941@PAGE
     add x0, x0, Ltekst1941@PAGEOFF
@@ -57366,17 +57386,14 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst1944@PAGE
     add x0, x0, Ltekst1944@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst1945@PAGE
     add x0, x0, Ltekst1945@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1946@PAGE
     add x0, x0, Ltekst1946@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst0@PAGE
     add x0, x0, Ltekst0@PAGEOFF
@@ -57384,8 +57401,8 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst1947@PAGE
     add x0, x0, Ltekst1947@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1948@PAGE
     add x0, x0, Ltekst1948@PAGEOFF
@@ -57393,8 +57410,8 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst1949@PAGE
     add x0, x0, Ltekst1949@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1837@PAGE
-    add x0, x0, Ltekst1837@PAGEOFF
+    adrp x0, Ltekst1841@PAGE
+    add x0, x0, Ltekst1841@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1950@PAGE
     add x0, x0, Ltekst1950@PAGEOFF
@@ -57411,29 +57428,38 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst1954@PAGE
     add x0, x0, Ltekst1954@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
+    adrp x0, Ltekst1918@PAGE
+    add x0, x0, Ltekst1918@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst0@PAGE
-    add x0, x0, Ltekst0@PAGEOFF
+    adrp x0, Ltekst1897@PAGE
+    add x0, x0, Ltekst1897@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1955@PAGE
     add x0, x0, Ltekst1955@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
+    adrp x0, Ltekst1845@PAGE
+    add x0, x0, Ltekst1845@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1846@PAGE
+    add x0, x0, Ltekst1846@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1956@PAGE
     add x0, x0, Ltekst1956@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1949@PAGE
-    add x0, x0, Ltekst1949@PAGEOFF
+    adrp x0, Ltekst1921@PAGE
+    add x0, x0, Ltekst1921@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1837@PAGE
-    add x0, x0, Ltekst1837@PAGEOFF
+    adrp x0, Ltekst1922@PAGE
+    add x0, x0, Ltekst1922@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1957@PAGE
     add x0, x0, Ltekst1957@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1924@PAGE
+    add x0, x0, Ltekst1924@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1925@PAGE
+    add x0, x0, Ltekst1925@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1958@PAGE
     add x0, x0, Ltekst1958@PAGEOFF
@@ -57444,29 +57470,8 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst1960@PAGE
     add x0, x0, Ltekst1960@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1954@PAGE
-    add x0, x0, Ltekst1954@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst0@PAGE
-    add x0, x0, Ltekst0@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst1961@PAGE
     add x0, x0, Ltekst1961@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1949@PAGE
-    add x0, x0, Ltekst1949@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1837@PAGE
-    add x0, x0, Ltekst1837@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1959@PAGE
-    add x0, x0, Ltekst1959@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1962@PAGE
     add x0, x0, Ltekst1962@PAGEOFF
@@ -57474,29 +57479,11 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst1963@PAGE
     add x0, x0, Ltekst1963@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1960@PAGE
-    add x0, x0, Ltekst1960@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1954@PAGE
-    add x0, x0, Ltekst1954@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst0@PAGE
-    add x0, x0, Ltekst0@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst1964@PAGE
     add x0, x0, Ltekst1964@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst1965@PAGE
     add x0, x0, Ltekst1965@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1913@PAGE
-    add x0, x0, Ltekst1913@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1966@PAGE
     add x0, x0, Ltekst1966@PAGEOFF
@@ -57504,23 +57491,17 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst1967@PAGE
     add x0, x0, Ltekst1967@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst1968@PAGE
     add x0, x0, Ltekst1968@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1969@PAGE
     add x0, x0, Ltekst1969@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1904@PAGE
-    add x0, x0, Ltekst1904@PAGEOFF
+    adrp x0, Ltekst1965@PAGE
+    add x0, x0, Ltekst1965@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1970@PAGE
     add x0, x0, Ltekst1970@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1906@PAGE
-    add x0, x0, Ltekst1906@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1971@PAGE
     add x0, x0, Ltekst1971@PAGEOFF
@@ -57528,74 +57509,44 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst1972@PAGE
     add x0, x0, Ltekst1972@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1923@PAGE
-    add x0, x0, Ltekst1923@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst1973@PAGE
     add x0, x0, Ltekst1973@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1974@PAGE
     add x0, x0, Ltekst1974@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1967@PAGE
-    add x0, x0, Ltekst1967@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst1975@PAGE
     add x0, x0, Ltekst1975@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1919@PAGE
-    add x0, x0, Ltekst1919@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1976@PAGE
     add x0, x0, Ltekst1976@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1884@PAGE
-    add x0, x0, Ltekst1884@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1967@PAGE
-    add x0, x0, Ltekst1967@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
+    adrp x0, Ltekst1975@PAGE
+    add x0, x0, Ltekst1975@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1977@PAGE
     add x0, x0, Ltekst1977@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst1978@PAGE
     add x0, x0, Ltekst1978@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst0@PAGE
-    add x0, x0, Ltekst0@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1979@PAGE
     add x0, x0, Ltekst1979@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
+    adrp x0, Ltekst1888@PAGE
+    add x0, x0, Ltekst1888@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1965@PAGE
+    add x0, x0, Ltekst1965@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1980@PAGE
     add x0, x0, Ltekst1980@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1913@PAGE
-    add x0, x0, Ltekst1913@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1981@PAGE
     add x0, x0, Ltekst1981@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1982@PAGE
     add x0, x0, Ltekst1982@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1983@PAGE
     add x0, x0, Ltekst1983@PAGEOFF
@@ -57609,38 +57560,14 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst1986@PAGE
     add x0, x0, Ltekst1986@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1904@PAGE
-    add x0, x0, Ltekst1904@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1970@PAGE
-    add x0, x0, Ltekst1970@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst1987@PAGE
     add x0, x0, Ltekst1987@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1977@PAGE
-    add x0, x0, Ltekst1977@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1978@PAGE
-    add x0, x0, Ltekst1978@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst0@PAGE
-    add x0, x0, Ltekst0@PAGEOFF
+    adrp x0, Ltekst1889@PAGE
+    add x0, x0, Ltekst1889@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1988@PAGE
     add x0, x0, Ltekst1988@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1989@PAGE
     add x0, x0, Ltekst1989@PAGEOFF
@@ -57648,20 +57575,8 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst1990@PAGE
     add x0, x0, Ltekst1990@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1837@PAGE
-    add x0, x0, Ltekst1837@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1863@PAGE
-    add x0, x0, Ltekst1863@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst1991@PAGE
     add x0, x0, Ltekst1991@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1864@PAGE
-    add x0, x0, Ltekst1864@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1865@PAGE
-    add x0, x0, Ltekst1865@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1992@PAGE
     add x0, x0, Ltekst1992@PAGEOFF
@@ -57672,9 +57587,6 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst1994@PAGE
     add x0, x0, Ltekst1994@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1992@PAGE
-    add x0, x0, Ltekst1992@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst1995@PAGE
     add x0, x0, Ltekst1995@PAGEOFF
     str x0, [sp, #-16]!
@@ -57683,6 +57595,15 @@ _f_RUNTIME_ARM64:
     str x0, [sp, #-16]!
     adrp x0, Ltekst1997@PAGE
     add x0, x0, Ltekst1997@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1900@PAGE
+    add x0, x0, Ltekst1900@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1901@PAGE
+    add x0, x0, Ltekst1901@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1902@PAGE
+    add x0, x0, Ltekst1902@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1998@PAGE
     add x0, x0, Ltekst1998@PAGEOFF
@@ -57698,18 +57619,6 @@ _f_RUNTIME_ARM64:
     str x0, [sp, #-16]!
     adrp x0, Ltekst2002@PAGE
     add x0, x0, Ltekst2002@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1957@PAGE
-    add x0, x0, Ltekst1957@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1864@PAGE
-    add x0, x0, Ltekst1864@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1994@PAGE
-    add x0, x0, Ltekst1994@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1957@PAGE
-    add x0, x0, Ltekst1957@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2003@PAGE
     add x0, x0, Ltekst2003@PAGEOFF
@@ -57732,26 +57641,20 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2009@PAGE
     add x0, x0, Ltekst2009@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1867@PAGE
-    add x0, x0, Ltekst1867@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2010@PAGE
     add x0, x0, Ltekst2010@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2007@PAGE
+    add x0, x0, Ltekst2007@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2011@PAGE
     add x0, x0, Ltekst2011@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1869@PAGE
-    add x0, x0, Ltekst1869@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1870@PAGE
-    add x0, x0, Ltekst1870@PAGEOFF
+    adrp x0, Ltekst2009@PAGE
+    add x0, x0, Ltekst2009@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2012@PAGE
     add x0, x0, Ltekst2012@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1871@PAGE
-    add x0, x0, Ltekst1871@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2013@PAGE
     add x0, x0, Ltekst2013@PAGEOFF
@@ -57759,35 +57662,29 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2014@PAGE
     add x0, x0, Ltekst2014@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1874@PAGE
-    add x0, x0, Ltekst1874@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2015@PAGE
     add x0, x0, Ltekst2015@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2016@PAGE
     add x0, x0, Ltekst2016@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1874@PAGE
-    add x0, x0, Ltekst1874@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1875@PAGE
-    add x0, x0, Ltekst1875@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2017@PAGE
     add x0, x0, Ltekst2017@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1935@PAGE
+    add x0, x0, Ltekst1935@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1936@PAGE
+    add x0, x0, Ltekst1936@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1898@PAGE
+    add x0, x0, Ltekst1898@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2018@PAGE
     add x0, x0, Ltekst2018@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1876@PAGE
-    add x0, x0, Ltekst1876@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2019@PAGE
     add x0, x0, Ltekst2019@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2020@PAGE
     add x0, x0, Ltekst2020@PAGEOFF
@@ -57798,53 +57695,26 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2022@PAGE
     add x0, x0, Ltekst2022@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst0@PAGE
-    add x0, x0, Ltekst0@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2023@PAGE
     add x0, x0, Ltekst2023@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1933@PAGE
+    add x0, x0, Ltekst1933@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1934@PAGE
+    add x0, x0, Ltekst1934@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2024@PAGE
     add x0, x0, Ltekst2024@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2025@PAGE
     add x0, x0, Ltekst2025@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1990@PAGE
-    add x0, x0, Ltekst1990@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1837@PAGE
-    add x0, x0, Ltekst1837@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1863@PAGE
-    add x0, x0, Ltekst1863@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1991@PAGE
-    add x0, x0, Ltekst1991@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1864@PAGE
-    add x0, x0, Ltekst1864@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1865@PAGE
-    add x0, x0, Ltekst1865@PAGEOFF
+    adrp x0, Ltekst1852@PAGE
+    add x0, x0, Ltekst1852@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2026@PAGE
     add x0, x0, Ltekst2026@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1992@PAGE
-    add x0, x0, Ltekst1992@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1993@PAGE
-    add x0, x0, Ltekst1993@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1994@PAGE
-    add x0, x0, Ltekst1994@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1992@PAGE
-    add x0, x0, Ltekst1992@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2027@PAGE
     add x0, x0, Ltekst2027@PAGEOFF
@@ -57855,50 +57725,38 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2029@PAGE
     add x0, x0, Ltekst2029@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1997@PAGE
-    add x0, x0, Ltekst1997@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2030@PAGE
     add x0, x0, Ltekst2030@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1993@PAGE
-    add x0, x0, Ltekst1993@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1994@PAGE
-    add x0, x0, Ltekst1994@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2030@PAGE
-    add x0, x0, Ltekst2030@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1995@PAGE
-    add x0, x0, Ltekst1995@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2031@PAGE
     add x0, x0, Ltekst2031@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1997@PAGE
-    add x0, x0, Ltekst1997@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2032@PAGE
     add x0, x0, Ltekst2032@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst0@PAGE
+    add x0, x0, Ltekst0@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2033@PAGE
     add x0, x0, Ltekst2033@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2034@PAGE
     add x0, x0, Ltekst2034@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1994@PAGE
-    add x0, x0, Ltekst1994@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2032@PAGE
-    add x0, x0, Ltekst2032@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2033@PAGE
-    add x0, x0, Ltekst2033@PAGEOFF
+    adrp x0, Ltekst1843@PAGE
+    add x0, x0, Ltekst1843@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2035@PAGE
     add x0, x0, Ltekst2035@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1991@PAGE
+    add x0, x0, Ltekst1991@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2036@PAGE
     add x0, x0, Ltekst2036@PAGEOFF
@@ -57912,26 +57770,8 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2039@PAGE
     add x0, x0, Ltekst2039@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2033@PAGE
-    add x0, x0, Ltekst2033@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1993@PAGE
-    add x0, x0, Ltekst1993@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1994@PAGE
-    add x0, x0, Ltekst1994@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2039@PAGE
-    add x0, x0, Ltekst2039@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2033@PAGE
-    add x0, x0, Ltekst2033@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2040@PAGE
     add x0, x0, Ltekst2040@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2037@PAGE
-    add x0, x0, Ltekst2037@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2041@PAGE
     add x0, x0, Ltekst2041@PAGEOFF
@@ -57939,29 +57779,29 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2042@PAGE
     add x0, x0, Ltekst2042@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1998@PAGE
-    add x0, x0, Ltekst1998@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2043@PAGE
     add x0, x0, Ltekst2043@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2044@PAGE
     add x0, x0, Ltekst2044@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1900@PAGE
+    add x0, x0, Ltekst1900@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1901@PAGE
+    add x0, x0, Ltekst1901@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1902@PAGE
+    add x0, x0, Ltekst1902@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1998@PAGE
+    add x0, x0, Ltekst1998@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2045@PAGE
     add x0, x0, Ltekst2045@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1981@PAGE
-    add x0, x0, Ltekst1981@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2001@PAGE
-    add x0, x0, Ltekst2001@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2046@PAGE
     add x0, x0, Ltekst2046@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1976@PAGE
-    add x0, x0, Ltekst1976@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2047@PAGE
     add x0, x0, Ltekst2047@PAGEOFF
@@ -57978,11 +57818,20 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2051@PAGE
     add x0, x0, Ltekst2051@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1980@PAGE
+    add x0, x0, Ltekst1980@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2052@PAGE
     add x0, x0, Ltekst2052@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst0@PAGE
+    add x0, x0, Ltekst0@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2053@PAGE
     add x0, x0, Ltekst2053@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2054@PAGE
     add x0, x0, Ltekst2054@PAGEOFF
@@ -57999,26 +57848,38 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2058@PAGE
     add x0, x0, Ltekst2058@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst2038@PAGE
+    add x0, x0, Ltekst2038@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2059@PAGE
     add x0, x0, Ltekst2059@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst0@PAGE
+    add x0, x0, Ltekst0@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2060@PAGE
     add x0, x0, Ltekst2060@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2061@PAGE
     add x0, x0, Ltekst2061@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1840@PAGE
+    add x0, x0, Ltekst1840@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1841@PAGE
+    add x0, x0, Ltekst1841@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1950@PAGE
+    add x0, x0, Ltekst1950@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2062@PAGE
     add x0, x0, Ltekst2062@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2037@PAGE
-    add x0, x0, Ltekst2037@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2063@PAGE
     add x0, x0, Ltekst2063@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2001@PAGE
-    add x0, x0, Ltekst2001@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2064@PAGE
     add x0, x0, Ltekst2064@PAGEOFF
@@ -58026,29 +57887,11 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2065@PAGE
     add x0, x0, Ltekst2065@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2018@PAGE
-    add x0, x0, Ltekst2018@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1876@PAGE
-    add x0, x0, Ltekst1876@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2019@PAGE
-    add x0, x0, Ltekst2019@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2066@PAGE
     add x0, x0, Ltekst2066@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2067@PAGE
     add x0, x0, Ltekst2067@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2022@PAGE
-    add x0, x0, Ltekst2022@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst0@PAGE
-    add x0, x0, Ltekst0@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2068@PAGE
     add x0, x0, Ltekst2068@PAGEOFF
@@ -58056,20 +57899,11 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2069@PAGE
     add x0, x0, Ltekst2069@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
+    adrp x0, Ltekst1929@PAGE
+    add x0, x0, Ltekst1929@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2070@PAGE
     add x0, x0, Ltekst2070@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1836@PAGE
-    add x0, x0, Ltekst1836@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1837@PAGE
-    add x0, x0, Ltekst1837@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1838@PAGE
-    add x0, x0, Ltekst1838@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2071@PAGE
     add x0, x0, Ltekst2071@PAGEOFF
@@ -58080,41 +57914,26 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2073@PAGE
     add x0, x0, Ltekst2073@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1960@PAGE
-    add x0, x0, Ltekst1960@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2071@PAGE
-    add x0, x0, Ltekst2071@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2074@PAGE
     add x0, x0, Ltekst2074@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1960@PAGE
-    add x0, x0, Ltekst1960@PAGEOFF
+    adrp x0, Ltekst2031@PAGE
+    add x0, x0, Ltekst2031@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2071@PAGE
-    add x0, x0, Ltekst2071@PAGEOFF
+    adrp x0, Ltekst1911@PAGE
+    add x0, x0, Ltekst1911@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1962@PAGE
-    add x0, x0, Ltekst1962@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1963@PAGE
-    add x0, x0, Ltekst1963@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1960@PAGE
-    add x0, x0, Ltekst1960@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1959@PAGE
-    add x0, x0, Ltekst1959@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2075@PAGE
-    add x0, x0, Ltekst2075@PAGEOFF
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst0@PAGE
     add x0, x0, Ltekst0@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
+    adrp x0, Ltekst2075@PAGE
+    add x0, x0, Ltekst2075@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2076@PAGE
     add x0, x0, Ltekst2076@PAGEOFF
@@ -58122,14 +57941,14 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2077@PAGE
     add x0, x0, Ltekst2077@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1841@PAGE
+    add x0, x0, Ltekst1841@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2078@PAGE
     add x0, x0, Ltekst2078@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2079@PAGE
     add x0, x0, Ltekst2079@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1833@PAGE
-    add x0, x0, Ltekst1833@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2080@PAGE
     add x0, x0, Ltekst2080@PAGEOFF
@@ -58137,50 +57956,11 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2081@PAGE
     add x0, x0, Ltekst2081@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1836@PAGE
-    add x0, x0, Ltekst1836@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1837@PAGE
-    add x0, x0, Ltekst1837@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1838@PAGE
-    add x0, x0, Ltekst1838@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2071@PAGE
-    add x0, x0, Ltekst2071@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2072@PAGE
-    add x0, x0, Ltekst2072@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2073@PAGE
-    add x0, x0, Ltekst2073@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1960@PAGE
-    add x0, x0, Ltekst1960@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2071@PAGE
-    add x0, x0, Ltekst2071@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2074@PAGE
-    add x0, x0, Ltekst2074@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1960@PAGE
-    add x0, x0, Ltekst1960@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2071@PAGE
-    add x0, x0, Ltekst2071@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2082@PAGE
     add x0, x0, Ltekst2082@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2083@PAGE
     add x0, x0, Ltekst2083@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1960@PAGE
-    add x0, x0, Ltekst1960@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2071@PAGE
-    add x0, x0, Ltekst2071@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2084@PAGE
     add x0, x0, Ltekst2084@PAGEOFF
@@ -58191,29 +57971,11 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2086@PAGE
     add x0, x0, Ltekst2086@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1960@PAGE
-    add x0, x0, Ltekst1960@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2071@PAGE
-    add x0, x0, Ltekst2071@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2087@PAGE
     add x0, x0, Ltekst2087@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2088@PAGE
     add x0, x0, Ltekst2088@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1960@PAGE
-    add x0, x0, Ltekst1960@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1959@PAGE
-    add x0, x0, Ltekst1959@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2075@PAGE
-    add x0, x0, Ltekst2075@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst0@PAGE
-    add x0, x0, Ltekst0@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2089@PAGE
     add x0, x0, Ltekst2089@PAGEOFF
@@ -58224,32 +57986,20 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2091@PAGE
     add x0, x0, Ltekst2091@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2092@PAGE
     add x0, x0, Ltekst2092@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1836@PAGE
-    add x0, x0, Ltekst1836@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1837@PAGE
-    add x0, x0, Ltekst1837@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2093@PAGE
     add x0, x0, Ltekst2093@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1864@PAGE
-    add x0, x0, Ltekst1864@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2094@PAGE
     add x0, x0, Ltekst2094@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst2090@PAGE
+    add x0, x0, Ltekst2090@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2095@PAGE
     add x0, x0, Ltekst2095@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1867@PAGE
-    add x0, x0, Ltekst1867@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2096@PAGE
     add x0, x0, Ltekst2096@PAGEOFF
@@ -58257,17 +58007,11 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2097@PAGE
     add x0, x0, Ltekst2097@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1870@PAGE
-    add x0, x0, Ltekst1870@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2098@PAGE
     add x0, x0, Ltekst2098@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1848@PAGE
-    add x0, x0, Ltekst1848@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst0@PAGE
     add x0, x0, Ltekst0@PAGEOFF
@@ -58275,8 +58019,8 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2099@PAGE
     add x0, x0, Ltekst2099@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2100@PAGE
     add x0, x0, Ltekst2100@PAGEOFF
@@ -58284,56 +58028,41 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2101@PAGE
     add x0, x0, Ltekst2101@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1903@PAGE
-    add x0, x0, Ltekst1903@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1904@PAGE
-    add x0, x0, Ltekst1904@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1905@PAGE
-    add x0, x0, Ltekst1905@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2102@PAGE
     add x0, x0, Ltekst2102@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2103@PAGE
     add x0, x0, Ltekst2103@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2048@PAGE
-    add x0, x0, Ltekst2048@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2104@PAGE
     add x0, x0, Ltekst2104@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst0@PAGE
-    add x0, x0, Ltekst0@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2105@PAGE
     add x0, x0, Ltekst2105@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2106@PAGE
     add x0, x0, Ltekst2106@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1906@PAGE
-    add x0, x0, Ltekst1906@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1976@PAGE
-    add x0, x0, Ltekst1976@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2107@PAGE
     add x0, x0, Ltekst2107@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1839@PAGE
-    add x0, x0, Ltekst1839@PAGEOFF
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2108@PAGE
     add x0, x0, Ltekst2108@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst0@PAGE
+    add x0, x0, Ltekst0@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2109@PAGE
     add x0, x0, Ltekst2109@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2110@PAGE
     add x0, x0, Ltekst2110@PAGEOFF
@@ -58350,26 +58079,14 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2114@PAGE
     add x0, x0, Ltekst2114@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1860@PAGE
-    add x0, x0, Ltekst1860@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst0@PAGE
-    add x0, x0, Ltekst0@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2115@PAGE
     add x0, x0, Ltekst2115@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2116@PAGE
     add x0, x0, Ltekst2116@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1949@PAGE
-    add x0, x0, Ltekst1949@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1837@PAGE
-    add x0, x0, Ltekst1837@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2117@PAGE
     add x0, x0, Ltekst2117@PAGEOFF
@@ -58377,14 +58094,11 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2118@PAGE
     add x0, x0, Ltekst2118@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1927@PAGE
-    add x0, x0, Ltekst1927@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2119@PAGE
     add x0, x0, Ltekst2119@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1851@PAGE
-    add x0, x0, Ltekst1851@PAGEOFF
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2120@PAGE
     add x0, x0, Ltekst2120@PAGEOFF
@@ -58398,17 +58112,17 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2123@PAGE
     add x0, x0, Ltekst2123@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2124@PAGE
     add x0, x0, Ltekst2124@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst2105@PAGE
+    add x0, x0, Ltekst2105@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2125@PAGE
     add x0, x0, Ltekst2125@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1954@PAGE
-    add x0, x0, Ltekst1954@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2126@PAGE
     add x0, x0, Ltekst2126@PAGEOFF
@@ -58416,62 +58130,38 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2127@PAGE
     add x0, x0, Ltekst2127@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2022@PAGE
-    add x0, x0, Ltekst2022@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst0@PAGE
-    add x0, x0, Ltekst0@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2128@PAGE
     add x0, x0, Ltekst2128@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2129@PAGE
     add x0, x0, Ltekst2129@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1949@PAGE
-    add x0, x0, Ltekst1949@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1837@PAGE
-    add x0, x0, Ltekst1837@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2118@PAGE
-    add x0, x0, Ltekst2118@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1929@PAGE
-    add x0, x0, Ltekst1929@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2130@PAGE
     add x0, x0, Ltekst2130@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1954@PAGE
-    add x0, x0, Ltekst1954@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2131@PAGE
     add x0, x0, Ltekst2131@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst2128@PAGE
+    add x0, x0, Ltekst2128@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2132@PAGE
     add x0, x0, Ltekst2132@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1908@PAGE
-    add x0, x0, Ltekst1908@PAGEOFF
+    adrp x0, Ltekst2130@PAGE
+    add x0, x0, Ltekst2130@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2106@PAGE
+    add x0, x0, Ltekst2106@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2133@PAGE
     add x0, x0, Ltekst2133@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1927@PAGE
-    add x0, x0, Ltekst1927@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1919@PAGE
-    add x0, x0, Ltekst1919@PAGEOFF
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2134@PAGE
     add x0, x0, Ltekst2134@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1954@PAGE
-    add x0, x0, Ltekst1954@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2135@PAGE
     add x0, x0, Ltekst2135@PAGEOFF
@@ -58485,107 +58175,50 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2138@PAGE
     add x0, x0, Ltekst2138@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2022@PAGE
-    add x0, x0, Ltekst2022@PAGEOFF
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2139@PAGE
     add x0, x0, Ltekst2139@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst0@PAGE
-    add x0, x0, Ltekst0@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2140@PAGE
     add x0, x0, Ltekst2140@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2141@PAGE
     add x0, x0, Ltekst2141@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2101@PAGE
-    add x0, x0, Ltekst2101@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1903@PAGE
-    add x0, x0, Ltekst1903@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1904@PAGE
-    add x0, x0, Ltekst1904@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1905@PAGE
-    add x0, x0, Ltekst1905@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1906@PAGE
-    add x0, x0, Ltekst1906@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1907@PAGE
-    add x0, x0, Ltekst1907@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1929@PAGE
-    add x0, x0, Ltekst1929@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1930@PAGE
-    add x0, x0, Ltekst1930@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2142@PAGE
     add x0, x0, Ltekst2142@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1932@PAGE
-    add x0, x0, Ltekst1932@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1933@PAGE
-    add x0, x0, Ltekst1933@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1930@PAGE
-    add x0, x0, Ltekst1930@PAGEOFF
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2143@PAGE
     add x0, x0, Ltekst2143@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1932@PAGE
-    add x0, x0, Ltekst1932@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2144@PAGE
     add x0, x0, Ltekst2144@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1990@PAGE
-    add x0, x0, Ltekst1990@PAGEOFF
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1837@PAGE
-    add x0, x0, Ltekst1837@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1863@PAGE
-    add x0, x0, Ltekst1863@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1991@PAGE
-    add x0, x0, Ltekst1991@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1864@PAGE
-    add x0, x0, Ltekst1864@PAGEOFF
+    adrp x0, Ltekst0@PAGE
+    add x0, x0, Ltekst0@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2145@PAGE
     add x0, x0, Ltekst2145@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2039@PAGE
-    add x0, x0, Ltekst2039@PAGEOFF
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2146@PAGE
     add x0, x0, Ltekst2146@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2003@PAGE
-    add x0, x0, Ltekst2003@PAGEOFF
+    adrp x0, Ltekst1915@PAGE
+    add x0, x0, Ltekst1915@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1997@PAGE
-    add x0, x0, Ltekst1997@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2118@PAGE
-    add x0, x0, Ltekst2118@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1927@PAGE
-    add x0, x0, Ltekst1927@PAGEOFF
+    adrp x0, Ltekst1841@PAGE
+    add x0, x0, Ltekst1841@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2147@PAGE
     add x0, x0, Ltekst2147@PAGEOFF
@@ -58593,23 +58226,41 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2148@PAGE
     add x0, x0, Ltekst2148@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1885@PAGE
-    add x0, x0, Ltekst1885@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2149@PAGE
     add x0, x0, Ltekst2149@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2150@PAGE
     add x0, x0, Ltekst2150@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1946@PAGE
+    add x0, x0, Ltekst1946@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst0@PAGE
+    add x0, x0, Ltekst0@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2151@PAGE
     add x0, x0, Ltekst2151@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2152@PAGE
     add x0, x0, Ltekst2152@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1915@PAGE
+    add x0, x0, Ltekst1915@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1841@PAGE
+    add x0, x0, Ltekst1841@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2153@PAGE
     add x0, x0, Ltekst2153@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1939@PAGE
+    add x0, x0, Ltekst1939@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2154@PAGE
     add x0, x0, Ltekst2154@PAGEOFF
@@ -58617,8 +58268,29 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2155@PAGE
     add x0, x0, Ltekst2155@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1946@PAGE
+    add x0, x0, Ltekst1946@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst0@PAGE
+    add x0, x0, Ltekst0@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2156@PAGE
     add x0, x0, Ltekst2156@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1915@PAGE
+    add x0, x0, Ltekst1915@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1841@PAGE
+    add x0, x0, Ltekst1841@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2154@PAGE
+    add x0, x0, Ltekst2154@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2157@PAGE
     add x0, x0, Ltekst2157@PAGEOFF
@@ -58626,17 +58298,29 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2158@PAGE
     add x0, x0, Ltekst2158@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2123@PAGE
-    add x0, x0, Ltekst2123@PAGEOFF
+    adrp x0, Ltekst2155@PAGE
+    add x0, x0, Ltekst2155@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2148@PAGE
-    add x0, x0, Ltekst2148@PAGEOFF
+    adrp x0, Ltekst1946@PAGE
+    add x0, x0, Ltekst1946@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst0@PAGE
+    add x0, x0, Ltekst0@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2159@PAGE
     add x0, x0, Ltekst2159@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2160@PAGE
     add x0, x0, Ltekst2160@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2111@PAGE
+    add x0, x0, Ltekst2111@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2161@PAGE
     add x0, x0, Ltekst2161@PAGEOFF
@@ -58644,11 +58328,23 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2162@PAGE
     add x0, x0, Ltekst2162@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2163@PAGE
     add x0, x0, Ltekst2163@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2164@PAGE
     add x0, x0, Ltekst2164@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2102@PAGE
+    add x0, x0, Ltekst2102@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1971@PAGE
+    add x0, x0, Ltekst1971@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2104@PAGE
+    add x0, x0, Ltekst2104@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2165@PAGE
     add x0, x0, Ltekst2165@PAGEOFF
@@ -58656,32 +58352,65 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2166@PAGE
     add x0, x0, Ltekst2166@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst2121@PAGE
+    add x0, x0, Ltekst2121@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2167@PAGE
     add x0, x0, Ltekst2167@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2168@PAGE
     add x0, x0, Ltekst2168@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst2162@PAGE
+    add x0, x0, Ltekst2162@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2169@PAGE
     add x0, x0, Ltekst2169@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2117@PAGE
+    add x0, x0, Ltekst2117@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2170@PAGE
     add x0, x0, Ltekst2170@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst2082@PAGE
+    add x0, x0, Ltekst2082@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2162@PAGE
+    add x0, x0, Ltekst2162@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2171@PAGE
     add x0, x0, Ltekst2171@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2167@PAGE
-    add x0, x0, Ltekst2167@PAGEOFF
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2172@PAGE
     add x0, x0, Ltekst2172@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst0@PAGE
+    add x0, x0, Ltekst0@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2173@PAGE
     add x0, x0, Ltekst2173@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2174@PAGE
     add x0, x0, Ltekst2174@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2111@PAGE
+    add x0, x0, Ltekst2111@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2175@PAGE
     add x0, x0, Ltekst2175@PAGEOFF
@@ -58689,11 +58418,8 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2176@PAGE
     add x0, x0, Ltekst2176@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2169@PAGE
-    add x0, x0, Ltekst2169@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2170@PAGE
-    add x0, x0, Ltekst2170@PAGEOFF
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2177@PAGE
     add x0, x0, Ltekst2177@PAGEOFF
@@ -58707,23 +58433,38 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2180@PAGE
     add x0, x0, Ltekst2180@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst2102@PAGE
+    add x0, x0, Ltekst2102@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1971@PAGE
+    add x0, x0, Ltekst1971@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2181@PAGE
     add x0, x0, Ltekst2181@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1899@PAGE
-    add x0, x0, Ltekst1899@PAGEOFF
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2171@PAGE
+    add x0, x0, Ltekst2171@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2172@PAGE
+    add x0, x0, Ltekst2172@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst0@PAGE
+    add x0, x0, Ltekst0@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2182@PAGE
     add x0, x0, Ltekst2182@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1876@PAGE
-    add x0, x0, Ltekst1876@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2019@PAGE
-    add x0, x0, Ltekst2019@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2183@PAGE
     add x0, x0, Ltekst2183@PAGEOFF
@@ -58731,8 +58472,20 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2184@PAGE
     add x0, x0, Ltekst2184@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2022@PAGE
-    add x0, x0, Ltekst2022@PAGEOFF
+    adrp x0, Ltekst1841@PAGE
+    add x0, x0, Ltekst1841@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1950@PAGE
+    add x0, x0, Ltekst1950@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1951@PAGE
+    add x0, x0, Ltekst1951@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2062@PAGE
+    add x0, x0, Ltekst2062@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2063@PAGE
+    add x0, x0, Ltekst2063@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2185@PAGE
     add x0, x0, Ltekst2185@PAGEOFF
@@ -58740,95 +58493,47 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2186@PAGE
     add x0, x0, Ltekst2186@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2022@PAGE
-    add x0, x0, Ltekst2022@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2187@PAGE
     add x0, x0, Ltekst2187@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2185@PAGE
+    add x0, x0, Ltekst2185@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2188@PAGE
     add x0, x0, Ltekst2188@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2022@PAGE
-    add x0, x0, Ltekst2022@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst0@PAGE
-    add x0, x0, Ltekst0@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2189@PAGE
     add x0, x0, Ltekst2189@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2190@PAGE
     add x0, x0, Ltekst2190@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1903@PAGE
-    add x0, x0, Ltekst1903@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1904@PAGE
-    add x0, x0, Ltekst1904@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1905@PAGE
-    add x0, x0, Ltekst1905@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1906@PAGE
-    add x0, x0, Ltekst1906@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1907@PAGE
-    add x0, x0, Ltekst1907@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1929@PAGE
-    add x0, x0, Ltekst1929@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1930@PAGE
-    add x0, x0, Ltekst1930@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2191@PAGE
     add x0, x0, Ltekst2191@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1932@PAGE
-    add x0, x0, Ltekst1932@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1933@PAGE
-    add x0, x0, Ltekst1933@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1930@PAGE
-    add x0, x0, Ltekst1930@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2192@PAGE
     add x0, x0, Ltekst2192@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1932@PAGE
-    add x0, x0, Ltekst1932@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2144@PAGE
-    add x0, x0, Ltekst2144@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1836@PAGE
-    add x0, x0, Ltekst1836@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1837@PAGE
-    add x0, x0, Ltekst1837@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1863@PAGE
-    add x0, x0, Ltekst1863@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2193@PAGE
     add x0, x0, Ltekst2193@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1891@PAGE
+    add x0, x0, Ltekst1891@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2194@PAGE
     add x0, x0, Ltekst2194@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2117@PAGE
-    add x0, x0, Ltekst2117@PAGEOFF
+    adrp x0, Ltekst2153@PAGE
+    add x0, x0, Ltekst2153@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2118@PAGE
-    add x0, x0, Ltekst2118@PAGEOFF
+    adrp x0, Ltekst2062@PAGE
+    add x0, x0, Ltekst2062@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1908@PAGE
-    add x0, x0, Ltekst1908@PAGEOFF
+    adrp x0, Ltekst2187@PAGE
+    add x0, x0, Ltekst2187@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2153@PAGE
+    add x0, x0, Ltekst2153@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2195@PAGE
     add x0, x0, Ltekst2195@PAGEOFF
@@ -58836,20 +58541,11 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2196@PAGE
     add x0, x0, Ltekst2196@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1927@PAGE
-    add x0, x0, Ltekst1927@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2158@PAGE
-    add x0, x0, Ltekst2158@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2197@PAGE
     add x0, x0, Ltekst2197@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2198@PAGE
     add x0, x0, Ltekst2198@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1885@PAGE
-    add x0, x0, Ltekst1885@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2199@PAGE
     add x0, x0, Ltekst2199@PAGEOFF
@@ -58857,14 +58553,11 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2200@PAGE
     add x0, x0, Ltekst2200@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2151@PAGE
-    add x0, x0, Ltekst2151@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2201@PAGE
     add x0, x0, Ltekst2201@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2153@PAGE
-    add x0, x0, Ltekst2153@PAGEOFF
+    adrp x0, Ltekst2065@PAGE
+    add x0, x0, Ltekst2065@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2202@PAGE
     add x0, x0, Ltekst2202@PAGEOFF
@@ -58872,38 +58565,38 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2203@PAGE
     add x0, x0, Ltekst2203@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1876@PAGE
-    add x0, x0, Ltekst1876@PAGEOFF
+    adrp x0, Ltekst2067@PAGE
+    add x0, x0, Ltekst2067@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1848@PAGE
-    add x0, x0, Ltekst1848@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
+    adrp x0, Ltekst2068@PAGE
+    add x0, x0, Ltekst2068@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2204@PAGE
     add x0, x0, Ltekst2204@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1929@PAGE
+    add x0, x0, Ltekst1929@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2205@PAGE
     add x0, x0, Ltekst2205@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2022@PAGE
-    add x0, x0, Ltekst2022@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2206@PAGE
     add x0, x0, Ltekst2206@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst2072@PAGE
+    add x0, x0, Ltekst2072@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2207@PAGE
     add x0, x0, Ltekst2207@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1872@PAGE
-    add x0, x0, Ltekst1872@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2208@PAGE
     add x0, x0, Ltekst2208@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2022@PAGE
-    add x0, x0, Ltekst2022@PAGEOFF
+    adrp x0, Ltekst2072@PAGE
+    add x0, x0, Ltekst2072@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2073@PAGE
+    add x0, x0, Ltekst2073@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2209@PAGE
     add x0, x0, Ltekst2209@PAGEOFF
@@ -58911,65 +58604,74 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2210@PAGE
     add x0, x0, Ltekst2210@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2022@PAGE
-    add x0, x0, Ltekst2022@PAGEOFF
+    adrp x0, Ltekst2031@PAGE
+    add x0, x0, Ltekst2031@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2211@PAGE
     add x0, x0, Ltekst2211@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2212@PAGE
     add x0, x0, Ltekst2212@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2022@PAGE
-    add x0, x0, Ltekst2022@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst0@PAGE
-    add x0, x0, Ltekst0@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2213@PAGE
     add x0, x0, Ltekst2213@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2214@PAGE
     add x0, x0, Ltekst2214@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1990@PAGE
-    add x0, x0, Ltekst1990@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1837@PAGE
-    add x0, x0, Ltekst1837@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1863@PAGE
-    add x0, x0, Ltekst1863@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1991@PAGE
-    add x0, x0, Ltekst1991@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1864@PAGE
-    add x0, x0, Ltekst1864@PAGEOFF
+    adrp x0, Ltekst0@PAGE
+    add x0, x0, Ltekst0@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2215@PAGE
     add x0, x0, Ltekst2215@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2007@PAGE
-    add x0, x0, Ltekst2007@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2216@PAGE
     add x0, x0, Ltekst2216@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2217@PAGE
     add x0, x0, Ltekst2217@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst2184@PAGE
+    add x0, x0, Ltekst2184@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1841@PAGE
+    add x0, x0, Ltekst1841@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1950@PAGE
+    add x0, x0, Ltekst1950@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1951@PAGE
+    add x0, x0, Ltekst1951@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2062@PAGE
+    add x0, x0, Ltekst2062@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2063@PAGE
+    add x0, x0, Ltekst2063@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2218@PAGE
     add x0, x0, Ltekst2218@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst2185@PAGE
+    add x0, x0, Ltekst2185@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2186@PAGE
+    add x0, x0, Ltekst2186@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2187@PAGE
+    add x0, x0, Ltekst2187@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2185@PAGE
+    add x0, x0, Ltekst2185@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2219@PAGE
     add x0, x0, Ltekst2219@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1970@PAGE
-    add x0, x0, Ltekst1970@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2220@PAGE
     add x0, x0, Ltekst2220@PAGEOFF
@@ -58977,17 +58679,29 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2221@PAGE
     add x0, x0, Ltekst2221@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst2190@PAGE
+    add x0, x0, Ltekst2190@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2222@PAGE
     add x0, x0, Ltekst2222@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2186@PAGE
+    add x0, x0, Ltekst2186@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2187@PAGE
+    add x0, x0, Ltekst2187@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2222@PAGE
+    add x0, x0, Ltekst2222@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2188@PAGE
+    add x0, x0, Ltekst2188@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2223@PAGE
     add x0, x0, Ltekst2223@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2208@PAGE
-    add x0, x0, Ltekst2208@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1993@PAGE
-    add x0, x0, Ltekst1993@PAGEOFF
+    adrp x0, Ltekst2190@PAGE
+    add x0, x0, Ltekst2190@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2224@PAGE
     add x0, x0, Ltekst2224@PAGEOFF
@@ -58995,20 +58709,17 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2225@PAGE
     add x0, x0, Ltekst2225@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2221@PAGE
-    add x0, x0, Ltekst2221@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2208@PAGE
-    add x0, x0, Ltekst2208@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1993@PAGE
-    add x0, x0, Ltekst1993@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2226@PAGE
     add x0, x0, Ltekst2226@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2114@PAGE
-    add x0, x0, Ltekst2114@PAGEOFF
+    adrp x0, Ltekst2187@PAGE
+    add x0, x0, Ltekst2187@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2224@PAGE
+    add x0, x0, Ltekst2224@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2225@PAGE
+    add x0, x0, Ltekst2225@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2227@PAGE
     add x0, x0, Ltekst2227@PAGEOFF
@@ -59016,44 +58727,44 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2228@PAGE
     add x0, x0, Ltekst2228@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst2009@PAGE
+    add x0, x0, Ltekst2009@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2229@PAGE
     add x0, x0, Ltekst2229@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2208@PAGE
-    add x0, x0, Ltekst2208@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2230@PAGE
     add x0, x0, Ltekst2230@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1876@PAGE
-    add x0, x0, Ltekst1876@PAGEOFF
+    adrp x0, Ltekst2225@PAGE
+    add x0, x0, Ltekst2225@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2019@PAGE
-    add x0, x0, Ltekst2019@PAGEOFF
+    adrp x0, Ltekst2186@PAGE
+    add x0, x0, Ltekst2186@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
+    adrp x0, Ltekst2187@PAGE
+    add x0, x0, Ltekst2187@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2230@PAGE
+    add x0, x0, Ltekst2230@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2225@PAGE
+    add x0, x0, Ltekst2225@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2231@PAGE
     add x0, x0, Ltekst2231@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst2009@PAGE
+    add x0, x0, Ltekst2009@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2232@PAGE
     add x0, x0, Ltekst2232@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2233@PAGE
     add x0, x0, Ltekst2233@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1836@PAGE
-    add x0, x0, Ltekst1836@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1837@PAGE
-    add x0, x0, Ltekst1837@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1863@PAGE
-    add x0, x0, Ltekst1863@PAGEOFF
+    adrp x0, Ltekst2191@PAGE
+    add x0, x0, Ltekst2191@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2234@PAGE
     add x0, x0, Ltekst2234@PAGEOFF
@@ -59064,65 +58775,23 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2236@PAGE
     add x0, x0, Ltekst2236@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2095@PAGE
-    add x0, x0, Ltekst2095@PAGEOFF
+    adrp x0, Ltekst2175@PAGE
+    add x0, x0, Ltekst2175@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1867@PAGE
-    add x0, x0, Ltekst1867@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1868@PAGE
-    add x0, x0, Ltekst1868@PAGEOFF
+    adrp x0, Ltekst1891@PAGE
+    add x0, x0, Ltekst1891@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2237@PAGE
     add x0, x0, Ltekst2237@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1870@PAGE
-    add x0, x0, Ltekst1870@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1876@PAGE
-    add x0, x0, Ltekst1876@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1848@PAGE
-    add x0, x0, Ltekst1848@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst0@PAGE
-    add x0, x0, Ltekst0@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
+    adrp x0, Ltekst2170@PAGE
+    add x0, x0, Ltekst2170@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2238@PAGE
     add x0, x0, Ltekst2238@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1949@PAGE
-    add x0, x0, Ltekst1949@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1837@PAGE
-    add x0, x0, Ltekst1837@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2118@PAGE
-    add x0, x0, Ltekst2118@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2239@PAGE
     add x0, x0, Ltekst2239@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2125@PAGE
-    add x0, x0, Ltekst2125@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1954@PAGE
-    add x0, x0, Ltekst1954@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst0@PAGE
-    add x0, x0, Ltekst0@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2240@PAGE
     add x0, x0, Ltekst2240@PAGEOFF
@@ -59130,53 +58799,20 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2241@PAGE
     add x0, x0, Ltekst2241@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1871@PAGE
-    add x0, x0, Ltekst1871@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2242@PAGE
     add x0, x0, Ltekst2242@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst0@PAGE
-    add x0, x0, Ltekst0@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2243@PAGE
     add x0, x0, Ltekst2243@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2241@PAGE
-    add x0, x0, Ltekst2241@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1871@PAGE
-    add x0, x0, Ltekst1871@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2244@PAGE
     add x0, x0, Ltekst2244@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1839@PAGE
-    add x0, x0, Ltekst1839@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2245@PAGE
     add x0, x0, Ltekst2245@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2246@PAGE
     add x0, x0, Ltekst2246@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2241@PAGE
-    add x0, x0, Ltekst2241@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1871@PAGE
-    add x0, x0, Ltekst1871@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2247@PAGE
     add x0, x0, Ltekst2247@PAGEOFF
@@ -59184,131 +58820,80 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2248@PAGE
     add x0, x0, Ltekst2248@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2125@PAGE
-    add x0, x0, Ltekst2125@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst0@PAGE
-    add x0, x0, Ltekst0@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2249@PAGE
     add x0, x0, Ltekst2249@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2241@PAGE
-    add x0, x0, Ltekst2241@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2250@PAGE
     add x0, x0, Ltekst2250@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1871@PAGE
-    add x0, x0, Ltekst1871@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2251@PAGE
     add x0, x0, Ltekst2251@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1839@PAGE
-    add x0, x0, Ltekst1839@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst0@PAGE
-    add x0, x0, Ltekst0@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
+    adrp x0, Ltekst1879@PAGE
+    add x0, x0, Ltekst1879@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2252@PAGE
     add x0, x0, Ltekst2252@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst2009@PAGE
+    add x0, x0, Ltekst2009@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2253@PAGE
     add x0, x0, Ltekst2253@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1891@PAGE
+    add x0, x0, Ltekst1891@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2254@PAGE
     add x0, x0, Ltekst2254@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2248@PAGE
-    add x0, x0, Ltekst2248@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2125@PAGE
-    add x0, x0, Ltekst2125@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst0@PAGE
-    add x0, x0, Ltekst0@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2255@PAGE
     add x0, x0, Ltekst2255@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1836@PAGE
-    add x0, x0, Ltekst1836@PAGEOFF
+    adrp x0, Ltekst2210@PAGE
+    add x0, x0, Ltekst2210@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1837@PAGE
-    add x0, x0, Ltekst1837@PAGEOFF
+    adrp x0, Ltekst2031@PAGE
+    add x0, x0, Ltekst2031@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2093@PAGE
-    add x0, x0, Ltekst2093@PAGEOFF
+    adrp x0, Ltekst2211@PAGE
+    add x0, x0, Ltekst2211@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2234@PAGE
-    add x0, x0, Ltekst2234@PAGEOFF
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2256@PAGE
     add x0, x0, Ltekst2256@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1867@PAGE
-    add x0, x0, Ltekst1867@PAGEOFF
+    adrp x0, Ltekst2257@PAGE
+    add x0, x0, Ltekst2257@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2096@PAGE
-    add x0, x0, Ltekst2096@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1869@PAGE
-    add x0, x0, Ltekst1869@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1870@PAGE
-    add x0, x0, Ltekst1870@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2098@PAGE
-    add x0, x0, Ltekst2098@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1848@PAGE
-    add x0, x0, Ltekst1848@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
+    adrp x0, Ltekst2214@PAGE
+    add x0, x0, Ltekst2214@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst0@PAGE
     add x0, x0, Ltekst0@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2257@PAGE
-    add x0, x0, Ltekst2257@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2258@PAGE
     add x0, x0, Ltekst2258@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2241@PAGE
-    add x0, x0, Ltekst2241@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2259@PAGE
     add x0, x0, Ltekst2259@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2260@PAGE
     add x0, x0, Ltekst2260@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1871@PAGE
-    add x0, x0, Ltekst1871@PAGEOFF
+    adrp x0, Ltekst1840@PAGE
+    add x0, x0, Ltekst1840@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1841@PAGE
+    add x0, x0, Ltekst1841@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1844@PAGE
+    add x0, x0, Ltekst1844@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2261@PAGE
     add x0, x0, Ltekst2261@PAGEOFF
@@ -59319,41 +58904,56 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2263@PAGE
     add x0, x0, Ltekst2263@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst2155@PAGE
+    add x0, x0, Ltekst2155@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2261@PAGE
+    add x0, x0, Ltekst2261@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1887@PAGE
+    add x0, x0, Ltekst1887@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2155@PAGE
+    add x0, x0, Ltekst2155@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2261@PAGE
+    add x0, x0, Ltekst2261@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2157@PAGE
+    add x0, x0, Ltekst2157@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2158@PAGE
+    add x0, x0, Ltekst2158@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2155@PAGE
+    add x0, x0, Ltekst2155@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2154@PAGE
+    add x0, x0, Ltekst2154@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2264@PAGE
     add x0, x0, Ltekst2264@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst0@PAGE
+    add x0, x0, Ltekst0@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2265@PAGE
     add x0, x0, Ltekst2265@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst0@PAGE
-    add x0, x0, Ltekst0@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2266@PAGE
     add x0, x0, Ltekst2266@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2267@PAGE
     add x0, x0, Ltekst2267@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2248@PAGE
-    add x0, x0, Ltekst2248@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2125@PAGE
-    add x0, x0, Ltekst2125@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst0@PAGE
-    add x0, x0, Ltekst0@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2268@PAGE
     add x0, x0, Ltekst2268@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1847@PAGE
+    add x0, x0, Ltekst1847@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2269@PAGE
     add x0, x0, Ltekst2269@PAGEOFF
@@ -59361,32 +58961,50 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2270@PAGE
     add x0, x0, Ltekst2270@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2253@PAGE
-    add x0, x0, Ltekst2253@PAGEOFF
+    adrp x0, Ltekst1840@PAGE
+    add x0, x0, Ltekst1840@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2248@PAGE
-    add x0, x0, Ltekst2248@PAGEOFF
+    adrp x0, Ltekst1841@PAGE
+    add x0, x0, Ltekst1841@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2125@PAGE
-    add x0, x0, Ltekst2125@PAGEOFF
+    adrp x0, Ltekst1844@PAGE
+    add x0, x0, Ltekst1844@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
+    adrp x0, Ltekst2261@PAGE
+    add x0, x0, Ltekst2261@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst0@PAGE
-    add x0, x0, Ltekst0@PAGEOFF
+    adrp x0, Ltekst2262@PAGE
+    add x0, x0, Ltekst2262@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2263@PAGE
+    add x0, x0, Ltekst2263@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2155@PAGE
+    add x0, x0, Ltekst2155@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2261@PAGE
+    add x0, x0, Ltekst2261@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1887@PAGE
+    add x0, x0, Ltekst1887@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2155@PAGE
+    add x0, x0, Ltekst2155@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2261@PAGE
+    add x0, x0, Ltekst2261@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2271@PAGE
     add x0, x0, Ltekst2271@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2272@PAGE
     add x0, x0, Ltekst2272@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1981@PAGE
-    add x0, x0, Ltekst1981@PAGEOFF
+    adrp x0, Ltekst2155@PAGE
+    add x0, x0, Ltekst2155@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2261@PAGE
+    add x0, x0, Ltekst2261@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2273@PAGE
     add x0, x0, Ltekst2273@PAGEOFF
@@ -59394,14 +59012,32 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2274@PAGE
     add x0, x0, Ltekst2274@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1963@PAGE
+    add x0, x0, Ltekst1963@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2155@PAGE
+    add x0, x0, Ltekst2155@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2261@PAGE
+    add x0, x0, Ltekst2261@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2275@PAGE
     add x0, x0, Ltekst2275@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2276@PAGE
     add x0, x0, Ltekst2276@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1987@PAGE
-    add x0, x0, Ltekst1987@PAGEOFF
+    adrp x0, Ltekst2155@PAGE
+    add x0, x0, Ltekst2155@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2154@PAGE
+    add x0, x0, Ltekst2154@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2264@PAGE
+    add x0, x0, Ltekst2264@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst0@PAGE
+    add x0, x0, Ltekst0@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2277@PAGE
     add x0, x0, Ltekst2277@PAGEOFF
@@ -59412,17 +59048,23 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2279@PAGE
     add x0, x0, Ltekst2279@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2114@PAGE
-    add x0, x0, Ltekst2114@PAGEOFF
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2280@PAGE
     add x0, x0, Ltekst2280@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1840@PAGE
+    add x0, x0, Ltekst1840@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1841@PAGE
+    add x0, x0, Ltekst1841@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2281@PAGE
     add x0, x0, Ltekst2281@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
+    adrp x0, Ltekst2062@PAGE
+    add x0, x0, Ltekst2062@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2282@PAGE
     add x0, x0, Ltekst2282@PAGEOFF
@@ -59430,23 +59072,35 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2283@PAGE
     add x0, x0, Ltekst2283@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst2065@PAGE
+    add x0, x0, Ltekst2065@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2284@PAGE
     add x0, x0, Ltekst2284@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2285@PAGE
     add x0, x0, Ltekst2285@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1833@PAGE
-    add x0, x0, Ltekst1833@PAGEOFF
+    adrp x0, Ltekst2068@PAGE
+    add x0, x0, Ltekst2068@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2286@PAGE
     add x0, x0, Ltekst2286@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1911@PAGE
+    add x0, x0, Ltekst1911@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst0@PAGE
+    add x0, x0, Ltekst0@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2287@PAGE
     add x0, x0, Ltekst2287@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2119@PAGE
-    add x0, x0, Ltekst2119@PAGEOFF
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2288@PAGE
     add x0, x0, Ltekst2288@PAGEOFF
@@ -59454,26 +59108,50 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2289@PAGE
     add x0, x0, Ltekst2289@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst2101@PAGE
+    add x0, x0, Ltekst2101@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2102@PAGE
+    add x0, x0, Ltekst2102@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2103@PAGE
+    add x0, x0, Ltekst2103@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2290@PAGE
     add x0, x0, Ltekst2290@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2291@PAGE
     add x0, x0, Ltekst2291@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst2239@PAGE
+    add x0, x0, Ltekst2239@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2292@PAGE
     add x0, x0, Ltekst2292@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst0@PAGE
+    add x0, x0, Ltekst0@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2293@PAGE
     add x0, x0, Ltekst2293@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2294@PAGE
     add x0, x0, Ltekst2294@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1958@PAGE
-    add x0, x0, Ltekst1958@PAGEOFF
+    adrp x0, Ltekst2104@PAGE
+    add x0, x0, Ltekst2104@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2170@PAGE
+    add x0, x0, Ltekst2170@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2295@PAGE
     add x0, x0, Ltekst2295@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1940@PAGE
+    add x0, x0, Ltekst1940@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2296@PAGE
     add x0, x0, Ltekst2296@PAGEOFF
@@ -59484,77 +59162,53 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2298@PAGE
     add x0, x0, Ltekst2298@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2122@PAGE
-    add x0, x0, Ltekst2122@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2296@PAGE
-    add x0, x0, Ltekst2296@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2297@PAGE
-    add x0, x0, Ltekst2297@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2299@PAGE
     add x0, x0, Ltekst2299@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2300@PAGE
     add x0, x0, Ltekst2300@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2022@PAGE
-    add x0, x0, Ltekst2022@PAGEOFF
+    adrp x0, Ltekst2301@PAGE
+    add x0, x0, Ltekst2301@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1980@PAGE
+    add x0, x0, Ltekst1980@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2059@PAGE
+    add x0, x0, Ltekst2059@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst0@PAGE
     add x0, x0, Ltekst0@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2301@PAGE
-    add x0, x0, Ltekst2301@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2302@PAGE
     add x0, x0, Ltekst2302@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2283@PAGE
-    add x0, x0, Ltekst2283@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2284@PAGE
-    add x0, x0, Ltekst2284@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2285@PAGE
-    add x0, x0, Ltekst2285@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1833@PAGE
-    add x0, x0, Ltekst1833@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2286@PAGE
-    add x0, x0, Ltekst2286@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2287@PAGE
-    add x0, x0, Ltekst2287@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2130@PAGE
-    add x0, x0, Ltekst2130@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2295@PAGE
-    add x0, x0, Ltekst2295@PAGEOFF
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2303@PAGE
     add x0, x0, Ltekst2303@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1915@PAGE
+    add x0, x0, Ltekst1915@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1841@PAGE
+    add x0, x0, Ltekst1841@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2304@PAGE
     add x0, x0, Ltekst2304@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2122@PAGE
-    add x0, x0, Ltekst2122@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2145@PAGE
-    add x0, x0, Ltekst2145@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2305@PAGE
     add x0, x0, Ltekst2305@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst2125@PAGE
+    add x0, x0, Ltekst2125@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2306@PAGE
     add x0, x0, Ltekst2306@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2074@PAGE
+    add x0, x0, Ltekst2074@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2307@PAGE
     add x0, x0, Ltekst2307@PAGEOFF
@@ -59571,92 +59225,80 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2311@PAGE
     add x0, x0, Ltekst2311@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2297@PAGE
-    add x0, x0, Ltekst2297@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2299@PAGE
-    add x0, x0, Ltekst2299@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2300@PAGE
-    add x0, x0, Ltekst2300@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2022@PAGE
-    add x0, x0, Ltekst2022@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst0@PAGE
-    add x0, x0, Ltekst0@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2312@PAGE
     add x0, x0, Ltekst2312@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
+    adrp x0, Ltekst1946@PAGE
+    add x0, x0, Ltekst1946@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2313@PAGE
     add x0, x0, Ltekst2313@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2283@PAGE
-    add x0, x0, Ltekst2283@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2284@PAGE
-    add x0, x0, Ltekst2284@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2285@PAGE
-    add x0, x0, Ltekst2285@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1833@PAGE
-    add x0, x0, Ltekst1833@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2286@PAGE
-    add x0, x0, Ltekst2286@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2314@PAGE
     add x0, x0, Ltekst2314@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2122@PAGE
-    add x0, x0, Ltekst2122@PAGEOFF
+    adrp x0, Ltekst2214@PAGE
+    add x0, x0, Ltekst2214@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst0@PAGE
+    add x0, x0, Ltekst0@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2315@PAGE
     add x0, x0, Ltekst2315@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2316@PAGE
     add x0, x0, Ltekst2316@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1915@PAGE
+    add x0, x0, Ltekst1915@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1841@PAGE
+    add x0, x0, Ltekst1841@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2305@PAGE
+    add x0, x0, Ltekst2305@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2127@PAGE
+    add x0, x0, Ltekst2127@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2317@PAGE
     add x0, x0, Ltekst2317@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1946@PAGE
+    add x0, x0, Ltekst1946@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2318@PAGE
     add x0, x0, Ltekst2318@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2022@PAGE
-    add x0, x0, Ltekst2022@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2319@PAGE
     add x0, x0, Ltekst2319@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
+    adrp x0, Ltekst2106@PAGE
+    add x0, x0, Ltekst2106@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2320@PAGE
     add x0, x0, Ltekst2320@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2078@PAGE
-    add x0, x0, Ltekst2078@PAGEOFF
+    adrp x0, Ltekst2125@PAGE
+    add x0, x0, Ltekst2125@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2079@PAGE
-    add x0, x0, Ltekst2079@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1833@PAGE
-    add x0, x0, Ltekst1833@PAGEOFF
+    adrp x0, Ltekst2117@PAGE
+    add x0, x0, Ltekst2117@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2321@PAGE
     add x0, x0, Ltekst2321@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1946@PAGE
+    add x0, x0, Ltekst1946@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2322@PAGE
     add x0, x0, Ltekst2322@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1850@PAGE
-    add x0, x0, Ltekst1850@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2323@PAGE
     add x0, x0, Ltekst2323@PAGEOFF
@@ -59667,92 +59309,125 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2325@PAGE
     add x0, x0, Ltekst2325@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2326@PAGE
-    add x0, x0, Ltekst2326@PAGEOFF
+    adrp x0, Ltekst2214@PAGE
+    add x0, x0, Ltekst2214@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2327@PAGE
-    add x0, x0, Ltekst2327@PAGEOFF
+    adrp x0, Ltekst1937@PAGE
+    add x0, x0, Ltekst1937@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2328@PAGE
-    add x0, x0, Ltekst2328@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2329@PAGE
-    add x0, x0, Ltekst2329@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2330@PAGE
-    add x0, x0, Ltekst2330@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2208@PAGE
-    add x0, x0, Ltekst2208@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2331@PAGE
-    add x0, x0, Ltekst2331@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2332@PAGE
-    add x0, x0, Ltekst2332@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2333@PAGE
-    add x0, x0, Ltekst2333@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1903@PAGE
-    add x0, x0, Ltekst1903@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1904@PAGE
-    add x0, x0, Ltekst1904@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1905@PAGE
-    add x0, x0, Ltekst1905@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1906@PAGE
-    add x0, x0, Ltekst1906@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1907@PAGE
-    add x0, x0, Ltekst1907@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2334@PAGE
-    add x0, x0, Ltekst2334@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1909@PAGE
-    add x0, x0, Ltekst1909@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1910@PAGE
-    add x0, x0, Ltekst1910@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst0@PAGE
     add x0, x0, Ltekst0@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst2326@PAGE
+    add x0, x0, Ltekst2326@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2327@PAGE
+    add x0, x0, Ltekst2327@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2289@PAGE
+    add x0, x0, Ltekst2289@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2101@PAGE
+    add x0, x0, Ltekst2101@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2102@PAGE
+    add x0, x0, Ltekst2102@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2103@PAGE
+    add x0, x0, Ltekst2103@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2104@PAGE
+    add x0, x0, Ltekst2104@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2105@PAGE
+    add x0, x0, Ltekst2105@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2127@PAGE
+    add x0, x0, Ltekst2127@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2128@PAGE
+    add x0, x0, Ltekst2128@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2328@PAGE
+    add x0, x0, Ltekst2328@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2130@PAGE
+    add x0, x0, Ltekst2130@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2131@PAGE
+    add x0, x0, Ltekst2131@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2128@PAGE
+    add x0, x0, Ltekst2128@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2329@PAGE
+    add x0, x0, Ltekst2329@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2130@PAGE
+    add x0, x0, Ltekst2130@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2330@PAGE
+    add x0, x0, Ltekst2330@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2184@PAGE
+    add x0, x0, Ltekst2184@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1841@PAGE
+    add x0, x0, Ltekst1841@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1950@PAGE
+    add x0, x0, Ltekst1950@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1951@PAGE
+    add x0, x0, Ltekst1951@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2062@PAGE
+    add x0, x0, Ltekst2062@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2331@PAGE
+    add x0, x0, Ltekst2331@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2230@PAGE
+    add x0, x0, Ltekst2230@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2332@PAGE
+    add x0, x0, Ltekst2332@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2195@PAGE
+    add x0, x0, Ltekst2195@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2190@PAGE
+    add x0, x0, Ltekst2190@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2305@PAGE
+    add x0, x0, Ltekst2305@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2125@PAGE
+    add x0, x0, Ltekst2125@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2333@PAGE
+    add x0, x0, Ltekst2333@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2334@PAGE
+    add x0, x0, Ltekst2334@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2083@PAGE
+    add x0, x0, Ltekst2083@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2335@PAGE
     add x0, x0, Ltekst2335@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2336@PAGE
     add x0, x0, Ltekst2336@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1982@PAGE
-    add x0, x0, Ltekst1982@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1913@PAGE
-    add x0, x0, Ltekst1913@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1880@PAGE
-    add x0, x0, Ltekst1880@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2337@PAGE
     add x0, x0, Ltekst2337@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2338@PAGE
     add x0, x0, Ltekst2338@PAGEOFF
@@ -59760,59 +59435,26 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2339@PAGE
     add x0, x0, Ltekst2339@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1904@PAGE
-    add x0, x0, Ltekst1904@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2340@PAGE
     add x0, x0, Ltekst2340@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2337@PAGE
-    add x0, x0, Ltekst2337@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2341@PAGE
     add x0, x0, Ltekst2341@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1907@PAGE
-    add x0, x0, Ltekst1907@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2334@PAGE
-    add x0, x0, Ltekst2334@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1919@PAGE
-    add x0, x0, Ltekst1919@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1973@PAGE
-    add x0, x0, Ltekst1973@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2342@PAGE
     add x0, x0, Ltekst2342@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst0@PAGE
-    add x0, x0, Ltekst0@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2343@PAGE
     add x0, x0, Ltekst2343@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2344@PAGE
     add x0, x0, Ltekst2344@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1836@PAGE
-    add x0, x0, Ltekst1836@PAGEOFF
+    adrp x0, Ltekst2310@PAGE
+    add x0, x0, Ltekst2310@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1837@PAGE
-    add x0, x0, Ltekst1837@PAGEOFF
+    adrp x0, Ltekst2334@PAGE
+    add x0, x0, Ltekst2334@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2345@PAGE
     add x0, x0, Ltekst2345@PAGEOFF
@@ -59820,14 +59462,8 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2346@PAGE
     add x0, x0, Ltekst2346@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1867@PAGE
-    add x0, x0, Ltekst1867@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2347@PAGE
     add x0, x0, Ltekst2347@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1870@PAGE
-    add x0, x0, Ltekst1870@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2348@PAGE
     add x0, x0, Ltekst2348@PAGEOFF
@@ -59835,56 +59471,17 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2349@PAGE
     add x0, x0, Ltekst2349@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1848@PAGE
-    add x0, x0, Ltekst1848@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst0@PAGE
-    add x0, x0, Ltekst0@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2350@PAGE
     add x0, x0, Ltekst2350@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2351@PAGE
     add x0, x0, Ltekst2351@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1990@PAGE
-    add x0, x0, Ltekst1990@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1837@PAGE
-    add x0, x0, Ltekst1837@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1863@PAGE
-    add x0, x0, Ltekst1863@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1991@PAGE
-    add x0, x0, Ltekst1991@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1864@PAGE
-    add x0, x0, Ltekst1864@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1865@PAGE
-    add x0, x0, Ltekst1865@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2352@PAGE
     add x0, x0, Ltekst2352@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2030@PAGE
-    add x0, x0, Ltekst2030@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2353@PAGE
     add x0, x0, Ltekst2353@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1994@PAGE
-    add x0, x0, Ltekst1994@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2030@PAGE
-    add x0, x0, Ltekst2030@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2354@PAGE
     add x0, x0, Ltekst2354@PAGEOFF
@@ -59892,29 +59489,14 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2355@PAGE
     add x0, x0, Ltekst2355@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1997@PAGE
-    add x0, x0, Ltekst1997@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2039@PAGE
-    add x0, x0, Ltekst2039@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2356@PAGE
-    add x0, x0, Ltekst2356@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2353@PAGE
-    add x0, x0, Ltekst2353@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1994@PAGE
-    add x0, x0, Ltekst1994@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2039@PAGE
-    add x0, x0, Ltekst2039@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2356@PAGE
     add x0, x0, Ltekst2356@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2357@PAGE
     add x0, x0, Ltekst2357@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2353@PAGE
+    add x0, x0, Ltekst2353@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2358@PAGE
     add x0, x0, Ltekst2358@PAGEOFF
@@ -59931,6 +59513,12 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2362@PAGE
     add x0, x0, Ltekst2362@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst2355@PAGE
+    add x0, x0, Ltekst2355@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2356@PAGE
+    add x0, x0, Ltekst2356@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2363@PAGE
     add x0, x0, Ltekst2363@PAGEOFF
     str x0, [sp, #-16]!
@@ -59946,23 +59534,29 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2367@PAGE
     add x0, x0, Ltekst2367@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2366@PAGE
-    add x0, x0, Ltekst2366@PAGEOFF
+    adrp x0, Ltekst2097@PAGE
+    add x0, x0, Ltekst2097@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2368@PAGE
     add x0, x0, Ltekst2368@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2366@PAGE
-    add x0, x0, Ltekst2366@PAGEOFF
+    adrp x0, Ltekst2031@PAGE
+    add x0, x0, Ltekst2031@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2211@PAGE
+    add x0, x0, Ltekst2211@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2369@PAGE
     add x0, x0, Ltekst2369@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2366@PAGE
-    add x0, x0, Ltekst2366@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2370@PAGE
     add x0, x0, Ltekst2370@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2214@PAGE
+    add x0, x0, Ltekst2214@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2371@PAGE
     add x0, x0, Ltekst2371@PAGEOFF
@@ -59970,50 +59564,80 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2372@PAGE
     add x0, x0, Ltekst2372@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2125@PAGE
-    add x0, x0, Ltekst2125@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2156@PAGE
-    add x0, x0, Ltekst2156@PAGEOFF
+    adrp x0, Ltekst2214@PAGE
+    add x0, x0, Ltekst2214@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2373@PAGE
     add x0, x0, Ltekst2373@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2032@PAGE
-    add x0, x0, Ltekst2032@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2356@PAGE
-    add x0, x0, Ltekst2356@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2374@PAGE
     add x0, x0, Ltekst2374@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1994@PAGE
-    add x0, x0, Ltekst1994@PAGEOFF
+    adrp x0, Ltekst2214@PAGE
+    add x0, x0, Ltekst2214@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2032@PAGE
-    add x0, x0, Ltekst2032@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2356@PAGE
-    add x0, x0, Ltekst2356@PAGEOFF
+    adrp x0, Ltekst0@PAGE
+    add x0, x0, Ltekst0@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2375@PAGE
     add x0, x0, Ltekst2375@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2376@PAGE
     add x0, x0, Ltekst2376@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2357@PAGE
-    add x0, x0, Ltekst2357@PAGEOFF
+    adrp x0, Ltekst2101@PAGE
+    add x0, x0, Ltekst2101@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2102@PAGE
+    add x0, x0, Ltekst2102@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2103@PAGE
+    add x0, x0, Ltekst2103@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2104@PAGE
+    add x0, x0, Ltekst2104@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2105@PAGE
+    add x0, x0, Ltekst2105@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2127@PAGE
+    add x0, x0, Ltekst2127@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2128@PAGE
+    add x0, x0, Ltekst2128@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2377@PAGE
     add x0, x0, Ltekst2377@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst2130@PAGE
+    add x0, x0, Ltekst2130@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2131@PAGE
+    add x0, x0, Ltekst2131@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2128@PAGE
+    add x0, x0, Ltekst2128@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2378@PAGE
     add x0, x0, Ltekst2378@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2360@PAGE
-    add x0, x0, Ltekst2360@PAGEOFF
+    adrp x0, Ltekst2130@PAGE
+    add x0, x0, Ltekst2130@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2330@PAGE
+    add x0, x0, Ltekst2330@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1840@PAGE
+    add x0, x0, Ltekst1840@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1841@PAGE
+    add x0, x0, Ltekst1841@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1950@PAGE
+    add x0, x0, Ltekst1950@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2379@PAGE
     add x0, x0, Ltekst2379@PAGEOFF
@@ -60021,11 +59645,26 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2380@PAGE
     add x0, x0, Ltekst2380@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst2304@PAGE
+    add x0, x0, Ltekst2304@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2305@PAGE
+    add x0, x0, Ltekst2305@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2106@PAGE
+    add x0, x0, Ltekst2106@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2381@PAGE
     add x0, x0, Ltekst2381@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2382@PAGE
     add x0, x0, Ltekst2382@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2125@PAGE
+    add x0, x0, Ltekst2125@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2344@PAGE
+    add x0, x0, Ltekst2344@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2383@PAGE
     add x0, x0, Ltekst2383@PAGEOFF
@@ -60033,23 +59672,23 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2384@PAGE
     add x0, x0, Ltekst2384@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst2083@PAGE
+    add x0, x0, Ltekst2083@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2385@PAGE
     add x0, x0, Ltekst2385@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2384@PAGE
-    add x0, x0, Ltekst2384@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2386@PAGE
     add x0, x0, Ltekst2386@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2384@PAGE
-    add x0, x0, Ltekst2384@PAGEOFF
+    adrp x0, Ltekst2337@PAGE
+    add x0, x0, Ltekst2337@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2387@PAGE
     add x0, x0, Ltekst2387@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2384@PAGE
-    add x0, x0, Ltekst2384@PAGEOFF
+    adrp x0, Ltekst2339@PAGE
+    add x0, x0, Ltekst2339@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2388@PAGE
     add x0, x0, Ltekst2388@PAGEOFF
@@ -60057,23 +59696,23 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2389@PAGE
     add x0, x0, Ltekst2389@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst2031@PAGE
+    add x0, x0, Ltekst2031@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1911@PAGE
+    add x0, x0, Ltekst1911@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2390@PAGE
     add x0, x0, Ltekst2390@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2391@PAGE
     add x0, x0, Ltekst2391@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2182@PAGE
-    add x0, x0, Ltekst2182@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1876@PAGE
-    add x0, x0, Ltekst1876@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2019@PAGE
-    add x0, x0, Ltekst2019@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
+    adrp x0, Ltekst2214@PAGE
+    add x0, x0, Ltekst2214@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2392@PAGE
     add x0, x0, Ltekst2392@PAGEOFF
@@ -60081,23 +59720,14 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2393@PAGE
     add x0, x0, Ltekst2393@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1998@PAGE
-    add x0, x0, Ltekst1998@PAGEOFF
+    adrp x0, Ltekst2070@PAGE
+    add x0, x0, Ltekst2070@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2394@PAGE
     add x0, x0, Ltekst2394@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2044@PAGE
-    add x0, x0, Ltekst2044@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2230@PAGE
-    add x0, x0, Ltekst2230@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1876@PAGE
-    add x0, x0, Ltekst1876@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2019@PAGE
-    add x0, x0, Ltekst2019@PAGEOFF
+    adrp x0, Ltekst2214@PAGE
+    add x0, x0, Ltekst2214@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2395@PAGE
     add x0, x0, Ltekst2395@PAGEOFF
@@ -60105,41 +59735,50 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2396@PAGE
     add x0, x0, Ltekst2396@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst2214@PAGE
+    add x0, x0, Ltekst2214@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2397@PAGE
     add x0, x0, Ltekst2397@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2022@PAGE
-    add x0, x0, Ltekst2022@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2398@PAGE
     add x0, x0, Ltekst2398@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2399@PAGE
-    add x0, x0, Ltekst2399@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2022@PAGE
-    add x0, x0, Ltekst2022@PAGEOFF
+    adrp x0, Ltekst2214@PAGE
+    add x0, x0, Ltekst2214@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst0@PAGE
     add x0, x0, Ltekst0@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst2399@PAGE
+    add x0, x0, Ltekst2399@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2400@PAGE
     add x0, x0, Ltekst2400@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
+    adrp x0, Ltekst2184@PAGE
+    add x0, x0, Ltekst2184@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1841@PAGE
+    add x0, x0, Ltekst1841@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1950@PAGE
+    add x0, x0, Ltekst1950@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1951@PAGE
+    add x0, x0, Ltekst1951@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2062@PAGE
+    add x0, x0, Ltekst2062@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2401@PAGE
     add x0, x0, Ltekst2401@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1879@PAGE
-    add x0, x0, Ltekst1879@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1837@PAGE
-    add x0, x0, Ltekst1837@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1973@PAGE
-    add x0, x0, Ltekst1973@PAGEOFF
+    adrp x0, Ltekst2199@PAGE
+    add x0, x0, Ltekst2199@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2402@PAGE
     add x0, x0, Ltekst2402@PAGEOFF
@@ -60153,14 +59792,14 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2405@PAGE
     add x0, x0, Ltekst2405@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1971@PAGE
+    add x0, x0, Ltekst1971@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2406@PAGE
     add x0, x0, Ltekst2406@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2407@PAGE
     add x0, x0, Ltekst2407@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2262@PAGE
-    add x0, x0, Ltekst2262@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2408@PAGE
     add x0, x0, Ltekst2408@PAGEOFF
@@ -60168,14 +59807,32 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2409@PAGE
     add x0, x0, Ltekst2409@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst2394@PAGE
+    add x0, x0, Ltekst2394@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2186@PAGE
+    add x0, x0, Ltekst2186@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2410@PAGE
     add x0, x0, Ltekst2410@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2411@PAGE
     add x0, x0, Ltekst2411@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst2407@PAGE
+    add x0, x0, Ltekst2407@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2394@PAGE
+    add x0, x0, Ltekst2394@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2186@PAGE
+    add x0, x0, Ltekst2186@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2412@PAGE
     add x0, x0, Ltekst2412@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1980@PAGE
+    add x0, x0, Ltekst1980@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2413@PAGE
     add x0, x0, Ltekst2413@PAGEOFF
@@ -60186,29 +59843,44 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2415@PAGE
     add x0, x0, Ltekst2415@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1970@PAGE
-    add x0, x0, Ltekst1970@PAGEOFF
+    adrp x0, Ltekst2394@PAGE
+    add x0, x0, Ltekst2394@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2030@PAGE
+    add x0, x0, Ltekst2030@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2031@PAGE
+    add x0, x0, Ltekst2031@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2211@PAGE
+    add x0, x0, Ltekst2211@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2416@PAGE
     add x0, x0, Ltekst2416@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1970@PAGE
-    add x0, x0, Ltekst1970@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2417@PAGE
     add x0, x0, Ltekst2417@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1923@PAGE
-    add x0, x0, Ltekst1923@PAGEOFF
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2418@PAGE
     add x0, x0, Ltekst2418@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1840@PAGE
+    add x0, x0, Ltekst1840@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1841@PAGE
+    add x0, x0, Ltekst1841@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1950@PAGE
+    add x0, x0, Ltekst1950@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2419@PAGE
     add x0, x0, Ltekst2419@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2114@PAGE
-    add x0, x0, Ltekst2114@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2420@PAGE
     add x0, x0, Ltekst2420@PAGEOFF
@@ -60216,104 +59888,164 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2421@PAGE
     add x0, x0, Ltekst2421@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst2283@PAGE
+    add x0, x0, Ltekst2283@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2065@PAGE
+    add x0, x0, Ltekst2065@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2066@PAGE
+    add x0, x0, Ltekst2066@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2422@PAGE
     add x0, x0, Ltekst2422@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2178@PAGE
-    add x0, x0, Ltekst2178@PAGEOFF
+    adrp x0, Ltekst2068@PAGE
+    add x0, x0, Ltekst2068@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2423@PAGE
-    add x0, x0, Ltekst2423@PAGEOFF
+    adrp x0, Ltekst2031@PAGE
+    add x0, x0, Ltekst2031@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2422@PAGE
-    add x0, x0, Ltekst2422@PAGEOFF
+    adrp x0, Ltekst1911@PAGE
+    add x0, x0, Ltekst1911@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2178@PAGE
-    add x0, x0, Ltekst2178@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2424@PAGE
-    add x0, x0, Ltekst2424@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2425@PAGE
-    add x0, x0, Ltekst2425@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1899@PAGE
-    add x0, x0, Ltekst1899@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1900@PAGE
-    add x0, x0, Ltekst1900@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2426@PAGE
-    add x0, x0, Ltekst2426@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2427@PAGE
-    add x0, x0, Ltekst2427@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1973@PAGE
-    add x0, x0, Ltekst1973@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2428@PAGE
-    add x0, x0, Ltekst2428@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2248@PAGE
-    add x0, x0, Ltekst2248@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2125@PAGE
-    add x0, x0, Ltekst2125@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst0@PAGE
     add x0, x0, Ltekst0@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2423@PAGE
+    add x0, x0, Ltekst2423@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1915@PAGE
+    add x0, x0, Ltekst1915@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1841@PAGE
+    add x0, x0, Ltekst1841@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2305@PAGE
+    add x0, x0, Ltekst2305@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2424@PAGE
+    add x0, x0, Ltekst2424@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2312@PAGE
+    add x0, x0, Ltekst2312@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1946@PAGE
+    add x0, x0, Ltekst1946@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst0@PAGE
+    add x0, x0, Ltekst0@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2425@PAGE
+    add x0, x0, Ltekst2425@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2426@PAGE
+    add x0, x0, Ltekst2426@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1929@PAGE
+    add x0, x0, Ltekst1929@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2427@PAGE
+    add x0, x0, Ltekst2427@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst0@PAGE
+    add x0, x0, Ltekst0@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2428@PAGE
+    add x0, x0, Ltekst2428@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2426@PAGE
+    add x0, x0, Ltekst2426@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1929@PAGE
+    add x0, x0, Ltekst1929@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2429@PAGE
     add x0, x0, Ltekst2429@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
+    adrp x0, Ltekst1940@PAGE
+    add x0, x0, Ltekst1940@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2430@PAGE
     add x0, x0, Ltekst2430@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2431@PAGE
     add x0, x0, Ltekst2431@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1837@PAGE
-    add x0, x0, Ltekst1837@PAGEOFF
+    adrp x0, Ltekst2426@PAGE
+    add x0, x0, Ltekst2426@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1929@PAGE
+    add x0, x0, Ltekst1929@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2432@PAGE
     add x0, x0, Ltekst2432@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2032@PAGE
-    add x0, x0, Ltekst2032@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2074@PAGE
-    add x0, x0, Ltekst2074@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2241@PAGE
-    add x0, x0, Ltekst2241@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2402@PAGE
-    add x0, x0, Ltekst2402@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2433@PAGE
     add x0, x0, Ltekst2433@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2312@PAGE
+    add x0, x0, Ltekst2312@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst0@PAGE
+    add x0, x0, Ltekst0@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2434@PAGE
     add x0, x0, Ltekst2434@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst2426@PAGE
+    add x0, x0, Ltekst2426@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2435@PAGE
     add x0, x0, Ltekst2435@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1929@PAGE
+    add x0, x0, Ltekst1929@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2436@PAGE
     add x0, x0, Ltekst2436@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1940@PAGE
+    add x0, x0, Ltekst1940@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst0@PAGE
+    add x0, x0, Ltekst0@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2437@PAGE
     add x0, x0, Ltekst2437@PAGEOFF
@@ -60321,71 +60053,86 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2438@PAGE
     add x0, x0, Ltekst2438@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2262@PAGE
-    add x0, x0, Ltekst2262@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2408@PAGE
-    add x0, x0, Ltekst2408@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2409@PAGE
-    add x0, x0, Ltekst2409@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2435@PAGE
-    add x0, x0, Ltekst2435@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1987@PAGE
-    add x0, x0, Ltekst1987@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2277@PAGE
-    add x0, x0, Ltekst2277@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2278@PAGE
-    add x0, x0, Ltekst2278@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2279@PAGE
-    add x0, x0, Ltekst2279@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2114@PAGE
-    add x0, x0, Ltekst2114@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2439@PAGE
     add x0, x0, Ltekst2439@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2433@PAGE
+    add x0, x0, Ltekst2433@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2312@PAGE
+    add x0, x0, Ltekst2312@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst0@PAGE
+    add x0, x0, Ltekst0@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2440@PAGE
     add x0, x0, Ltekst2440@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
+    adrp x0, Ltekst1840@PAGE
+    add x0, x0, Ltekst1840@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1841@PAGE
+    add x0, x0, Ltekst1841@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2281@PAGE
+    add x0, x0, Ltekst2281@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2419@PAGE
+    add x0, x0, Ltekst2419@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2441@PAGE
     add x0, x0, Ltekst2441@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1679@PAGE
-    add x0, x0, Ltekst1679@PAGEOFF
+    adrp x0, Ltekst2065@PAGE
+    add x0, x0, Ltekst2065@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2284@PAGE
+    add x0, x0, Ltekst2284@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2067@PAGE
+    add x0, x0, Ltekst2067@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2068@PAGE
+    add x0, x0, Ltekst2068@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2286@PAGE
+    add x0, x0, Ltekst2286@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1911@PAGE
+    add x0, x0, Ltekst1911@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst0@PAGE
+    add x0, x0, Ltekst0@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2442@PAGE
     add x0, x0, Ltekst2442@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1836@PAGE
-    add x0, x0, Ltekst1836@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1837@PAGE
-    add x0, x0, Ltekst1837@PAGEOFF
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2443@PAGE
     add x0, x0, Ltekst2443@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst2426@PAGE
+    add x0, x0, Ltekst2426@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2444@PAGE
     add x0, x0, Ltekst2444@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1867@PAGE
-    add x0, x0, Ltekst1867@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2445@PAGE
     add x0, x0, Ltekst2445@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1870@PAGE
-    add x0, x0, Ltekst1870@PAGEOFF
+    adrp x0, Ltekst1929@PAGE
+    add x0, x0, Ltekst1929@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2446@PAGE
     add x0, x0, Ltekst2446@PAGEOFF
@@ -60396,32 +60143,38 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2448@PAGE
     add x0, x0, Ltekst2448@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1848@PAGE
-    add x0, x0, Ltekst1848@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1852@PAGE
-    add x0, x0, Ltekst1852@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst0@PAGE
-    add x0, x0, Ltekst0@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1819@PAGE
-    add x0, x0, Ltekst1819@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst1097@PAGE
-    add x0, x0, Ltekst1097@PAGEOFF
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2449@PAGE
     add x0, x0, Ltekst2449@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2450@PAGE
     add x0, x0, Ltekst2450@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst0@PAGE
+    add x0, x0, Ltekst0@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2451@PAGE
     add x0, x0, Ltekst2451@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2452@PAGE
     add x0, x0, Ltekst2452@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2433@PAGE
+    add x0, x0, Ltekst2433@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2312@PAGE
+    add x0, x0, Ltekst2312@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst0@PAGE
+    add x0, x0, Ltekst0@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2453@PAGE
     add x0, x0, Ltekst2453@PAGEOFF
@@ -60432,35 +60185,47 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2455@PAGE
     add x0, x0, Ltekst2455@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst2438@PAGE
+    add x0, x0, Ltekst2438@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2433@PAGE
+    add x0, x0, Ltekst2433@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2312@PAGE
+    add x0, x0, Ltekst2312@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst0@PAGE
+    add x0, x0, Ltekst0@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2456@PAGE
     add x0, x0, Ltekst2456@PAGEOFF
     str x0, [sp, #-16]!
-    ldr x1, [sp], #16
-    ldr x0, [sp], #16
-    mov x8, #2
-    bl _f_tekst_runtime
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2457@PAGE
     add x0, x0, Ltekst2457@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst2175@PAGE
+    add x0, x0, Ltekst2175@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2458@PAGE
     add x0, x0, Ltekst2458@PAGEOFF
-    str x0, [sp, #-16]!
-    ldr x1, [sp], #16
-    ldr x0, [sp], #16
-    mov x8, #2
-    bl _f_tekst_runtime
     str x0, [sp, #-16]!
     adrp x0, Ltekst2459@PAGE
     add x0, x0, Ltekst2459@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1898@PAGE
+    add x0, x0, Ltekst1898@PAGEOFF
+    str x0, [sp, #-16]!
     adrp x0, Ltekst2460@PAGE
     add x0, x0, Ltekst2460@PAGEOFF
     str x0, [sp, #-16]!
-    ldr x1, [sp], #16
-    ldr x0, [sp], #16
-    mov x8, #2
-    bl _f_tekst_runtime
+    adrp x0, Ltekst2181@PAGE
+    add x0, x0, Ltekst2181@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2461@PAGE
     add x0, x0, Ltekst2461@PAGEOFF
@@ -60468,21 +60233,11 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2462@PAGE
     add x0, x0, Ltekst2462@PAGEOFF
     str x0, [sp, #-16]!
-    ldr x1, [sp], #16
-    ldr x0, [sp], #16
-    mov x8, #2
-    bl _f_tekst_runtime
-    str x0, [sp, #-16]!
     adrp x0, Ltekst2463@PAGE
     add x0, x0, Ltekst2463@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1824@PAGE
-    add x0, x0, Ltekst1824@PAGEOFF
-    str x0, [sp, #-16]!
-    ldr x1, [sp], #16
-    ldr x0, [sp], #16
-    mov x8, #2
-    bl _f_tekst_runtime
+    adrp x0, Ltekst1980@PAGE
+    add x0, x0, Ltekst1980@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst2464@PAGE
     add x0, x0, Ltekst2464@PAGEOFF
@@ -60490,13 +60245,1109 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst2465@PAGE
     add x0, x0, Ltekst2465@PAGEOFF
     str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2466@PAGE
+    add x0, x0, Ltekst2466@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2467@PAGE
+    add x0, x0, Ltekst2467@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2468@PAGE
+    add x0, x0, Ltekst2468@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2469@PAGE
+    add x0, x0, Ltekst2469@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1847@PAGE
+    add x0, x0, Ltekst1847@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2470@PAGE
+    add x0, x0, Ltekst2470@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2471@PAGE
+    add x0, x0, Ltekst2471@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2306@PAGE
+    add x0, x0, Ltekst2306@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2472@PAGE
+    add x0, x0, Ltekst2472@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2473@PAGE
+    add x0, x0, Ltekst2473@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2474@PAGE
+    add x0, x0, Ltekst2474@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2475@PAGE
+    add x0, x0, Ltekst2475@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2476@PAGE
+    add x0, x0, Ltekst2476@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2477@PAGE
+    add x0, x0, Ltekst2477@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2478@PAGE
+    add x0, x0, Ltekst2478@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1939@PAGE
+    add x0, x0, Ltekst1939@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2479@PAGE
+    add x0, x0, Ltekst2479@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2480@PAGE
+    add x0, x0, Ltekst2480@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2481@PAGE
+    add x0, x0, Ltekst2481@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2482@PAGE
+    add x0, x0, Ltekst2482@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2309@PAGE
+    add x0, x0, Ltekst2309@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2480@PAGE
+    add x0, x0, Ltekst2480@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2481@PAGE
+    add x0, x0, Ltekst2481@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2483@PAGE
+    add x0, x0, Ltekst2483@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2484@PAGE
+    add x0, x0, Ltekst2484@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2214@PAGE
+    add x0, x0, Ltekst2214@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst0@PAGE
+    add x0, x0, Ltekst0@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2485@PAGE
+    add x0, x0, Ltekst2485@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2486@PAGE
+    add x0, x0, Ltekst2486@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2467@PAGE
+    add x0, x0, Ltekst2467@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2468@PAGE
+    add x0, x0, Ltekst2468@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2469@PAGE
+    add x0, x0, Ltekst2469@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1847@PAGE
+    add x0, x0, Ltekst1847@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2470@PAGE
+    add x0, x0, Ltekst2470@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2471@PAGE
+    add x0, x0, Ltekst2471@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2317@PAGE
+    add x0, x0, Ltekst2317@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2479@PAGE
+    add x0, x0, Ltekst2479@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2487@PAGE
+    add x0, x0, Ltekst2487@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2488@PAGE
+    add x0, x0, Ltekst2488@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2309@PAGE
+    add x0, x0, Ltekst2309@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2331@PAGE
+    add x0, x0, Ltekst2331@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2489@PAGE
+    add x0, x0, Ltekst2489@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2490@PAGE
+    add x0, x0, Ltekst2490@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2491@PAGE
+    add x0, x0, Ltekst2491@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2492@PAGE
+    add x0, x0, Ltekst2492@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2493@PAGE
+    add x0, x0, Ltekst2493@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2494@PAGE
+    add x0, x0, Ltekst2494@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2495@PAGE
+    add x0, x0, Ltekst2495@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2481@PAGE
+    add x0, x0, Ltekst2481@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2483@PAGE
+    add x0, x0, Ltekst2483@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2484@PAGE
+    add x0, x0, Ltekst2484@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2214@PAGE
+    add x0, x0, Ltekst2214@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst0@PAGE
+    add x0, x0, Ltekst0@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2496@PAGE
+    add x0, x0, Ltekst2496@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2497@PAGE
+    add x0, x0, Ltekst2497@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2467@PAGE
+    add x0, x0, Ltekst2467@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2468@PAGE
+    add x0, x0, Ltekst2468@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2469@PAGE
+    add x0, x0, Ltekst2469@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1847@PAGE
+    add x0, x0, Ltekst1847@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2470@PAGE
+    add x0, x0, Ltekst2470@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2498@PAGE
+    add x0, x0, Ltekst2498@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2309@PAGE
+    add x0, x0, Ltekst2309@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2499@PAGE
+    add x0, x0, Ltekst2499@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2500@PAGE
+    add x0, x0, Ltekst2500@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2501@PAGE
+    add x0, x0, Ltekst2501@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2502@PAGE
+    add x0, x0, Ltekst2502@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2214@PAGE
+    add x0, x0, Ltekst2214@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2503@PAGE
+    add x0, x0, Ltekst2503@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2504@PAGE
+    add x0, x0, Ltekst2504@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2267@PAGE
+    add x0, x0, Ltekst2267@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2268@PAGE
+    add x0, x0, Ltekst2268@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1847@PAGE
+    add x0, x0, Ltekst1847@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2505@PAGE
+    add x0, x0, Ltekst2505@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1868@PAGE
+    add x0, x0, Ltekst1868@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1894@PAGE
+    add x0, x0, Ltekst1894@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2506@PAGE
+    add x0, x0, Ltekst2506@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2507@PAGE
+    add x0, x0, Ltekst2507@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2508@PAGE
+    add x0, x0, Ltekst2508@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2509@PAGE
+    add x0, x0, Ltekst2509@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2510@PAGE
+    add x0, x0, Ltekst2510@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2511@PAGE
+    add x0, x0, Ltekst2511@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2512@PAGE
+    add x0, x0, Ltekst2512@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2513@PAGE
+    add x0, x0, Ltekst2513@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2394@PAGE
+    add x0, x0, Ltekst2394@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2514@PAGE
+    add x0, x0, Ltekst2514@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2515@PAGE
+    add x0, x0, Ltekst2515@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2516@PAGE
+    add x0, x0, Ltekst2516@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2101@PAGE
+    add x0, x0, Ltekst2101@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2102@PAGE
+    add x0, x0, Ltekst2102@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2103@PAGE
+    add x0, x0, Ltekst2103@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2104@PAGE
+    add x0, x0, Ltekst2104@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2105@PAGE
+    add x0, x0, Ltekst2105@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2517@PAGE
+    add x0, x0, Ltekst2517@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2107@PAGE
+    add x0, x0, Ltekst2107@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2108@PAGE
+    add x0, x0, Ltekst2108@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst0@PAGE
+    add x0, x0, Ltekst0@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2518@PAGE
+    add x0, x0, Ltekst2518@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2519@PAGE
+    add x0, x0, Ltekst2519@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2176@PAGE
+    add x0, x0, Ltekst2176@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2111@PAGE
+    add x0, x0, Ltekst2111@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2078@PAGE
+    add x0, x0, Ltekst2078@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2520@PAGE
+    add x0, x0, Ltekst2520@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2521@PAGE
+    add x0, x0, Ltekst2521@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2522@PAGE
+    add x0, x0, Ltekst2522@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2102@PAGE
+    add x0, x0, Ltekst2102@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2523@PAGE
+    add x0, x0, Ltekst2523@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2520@PAGE
+    add x0, x0, Ltekst2520@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2524@PAGE
+    add x0, x0, Ltekst2524@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2105@PAGE
+    add x0, x0, Ltekst2105@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2517@PAGE
+    add x0, x0, Ltekst2517@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2117@PAGE
+    add x0, x0, Ltekst2117@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2167@PAGE
+    add x0, x0, Ltekst2167@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2525@PAGE
+    add x0, x0, Ltekst2525@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst0@PAGE
+    add x0, x0, Ltekst0@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2526@PAGE
+    add x0, x0, Ltekst2526@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2527@PAGE
+    add x0, x0, Ltekst2527@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1840@PAGE
+    add x0, x0, Ltekst1840@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1841@PAGE
+    add x0, x0, Ltekst1841@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2528@PAGE
+    add x0, x0, Ltekst2528@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2529@PAGE
+    add x0, x0, Ltekst2529@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2065@PAGE
+    add x0, x0, Ltekst2065@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2530@PAGE
+    add x0, x0, Ltekst2530@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2068@PAGE
+    add x0, x0, Ltekst2068@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2531@PAGE
+    add x0, x0, Ltekst2531@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2532@PAGE
+    add x0, x0, Ltekst2532@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1911@PAGE
+    add x0, x0, Ltekst1911@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst0@PAGE
+    add x0, x0, Ltekst0@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2533@PAGE
+    add x0, x0, Ltekst2533@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2534@PAGE
+    add x0, x0, Ltekst2534@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2184@PAGE
+    add x0, x0, Ltekst2184@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1841@PAGE
+    add x0, x0, Ltekst1841@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1950@PAGE
+    add x0, x0, Ltekst1950@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1951@PAGE
+    add x0, x0, Ltekst1951@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2062@PAGE
+    add x0, x0, Ltekst2062@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2063@PAGE
+    add x0, x0, Ltekst2063@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2535@PAGE
+    add x0, x0, Ltekst2535@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2222@PAGE
+    add x0, x0, Ltekst2222@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2536@PAGE
+    add x0, x0, Ltekst2536@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2187@PAGE
+    add x0, x0, Ltekst2187@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2222@PAGE
+    add x0, x0, Ltekst2222@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2537@PAGE
+    add x0, x0, Ltekst2537@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2538@PAGE
+    add x0, x0, Ltekst2538@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2190@PAGE
+    add x0, x0, Ltekst2190@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2230@PAGE
+    add x0, x0, Ltekst2230@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2539@PAGE
+    add x0, x0, Ltekst2539@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2536@PAGE
+    add x0, x0, Ltekst2536@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2187@PAGE
+    add x0, x0, Ltekst2187@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2230@PAGE
+    add x0, x0, Ltekst2230@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2539@PAGE
+    add x0, x0, Ltekst2539@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2540@PAGE
+    add x0, x0, Ltekst2540@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2541@PAGE
+    add x0, x0, Ltekst2541@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2542@PAGE
+    add x0, x0, Ltekst2542@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2543@PAGE
+    add x0, x0, Ltekst2543@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2544@PAGE
+    add x0, x0, Ltekst2544@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2545@PAGE
+    add x0, x0, Ltekst2545@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2546@PAGE
+    add x0, x0, Ltekst2546@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2547@PAGE
+    add x0, x0, Ltekst2547@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2548@PAGE
+    add x0, x0, Ltekst2548@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2549@PAGE
+    add x0, x0, Ltekst2549@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2550@PAGE
+    add x0, x0, Ltekst2550@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2549@PAGE
+    add x0, x0, Ltekst2549@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2551@PAGE
+    add x0, x0, Ltekst2551@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2549@PAGE
+    add x0, x0, Ltekst2549@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2552@PAGE
+    add x0, x0, Ltekst2552@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2549@PAGE
+    add x0, x0, Ltekst2549@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2553@PAGE
+    add x0, x0, Ltekst2553@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2554@PAGE
+    add x0, x0, Ltekst2554@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2555@PAGE
+    add x0, x0, Ltekst2555@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2312@PAGE
+    add x0, x0, Ltekst2312@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2342@PAGE
+    add x0, x0, Ltekst2342@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2556@PAGE
+    add x0, x0, Ltekst2556@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2224@PAGE
+    add x0, x0, Ltekst2224@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2539@PAGE
+    add x0, x0, Ltekst2539@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2557@PAGE
+    add x0, x0, Ltekst2557@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2187@PAGE
+    add x0, x0, Ltekst2187@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2224@PAGE
+    add x0, x0, Ltekst2224@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2539@PAGE
+    add x0, x0, Ltekst2539@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2558@PAGE
+    add x0, x0, Ltekst2558@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2559@PAGE
+    add x0, x0, Ltekst2559@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2540@PAGE
+    add x0, x0, Ltekst2540@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2560@PAGE
+    add x0, x0, Ltekst2560@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2561@PAGE
+    add x0, x0, Ltekst2561@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2543@PAGE
+    add x0, x0, Ltekst2543@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2562@PAGE
+    add x0, x0, Ltekst2562@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2563@PAGE
+    add x0, x0, Ltekst2563@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2564@PAGE
+    add x0, x0, Ltekst2564@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2565@PAGE
+    add x0, x0, Ltekst2565@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2566@PAGE
+    add x0, x0, Ltekst2566@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2567@PAGE
+    add x0, x0, Ltekst2567@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2568@PAGE
+    add x0, x0, Ltekst2568@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2567@PAGE
+    add x0, x0, Ltekst2567@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2569@PAGE
+    add x0, x0, Ltekst2569@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2567@PAGE
+    add x0, x0, Ltekst2567@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2570@PAGE
+    add x0, x0, Ltekst2570@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2567@PAGE
+    add x0, x0, Ltekst2567@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2571@PAGE
+    add x0, x0, Ltekst2571@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2572@PAGE
+    add x0, x0, Ltekst2572@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2573@PAGE
+    add x0, x0, Ltekst2573@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2574@PAGE
+    add x0, x0, Ltekst2574@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2368@PAGE
+    add x0, x0, Ltekst2368@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2031@PAGE
+    add x0, x0, Ltekst2031@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2211@PAGE
+    add x0, x0, Ltekst2211@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2575@PAGE
+    add x0, x0, Ltekst2575@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2576@PAGE
+    add x0, x0, Ltekst2576@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2191@PAGE
+    add x0, x0, Ltekst2191@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2577@PAGE
+    add x0, x0, Ltekst2577@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2235@PAGE
+    add x0, x0, Ltekst2235@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2030@PAGE
+    add x0, x0, Ltekst2030@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2031@PAGE
+    add x0, x0, Ltekst2031@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2211@PAGE
+    add x0, x0, Ltekst2211@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2578@PAGE
+    add x0, x0, Ltekst2578@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2579@PAGE
+    add x0, x0, Ltekst2579@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2580@PAGE
+    add x0, x0, Ltekst2580@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2214@PAGE
+    add x0, x0, Ltekst2214@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2581@PAGE
+    add x0, x0, Ltekst2581@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2582@PAGE
+    add x0, x0, Ltekst2582@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2214@PAGE
+    add x0, x0, Ltekst2214@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst0@PAGE
+    add x0, x0, Ltekst0@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2583@PAGE
+    add x0, x0, Ltekst2583@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2584@PAGE
+    add x0, x0, Ltekst2584@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2077@PAGE
+    add x0, x0, Ltekst2077@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1841@PAGE
+    add x0, x0, Ltekst1841@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2167@PAGE
+    add x0, x0, Ltekst2167@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2585@PAGE
+    add x0, x0, Ltekst2585@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2586@PAGE
+    add x0, x0, Ltekst2586@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2587@PAGE
+    add x0, x0, Ltekst2587@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2588@PAGE
+    add x0, x0, Ltekst2588@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2589@PAGE
+    add x0, x0, Ltekst2589@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2590@PAGE
+    add x0, x0, Ltekst2590@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2447@PAGE
+    add x0, x0, Ltekst2447@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2591@PAGE
+    add x0, x0, Ltekst2591@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2592@PAGE
+    add x0, x0, Ltekst2592@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2593@PAGE
+    add x0, x0, Ltekst2593@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2594@PAGE
+    add x0, x0, Ltekst2594@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2595@PAGE
+    add x0, x0, Ltekst2595@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2596@PAGE
+    add x0, x0, Ltekst2596@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2597@PAGE
+    add x0, x0, Ltekst2597@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2598@PAGE
+    add x0, x0, Ltekst2598@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1971@PAGE
+    add x0, x0, Ltekst1971@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2599@PAGE
+    add x0, x0, Ltekst2599@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1971@PAGE
+    add x0, x0, Ltekst1971@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2600@PAGE
+    add x0, x0, Ltekst2600@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2121@PAGE
+    add x0, x0, Ltekst2121@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2601@PAGE
+    add x0, x0, Ltekst2601@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2602@PAGE
+    add x0, x0, Ltekst2602@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1980@PAGE
+    add x0, x0, Ltekst1980@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2603@PAGE
+    add x0, x0, Ltekst2603@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2604@PAGE
+    add x0, x0, Ltekst2604@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2605@PAGE
+    add x0, x0, Ltekst2605@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2364@PAGE
+    add x0, x0, Ltekst2364@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2606@PAGE
+    add x0, x0, Ltekst2606@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2605@PAGE
+    add x0, x0, Ltekst2605@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2364@PAGE
+    add x0, x0, Ltekst2364@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2607@PAGE
+    add x0, x0, Ltekst2607@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2608@PAGE
+    add x0, x0, Ltekst2608@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2097@PAGE
+    add x0, x0, Ltekst2097@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2098@PAGE
+    add x0, x0, Ltekst2098@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2609@PAGE
+    add x0, x0, Ltekst2609@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2610@PAGE
+    add x0, x0, Ltekst2610@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2167@PAGE
+    add x0, x0, Ltekst2167@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2611@PAGE
+    add x0, x0, Ltekst2611@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2433@PAGE
+    add x0, x0, Ltekst2433@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2312@PAGE
+    add x0, x0, Ltekst2312@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst0@PAGE
+    add x0, x0, Ltekst0@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2612@PAGE
+    add x0, x0, Ltekst2612@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2613@PAGE
+    add x0, x0, Ltekst2613@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2614@PAGE
+    add x0, x0, Ltekst2614@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1841@PAGE
+    add x0, x0, Ltekst1841@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2615@PAGE
+    add x0, x0, Ltekst2615@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2224@PAGE
+    add x0, x0, Ltekst2224@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1887@PAGE
+    add x0, x0, Ltekst1887@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2426@PAGE
+    add x0, x0, Ltekst2426@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2585@PAGE
+    add x0, x0, Ltekst2585@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2616@PAGE
+    add x0, x0, Ltekst2616@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2617@PAGE
+    add x0, x0, Ltekst2617@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2618@PAGE
+    add x0, x0, Ltekst2618@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2619@PAGE
+    add x0, x0, Ltekst2619@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2620@PAGE
+    add x0, x0, Ltekst2620@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2621@PAGE
+    add x0, x0, Ltekst2621@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2447@PAGE
+    add x0, x0, Ltekst2447@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2591@PAGE
+    add x0, x0, Ltekst2591@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2592@PAGE
+    add x0, x0, Ltekst2592@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2618@PAGE
+    add x0, x0, Ltekst2618@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2181@PAGE
+    add x0, x0, Ltekst2181@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2461@PAGE
+    add x0, x0, Ltekst2461@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2462@PAGE
+    add x0, x0, Ltekst2462@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2463@PAGE
+    add x0, x0, Ltekst2463@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1980@PAGE
+    add x0, x0, Ltekst1980@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2622@PAGE
+    add x0, x0, Ltekst2622@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2623@PAGE
+    add x0, x0, Ltekst2623@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2624@PAGE
+    add x0, x0, Ltekst2624@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1681@PAGE
+    add x0, x0, Ltekst1681@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2625@PAGE
+    add x0, x0, Ltekst2625@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1840@PAGE
+    add x0, x0, Ltekst1840@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1841@PAGE
+    add x0, x0, Ltekst1841@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2626@PAGE
+    add x0, x0, Ltekst2626@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2627@PAGE
+    add x0, x0, Ltekst2627@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2065@PAGE
+    add x0, x0, Ltekst2065@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2628@PAGE
+    add x0, x0, Ltekst2628@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2068@PAGE
+    add x0, x0, Ltekst2068@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2629@PAGE
+    add x0, x0, Ltekst2629@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2630@PAGE
+    add x0, x0, Ltekst2630@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2631@PAGE
+    add x0, x0, Ltekst2631@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1911@PAGE
+    add x0, x0, Ltekst1911@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1912@PAGE
+    add x0, x0, Ltekst1912@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst0@PAGE
+    add x0, x0, Ltekst0@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1823@PAGE
+    add x0, x0, Ltekst1823@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1097@PAGE
+    add x0, x0, Ltekst1097@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2632@PAGE
+    add x0, x0, Ltekst2632@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2633@PAGE
+    add x0, x0, Ltekst2633@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2634@PAGE
+    add x0, x0, Ltekst2634@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2635@PAGE
+    add x0, x0, Ltekst2635@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2636@PAGE
+    add x0, x0, Ltekst2636@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2637@PAGE
+    add x0, x0, Ltekst2637@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2638@PAGE
+    add x0, x0, Ltekst2638@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2639@PAGE
+    add x0, x0, Ltekst2639@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2640@PAGE
+    add x0, x0, Ltekst2640@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2641@PAGE
+    add x0, x0, Ltekst2641@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2642@PAGE
+    add x0, x0, Ltekst2642@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2643@PAGE
+    add x0, x0, Ltekst2643@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2644@PAGE
+    add x0, x0, Ltekst2644@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2645@PAGE
+    add x0, x0, Ltekst2645@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2646@PAGE
+    add x0, x0, Ltekst2646@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2647@PAGE
+    add x0, x0, Ltekst2647@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2648@PAGE
+    add x0, x0, Ltekst2648@PAGEOFF
+    str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
     mov x8, #2
     bl _f_tekst_runtime
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2466@PAGE
-    add x0, x0, Ltekst2466@PAGEOFF
+    adrp x0, Ltekst2649@PAGE
+    add x0, x0, Ltekst2649@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2650@PAGE
+    add x0, x0, Ltekst2650@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_tekst_runtime
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2651@PAGE
+    add x0, x0, Ltekst2651@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2652@PAGE
+    add x0, x0, Ltekst2652@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_tekst_runtime
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2653@PAGE
+    add x0, x0, Ltekst2653@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2654@PAGE
+    add x0, x0, Ltekst2654@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_tekst_runtime
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2655@PAGE
+    add x0, x0, Ltekst2655@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1829@PAGE
+    add x0, x0, Ltekst1829@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_tekst_runtime
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2656@PAGE
+    add x0, x0, Ltekst2656@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2657@PAGE
+    add x0, x0, Ltekst2657@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_tekst_runtime
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2658@PAGE
+    add x0, x0, Ltekst2658@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1252@PAGE
     add x0, x0, Ltekst1252@PAGEOFF
@@ -60506,184 +61357,195 @@ _f_RUNTIME_ARM64:
     mov x8, #2
     bl _f_tekst_runtime
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2467@PAGE
-    add x0, x0, Ltekst2467@PAGEOFF
+    adrp x0, Ltekst2659@PAGE
+    add x0, x0, Ltekst2659@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2468@PAGE
-    add x0, x0, Ltekst2468@PAGEOFF
-    str x0, [sp, #-16]!
-    ldr x1, [sp], #16
-    ldr x0, [sp], #16
-    mov x8, #2
-    bl _f_tekst_runtime
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2469@PAGE
-    add x0, x0, Ltekst2469@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2470@PAGE
-    add x0, x0, Ltekst2470@PAGEOFF
+    adrp x0, Ltekst2660@PAGE
+    add x0, x0, Ltekst2660@PAGEOFF
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
     mov x8, #2
     bl _f_tekst_runtime
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2471@PAGE
-    add x0, x0, Ltekst2471@PAGEOFF
+    adrp x0, Ltekst2661@PAGE
+    add x0, x0, Ltekst2661@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2472@PAGE
-    add x0, x0, Ltekst2472@PAGEOFF
-    str x0, [sp, #-16]!
-    ldr x1, [sp], #16
-    ldr x0, [sp], #16
-    mov x8, #2
-    bl _f_tekst_runtime
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2473@PAGE
-    add x0, x0, Ltekst2473@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2474@PAGE
-    add x0, x0, Ltekst2474@PAGEOFF
+    adrp x0, Ltekst2662@PAGE
+    add x0, x0, Ltekst2662@PAGEOFF
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
     mov x8, #2
     bl _f_tekst_runtime
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2475@PAGE
-    add x0, x0, Ltekst2475@PAGEOFF
+    adrp x0, Ltekst2663@PAGE
+    add x0, x0, Ltekst2663@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2476@PAGE
-    add x0, x0, Ltekst2476@PAGEOFF
-    str x0, [sp, #-16]!
-    ldr x1, [sp], #16
-    ldr x0, [sp], #16
-    mov x8, #2
-    bl _f_tekst_runtime
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2477@PAGE
-    add x0, x0, Ltekst2477@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2478@PAGE
-    add x0, x0, Ltekst2478@PAGEOFF
+    adrp x0, Ltekst2664@PAGE
+    add x0, x0, Ltekst2664@PAGEOFF
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
     mov x8, #2
     bl _f_tekst_runtime
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2479@PAGE
-    add x0, x0, Ltekst2479@PAGEOFF
+    adrp x0, Ltekst2665@PAGE
+    add x0, x0, Ltekst2665@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2480@PAGE
-    add x0, x0, Ltekst2480@PAGEOFF
-    str x0, [sp, #-16]!
-    ldr x1, [sp], #16
-    ldr x0, [sp], #16
-    mov x8, #2
-    bl _f_tekst_runtime
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2481@PAGE
-    add x0, x0, Ltekst2481@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2482@PAGE
-    add x0, x0, Ltekst2482@PAGEOFF
+    adrp x0, Ltekst2666@PAGE
+    add x0, x0, Ltekst2666@PAGEOFF
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
     mov x8, #2
     bl _f_tekst_runtime
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2483@PAGE
-    add x0, x0, Ltekst2483@PAGEOFF
+    adrp x0, Ltekst2667@PAGE
+    add x0, x0, Ltekst2667@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2484@PAGE
-    add x0, x0, Ltekst2484@PAGEOFF
-    str x0, [sp, #-16]!
-    ldr x1, [sp], #16
-    ldr x0, [sp], #16
-    mov x8, #2
-    bl _f_tekst_runtime
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2485@PAGE
-    add x0, x0, Ltekst2485@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2486@PAGE
-    add x0, x0, Ltekst2486@PAGEOFF
+    adrp x0, Ltekst2668@PAGE
+    add x0, x0, Ltekst2668@PAGEOFF
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
     mov x8, #2
     bl _f_tekst_runtime
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2487@PAGE
-    add x0, x0, Ltekst2487@PAGEOFF
+    adrp x0, Ltekst2669@PAGE
+    add x0, x0, Ltekst2669@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2488@PAGE
-    add x0, x0, Ltekst2488@PAGEOFF
-    str x0, [sp, #-16]!
-    ldr x1, [sp], #16
-    ldr x0, [sp], #16
-    mov x8, #2
-    bl _f_tekst_runtime
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2489@PAGE
-    add x0, x0, Ltekst2489@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2490@PAGE
-    add x0, x0, Ltekst2490@PAGEOFF
+    adrp x0, Ltekst2670@PAGE
+    add x0, x0, Ltekst2670@PAGEOFF
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
     mov x8, #2
     bl _f_tekst_runtime
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2491@PAGE
-    add x0, x0, Ltekst2491@PAGEOFF
+    adrp x0, Ltekst2671@PAGE
+    add x0, x0, Ltekst2671@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2492@PAGE
-    add x0, x0, Ltekst2492@PAGEOFF
-    str x0, [sp, #-16]!
-    ldr x1, [sp], #16
-    ldr x0, [sp], #16
-    mov x8, #2
-    bl _f_tekst_runtime
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2493@PAGE
-    add x0, x0, Ltekst2493@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2494@PAGE
-    add x0, x0, Ltekst2494@PAGEOFF
+    adrp x0, Ltekst2672@PAGE
+    add x0, x0, Ltekst2672@PAGEOFF
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
     mov x8, #2
     bl _f_tekst_runtime
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2495@PAGE
-    add x0, x0, Ltekst2495@PAGEOFF
+    adrp x0, Ltekst2673@PAGE
+    add x0, x0, Ltekst2673@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2496@PAGE
-    add x0, x0, Ltekst2496@PAGEOFF
-    str x0, [sp, #-16]!
-    ldr x1, [sp], #16
-    ldr x0, [sp], #16
-    mov x8, #2
-    bl _f_tekst_runtime
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2497@PAGE
-    add x0, x0, Ltekst2497@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2498@PAGE
-    add x0, x0, Ltekst2498@PAGEOFF
+    adrp x0, Ltekst2674@PAGE
+    add x0, x0, Ltekst2674@PAGEOFF
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
     mov x8, #2
     bl _f_tekst_runtime
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2499@PAGE
-    add x0, x0, Ltekst2499@PAGEOFF
+    adrp x0, Ltekst2675@PAGE
+    add x0, x0, Ltekst2675@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2676@PAGE
+    add x0, x0, Ltekst2676@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_tekst_runtime
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2677@PAGE
+    add x0, x0, Ltekst2677@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2678@PAGE
+    add x0, x0, Ltekst2678@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_tekst_runtime
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2679@PAGE
+    add x0, x0, Ltekst2679@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2680@PAGE
+    add x0, x0, Ltekst2680@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_tekst_runtime
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2681@PAGE
+    add x0, x0, Ltekst2681@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2682@PAGE
+    add x0, x0, Ltekst2682@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_tekst_runtime
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2683@PAGE
+    add x0, x0, Ltekst2683@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2684@PAGE
+    add x0, x0, Ltekst2684@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_tekst_runtime
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2685@PAGE
+    add x0, x0, Ltekst2685@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2686@PAGE
+    add x0, x0, Ltekst2686@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_tekst_runtime
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2687@PAGE
+    add x0, x0, Ltekst2687@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2688@PAGE
+    add x0, x0, Ltekst2688@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_tekst_runtime
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2689@PAGE
+    add x0, x0, Ltekst2689@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2690@PAGE
+    add x0, x0, Ltekst2690@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_tekst_runtime
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2691@PAGE
+    add x0, x0, Ltekst2691@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2692@PAGE
+    add x0, x0, Ltekst2692@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_tekst_runtime
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2693@PAGE
+    add x0, x0, Ltekst2693@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1066@PAGE
     add x0, x0, Ltekst1066@PAGEOFF
@@ -60693,8 +61555,8 @@ _f_RUNTIME_ARM64:
     mov x8, #2
     bl _f_tekst_runtime
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2500@PAGE
-    add x0, x0, Ltekst2500@PAGEOFF
+    adrp x0, Ltekst2694@PAGE
+    add x0, x0, Ltekst2694@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1068@PAGE
     add x0, x0, Ltekst1068@PAGEOFF
@@ -60704,52 +61566,52 @@ _f_RUNTIME_ARM64:
     mov x8, #2
     bl _f_tekst_runtime
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2501@PAGE
-    add x0, x0, Ltekst2501@PAGEOFF
+    adrp x0, Ltekst2695@PAGE
+    add x0, x0, Ltekst2695@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2502@PAGE
-    add x0, x0, Ltekst2502@PAGEOFF
-    str x0, [sp, #-16]!
-    ldr x1, [sp], #16
-    ldr x0, [sp], #16
-    mov x8, #2
-    bl _f_tekst_runtime
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2503@PAGE
-    add x0, x0, Ltekst2503@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2504@PAGE
-    add x0, x0, Ltekst2504@PAGEOFF
+    adrp x0, Ltekst2696@PAGE
+    add x0, x0, Ltekst2696@PAGEOFF
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
     mov x8, #2
     bl _f_tekst_runtime
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2505@PAGE
-    add x0, x0, Ltekst2505@PAGEOFF
+    adrp x0, Ltekst2697@PAGE
+    add x0, x0, Ltekst2697@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2506@PAGE
-    add x0, x0, Ltekst2506@PAGEOFF
-    str x0, [sp, #-16]!
-    ldr x1, [sp], #16
-    ldr x0, [sp], #16
-    mov x8, #2
-    bl _f_tekst_runtime
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2507@PAGE
-    add x0, x0, Ltekst2507@PAGEOFF
-    str x0, [sp, #-16]!
-    adrp x0, Ltekst2508@PAGE
-    add x0, x0, Ltekst2508@PAGEOFF
+    adrp x0, Ltekst2698@PAGE
+    add x0, x0, Ltekst2698@PAGEOFF
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
     mov x8, #2
     bl _f_tekst_runtime
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2509@PAGE
-    add x0, x0, Ltekst2509@PAGEOFF
+    adrp x0, Ltekst2699@PAGE
+    add x0, x0, Ltekst2699@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2700@PAGE
+    add x0, x0, Ltekst2700@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_tekst_runtime
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2701@PAGE
+    add x0, x0, Ltekst2701@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2702@PAGE
+    add x0, x0, Ltekst2702@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_tekst_runtime
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2703@PAGE
+    add x0, x0, Ltekst2703@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1046@PAGE
     add x0, x0, Ltekst1046@PAGEOFF
@@ -60759,8 +61621,8 @@ _f_RUNTIME_ARM64:
     mov x8, #2
     bl _f_tekst_runtime
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2510@PAGE
-    add x0, x0, Ltekst2510@PAGEOFF
+    adrp x0, Ltekst2704@PAGE
+    add x0, x0, Ltekst2704@PAGEOFF
     str x0, [sp, #-16]!
     adrp x0, Ltekst1086@PAGE
     add x0, x0, Ltekst1086@PAGEOFF
@@ -60770,11 +61632,11 @@ _f_RUNTIME_ARM64:
     mov x8, #2
     bl _f_tekst_runtime
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2511@PAGE
-    add x0, x0, Ltekst2511@PAGEOFF
+    adrp x0, Ltekst2705@PAGE
+    add x0, x0, Ltekst2705@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2512@PAGE
-    add x0, x0, Ltekst2512@PAGEOFF
+    adrp x0, Ltekst2706@PAGE
+    add x0, x0, Ltekst2706@PAGEOFF
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
@@ -60784,8 +61646,542 @@ _f_RUNTIME_ARM64:
     adrp x0, Ltekst0@PAGE
     add x0, x0, Ltekst0@PAGEOFF
     str x0, [sp, #-16]!
-    mov x0, #1208
+    mov x0, #1475
     bl _r_nowa_tablica
+    ldr x1, [sp], #16
+    str x1, [x0, #11800]
+    ldr x1, [sp], #16
+    str x1, [x0, #11792]
+    ldr x1, [sp], #16
+    str x1, [x0, #11784]
+    ldr x1, [sp], #16
+    str x1, [x0, #11776]
+    ldr x1, [sp], #16
+    str x1, [x0, #11768]
+    ldr x1, [sp], #16
+    str x1, [x0, #11760]
+    ldr x1, [sp], #16
+    str x1, [x0, #11752]
+    ldr x1, [sp], #16
+    str x1, [x0, #11744]
+    ldr x1, [sp], #16
+    str x1, [x0, #11736]
+    ldr x1, [sp], #16
+    str x1, [x0, #11728]
+    ldr x1, [sp], #16
+    str x1, [x0, #11720]
+    ldr x1, [sp], #16
+    str x1, [x0, #11712]
+    ldr x1, [sp], #16
+    str x1, [x0, #11704]
+    ldr x1, [sp], #16
+    str x1, [x0, #11696]
+    ldr x1, [sp], #16
+    str x1, [x0, #11688]
+    ldr x1, [sp], #16
+    str x1, [x0, #11680]
+    ldr x1, [sp], #16
+    str x1, [x0, #11672]
+    ldr x1, [sp], #16
+    str x1, [x0, #11664]
+    ldr x1, [sp], #16
+    str x1, [x0, #11656]
+    ldr x1, [sp], #16
+    str x1, [x0, #11648]
+    ldr x1, [sp], #16
+    str x1, [x0, #11640]
+    ldr x1, [sp], #16
+    str x1, [x0, #11632]
+    ldr x1, [sp], #16
+    str x1, [x0, #11624]
+    ldr x1, [sp], #16
+    str x1, [x0, #11616]
+    ldr x1, [sp], #16
+    str x1, [x0, #11608]
+    ldr x1, [sp], #16
+    str x1, [x0, #11600]
+    ldr x1, [sp], #16
+    str x1, [x0, #11592]
+    ldr x1, [sp], #16
+    str x1, [x0, #11584]
+    ldr x1, [sp], #16
+    str x1, [x0, #11576]
+    ldr x1, [sp], #16
+    str x1, [x0, #11568]
+    ldr x1, [sp], #16
+    str x1, [x0, #11560]
+    ldr x1, [sp], #16
+    str x1, [x0, #11552]
+    ldr x1, [sp], #16
+    str x1, [x0, #11544]
+    ldr x1, [sp], #16
+    str x1, [x0, #11536]
+    ldr x1, [sp], #16
+    str x1, [x0, #11528]
+    ldr x1, [sp], #16
+    str x1, [x0, #11520]
+    ldr x1, [sp], #16
+    str x1, [x0, #11512]
+    ldr x1, [sp], #16
+    str x1, [x0, #11504]
+    ldr x1, [sp], #16
+    str x1, [x0, #11496]
+    ldr x1, [sp], #16
+    str x1, [x0, #11488]
+    ldr x1, [sp], #16
+    str x1, [x0, #11480]
+    ldr x1, [sp], #16
+    str x1, [x0, #11472]
+    ldr x1, [sp], #16
+    str x1, [x0, #11464]
+    ldr x1, [sp], #16
+    str x1, [x0, #11456]
+    ldr x1, [sp], #16
+    str x1, [x0, #11448]
+    ldr x1, [sp], #16
+    str x1, [x0, #11440]
+    ldr x1, [sp], #16
+    str x1, [x0, #11432]
+    ldr x1, [sp], #16
+    str x1, [x0, #11424]
+    ldr x1, [sp], #16
+    str x1, [x0, #11416]
+    ldr x1, [sp], #16
+    str x1, [x0, #11408]
+    ldr x1, [sp], #16
+    str x1, [x0, #11400]
+    ldr x1, [sp], #16
+    str x1, [x0, #11392]
+    ldr x1, [sp], #16
+    str x1, [x0, #11384]
+    ldr x1, [sp], #16
+    str x1, [x0, #11376]
+    ldr x1, [sp], #16
+    str x1, [x0, #11368]
+    ldr x1, [sp], #16
+    str x1, [x0, #11360]
+    ldr x1, [sp], #16
+    str x1, [x0, #11352]
+    ldr x1, [sp], #16
+    str x1, [x0, #11344]
+    ldr x1, [sp], #16
+    str x1, [x0, #11336]
+    ldr x1, [sp], #16
+    str x1, [x0, #11328]
+    ldr x1, [sp], #16
+    str x1, [x0, #11320]
+    ldr x1, [sp], #16
+    str x1, [x0, #11312]
+    ldr x1, [sp], #16
+    str x1, [x0, #11304]
+    ldr x1, [sp], #16
+    str x1, [x0, #11296]
+    ldr x1, [sp], #16
+    str x1, [x0, #11288]
+    ldr x1, [sp], #16
+    str x1, [x0, #11280]
+    ldr x1, [sp], #16
+    str x1, [x0, #11272]
+    ldr x1, [sp], #16
+    str x1, [x0, #11264]
+    ldr x1, [sp], #16
+    str x1, [x0, #11256]
+    ldr x1, [sp], #16
+    str x1, [x0, #11248]
+    ldr x1, [sp], #16
+    str x1, [x0, #11240]
+    ldr x1, [sp], #16
+    str x1, [x0, #11232]
+    ldr x1, [sp], #16
+    str x1, [x0, #11224]
+    ldr x1, [sp], #16
+    str x1, [x0, #11216]
+    ldr x1, [sp], #16
+    str x1, [x0, #11208]
+    ldr x1, [sp], #16
+    str x1, [x0, #11200]
+    ldr x1, [sp], #16
+    str x1, [x0, #11192]
+    ldr x1, [sp], #16
+    str x1, [x0, #11184]
+    ldr x1, [sp], #16
+    str x1, [x0, #11176]
+    ldr x1, [sp], #16
+    str x1, [x0, #11168]
+    ldr x1, [sp], #16
+    str x1, [x0, #11160]
+    ldr x1, [sp], #16
+    str x1, [x0, #11152]
+    ldr x1, [sp], #16
+    str x1, [x0, #11144]
+    ldr x1, [sp], #16
+    str x1, [x0, #11136]
+    ldr x1, [sp], #16
+    str x1, [x0, #11128]
+    ldr x1, [sp], #16
+    str x1, [x0, #11120]
+    ldr x1, [sp], #16
+    str x1, [x0, #11112]
+    ldr x1, [sp], #16
+    str x1, [x0, #11104]
+    ldr x1, [sp], #16
+    str x1, [x0, #11096]
+    ldr x1, [sp], #16
+    str x1, [x0, #11088]
+    ldr x1, [sp], #16
+    str x1, [x0, #11080]
+    ldr x1, [sp], #16
+    str x1, [x0, #11072]
+    ldr x1, [sp], #16
+    str x1, [x0, #11064]
+    ldr x1, [sp], #16
+    str x1, [x0, #11056]
+    ldr x1, [sp], #16
+    str x1, [x0, #11048]
+    ldr x1, [sp], #16
+    str x1, [x0, #11040]
+    ldr x1, [sp], #16
+    str x1, [x0, #11032]
+    ldr x1, [sp], #16
+    str x1, [x0, #11024]
+    ldr x1, [sp], #16
+    str x1, [x0, #11016]
+    ldr x1, [sp], #16
+    str x1, [x0, #11008]
+    ldr x1, [sp], #16
+    str x1, [x0, #11000]
+    ldr x1, [sp], #16
+    str x1, [x0, #10992]
+    ldr x1, [sp], #16
+    str x1, [x0, #10984]
+    ldr x1, [sp], #16
+    str x1, [x0, #10976]
+    ldr x1, [sp], #16
+    str x1, [x0, #10968]
+    ldr x1, [sp], #16
+    str x1, [x0, #10960]
+    ldr x1, [sp], #16
+    str x1, [x0, #10952]
+    ldr x1, [sp], #16
+    str x1, [x0, #10944]
+    ldr x1, [sp], #16
+    str x1, [x0, #10936]
+    ldr x1, [sp], #16
+    str x1, [x0, #10928]
+    ldr x1, [sp], #16
+    str x1, [x0, #10920]
+    ldr x1, [sp], #16
+    str x1, [x0, #10912]
+    ldr x1, [sp], #16
+    str x1, [x0, #10904]
+    ldr x1, [sp], #16
+    str x1, [x0, #10896]
+    ldr x1, [sp], #16
+    str x1, [x0, #10888]
+    ldr x1, [sp], #16
+    str x1, [x0, #10880]
+    ldr x1, [sp], #16
+    str x1, [x0, #10872]
+    ldr x1, [sp], #16
+    str x1, [x0, #10864]
+    ldr x1, [sp], #16
+    str x1, [x0, #10856]
+    ldr x1, [sp], #16
+    str x1, [x0, #10848]
+    ldr x1, [sp], #16
+    str x1, [x0, #10840]
+    ldr x1, [sp], #16
+    str x1, [x0, #10832]
+    ldr x1, [sp], #16
+    str x1, [x0, #10824]
+    ldr x1, [sp], #16
+    str x1, [x0, #10816]
+    ldr x1, [sp], #16
+    str x1, [x0, #10808]
+    ldr x1, [sp], #16
+    str x1, [x0, #10800]
+    ldr x1, [sp], #16
+    str x1, [x0, #10792]
+    ldr x1, [sp], #16
+    str x1, [x0, #10784]
+    ldr x1, [sp], #16
+    str x1, [x0, #10776]
+    ldr x1, [sp], #16
+    str x1, [x0, #10768]
+    ldr x1, [sp], #16
+    str x1, [x0, #10760]
+    ldr x1, [sp], #16
+    str x1, [x0, #10752]
+    ldr x1, [sp], #16
+    str x1, [x0, #10744]
+    ldr x1, [sp], #16
+    str x1, [x0, #10736]
+    ldr x1, [sp], #16
+    str x1, [x0, #10728]
+    ldr x1, [sp], #16
+    str x1, [x0, #10720]
+    ldr x1, [sp], #16
+    str x1, [x0, #10712]
+    ldr x1, [sp], #16
+    str x1, [x0, #10704]
+    ldr x1, [sp], #16
+    str x1, [x0, #10696]
+    ldr x1, [sp], #16
+    str x1, [x0, #10688]
+    ldr x1, [sp], #16
+    str x1, [x0, #10680]
+    ldr x1, [sp], #16
+    str x1, [x0, #10672]
+    ldr x1, [sp], #16
+    str x1, [x0, #10664]
+    ldr x1, [sp], #16
+    str x1, [x0, #10656]
+    ldr x1, [sp], #16
+    str x1, [x0, #10648]
+    ldr x1, [sp], #16
+    str x1, [x0, #10640]
+    ldr x1, [sp], #16
+    str x1, [x0, #10632]
+    ldr x1, [sp], #16
+    str x1, [x0, #10624]
+    ldr x1, [sp], #16
+    str x1, [x0, #10616]
+    ldr x1, [sp], #16
+    str x1, [x0, #10608]
+    ldr x1, [sp], #16
+    str x1, [x0, #10600]
+    ldr x1, [sp], #16
+    str x1, [x0, #10592]
+    ldr x1, [sp], #16
+    str x1, [x0, #10584]
+    ldr x1, [sp], #16
+    str x1, [x0, #10576]
+    ldr x1, [sp], #16
+    str x1, [x0, #10568]
+    ldr x1, [sp], #16
+    str x1, [x0, #10560]
+    ldr x1, [sp], #16
+    str x1, [x0, #10552]
+    ldr x1, [sp], #16
+    str x1, [x0, #10544]
+    ldr x1, [sp], #16
+    str x1, [x0, #10536]
+    ldr x1, [sp], #16
+    str x1, [x0, #10528]
+    ldr x1, [sp], #16
+    str x1, [x0, #10520]
+    ldr x1, [sp], #16
+    str x1, [x0, #10512]
+    ldr x1, [sp], #16
+    str x1, [x0, #10504]
+    ldr x1, [sp], #16
+    str x1, [x0, #10496]
+    ldr x1, [sp], #16
+    str x1, [x0, #10488]
+    ldr x1, [sp], #16
+    str x1, [x0, #10480]
+    ldr x1, [sp], #16
+    str x1, [x0, #10472]
+    ldr x1, [sp], #16
+    str x1, [x0, #10464]
+    ldr x1, [sp], #16
+    str x1, [x0, #10456]
+    ldr x1, [sp], #16
+    str x1, [x0, #10448]
+    ldr x1, [sp], #16
+    str x1, [x0, #10440]
+    ldr x1, [sp], #16
+    str x1, [x0, #10432]
+    ldr x1, [sp], #16
+    str x1, [x0, #10424]
+    ldr x1, [sp], #16
+    str x1, [x0, #10416]
+    ldr x1, [sp], #16
+    str x1, [x0, #10408]
+    ldr x1, [sp], #16
+    str x1, [x0, #10400]
+    ldr x1, [sp], #16
+    str x1, [x0, #10392]
+    ldr x1, [sp], #16
+    str x1, [x0, #10384]
+    ldr x1, [sp], #16
+    str x1, [x0, #10376]
+    ldr x1, [sp], #16
+    str x1, [x0, #10368]
+    ldr x1, [sp], #16
+    str x1, [x0, #10360]
+    ldr x1, [sp], #16
+    str x1, [x0, #10352]
+    ldr x1, [sp], #16
+    str x1, [x0, #10344]
+    ldr x1, [sp], #16
+    str x1, [x0, #10336]
+    ldr x1, [sp], #16
+    str x1, [x0, #10328]
+    ldr x1, [sp], #16
+    str x1, [x0, #10320]
+    ldr x1, [sp], #16
+    str x1, [x0, #10312]
+    ldr x1, [sp], #16
+    str x1, [x0, #10304]
+    ldr x1, [sp], #16
+    str x1, [x0, #10296]
+    ldr x1, [sp], #16
+    str x1, [x0, #10288]
+    ldr x1, [sp], #16
+    str x1, [x0, #10280]
+    ldr x1, [sp], #16
+    str x1, [x0, #10272]
+    ldr x1, [sp], #16
+    str x1, [x0, #10264]
+    ldr x1, [sp], #16
+    str x1, [x0, #10256]
+    ldr x1, [sp], #16
+    str x1, [x0, #10248]
+    ldr x1, [sp], #16
+    str x1, [x0, #10240]
+    ldr x1, [sp], #16
+    str x1, [x0, #10232]
+    ldr x1, [sp], #16
+    str x1, [x0, #10224]
+    ldr x1, [sp], #16
+    str x1, [x0, #10216]
+    ldr x1, [sp], #16
+    str x1, [x0, #10208]
+    ldr x1, [sp], #16
+    str x1, [x0, #10200]
+    ldr x1, [sp], #16
+    str x1, [x0, #10192]
+    ldr x1, [sp], #16
+    str x1, [x0, #10184]
+    ldr x1, [sp], #16
+    str x1, [x0, #10176]
+    ldr x1, [sp], #16
+    str x1, [x0, #10168]
+    ldr x1, [sp], #16
+    str x1, [x0, #10160]
+    ldr x1, [sp], #16
+    str x1, [x0, #10152]
+    ldr x1, [sp], #16
+    str x1, [x0, #10144]
+    ldr x1, [sp], #16
+    str x1, [x0, #10136]
+    ldr x1, [sp], #16
+    str x1, [x0, #10128]
+    ldr x1, [sp], #16
+    str x1, [x0, #10120]
+    ldr x1, [sp], #16
+    str x1, [x0, #10112]
+    ldr x1, [sp], #16
+    str x1, [x0, #10104]
+    ldr x1, [sp], #16
+    str x1, [x0, #10096]
+    ldr x1, [sp], #16
+    str x1, [x0, #10088]
+    ldr x1, [sp], #16
+    str x1, [x0, #10080]
+    ldr x1, [sp], #16
+    str x1, [x0, #10072]
+    ldr x1, [sp], #16
+    str x1, [x0, #10064]
+    ldr x1, [sp], #16
+    str x1, [x0, #10056]
+    ldr x1, [sp], #16
+    str x1, [x0, #10048]
+    ldr x1, [sp], #16
+    str x1, [x0, #10040]
+    ldr x1, [sp], #16
+    str x1, [x0, #10032]
+    ldr x1, [sp], #16
+    str x1, [x0, #10024]
+    ldr x1, [sp], #16
+    str x1, [x0, #10016]
+    ldr x1, [sp], #16
+    str x1, [x0, #10008]
+    ldr x1, [sp], #16
+    str x1, [x0, #10000]
+    ldr x1, [sp], #16
+    str x1, [x0, #9992]
+    ldr x1, [sp], #16
+    str x1, [x0, #9984]
+    ldr x1, [sp], #16
+    str x1, [x0, #9976]
+    ldr x1, [sp], #16
+    str x1, [x0, #9968]
+    ldr x1, [sp], #16
+    str x1, [x0, #9960]
+    ldr x1, [sp], #16
+    str x1, [x0, #9952]
+    ldr x1, [sp], #16
+    str x1, [x0, #9944]
+    ldr x1, [sp], #16
+    str x1, [x0, #9936]
+    ldr x1, [sp], #16
+    str x1, [x0, #9928]
+    ldr x1, [sp], #16
+    str x1, [x0, #9920]
+    ldr x1, [sp], #16
+    str x1, [x0, #9912]
+    ldr x1, [sp], #16
+    str x1, [x0, #9904]
+    ldr x1, [sp], #16
+    str x1, [x0, #9896]
+    ldr x1, [sp], #16
+    str x1, [x0, #9888]
+    ldr x1, [sp], #16
+    str x1, [x0, #9880]
+    ldr x1, [sp], #16
+    str x1, [x0, #9872]
+    ldr x1, [sp], #16
+    str x1, [x0, #9864]
+    ldr x1, [sp], #16
+    str x1, [x0, #9856]
+    ldr x1, [sp], #16
+    str x1, [x0, #9848]
+    ldr x1, [sp], #16
+    str x1, [x0, #9840]
+    ldr x1, [sp], #16
+    str x1, [x0, #9832]
+    ldr x1, [sp], #16
+    str x1, [x0, #9824]
+    ldr x1, [sp], #16
+    str x1, [x0, #9816]
+    ldr x1, [sp], #16
+    str x1, [x0, #9808]
+    ldr x1, [sp], #16
+    str x1, [x0, #9800]
+    ldr x1, [sp], #16
+    str x1, [x0, #9792]
+    ldr x1, [sp], #16
+    str x1, [x0, #9784]
+    ldr x1, [sp], #16
+    str x1, [x0, #9776]
+    ldr x1, [sp], #16
+    str x1, [x0, #9768]
+    ldr x1, [sp], #16
+    str x1, [x0, #9760]
+    ldr x1, [sp], #16
+    str x1, [x0, #9752]
+    ldr x1, [sp], #16
+    str x1, [x0, #9744]
+    ldr x1, [sp], #16
+    str x1, [x0, #9736]
+    ldr x1, [sp], #16
+    str x1, [x0, #9728]
+    ldr x1, [sp], #16
+    str x1, [x0, #9720]
+    ldr x1, [sp], #16
+    str x1, [x0, #9712]
+    ldr x1, [sp], #16
+    str x1, [x0, #9704]
+    ldr x1, [sp], #16
+    str x1, [x0, #9696]
+    ldr x1, [sp], #16
+    str x1, [x0, #9688]
+    ldr x1, [sp], #16
+    str x1, [x0, #9680]
+    ldr x1, [sp], #16
+    str x1, [x0, #9672]
     ldr x1, [sp], #16
     str x1, [x0, #9664]
     ldr x1, [sp], #16
@@ -63203,13 +64599,13 @@ _f_RUNTIME_ARM64:
     ldr x1, [sp], #16
     str x1, [x0, #8]
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1824@PAGE
-    add x0, x0, Ltekst1824@PAGEOFF
+    adrp x0, Ltekst1829@PAGE
+    add x0, x0, Ltekst1829@PAGEOFF
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
-    adrp x9, Ltekst2513@PAGE
-    add x9, x9, Ltekst2513@PAGEOFF
+    adrp x9, Ltekst2707@PAGE
+    add x9, x9, Ltekst2707@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -63276,15 +64672,15 @@ _f_tekst_runtime:
     ldur x0, [x29, #-16]
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
-    adrp x9, Ltekst2514@PAGE
-    add x9, x9, Ltekst2514@PAGEOFF
+    adrp x9, Ltekst2708@PAGE
+    add x9, x9, Ltekst2708@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _f_rt_bajty
     stur x0, [x29, #-40]
-    adrp x0, Ltekst2515@PAGE
-    add x0, x0, Ltekst2515@PAGEOFF
+    adrp x0, Ltekst2709@PAGE
+    add x0, x0, Ltekst2709@PAGEOFF
     str x0, [sp, #-16]!
     ldur x0, [x29, #-8]
     mov x1, x0
@@ -63295,16 +64691,16 @@ _f_tekst_runtime:
     sub x0, x0, #1
     b L2861
 L2860:
-    adrp x9, Ltekst2516@PAGE
-    add x9, x9, Ltekst2516@PAGEOFF
+    adrp x9, Ltekst2710@PAGE
+    add x9, x9, Ltekst2710@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_dodaj
 L2861:
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2517@PAGE
-    add x0, x0, Ltekst2517@PAGEOFF
+    adrp x0, Ltekst2711@PAGE
+    add x0, x0, Ltekst2711@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
@@ -63313,8 +64709,8 @@ L2861:
     sub x0, x0, #1
     b L2863
 L2862:
-    adrp x9, Ltekst2516@PAGE
-    add x9, x9, Ltekst2516@PAGEOFF
+    adrp x9, Ltekst2710@PAGE
+    add x9, x9, Ltekst2710@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -63324,8 +64720,8 @@ L2863:
     ldur x0, [x29, #-40]
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
-    adrp x9, Ltekst2516@PAGE
-    add x9, x9, Ltekst2516@PAGEOFF
+    adrp x9, Ltekst2710@PAGE
+    add x9, x9, Ltekst2710@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -63342,8 +64738,8 @@ L2863:
     add x0, x0, #1
     b L2865
 L2864:
-    adrp x9, Ltekst2516@PAGE
-    add x9, x9, Ltekst2516@PAGEOFF
+    adrp x9, Ltekst2710@PAGE
+    add x9, x9, Ltekst2710@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -63360,8 +64756,8 @@ L2865:
     sub x0, x0, #1
     b L2867
 L2866:
-    adrp x9, Ltekst2516@PAGE
-    add x9, x9, Ltekst2516@PAGEOFF
+    adrp x9, Ltekst2710@PAGE
+    add x9, x9, Ltekst2710@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -63375,16 +64771,16 @@ L2867:
     sub x0, x0, #1
     b L2869
 L2868:
-    adrp x9, Ltekst2516@PAGE
-    add x9, x9, Ltekst2516@PAGEOFF
+    adrp x9, Ltekst2710@PAGE
+    add x9, x9, Ltekst2710@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_dodaj
 L2869:
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2518@PAGE
-    add x0, x0, Ltekst2518@PAGEOFF
+    adrp x0, Ltekst2712@PAGE
+    add x0, x0, Ltekst2712@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
@@ -63393,8 +64789,8 @@ L2869:
     sub x0, x0, #1
     b L2871
 L2870:
-    adrp x9, Ltekst2516@PAGE
-    add x9, x9, Ltekst2516@PAGEOFF
+    adrp x9, Ltekst2710@PAGE
+    add x9, x9, Ltekst2710@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -63407,8 +64803,8 @@ L2871:
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
-    adrp x9, Ltekst2516@PAGE
-    add x9, x9, Ltekst2516@PAGEOFF
+    adrp x9, Ltekst2710@PAGE
+    add x9, x9, Ltekst2710@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -63419,8 +64815,8 @@ L2871:
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
-    adrp x9, Ltekst2516@PAGE
-    add x9, x9, Ltekst2516@PAGEOFF
+    adrp x9, Ltekst2710@PAGE
+    add x9, x9, Ltekst2710@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -63433,8 +64829,8 @@ L2871:
     sub x0, x0, #1
     b L2873
 L2872:
-    adrp x9, Ltekst2516@PAGE
-    add x9, x9, Ltekst2516@PAGEOFF
+    adrp x9, Ltekst2710@PAGE
+    add x9, x9, Ltekst2710@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -63508,8 +64904,8 @@ _f_typy_w_bloku:
     stur x8, [x29, #-24]
     stur x9, [x29, #-32]
     ldur x0, [x29, #-8]
-    adrp x9, Ltekst2519@PAGE
-    add x9, x9, Ltekst2519@PAGEOFF
+    adrp x9, Ltekst2713@PAGE
+    add x9, x9, Ltekst2713@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -63536,8 +64932,8 @@ L2874:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2520@PAGE
-    add x9, x9, Ltekst2520@PAGEOFF
+    adrp x9, Ltekst2714@PAGE
+    add x9, x9, Ltekst2714@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -63558,8 +64954,8 @@ L2874:
     b L2883
 L2882:
     mov x2, #1
-    adrp x9, Ltekst2521@PAGE
-    add x9, x9, Ltekst2521@PAGEOFF
+    adrp x9, Ltekst2715@PAGE
+    add x9, x9, Ltekst2715@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -63586,8 +64982,8 @@ L2883:
     b L2885
 L2884:
     mov x2, #1
-    adrp x9, Ltekst2521@PAGE
-    add x9, x9, Ltekst2521@PAGEOFF
+    adrp x9, Ltekst2715@PAGE
+    add x9, x9, Ltekst2715@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -63608,8 +65004,8 @@ L2881:
     movz x0, #7
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2522@PAGE
-    add x9, x9, Ltekst2522@PAGEOFF
+    adrp x9, Ltekst2716@PAGE
+    add x9, x9, Ltekst2716@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -63618,8 +65014,8 @@ L2881:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2522@PAGE
-    add x9, x9, Ltekst2522@PAGEOFF
+    adrp x9, Ltekst2716@PAGE
+    add x9, x9, Ltekst2716@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -63638,8 +65034,8 @@ L2881:
     b L2889
 L2888:
     mov x2, #1
-    adrp x9, Ltekst2522@PAGE
-    add x9, x9, Ltekst2522@PAGEOFF
+    adrp x9, Ltekst2716@PAGE
+    add x9, x9, Ltekst2716@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -63656,8 +65052,8 @@ L2889:
     movz x0, #7
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2523@PAGE
-    add x9, x9, Ltekst2523@PAGEOFF
+    adrp x9, Ltekst2717@PAGE
+    add x9, x9, Ltekst2717@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -63666,8 +65062,8 @@ L2889:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2523@PAGE
-    add x9, x9, Ltekst2523@PAGEOFF
+    adrp x9, Ltekst2717@PAGE
+    add x9, x9, Ltekst2717@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -63680,8 +65076,8 @@ L2889:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2523@PAGE
-    add x9, x9, Ltekst2523@PAGEOFF
+    adrp x9, Ltekst2717@PAGE
+    add x9, x9, Ltekst2717@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -63689,8 +65085,8 @@ L2889:
     mov x1, x0
     ldr x0, [sp], #16
     ldr x2, [sp], #16
-    adrp x9, Ltekst2523@PAGE
-    add x9, x9, Ltekst2523@PAGEOFF
+    adrp x9, Ltekst2717@PAGE
+    add x9, x9, Ltekst2717@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -63715,8 +65111,8 @@ L2879:
     b L2893
 L2892:
     mov x2, #1
-    adrp x9, Ltekst2524@PAGE
-    add x9, x9, Ltekst2524@PAGEOFF
+    adrp x9, Ltekst2718@PAGE
+    add x9, x9, Ltekst2718@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -63733,8 +65129,8 @@ L2893:
     movz x0, #7
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2525@PAGE
-    add x9, x9, Ltekst2525@PAGEOFF
+    adrp x9, Ltekst2719@PAGE
+    add x9, x9, Ltekst2719@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -63745,8 +65141,8 @@ L2893:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2526@PAGE
-    add x9, x9, Ltekst2526@PAGEOFF
+    adrp x9, Ltekst2720@PAGE
+    add x9, x9, Ltekst2720@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -63765,8 +65161,8 @@ L2893:
     b L2900
 L2899:
     mov x2, #1
-    adrp x9, Ltekst2526@PAGE
-    add x9, x9, Ltekst2526@PAGEOFF
+    adrp x9, Ltekst2720@PAGE
+    add x9, x9, Ltekst2720@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -63783,8 +65179,8 @@ L2900:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2526@PAGE
-    add x9, x9, Ltekst2526@PAGEOFF
+    adrp x9, Ltekst2720@PAGE
+    add x9, x9, Ltekst2720@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -63793,8 +65189,8 @@ L2900:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2526@PAGE
-    add x9, x9, Ltekst2526@PAGEOFF
+    adrp x9, Ltekst2720@PAGE
+    add x9, x9, Ltekst2720@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -63813,8 +65209,8 @@ L2900:
     b L2902
 L2901:
     mov x2, #1
-    adrp x9, Ltekst2526@PAGE
-    add x9, x9, Ltekst2526@PAGEOFF
+    adrp x9, Ltekst2720@PAGE
+    add x9, x9, Ltekst2720@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -63835,8 +65231,8 @@ L2898:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2526@PAGE
-    add x9, x9, Ltekst2526@PAGEOFF
+    adrp x9, Ltekst2720@PAGE
+    add x9, x9, Ltekst2720@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -63845,8 +65241,8 @@ L2898:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2526@PAGE
-    add x9, x9, Ltekst2526@PAGEOFF
+    adrp x9, Ltekst2720@PAGE
+    add x9, x9, Ltekst2720@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -63857,8 +65253,8 @@ L2898:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2526@PAGE
-    add x9, x9, Ltekst2526@PAGEOFF
+    adrp x9, Ltekst2720@PAGE
+    add x9, x9, Ltekst2720@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -63874,8 +65270,8 @@ L2898:
     b L2904
 L2903:
     mov x2, #1
-    adrp x9, Ltekst2526@PAGE
-    add x9, x9, Ltekst2526@PAGEOFF
+    adrp x9, Ltekst2720@PAGE
+    add x9, x9, Ltekst2720@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -63896,8 +65292,8 @@ L2897:
     movz x0, #7
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2526@PAGE
-    add x9, x9, Ltekst2526@PAGEOFF
+    adrp x9, Ltekst2720@PAGE
+    add x9, x9, Ltekst2720@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -63908,8 +65304,8 @@ L2897:
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
-    adrp x9, Ltekst2526@PAGE
-    add x9, x9, Ltekst2526@PAGEOFF
+    adrp x9, Ltekst2720@PAGE
+    add x9, x9, Ltekst2720@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -63925,8 +65321,8 @@ L2896:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2527@PAGE
-    add x9, x9, Ltekst2527@PAGEOFF
+    adrp x9, Ltekst2721@PAGE
+    add x9, x9, Ltekst2721@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -63939,8 +65335,8 @@ L2896:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2527@PAGE
-    add x9, x9, Ltekst2527@PAGEOFF
+    adrp x9, Ltekst2721@PAGE
+    add x9, x9, Ltekst2721@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -63948,8 +65344,8 @@ L2896:
     mov x1, x0
     ldr x0, [sp], #16
     ldr x2, [sp], #16
-    adrp x9, Ltekst2527@PAGE
-    add x9, x9, Ltekst2527@PAGEOFF
+    adrp x9, Ltekst2721@PAGE
+    add x9, x9, Ltekst2721@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -63974,8 +65370,8 @@ L2890:
     b L2908
 L2907:
     mov x2, #1
-    adrp x9, Ltekst2528@PAGE
-    add x9, x9, Ltekst2528@PAGEOFF
+    adrp x9, Ltekst2722@PAGE
+    add x9, x9, Ltekst2722@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -63992,8 +65388,8 @@ L2908:
     movz x0, #7
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2529@PAGE
-    add x9, x9, Ltekst2529@PAGEOFF
+    adrp x9, Ltekst2723@PAGE
+    add x9, x9, Ltekst2723@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -64010,8 +65406,8 @@ L2908:
     movz x0, #9
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2530@PAGE
-    add x9, x9, Ltekst2530@PAGEOFF
+    adrp x9, Ltekst2724@PAGE
+    add x9, x9, Ltekst2724@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -64029,8 +65425,8 @@ L2908:
     b L2912
 L2911:
     mov x2, #1
-    adrp x9, Ltekst2530@PAGE
-    add x9, x9, Ltekst2530@PAGEOFF
+    adrp x9, Ltekst2724@PAGE
+    add x9, x9, Ltekst2724@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -64047,8 +65443,8 @@ L2912:
     movz x0, #9
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2531@PAGE
-    add x9, x9, Ltekst2531@PAGEOFF
+    adrp x9, Ltekst2725@PAGE
+    add x9, x9, Ltekst2725@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -64080,8 +65476,8 @@ L2905:
     b L2916
 L2915:
     mov x2, #1
-    adrp x9, Ltekst2532@PAGE
-    add x9, x9, Ltekst2532@PAGEOFF
+    adrp x9, Ltekst2726@PAGE
+    add x9, x9, Ltekst2726@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -64098,8 +65494,8 @@ L2916:
     movz x0, #7
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2533@PAGE
-    add x9, x9, Ltekst2533@PAGEOFF
+    adrp x9, Ltekst2727@PAGE
+    add x9, x9, Ltekst2727@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -64128,8 +65524,8 @@ L2913:
     b L2920
 L2919:
     mov x2, #1
-    adrp x9, Ltekst2534@PAGE
-    add x9, x9, Ltekst2534@PAGEOFF
+    adrp x9, Ltekst2728@PAGE
+    add x9, x9, Ltekst2728@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -64146,8 +65542,8 @@ L2920:
     movz x0, #13
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2535@PAGE
-    add x9, x9, Ltekst2535@PAGEOFF
+    adrp x9, Ltekst2729@PAGE
+    add x9, x9, Ltekst2729@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -64176,8 +65572,8 @@ L2917:
     b L2924
 L2923:
     mov x2, #1
-    adrp x9, Ltekst2536@PAGE
-    add x9, x9, Ltekst2536@PAGEOFF
+    adrp x9, Ltekst2730@PAGE
+    add x9, x9, Ltekst2730@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -64194,8 +65590,8 @@ L2924:
     movz x0, #9
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2537@PAGE
-    add x9, x9, Ltekst2537@PAGEOFF
+    adrp x9, Ltekst2731@PAGE
+    add x9, x9, Ltekst2731@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -64224,8 +65620,8 @@ L2921:
     b L2928
 L2927:
     mov x2, #1
-    adrp x9, Ltekst2538@PAGE
-    add x9, x9, Ltekst2538@PAGEOFF
+    adrp x9, Ltekst2732@PAGE
+    add x9, x9, Ltekst2732@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -64242,8 +65638,8 @@ L2928:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2539@PAGE
-    add x9, x9, Ltekst2539@PAGEOFF
+    adrp x9, Ltekst2733@PAGE
+    add x9, x9, Ltekst2733@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -64260,8 +65656,8 @@ L2928:
     movz x0, #9
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2540@PAGE
-    add x9, x9, Ltekst2540@PAGEOFF
+    adrp x9, Ltekst2734@PAGE
+    add x9, x9, Ltekst2734@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -64278,8 +65674,8 @@ L2928:
     movz x0, #11
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2541@PAGE
-    add x9, x9, Ltekst2541@PAGEOFF
+    adrp x9, Ltekst2735@PAGE
+    add x9, x9, Ltekst2735@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -64372,8 +65768,8 @@ _f_deklaracje_w_bloku:
     stur x8, [x29, #-24]
     stur x9, [x29, #-32]
     ldur x0, [x29, #-8]
-    adrp x9, Ltekst2542@PAGE
-    add x9, x9, Ltekst2542@PAGEOFF
+    adrp x9, Ltekst2736@PAGE
+    add x9, x9, Ltekst2736@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -64400,8 +65796,8 @@ L2929:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2543@PAGE
-    add x9, x9, Ltekst2543@PAGEOFF
+    adrp x9, Ltekst2737@PAGE
+    add x9, x9, Ltekst2737@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -64422,8 +65818,8 @@ L2929:
     b L2939
 L2938:
     mov x2, #1
-    adrp x9, Ltekst2544@PAGE
-    add x9, x9, Ltekst2544@PAGEOFF
+    adrp x9, Ltekst2738@PAGE
+    add x9, x9, Ltekst2738@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -64450,8 +65846,8 @@ L2939:
     b L2941
 L2940:
     mov x2, #1
-    adrp x9, Ltekst2544@PAGE
-    add x9, x9, Ltekst2544@PAGEOFF
+    adrp x9, Ltekst2738@PAGE
+    add x9, x9, Ltekst2738@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -64482,8 +65878,8 @@ L2937:
     b L2943
 L2942:
     mov x2, #1
-    adrp x9, Ltekst2544@PAGE
-    add x9, x9, Ltekst2544@PAGEOFF
+    adrp x9, Ltekst2738@PAGE
+    add x9, x9, Ltekst2738@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -64508,8 +65904,8 @@ L2936:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2545@PAGE
-    add x9, x9, Ltekst2545@PAGEOFF
+    adrp x9, Ltekst2739@PAGE
+    add x9, x9, Ltekst2739@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -64517,8 +65913,8 @@ L2936:
     mov x1, x0
     ldr x0, [sp], #16
     ldr x2, [sp], #16
-    adrp x9, Ltekst2545@PAGE
-    add x9, x9, Ltekst2545@PAGEOFF
+    adrp x9, Ltekst2739@PAGE
+    add x9, x9, Ltekst2739@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -64540,8 +65936,8 @@ L2934:
     b L2947
 L2946:
     mov x2, #1
-    adrp x9, Ltekst2546@PAGE
-    add x9, x9, Ltekst2546@PAGEOFF
+    adrp x9, Ltekst2740@PAGE
+    add x9, x9, Ltekst2740@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -64558,8 +65954,8 @@ L2947:
     movz x0, #7
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2547@PAGE
-    add x9, x9, Ltekst2547@PAGEOFF
+    adrp x9, Ltekst2741@PAGE
+    add x9, x9, Ltekst2741@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -64576,8 +65972,8 @@ L2947:
     movz x0, #9
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2548@PAGE
-    add x9, x9, Ltekst2548@PAGEOFF
+    adrp x9, Ltekst2742@PAGE
+    add x9, x9, Ltekst2742@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -64595,8 +65991,8 @@ L2947:
     b L2951
 L2950:
     mov x2, #1
-    adrp x9, Ltekst2548@PAGE
-    add x9, x9, Ltekst2548@PAGEOFF
+    adrp x9, Ltekst2742@PAGE
+    add x9, x9, Ltekst2742@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -64613,8 +66009,8 @@ L2951:
     movz x0, #9
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2549@PAGE
-    add x9, x9, Ltekst2549@PAGEOFF
+    adrp x9, Ltekst2743@PAGE
+    add x9, x9, Ltekst2743@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -64646,8 +66042,8 @@ L2944:
     b L2955
 L2954:
     mov x2, #1
-    adrp x9, Ltekst2550@PAGE
-    add x9, x9, Ltekst2550@PAGEOFF
+    adrp x9, Ltekst2744@PAGE
+    add x9, x9, Ltekst2744@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -64664,8 +66060,8 @@ L2955:
     movz x0, #7
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2551@PAGE
-    add x9, x9, Ltekst2551@PAGEOFF
+    adrp x9, Ltekst2745@PAGE
+    add x9, x9, Ltekst2745@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -64694,8 +66090,8 @@ L2952:
     b L2959
 L2958:
     mov x2, #1
-    adrp x9, Ltekst2552@PAGE
-    add x9, x9, Ltekst2552@PAGEOFF
+    adrp x9, Ltekst2746@PAGE
+    add x9, x9, Ltekst2746@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -64712,8 +66108,8 @@ L2959:
     movz x0, #13
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2553@PAGE
-    add x9, x9, Ltekst2553@PAGEOFF
+    adrp x9, Ltekst2747@PAGE
+    add x9, x9, Ltekst2747@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -64742,8 +66138,8 @@ L2956:
     b L2963
 L2962:
     mov x2, #1
-    adrp x9, Ltekst2554@PAGE
-    add x9, x9, Ltekst2554@PAGEOFF
+    adrp x9, Ltekst2748@PAGE
+    add x9, x9, Ltekst2748@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -64760,8 +66156,8 @@ L2963:
     movz x0, #9
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2555@PAGE
-    add x9, x9, Ltekst2555@PAGEOFF
+    adrp x9, Ltekst2749@PAGE
+    add x9, x9, Ltekst2749@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -64790,8 +66186,8 @@ L2960:
     b L2967
 L2966:
     mov x2, #1
-    adrp x9, Ltekst2556@PAGE
-    add x9, x9, Ltekst2556@PAGEOFF
+    adrp x9, Ltekst2750@PAGE
+    add x9, x9, Ltekst2750@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -64812,8 +66208,8 @@ L2967:
     movz x0, #7
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2557@PAGE
-    add x9, x9, Ltekst2557@PAGEOFF
+    adrp x9, Ltekst2751@PAGE
+    add x9, x9, Ltekst2751@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -64821,8 +66217,8 @@ L2967:
     mov x1, x0
     ldr x0, [sp], #16
     ldr x2, [sp], #16
-    adrp x9, Ltekst2557@PAGE
-    add x9, x9, Ltekst2557@PAGEOFF
+    adrp x9, Ltekst2751@PAGE
+    add x9, x9, Ltekst2751@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -64832,8 +66228,8 @@ L2967:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2558@PAGE
-    add x9, x9, Ltekst2558@PAGEOFF
+    adrp x9, Ltekst2752@PAGE
+    add x9, x9, Ltekst2752@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -64850,8 +66246,8 @@ L2967:
     movz x0, #9
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2559@PAGE
-    add x9, x9, Ltekst2559@PAGEOFF
+    adrp x9, Ltekst2753@PAGE
+    add x9, x9, Ltekst2753@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -64868,8 +66264,8 @@ L2967:
     movz x0, #11
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2560@PAGE
-    add x9, x9, Ltekst2560@PAGEOFF
+    adrp x9, Ltekst2754@PAGE
+    add x9, x9, Ltekst2754@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -64961,8 +66357,8 @@ _f_sprawdzone:
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
-    adrp x9, Ltekst2561@PAGE
-    add x9, x9, Ltekst2561@PAGEOFF
+    adrp x9, Ltekst2755@PAGE
+    add x9, x9, Ltekst2755@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -64985,8 +66381,8 @@ L2969:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2562@PAGE
-    add x9, x9, Ltekst2562@PAGEOFF
+    adrp x9, Ltekst2756@PAGE
+    add x9, x9, Ltekst2756@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -65005,8 +66401,8 @@ L2969:
     b L2974
 L2973:
     mov x2, #1
-    adrp x9, Ltekst2562@PAGE
-    add x9, x9, Ltekst2562@PAGEOFF
+    adrp x9, Ltekst2756@PAGE
+    add x9, x9, Ltekst2756@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -65023,8 +66419,8 @@ L2974:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2562@PAGE
-    add x9, x9, Ltekst2562@PAGEOFF
+    adrp x9, Ltekst2756@PAGE
+    add x9, x9, Ltekst2756@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -65035,8 +66431,8 @@ L2974:
     ldur x0, [x29, #-16]
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2562@PAGE
-    add x9, x9, Ltekst2562@PAGEOFF
+    adrp x9, Ltekst2756@PAGE
+    add x9, x9, Ltekst2756@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -65052,8 +66448,8 @@ L2974:
     b L2976
 L2975:
     mov x2, #1
-    adrp x9, Ltekst2562@PAGE
-    add x9, x9, Ltekst2562@PAGEOFF
+    adrp x9, Ltekst2756@PAGE
+    add x9, x9, Ltekst2756@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -65086,8 +66482,8 @@ L2971:
     ldur x0, [x29, #-16]
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2563@PAGE
-    add x9, x9, Ltekst2563@PAGEOFF
+    adrp x9, Ltekst2757@PAGE
+    add x9, x9, Ltekst2757@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -65105,8 +66501,8 @@ L2971:
     sub x0, x0, #1
     b L2978
 L2977:
-    adrp x9, Ltekst2563@PAGE
-    add x9, x9, Ltekst2563@PAGEOFF
+    adrp x9, Ltekst2757@PAGE
+    add x9, x9, Ltekst2757@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -65189,8 +66585,8 @@ _f_po_ustawieniu:
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
-    adrp x9, Ltekst2564@PAGE
-    add x9, x9, Ltekst2564@PAGEOFF
+    adrp x9, Ltekst2758@PAGE
+    add x9, x9, Ltekst2758@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -65236,8 +66632,8 @@ L2980:
     ldur x0, [x29, #-16]
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2565@PAGE
-    add x9, x9, Ltekst2565@PAGEOFF
+    adrp x9, Ltekst2759@PAGE
+    add x9, x9, Ltekst2759@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -65255,8 +66651,8 @@ L2980:
     sub x0, x0, #1
     b L2982
 L2981:
-    adrp x9, Ltekst2565@PAGE
-    add x9, x9, Ltekst2565@PAGEOFF
+    adrp x9, Ltekst2759@PAGE
+    add x9, x9, Ltekst2759@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -65358,8 +66754,8 @@ _f_przepisz_blok:
     bl _f_NOWA_LISTA
     stur x0, [x29, #-40]
     ldur x0, [x29, #-16]
-    adrp x9, Ltekst2566@PAGE
-    add x9, x9, Ltekst2566@PAGEOFF
+    adrp x9, Ltekst2760@PAGE
+    add x9, x9, Ltekst2760@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -65495,8 +66891,8 @@ _f_lambdy_w:
     ldur x0, [x29, #-16]
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
-    adrp x9, Ltekst2567@PAGE
-    add x9, x9, Ltekst2567@PAGEOFF
+    adrp x9, Ltekst2761@PAGE
+    add x9, x9, Ltekst2761@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -65515,8 +66911,8 @@ _f_lambdy_w:
     b L2990
 L2989:
     mov x2, #1
-    adrp x9, Ltekst2567@PAGE
-    add x9, x9, Ltekst2567@PAGEOFF
+    adrp x9, Ltekst2761@PAGE
+    add x9, x9, Ltekst2761@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -65531,8 +66927,8 @@ L2990:
     ldur x0, [x29, #-16]
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
-    adrp x9, Ltekst2567@PAGE
-    add x9, x9, Ltekst2567@PAGEOFF
+    adrp x9, Ltekst2761@PAGE
+    add x9, x9, Ltekst2761@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -65550,8 +66946,8 @@ L2990:
     b L2992
 L2991:
     mov x2, #1
-    adrp x9, Ltekst2567@PAGE
-    add x9, x9, Ltekst2567@PAGEOFF
+    adrp x9, Ltekst2761@PAGE
+    add x9, x9, Ltekst2761@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -65579,8 +66975,8 @@ L2987:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2568@PAGE
-    add x9, x9, Ltekst2568@PAGEOFF
+    adrp x9, Ltekst2762@PAGE
+    add x9, x9, Ltekst2762@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -65599,8 +66995,8 @@ L2987:
     b L2996
 L2995:
     mov x2, #1
-    adrp x9, Ltekst2568@PAGE
-    add x9, x9, Ltekst2568@PAGEOFF
+    adrp x9, Ltekst2762@PAGE
+    add x9, x9, Ltekst2762@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -65621,14 +67017,14 @@ L2996:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2569@PAGE
-    add x9, x9, Ltekst2569@PAGEOFF
+    adrp x9, Ltekst2763@PAGE
+    add x9, x9, Ltekst2763@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_indeks
-    adrp x9, Ltekst2569@PAGE
-    add x9, x9, Ltekst2569@PAGEOFF
+    adrp x9, Ltekst2763@PAGE
+    add x9, x9, Ltekst2763@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -65655,8 +67051,8 @@ L2997:
     mov x1, x0
     ldr x0, [sp], #16
     ldr x2, [sp], #16
-    adrp x9, Ltekst2570@PAGE
-    add x9, x9, Ltekst2570@PAGEOFF
+    adrp x9, Ltekst2764@PAGE
+    add x9, x9, Ltekst2764@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -65672,8 +67068,8 @@ L2999:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2571@PAGE
-    add x9, x9, Ltekst2571@PAGEOFF
+    adrp x9, Ltekst2765@PAGE
+    add x9, x9, Ltekst2765@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -65692,14 +67088,14 @@ L2999:
     ldur x0, [x29, #-8]
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
-    adrp x9, Ltekst2572@PAGE
-    add x9, x9, Ltekst2572@PAGEOFF
+    adrp x9, Ltekst2766@PAGE
+    add x9, x9, Ltekst2766@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _f_rt_szufladki
-    adrp x9, Ltekst2572@PAGE
-    add x9, x9, Ltekst2572@PAGEOFF
+    adrp x9, Ltekst2766@PAGE
+    add x9, x9, Ltekst2766@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -65724,8 +67120,8 @@ L3000:
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
-    adrp x9, Ltekst2573@PAGE
-    add x9, x9, Ltekst2573@PAGEOFF
+    adrp x9, Ltekst2767@PAGE
+    add x9, x9, Ltekst2767@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -65741,8 +67137,8 @@ L3000:
     ldur x0, [x29, #-64]
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2574@PAGE
-    add x9, x9, Ltekst2574@PAGEOFF
+    adrp x9, Ltekst2768@PAGE
+    add x9, x9, Ltekst2768@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -65754,8 +67150,8 @@ L3000:
     mov x1, x0
     ldr x0, [sp], #16
     ldr x2, [sp], #16
-    adrp x9, Ltekst2574@PAGE
-    add x9, x9, Ltekst2574@PAGEOFF
+    adrp x9, Ltekst2768@PAGE
+    add x9, x9, Ltekst2768@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -65774,8 +67170,8 @@ L3002:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2575@PAGE
-    add x9, x9, Ltekst2575@PAGEOFF
+    adrp x9, Ltekst2769@PAGE
+    add x9, x9, Ltekst2769@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -65795,8 +67191,8 @@ L3002:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2576@PAGE
-    add x9, x9, Ltekst2576@PAGEOFF
+    adrp x9, Ltekst2770@PAGE
+    add x9, x9, Ltekst2770@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -65809,8 +67205,8 @@ L3002:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2576@PAGE
-    add x9, x9, Ltekst2576@PAGEOFF
+    adrp x9, Ltekst2770@PAGE
+    add x9, x9, Ltekst2770@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -65839,8 +67235,8 @@ L2994:
     bl _f_NOWA_LISTA
     stur x0, [x29, #-72]
     ldur x0, [x29, #-16]
-    adrp x9, Ltekst2577@PAGE
-    add x9, x9, Ltekst2577@PAGEOFF
+    adrp x9, Ltekst2771@PAGE
+    add x9, x9, Ltekst2771@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -65953,8 +67349,8 @@ _f_przepisz:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2578@PAGE
-    add x9, x9, Ltekst2578@PAGEOFF
+    adrp x9, Ltekst2772@PAGE
+    add x9, x9, Ltekst2772@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -65968,8 +67364,8 @@ _f_przepisz:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2579@PAGE
-    add x9, x9, Ltekst2579@PAGEOFF
+    adrp x9, Ltekst2773@PAGE
+    add x9, x9, Ltekst2773@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -65990,8 +67386,8 @@ _f_przepisz:
     b L3015
 L3014:
     mov x2, #1
-    adrp x9, Ltekst2580@PAGE
-    add x9, x9, Ltekst2580@PAGEOFF
+    adrp x9, Ltekst2774@PAGE
+    add x9, x9, Ltekst2774@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66018,8 +67414,8 @@ L3015:
     b L3017
 L3016:
     mov x2, #1
-    adrp x9, Ltekst2580@PAGE
-    add x9, x9, Ltekst2580@PAGEOFF
+    adrp x9, Ltekst2774@PAGE
+    add x9, x9, Ltekst2774@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66050,8 +67446,8 @@ L3013:
     b L3019
 L3018:
     mov x2, #1
-    adrp x9, Ltekst2580@PAGE
-    add x9, x9, Ltekst2580@PAGEOFF
+    adrp x9, Ltekst2774@PAGE
+    add x9, x9, Ltekst2774@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66072,8 +67468,8 @@ L3012:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2581@PAGE
-    add x9, x9, Ltekst2581@PAGEOFF
+    adrp x9, Ltekst2775@PAGE
+    add x9, x9, Ltekst2775@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66086,8 +67482,8 @@ L3012:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2581@PAGE
-    add x9, x9, Ltekst2581@PAGEOFF
+    adrp x9, Ltekst2775@PAGE
+    add x9, x9, Ltekst2775@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66100,8 +67496,8 @@ L3012:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2581@PAGE
-    add x9, x9, Ltekst2581@PAGEOFF
+    adrp x9, Ltekst2775@PAGE
+    add x9, x9, Ltekst2775@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66112,8 +67508,8 @@ L3012:
     movz x0, #7
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2581@PAGE
-    add x9, x9, Ltekst2581@PAGEOFF
+    adrp x9, Ltekst2775@PAGE
+    add x9, x9, Ltekst2775@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66155,8 +67551,8 @@ L3010:
     b L3023
 L3022:
     mov x2, #1
-    adrp x9, Ltekst2582@PAGE
-    add x9, x9, Ltekst2582@PAGEOFF
+    adrp x9, Ltekst2776@PAGE
+    add x9, x9, Ltekst2776@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66175,8 +67571,8 @@ L3023:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2583@PAGE
-    add x9, x9, Ltekst2583@PAGEOFF
+    adrp x9, Ltekst2777@PAGE
+    add x9, x9, Ltekst2777@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66184,8 +67580,8 @@ L3023:
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
-    adrp x9, Ltekst2583@PAGE
-    add x9, x9, Ltekst2583@PAGEOFF
+    adrp x9, Ltekst2777@PAGE
+    add x9, x9, Ltekst2777@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66202,8 +67598,8 @@ L3023:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2584@PAGE
-    add x9, x9, Ltekst2584@PAGEOFF
+    adrp x9, Ltekst2778@PAGE
+    add x9, x9, Ltekst2778@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66216,8 +67612,8 @@ L3023:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2584@PAGE
-    add x9, x9, Ltekst2584@PAGEOFF
+    adrp x9, Ltekst2778@PAGE
+    add x9, x9, Ltekst2778@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66231,8 +67627,8 @@ L3023:
     movz x0, #7
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2584@PAGE
-    add x9, x9, Ltekst2584@PAGEOFF
+    adrp x9, Ltekst2778@PAGE
+    add x9, x9, Ltekst2778@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66243,8 +67639,8 @@ L3023:
     movz x0, #9
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2584@PAGE
-    add x9, x9, Ltekst2584@PAGEOFF
+    adrp x9, Ltekst2778@PAGE
+    add x9, x9, Ltekst2778@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66298,8 +67694,8 @@ L3020:
     b L3029
 L3028:
     mov x2, #1
-    adrp x9, Ltekst2585@PAGE
-    add x9, x9, Ltekst2585@PAGEOFF
+    adrp x9, Ltekst2779@PAGE
+    add x9, x9, Ltekst2779@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66318,8 +67714,8 @@ L3029:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2586@PAGE
-    add x9, x9, Ltekst2586@PAGEOFF
+    adrp x9, Ltekst2780@PAGE
+    add x9, x9, Ltekst2780@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66327,8 +67723,8 @@ L3029:
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
-    adrp x9, Ltekst2586@PAGE
-    add x9, x9, Ltekst2586@PAGEOFF
+    adrp x9, Ltekst2780@PAGE
+    add x9, x9, Ltekst2780@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66366,8 +67762,8 @@ L3029:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2587@PAGE
-    add x9, x9, Ltekst2587@PAGEOFF
+    adrp x9, Ltekst2781@PAGE
+    add x9, x9, Ltekst2781@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66383,8 +67779,8 @@ L3029:
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
-    adrp x9, Ltekst2587@PAGE
-    add x9, x9, Ltekst2587@PAGEOFF
+    adrp x9, Ltekst2781@PAGE
+    add x9, x9, Ltekst2781@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66427,8 +67823,8 @@ L3026:
     b L3035
 L3034:
     mov x2, #1
-    adrp x9, Ltekst2588@PAGE
-    add x9, x9, Ltekst2588@PAGEOFF
+    adrp x9, Ltekst2782@PAGE
+    add x9, x9, Ltekst2782@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66447,8 +67843,8 @@ L3035:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2589@PAGE
-    add x9, x9, Ltekst2589@PAGEOFF
+    adrp x9, Ltekst2783@PAGE
+    add x9, x9, Ltekst2783@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66456,8 +67852,8 @@ L3035:
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
-    adrp x9, Ltekst2589@PAGE
-    add x9, x9, Ltekst2589@PAGEOFF
+    adrp x9, Ltekst2783@PAGE
+    add x9, x9, Ltekst2783@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66471,16 +67867,16 @@ L3035:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2589@PAGE
-    add x9, x9, Ltekst2589@PAGEOFF
+    adrp x9, Ltekst2783@PAGE
+    add x9, x9, Ltekst2783@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_indeks
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2589@PAGE
-    add x9, x9, Ltekst2589@PAGEOFF
+    adrp x9, Ltekst2783@PAGE
+    add x9, x9, Ltekst2783@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66499,8 +67895,8 @@ L3035:
     b L3040
 L3039:
     mov x2, #1
-    adrp x9, Ltekst2589@PAGE
-    add x9, x9, Ltekst2589@PAGEOFF
+    adrp x9, Ltekst2783@PAGE
+    add x9, x9, Ltekst2783@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66527,8 +67923,8 @@ L3036:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2589@PAGE
-    add x9, x9, Ltekst2589@PAGEOFF
+    adrp x9, Ltekst2783@PAGE
+    add x9, x9, Ltekst2783@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66553,8 +67949,8 @@ L3037:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2590@PAGE
-    add x9, x9, Ltekst2590@PAGEOFF
+    adrp x9, Ltekst2784@PAGE
+    add x9, x9, Ltekst2784@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66565,8 +67961,8 @@ L3037:
     movz x0, #7
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2590@PAGE
-    add x9, x9, Ltekst2590@PAGEOFF
+    adrp x9, Ltekst2784@PAGE
+    add x9, x9, Ltekst2784@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66577,8 +67973,8 @@ L3037:
     movz x0, #9
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2590@PAGE
-    add x9, x9, Ltekst2590@PAGEOFF
+    adrp x9, Ltekst2784@PAGE
+    add x9, x9, Ltekst2784@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66589,8 +67985,8 @@ L3037:
     movz x0, #11
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2590@PAGE
-    add x9, x9, Ltekst2590@PAGEOFF
+    adrp x9, Ltekst2784@PAGE
+    add x9, x9, Ltekst2784@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66605,8 +68001,8 @@ L3037:
     movz x0, #13
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2590@PAGE
-    add x9, x9, Ltekst2590@PAGEOFF
+    adrp x9, Ltekst2784@PAGE
+    add x9, x9, Ltekst2784@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66619,8 +68015,8 @@ L3037:
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
-    adrp x9, Ltekst2590@PAGE
-    add x9, x9, Ltekst2590@PAGEOFF
+    adrp x9, Ltekst2784@PAGE
+    add x9, x9, Ltekst2784@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66662,8 +68058,8 @@ L3032:
     b L3044
 L3043:
     mov x2, #1
-    adrp x9, Ltekst2591@PAGE
-    add x9, x9, Ltekst2591@PAGEOFF
+    adrp x9, Ltekst2785@PAGE
+    add x9, x9, Ltekst2785@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66685,8 +68081,8 @@ L3044:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2592@PAGE
-    add x9, x9, Ltekst2592@PAGEOFF
+    adrp x9, Ltekst2786@PAGE
+    add x9, x9, Ltekst2786@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66697,8 +68093,8 @@ L3044:
     movz x0, #7
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2592@PAGE
-    add x9, x9, Ltekst2592@PAGEOFF
+    adrp x9, Ltekst2786@PAGE
+    add x9, x9, Ltekst2786@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66711,8 +68107,8 @@ L3044:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2592@PAGE
-    add x9, x9, Ltekst2592@PAGEOFF
+    adrp x9, Ltekst2786@PAGE
+    add x9, x9, Ltekst2786@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66733,8 +68129,8 @@ L3044:
     movz x0, #9
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2592@PAGE
-    add x9, x9, Ltekst2592@PAGEOFF
+    adrp x9, Ltekst2786@PAGE
+    add x9, x9, Ltekst2786@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66747,8 +68143,8 @@ L3044:
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
-    adrp x9, Ltekst2592@PAGE
-    add x9, x9, Ltekst2592@PAGEOFF
+    adrp x9, Ltekst2786@PAGE
+    add x9, x9, Ltekst2786@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66786,8 +68182,8 @@ L3041:
     b L3048
 L3047:
     mov x2, #1
-    adrp x9, Ltekst2593@PAGE
-    add x9, x9, Ltekst2593@PAGEOFF
+    adrp x9, Ltekst2787@PAGE
+    add x9, x9, Ltekst2787@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66811,8 +68207,8 @@ L3048:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2594@PAGE
-    add x9, x9, Ltekst2594@PAGEOFF
+    adrp x9, Ltekst2788@PAGE
+    add x9, x9, Ltekst2788@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66828,8 +68224,8 @@ L3048:
     movz x0, #7
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2594@PAGE
-    add x9, x9, Ltekst2594@PAGEOFF
+    adrp x9, Ltekst2788@PAGE
+    add x9, x9, Ltekst2788@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66842,8 +68238,8 @@ L3048:
     movz x0, #7
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2594@PAGE
-    add x9, x9, Ltekst2594@PAGEOFF
+    adrp x9, Ltekst2788@PAGE
+    add x9, x9, Ltekst2788@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66864,8 +68260,8 @@ L3048:
     movz x0, #9
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2594@PAGE
-    add x9, x9, Ltekst2594@PAGEOFF
+    adrp x9, Ltekst2788@PAGE
+    add x9, x9, Ltekst2788@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66878,8 +68274,8 @@ L3048:
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
-    adrp x9, Ltekst2594@PAGE
-    add x9, x9, Ltekst2594@PAGEOFF
+    adrp x9, Ltekst2788@PAGE
+    add x9, x9, Ltekst2788@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66892,8 +68288,8 @@ L3048:
     movz x0, #11
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2594@PAGE
-    add x9, x9, Ltekst2594@PAGEOFF
+    adrp x9, Ltekst2788@PAGE
+    add x9, x9, Ltekst2788@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66938,8 +68334,8 @@ L3045:
     b L3052
 L3051:
     mov x2, #1
-    adrp x9, Ltekst2595@PAGE
-    add x9, x9, Ltekst2595@PAGEOFF
+    adrp x9, Ltekst2789@PAGE
+    add x9, x9, Ltekst2789@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66961,8 +68357,8 @@ L3052:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2596@PAGE
-    add x9, x9, Ltekst2596@PAGEOFF
+    adrp x9, Ltekst2790@PAGE
+    add x9, x9, Ltekst2790@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66975,8 +68371,8 @@ L3052:
     movz x0, #7
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2596@PAGE
-    add x9, x9, Ltekst2596@PAGEOFF
+    adrp x9, Ltekst2790@PAGE
+    add x9, x9, Ltekst2790@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -66992,8 +68388,8 @@ L3052:
     movz x0, #9
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2596@PAGE
-    add x9, x9, Ltekst2596@PAGEOFF
+    adrp x9, Ltekst2790@PAGE
+    add x9, x9, Ltekst2790@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -67011,8 +68407,8 @@ L3052:
     b L3056
 L3055:
     mov x2, #1
-    adrp x9, Ltekst2596@PAGE
-    add x9, x9, Ltekst2596@PAGEOFF
+    adrp x9, Ltekst2790@PAGE
+    add x9, x9, Ltekst2790@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -67029,8 +68425,8 @@ L3056:
     movz x0, #9
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2596@PAGE
-    add x9, x9, Ltekst2596@PAGEOFF
+    adrp x9, Ltekst2790@PAGE
+    add x9, x9, Ltekst2790@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -67044,8 +68440,8 @@ L3053:
     movz x0, #9
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2596@PAGE
-    add x9, x9, Ltekst2596@PAGEOFF
+    adrp x9, Ltekst2790@PAGE
+    add x9, x9, Ltekst2790@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -67089,8 +68485,8 @@ L3049:
     b L3060
 L3059:
     mov x2, #1
-    adrp x9, Ltekst2597@PAGE
-    add x9, x9, Ltekst2597@PAGEOFF
+    adrp x9, Ltekst2791@PAGE
+    add x9, x9, Ltekst2791@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -67112,8 +68508,8 @@ L3060:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2598@PAGE
-    add x9, x9, Ltekst2598@PAGEOFF
+    adrp x9, Ltekst2792@PAGE
+    add x9, x9, Ltekst2792@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -67126,8 +68522,8 @@ L3060:
     movz x0, #7
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2598@PAGE
-    add x9, x9, Ltekst2598@PAGEOFF
+    adrp x9, Ltekst2792@PAGE
+    add x9, x9, Ltekst2792@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -67261,14 +68657,14 @@ _f_funkcja_z_typami:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2599@PAGE
-    add x9, x9, Ltekst2599@PAGEOFF
+    adrp x9, Ltekst2793@PAGE
+    add x9, x9, Ltekst2793@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_indeks
-    adrp x9, Ltekst2599@PAGE
-    add x9, x9, Ltekst2599@PAGEOFF
+    adrp x9, Ltekst2793@PAGE
+    add x9, x9, Ltekst2793@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -67295,8 +68691,8 @@ L3063:
     mov x1, x0
     ldr x0, [sp], #16
     ldr x2, [sp], #16
-    adrp x9, Ltekst2600@PAGE
-    add x9, x9, Ltekst2600@PAGEOFF
+    adrp x9, Ltekst2794@PAGE
+    add x9, x9, Ltekst2794@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -67312,8 +68708,8 @@ L3065:
     movz x0, #7
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2601@PAGE
-    add x9, x9, Ltekst2601@PAGEOFF
+    adrp x9, Ltekst2795@PAGE
+    add x9, x9, Ltekst2795@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -67324,13 +68720,13 @@ L3065:
     str x0, [sp, #-16]!
     ldur x0, [x29, #-56]
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2602@PAGE
-    add x0, x0, Ltekst2602@PAGEOFF
+    adrp x0, Ltekst2796@PAGE
+    add x0, x0, Ltekst2796@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
     ldr x2, [sp], #16
-    adrp x9, Ltekst2603@PAGE
-    add x9, x9, Ltekst2603@PAGEOFF
+    adrp x9, Ltekst2797@PAGE
+    add x9, x9, Ltekst2797@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -67343,8 +68739,8 @@ L3067:
     movz x0, #11
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2604@PAGE
-    add x9, x9, Ltekst2604@PAGEOFF
+    adrp x9, Ltekst2798@PAGE
+    add x9, x9, Ltekst2798@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -67359,14 +68755,14 @@ L3067:
     ldur x0, [x29, #-16]
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
-    adrp x9, Ltekst2605@PAGE
-    add x9, x9, Ltekst2605@PAGEOFF
+    adrp x9, Ltekst2799@PAGE
+    add x9, x9, Ltekst2799@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _f_rt_szufladki
-    adrp x9, Ltekst2605@PAGE
-    add x9, x9, Ltekst2605@PAGEOFF
+    adrp x9, Ltekst2799@PAGE
+    add x9, x9, Ltekst2799@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -67391,8 +68787,8 @@ L3068:
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
-    adrp x9, Ltekst2606@PAGE
-    add x9, x9, Ltekst2606@PAGEOFF
+    adrp x9, Ltekst2800@PAGE
+    add x9, x9, Ltekst2800@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -67408,8 +68804,8 @@ L3068:
     ldur x0, [x29, #-72]
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2607@PAGE
-    add x9, x9, Ltekst2607@PAGEOFF
+    adrp x9, Ltekst2801@PAGE
+    add x9, x9, Ltekst2801@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -67421,8 +68817,8 @@ L3068:
     mov x1, x0
     ldr x0, [sp], #16
     ldr x2, [sp], #16
-    adrp x9, Ltekst2607@PAGE
-    add x9, x9, Ltekst2607@PAGEOFF
+    adrp x9, Ltekst2801@PAGE
+    add x9, x9, Ltekst2801@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -67444,8 +68840,8 @@ L3062:
     movz x0, #11
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2608@PAGE
-    add x9, x9, Ltekst2608@PAGEOFF
+    adrp x9, Ltekst2802@PAGE
+    add x9, x9, Ltekst2802@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -67465,8 +68861,8 @@ L3062:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2609@PAGE
-    add x9, x9, Ltekst2609@PAGEOFF
+    adrp x9, Ltekst2803@PAGE
+    add x9, x9, Ltekst2803@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -67477,8 +68873,8 @@ L3062:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2609@PAGE
-    add x9, x9, Ltekst2609@PAGEOFF
+    adrp x9, Ltekst2803@PAGE
+    add x9, x9, Ltekst2803@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -67489,8 +68885,8 @@ L3062:
     movz x0, #7
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2609@PAGE
-    add x9, x9, Ltekst2609@PAGEOFF
+    adrp x9, Ltekst2803@PAGE
+    add x9, x9, Ltekst2803@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -67501,8 +68897,8 @@ L3062:
     movz x0, #9
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2609@PAGE
-    add x9, x9, Ltekst2609@PAGEOFF
+    adrp x9, Ltekst2803@PAGE
+    add x9, x9, Ltekst2803@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -67515,8 +68911,8 @@ L3062:
     movz x0, #11
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2609@PAGE
-    add x9, x9, Ltekst2609@PAGEOFF
+    adrp x9, Ltekst2803@PAGE
+    add x9, x9, Ltekst2803@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -67532,8 +68928,8 @@ L3062:
     movz x0, #13
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2609@PAGE
-    add x9, x9, Ltekst2609@PAGEOFF
+    adrp x9, Ltekst2803@PAGE
+    add x9, x9, Ltekst2803@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -67643,14 +69039,14 @@ _f_TYPY:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2610@PAGE
-    add x9, x9, Ltekst2610@PAGEOFF
+    adrp x9, Ltekst2804@PAGE
+    add x9, x9, Ltekst2804@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_indeks
-    adrp x9, Ltekst2610@PAGE
-    add x9, x9, Ltekst2610@PAGEOFF
+    adrp x9, Ltekst2804@PAGE
+    add x9, x9, Ltekst2804@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -67674,8 +69070,8 @@ L3073:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2611@PAGE
-    add x9, x9, Ltekst2611@PAGEOFF
+    adrp x9, Ltekst2805@PAGE
+    add x9, x9, Ltekst2805@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -67694,8 +69090,8 @@ L3073:
     b L3079
 L3078:
     mov x2, #1
-    adrp x9, Ltekst2611@PAGE
-    add x9, x9, Ltekst2611@PAGEOFF
+    adrp x9, Ltekst2805@PAGE
+    add x9, x9, Ltekst2805@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -67714,8 +69110,8 @@ L3079:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2612@PAGE
-    add x9, x9, Ltekst2612@PAGEOFF
+    adrp x9, Ltekst2806@PAGE
+    add x9, x9, Ltekst2806@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -67758,14 +69154,14 @@ L3075:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2613@PAGE
-    add x9, x9, Ltekst2613@PAGEOFF
+    adrp x9, Ltekst2807@PAGE
+    add x9, x9, Ltekst2807@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_indeks
-    adrp x9, Ltekst2613@PAGE
-    add x9, x9, Ltekst2613@PAGEOFF
+    adrp x9, Ltekst2807@PAGE
+    add x9, x9, Ltekst2807@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -67792,8 +69188,8 @@ L3080:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2614@PAGE
-    add x9, x9, Ltekst2614@PAGEOFF
+    adrp x9, Ltekst2808@PAGE
+    add x9, x9, Ltekst2808@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -67814,8 +69210,8 @@ L3080:
     b L3088
 L3087:
     mov x2, #1
-    adrp x9, Ltekst2615@PAGE
-    add x9, x9, Ltekst2615@PAGEOFF
+    adrp x9, Ltekst2809@PAGE
+    add x9, x9, Ltekst2809@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -67841,8 +69237,8 @@ L3088:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2616@PAGE
-    add x9, x9, Ltekst2616@PAGEOFF
+    adrp x9, Ltekst2810@PAGE
+    add x9, x9, Ltekst2810@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -67886,8 +69282,8 @@ L3085:
     b L3092
 L3091:
     mov x2, #1
-    adrp x9, Ltekst2617@PAGE
-    add x9, x9, Ltekst2617@PAGEOFF
+    adrp x9, Ltekst2811@PAGE
+    add x9, x9, Ltekst2811@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -67909,8 +69305,8 @@ L3092:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2618@PAGE
-    add x9, x9, Ltekst2618@PAGEOFF
+    adrp x9, Ltekst2812@PAGE
+    add x9, x9, Ltekst2812@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -67954,8 +69350,8 @@ L3089:
     b L3096
 L3095:
     mov x2, #1
-    adrp x9, Ltekst2619@PAGE
-    add x9, x9, Ltekst2619@PAGEOFF
+    adrp x9, Ltekst2813@PAGE
+    add x9, x9, Ltekst2813@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -67975,14 +69371,14 @@ L3096:
     movz x0, #9
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2620@PAGE
-    add x9, x9, Ltekst2620@PAGEOFF
+    adrp x9, Ltekst2814@PAGE
+    add x9, x9, Ltekst2814@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_indeks
-    adrp x9, Ltekst2620@PAGE
-    add x9, x9, Ltekst2620@PAGEOFF
+    adrp x9, Ltekst2814@PAGE
+    add x9, x9, Ltekst2814@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -68035,8 +69431,8 @@ L3099:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2621@PAGE
-    add x9, x9, Ltekst2621@PAGEOFF
+    adrp x9, Ltekst2815@PAGE
+    add x9, x9, Ltekst2815@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -68047,8 +69443,8 @@ L3099:
     movz x0, #5
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2621@PAGE
-    add x9, x9, Ltekst2621@PAGEOFF
+    adrp x9, Ltekst2815@PAGE
+    add x9, x9, Ltekst2815@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -68059,8 +69455,8 @@ L3099:
     movz x0, #7
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2621@PAGE
-    add x9, x9, Ltekst2621@PAGEOFF
+    adrp x9, Ltekst2815@PAGE
+    add x9, x9, Ltekst2815@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -68186,13 +69582,13 @@ _f_wczytaj:
     stur x9, [x29, #-24]
     ldur x0, [x29, #-8]
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2622@PAGE
-    add x0, x0, Ltekst2622@PAGEOFF
+    adrp x0, Ltekst2816@PAGE
+    add x0, x0, Ltekst2816@PAGEOFF
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
-    adrp x9, Ltekst2623@PAGE
-    add x9, x9, Ltekst2623@PAGEOFF
+    adrp x9, Ltekst2817@PAGE
+    add x9, x9, Ltekst2817@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -68205,16 +69601,16 @@ _f_wczytaj:
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
-    adrp x9, Ltekst2624@PAGE
-    add x9, x9, Ltekst2624@PAGEOFF
+    adrp x9, Ltekst2818@PAGE
+    add x9, x9, Ltekst2818@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _f_rt_czytaj
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
-    adrp x9, Ltekst2624@PAGE
-    add x9, x9, Ltekst2624@PAGEOFF
+    adrp x9, Ltekst2818@PAGE
+    add x9, x9, Ltekst2818@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -68223,8 +69619,8 @@ _f_wczytaj:
     ldur x0, [x29, #-32]
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
-    adrp x9, Ltekst2625@PAGE
-    add x9, x9, Ltekst2625@PAGEOFF
+    adrp x9, Ltekst2819@PAGE
+    add x9, x9, Ltekst2819@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -68302,8 +69698,8 @@ _f_katalog:
     ldur x0, [x29, #-8]
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
-    adrp x9, Ltekst2626@PAGE
-    add x9, x9, Ltekst2626@PAGEOFF
+    adrp x9, Ltekst2820@PAGE
+    add x9, x9, Ltekst2820@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -68312,8 +69708,8 @@ _f_katalog:
     ldur x0, [x29, #-32]
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
-    adrp x9, Ltekst2627@PAGE
-    add x9, x9, Ltekst2627@PAGEOFF
+    adrp x9, Ltekst2821@PAGE
+    add x9, x9, Ltekst2821@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -68328,8 +69724,8 @@ _f_katalog:
     add x0, x0, #1
     b L3101
 L3100:
-    adrp x9, Ltekst2627@PAGE
-    add x9, x9, Ltekst2627@PAGEOFF
+    adrp x9, Ltekst2821@PAGE
+    add x9, x9, Ltekst2821@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -68352,8 +69748,8 @@ L3102:
     b L3106
 L3105:
     mov x2, #0
-    adrp x9, Ltekst2628@PAGE
-    add x9, x9, Ltekst2628@PAGEOFF
+    adrp x9, Ltekst2822@PAGE
+    add x9, x9, Ltekst2822@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -68370,8 +69766,8 @@ L3106:
     ldur x0, [x29, #-40]
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2628@PAGE
-    add x9, x9, Ltekst2628@PAGEOFF
+    adrp x9, Ltekst2822@PAGE
+    add x9, x9, Ltekst2822@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -68389,8 +69785,8 @@ L3106:
     b L3108
 L3107:
     mov x2, #1
-    adrp x9, Ltekst2628@PAGE
-    add x9, x9, Ltekst2628@PAGEOFF
+    adrp x9, Ltekst2822@PAGE
+    add x9, x9, Ltekst2822@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -68417,8 +69813,8 @@ L3104:
     add x0, x0, #1
     b L3110
 L3109:
-    adrp x9, Ltekst2629@PAGE
-    add x9, x9, Ltekst2629@PAGEOFF
+    adrp x9, Ltekst2823@PAGE
+    add x9, x9, Ltekst2823@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -68442,8 +69838,8 @@ L3103:
     b L3114
 L3113:
     mov x2, #0
-    adrp x9, Ltekst2630@PAGE
-    add x9, x9, Ltekst2630@PAGEOFF
+    adrp x9, Ltekst2824@PAGE
+    add x9, x9, Ltekst2824@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -68478,8 +69874,8 @@ L3112:
     sub x0, x0, #1
     b L3116
 L3115:
-    adrp x9, Ltekst2631@PAGE
-    add x9, x9, Ltekst2631@PAGEOFF
+    adrp x9, Ltekst2825@PAGE
+    add x9, x9, Ltekst2825@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -68489,16 +69885,16 @@ L3116:
     ldr x2, [sp], #16
     ldr x1, [sp], #16
     ldr x0, [sp], #16
-    adrp x9, Ltekst2631@PAGE
-    add x9, x9, Ltekst2631@PAGEOFF
+    adrp x9, Ltekst2825@PAGE
+    add x9, x9, Ltekst2825@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _f_rt_wytnij
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
-    adrp x9, Ltekst2631@PAGE
-    add x9, x9, Ltekst2631@PAGEOFF
+    adrp x9, Ltekst2825@PAGE
+    add x9, x9, Ltekst2825@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -68570,13 +69966,13 @@ _f_znajdz_modul:
     stur x9, [x29, #-32]
     ldur x0, [x29, #-8]
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2632@PAGE
-    add x0, x0, Ltekst2632@PAGEOFF
+    adrp x0, Ltekst2826@PAGE
+    add x0, x0, Ltekst2826@PAGEOFF
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
-    adrp x9, Ltekst2633@PAGE
-    add x9, x9, Ltekst2633@PAGEOFF
+    adrp x9, Ltekst2827@PAGE
+    add x9, x9, Ltekst2827@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -68586,8 +69982,8 @@ _f_znajdz_modul:
     ldur x0, [x29, #-8]
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
-    adrp x9, Ltekst2633@PAGE
-    add x9, x9, Ltekst2633@PAGEOFF
+    adrp x9, Ltekst2827@PAGE
+    add x9, x9, Ltekst2827@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -68598,16 +69994,16 @@ _f_znajdz_modul:
     ldur x0, [x29, #-8]
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
-    adrp x9, Ltekst2633@PAGE
-    add x9, x9, Ltekst2633@PAGEOFF
+    adrp x9, Ltekst2827@PAGE
+    add x9, x9, Ltekst2827@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _f_rt_bajty
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
-    adrp x9, Ltekst2633@PAGE
-    add x9, x9, Ltekst2633@PAGEOFF
+    adrp x9, Ltekst2827@PAGE
+    add x9, x9, Ltekst2827@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -68616,16 +70012,16 @@ _f_znajdz_modul:
     ldr x2, [sp], #16
     ldr x1, [sp], #16
     ldr x0, [sp], #16
-    adrp x9, Ltekst2633@PAGE
-    add x9, x9, Ltekst2633@PAGEOFF
+    adrp x9, Ltekst2827@PAGE
+    add x9, x9, Ltekst2827@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _f_rt_wytnij
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
-    adrp x9, Ltekst2633@PAGE
-    add x9, x9, Ltekst2633@PAGEOFF
+    adrp x9, Ltekst2827@PAGE
+    add x9, x9, Ltekst2827@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -68650,16 +70046,16 @@ L3118:
     sub x0, x0, #1
     b L3120
 L3119:
-    adrp x9, Ltekst2634@PAGE
-    add x9, x9, Ltekst2634@PAGEOFF
+    adrp x9, Ltekst2828@PAGE
+    add x9, x9, Ltekst2828@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_dodaj
 L3120:
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2635@PAGE
-    add x0, x0, Ltekst2635@PAGEOFF
+    adrp x0, Ltekst2829@PAGE
+    add x0, x0, Ltekst2829@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
@@ -68668,16 +70064,16 @@ L3120:
     sub x0, x0, #1
     b L3122
 L3121:
-    adrp x9, Ltekst2634@PAGE
-    add x9, x9, Ltekst2634@PAGEOFF
+    adrp x9, Ltekst2828@PAGE
+    add x9, x9, Ltekst2828@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_dodaj
 L3122:
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2636@PAGE
-    add x0, x0, Ltekst2636@PAGEOFF
+    adrp x0, Ltekst2830@PAGE
+    add x0, x0, Ltekst2830@PAGEOFF
     str x0, [sp, #-16]!
     ldur x0, [x29, #-40]
     mov x1, x0
@@ -68688,8 +70084,8 @@ L3122:
     sub x0, x0, #1
     b L3124
 L3123:
-    adrp x9, Ltekst2634@PAGE
-    add x9, x9, Ltekst2634@PAGEOFF
+    adrp x9, Ltekst2828@PAGE
+    add x9, x9, Ltekst2828@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -68706,8 +70102,8 @@ L3124:
     sub x0, x0, #1
     b L3126
 L3125:
-    adrp x9, Ltekst2634@PAGE
-    add x9, x9, Ltekst2634@PAGEOFF
+    adrp x9, Ltekst2828@PAGE
+    add x9, x9, Ltekst2828@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -68723,16 +70119,16 @@ L3126:
     sub x0, x0, #1
     b L3128
 L3127:
-    adrp x9, Ltekst2634@PAGE
-    add x9, x9, Ltekst2634@PAGEOFF
+    adrp x9, Ltekst2828@PAGE
+    add x9, x9, Ltekst2828@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_dodaj
 L3128:
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2635@PAGE
-    add x0, x0, Ltekst2635@PAGEOFF
+    adrp x0, Ltekst2829@PAGE
+    add x0, x0, Ltekst2829@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
@@ -68741,16 +70137,16 @@ L3128:
     sub x0, x0, #1
     b L3130
 L3129:
-    adrp x9, Ltekst2634@PAGE
-    add x9, x9, Ltekst2634@PAGEOFF
+    adrp x9, Ltekst2828@PAGE
+    add x9, x9, Ltekst2828@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_dodaj
 L3130:
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2636@PAGE
-    add x0, x0, Ltekst2636@PAGEOFF
+    adrp x0, Ltekst2830@PAGE
+    add x0, x0, Ltekst2830@PAGEOFF
     str x0, [sp, #-16]!
     ldur x0, [x29, #-40]
     mov x1, x0
@@ -68761,16 +70157,16 @@ L3130:
     sub x0, x0, #1
     b L3132
 L3131:
-    adrp x9, Ltekst2634@PAGE
-    add x9, x9, Ltekst2634@PAGEOFF
+    adrp x9, Ltekst2828@PAGE
+    add x9, x9, Ltekst2828@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_dodaj
 L3132:
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2635@PAGE
-    add x0, x0, Ltekst2635@PAGEOFF
+    adrp x0, Ltekst2829@PAGE
+    add x0, x0, Ltekst2829@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
@@ -68779,8 +70175,8 @@ L3132:
     sub x0, x0, #1
     b L3134
 L3133:
-    adrp x9, Ltekst2634@PAGE
-    add x9, x9, Ltekst2634@PAGEOFF
+    adrp x9, Ltekst2828@PAGE
+    add x9, x9, Ltekst2828@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -68795,8 +70191,8 @@ L3134:
     str x1, [x0, #16]
     ldr x1, [sp], #16
     str x1, [x0, #8]
-    adrp x9, Ltekst2634@PAGE
-    add x9, x9, Ltekst2634@PAGEOFF
+    adrp x9, Ltekst2828@PAGE
+    add x9, x9, Ltekst2828@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -68818,8 +70214,8 @@ L3135:
     ldur x0, [x29, #-48]
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
-    adrp x9, Ltekst2637@PAGE
-    add x9, x9, Ltekst2637@PAGEOFF
+    adrp x9, Ltekst2831@PAGE
+    add x9, x9, Ltekst2831@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -68839,8 +70235,8 @@ L3136:
     stur x0, [x29, #-64]
     b L3135
 L3137:
-    adrp x0, Ltekst2638@PAGE
-    add x0, x0, Ltekst2638@PAGEOFF
+    adrp x0, Ltekst2832@PAGE
+    add x0, x0, Ltekst2832@PAGEOFF
     str x0, [sp, #-16]!
     ldur x0, [x29, #-8]
     mov x1, x0
@@ -68851,8 +70247,8 @@ L3137:
     sub x0, x0, #1
     b L3141
 L3140:
-    adrp x9, Ltekst2639@PAGE
-    add x9, x9, Ltekst2639@PAGEOFF
+    adrp x9, Ltekst2833@PAGE
+    add x9, x9, Ltekst2833@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -68869,8 +70265,8 @@ L3141:
     sub x0, x0, #1
     b L3143
 L3142:
-    adrp x9, Ltekst2639@PAGE
-    add x9, x9, Ltekst2639@PAGEOFF
+    adrp x9, Ltekst2833@PAGE
+    add x9, x9, Ltekst2833@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -68886,8 +70282,8 @@ L3143:
     sub x0, x0, #1
     b L3145
 L3144:
-    adrp x9, Ltekst2639@PAGE
-    add x9, x9, Ltekst2639@PAGEOFF
+    adrp x9, Ltekst2833@PAGE
+    add x9, x9, Ltekst2833@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -68904,15 +70300,15 @@ L3145:
     sub x0, x0, #1
     b L3147
 L3146:
-    adrp x9, Ltekst2639@PAGE
-    add x9, x9, Ltekst2639@PAGEOFF
+    adrp x9, Ltekst2833@PAGE
+    add x9, x9, Ltekst2833@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_dodaj
 L3147:
-    adrp x9, Ltekst2639@PAGE
-    add x9, x9, Ltekst2639@PAGEOFF
+    adrp x9, Ltekst2833@PAGE
+    add x9, x9, Ltekst2833@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -68981,8 +70377,8 @@ _f_dolacz:
     stur x9, [x29, #-32]
     ldur x0, [x29, #-16]
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1784@PAGE
-    add x0, x0, Ltekst1784@PAGEOFF
+    adrp x0, Ltekst1786@PAGE
+    add x0, x0, Ltekst1786@PAGEOFF
     str x0, [sp, #-16]!
     ldur x0, [x29, #-8]
     str x0, [sp, #-16]!
@@ -69006,14 +70402,14 @@ _f_dolacz:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2640@PAGE
-    add x9, x9, Ltekst2640@PAGEOFF
+    adrp x9, Ltekst2834@PAGE
+    add x9, x9, Ltekst2834@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_indeks
-    adrp x9, Ltekst2640@PAGE
-    add x9, x9, Ltekst2640@PAGEOFF
+    adrp x9, Ltekst2834@PAGE
+    add x9, x9, Ltekst2834@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -69037,8 +70433,8 @@ L3148:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2641@PAGE
-    add x9, x9, Ltekst2641@PAGEOFF
+    adrp x9, Ltekst2835@PAGE
+    add x9, x9, Ltekst2835@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -69057,8 +70453,8 @@ L3148:
     b L3154
 L3153:
     mov x2, #1
-    adrp x9, Ltekst2641@PAGE
-    add x9, x9, Ltekst2641@PAGEOFF
+    adrp x9, Ltekst2835@PAGE
+    add x9, x9, Ltekst2835@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -69075,8 +70471,8 @@ L3154:
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2642@PAGE
-    add x9, x9, Ltekst2642@PAGEOFF
+    adrp x9, Ltekst2836@PAGE
+    add x9, x9, Ltekst2836@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -69097,8 +70493,8 @@ L3154:
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
-    adrp x9, Ltekst2643@PAGE
-    add x9, x9, Ltekst2643@PAGEOFF
+    adrp x9, Ltekst2837@PAGE
+    add x9, x9, Ltekst2837@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -69119,8 +70515,8 @@ L3154:
     mov x1, x0
     ldr x0, [sp], #16
     ldr x2, [sp], #16
-    adrp x9, Ltekst2644@PAGE
-    add x9, x9, Ltekst2644@PAGEOFF
+    adrp x9, Ltekst2838@PAGE
+    add x9, x9, Ltekst2838@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -69135,8 +70531,8 @@ L3154:
     bl _f_dolacz
     ldur x0, [x29, #-16]
     str x0, [sp, #-16]!
-    adrp x0, Ltekst1784@PAGE
-    add x0, x0, Ltekst1784@PAGEOFF
+    adrp x0, Ltekst1786@PAGE
+    add x0, x0, Ltekst1786@PAGEOFF
     str x0, [sp, #-16]!
     ldur x0, [x29, #-8]
     str x0, [sp, #-16]!
@@ -69252,8 +70648,8 @@ L3160:
     cbz x0, L3157
     ldur x0, [x29, #-16]
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2645@PAGE
-    add x0, x0, Ltekst2645@PAGEOFF
+    adrp x0, Ltekst2839@PAGE
+    add x0, x0, Ltekst2839@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
@@ -69606,8 +71002,8 @@ L3175:
 L3176:
     bl _r_prawda
     cbz x0, L3173
-    adrp x0, Ltekst2646@PAGE
-    add x0, x0, Ltekst2646@PAGEOFF
+    adrp x0, Ltekst2840@PAGE
+    add x0, x0, Ltekst2840@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     bl _r_blad_tu
@@ -69639,8 +71035,8 @@ L3179:
 L3180:
     bl _r_prawda
     cbz x0, L3177
-    adrp x0, Ltekst2647@PAGE
-    add x0, x0, Ltekst2647@PAGEOFF
+    adrp x0, Ltekst2841@PAGE
+    add x0, x0, Ltekst2841@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     bl _r_blad_tu
@@ -69806,8 +71202,8 @@ L3183:
     add x0, x0, #2
     bl _r_prawda
     cbz x0, L3181
-    adrp x0, Ltekst2648@PAGE
-    add x0, x0, Ltekst2648@PAGEOFF
+    adrp x0, Ltekst2842@PAGE
+    add x0, x0, Ltekst2842@PAGEOFF
     str x0, [sp, #-16]!
     ldur x0, [x29, #-16]
     mov x1, x0
@@ -69821,8 +71217,8 @@ L3191:
     bl _r_dodaj
 L3192:
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2649@PAGE
-    add x0, x0, Ltekst2649@PAGEOFF
+    adrp x0, Ltekst2843@PAGE
+    add x0, x0, Ltekst2843@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
@@ -69846,8 +71242,8 @@ L3195:
     bl _r_dodaj
 L3196:
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2650@PAGE
-    add x0, x0, Ltekst2650@PAGEOFF
+    adrp x0, Ltekst2844@PAGE
+    add x0, x0, Ltekst2844@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
@@ -70041,8 +71437,8 @@ L3207:
     add x0, x0, #2
     bl _r_prawda
     cbz x0, L3205
-    adrp x0, Ltekst2651@PAGE
-    add x0, x0, Ltekst2651@PAGEOFF
+    adrp x0, Ltekst2845@PAGE
+    add x0, x0, Ltekst2845@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     bl _r_blad_tu
@@ -70371,8 +71767,8 @@ L3227:
     cbz x0, L3224
     ldur x0, [x29, #-16]
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2652@PAGE
-    add x0, x0, Ltekst2652@PAGEOFF
+    adrp x0, Ltekst2846@PAGE
+    add x0, x0, Ltekst2846@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
@@ -71967,8 +73363,8 @@ L3317:
     b L3307
 L3306:
 L3307:
-    adrp x0, Ltekst2653@PAGE
-    add x0, x0, Ltekst2653@PAGEOFF
+    adrp x0, Ltekst2847@PAGE
+    add x0, x0, Ltekst2847@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     bl _r_blad_tu
@@ -72048,8 +73444,8 @@ L3321:
 L3322:
     bl _r_prawda
     cbz x0, L3319
-    adrp x0, Ltekst2654@PAGE
-    add x0, x0, Ltekst2654@PAGEOFF
+    adrp x0, Ltekst2848@PAGE
+    add x0, x0, Ltekst2848@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     bl _r_blad_tu
@@ -72167,8 +73563,8 @@ L3325:
 L3326:
     bl _r_prawda
     cbz x0, L3323
-    adrp x0, Ltekst2655@PAGE
-    add x0, x0, Ltekst2655@PAGEOFF
+    adrp x0, Ltekst2849@PAGE
+    add x0, x0, Ltekst2849@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     bl _r_blad_tu
@@ -72404,8 +73800,8 @@ L3341:
     bl _r_dodaj
 L3342:
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2656@PAGE
-    add x0, x0, Ltekst2656@PAGEOFF
+    adrp x0, Ltekst2850@PAGE
+    add x0, x0, Ltekst2850@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
@@ -72445,8 +73841,8 @@ L3332:
 L3333:
     ldur x0, [x29, #-56]
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2657@PAGE
-    add x0, x0, Ltekst2657@PAGEOFF
+    adrp x0, Ltekst2851@PAGE
+    add x0, x0, Ltekst2851@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
@@ -72699,8 +74095,8 @@ L3359:
 L3360:
     bl _r_prawda
     cbz x0, L3357
-    adrp x0, Ltekst2658@PAGE
-    add x0, x0, Ltekst2658@PAGEOFF
+    adrp x0, Ltekst2852@PAGE
+    add x0, x0, Ltekst2852@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     bl _r_blad_tu
@@ -72876,8 +74272,8 @@ L3378:
     add x0, x0, #2
     bl _r_prawda
     cbz x0, L3376
-    adrp x0, Ltekst2659@PAGE
-    add x0, x0, Ltekst2659@PAGEOFF
+    adrp x0, Ltekst2853@PAGE
+    add x0, x0, Ltekst2853@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     bl _r_blad_tu
@@ -73012,8 +74408,8 @@ L3385:
 L3386:
     bl _r_prawda
     cbz x0, L3383
-    adrp x0, Ltekst2660@PAGE
-    add x0, x0, Ltekst2660@PAGEOFF
+    adrp x0, Ltekst2854@PAGE
+    add x0, x0, Ltekst2854@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     bl _r_blad_tu
@@ -74916,8 +76312,8 @@ L3530:
     add x0, x0, #2
     bl _r_prawda
     cbz x0, L3528
-    adrp x0, Ltekst2661@PAGE
-    add x0, x0, Ltekst2661@PAGEOFF
+    adrp x0, Ltekst2855@PAGE
+    add x0, x0, Ltekst2855@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     bl _r_blad_tu
@@ -75260,8 +76656,8 @@ _f_rt_otworz:
     stur x9, [x29, #-32]
     ldur x0, [x29, #-16]
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2662@PAGE
-    add x0, x0, Ltekst2662@PAGEOFF
+    adrp x0, Ltekst2856@PAGE
+    add x0, x0, Ltekst2856@PAGEOFF
     mov x1, x0
     ldr x0, [sp]
     and x9, x0, x1
@@ -75281,8 +76677,8 @@ L3560:
 L3561:
     cmp x0, #4
     b.eq L3558
-    adrp x0, Ltekst2622@PAGE
-    add x0, x0, Ltekst2622@PAGEOFF
+    adrp x0, Ltekst2816@PAGE
+    add x0, x0, Ltekst2816@PAGEOFF
     mov x1, x0
     ldr x0, [sp]
     and x9, x0, x1
@@ -75305,12 +76701,12 @@ L3563:
     b L3559
 L3558:
     add sp, sp, #16
-    adrp x0, Ltekst2622@PAGE
-    add x0, x0, Ltekst2622@PAGEOFF
+    adrp x0, Ltekst2816@PAGE
+    add x0, x0, Ltekst2816@PAGEOFF
     b L3557
 L3559:
-    adrp x0, Ltekst2663@PAGE
-    add x0, x0, Ltekst2663@PAGEOFF
+    adrp x0, Ltekst2857@PAGE
+    add x0, x0, Ltekst2857@PAGEOFF
     mov x1, x0
     ldr x0, [sp]
     and x9, x0, x1
@@ -75358,8 +76754,8 @@ L3564:
     add x0, x0, Ltekst17@PAGEOFF
     b L3557
 L3565:
-    adrp x0, Ltekst2664@PAGE
-    add x0, x0, Ltekst2664@PAGEOFF
+    adrp x0, Ltekst2858@PAGE
+    add x0, x0, Ltekst2858@PAGEOFF
     mov x1, x0
     ldr x0, [sp]
     and x9, x0, x1
@@ -75379,8 +76775,8 @@ L3572:
 L3573:
     cmp x0, #4
     b.eq L3570
-    adrp x0, Ltekst2665@PAGE
-    add x0, x0, Ltekst2665@PAGEOFF
+    adrp x0, Ltekst2859@PAGE
+    add x0, x0, Ltekst2859@PAGEOFF
     mov x1, x0
     ldr x0, [sp]
     and x9, x0, x1
@@ -75403,8 +76799,8 @@ L3575:
     b L3571
 L3570:
     add sp, sp, #16
-    adrp x0, Ltekst2665@PAGE
-    add x0, x0, Ltekst2665@PAGEOFF
+    adrp x0, Ltekst2859@PAGE
+    add x0, x0, Ltekst2859@PAGEOFF
     b L3557
 L3571:
     add sp, sp, #16
@@ -75435,8 +76831,8 @@ L3578:
 L3579:
     bl _r_prawda
     cbz x0, L3576
-    adrp x0, Ltekst2666@PAGE
-    add x0, x0, Ltekst2666@PAGEOFF
+    adrp x0, Ltekst2860@PAGE
+    add x0, x0, Ltekst2860@PAGEOFF
     str x0, [sp, #-16]!
     ldur x0, [x29, #-16]
     mov x1, x0
@@ -75450,8 +76846,8 @@ L3580:
     bl _r_dodaj
 L3581:
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2667@PAGE
-    add x0, x0, Ltekst2667@PAGEOFF
+    adrp x0, Ltekst2861@PAGE
+    add x0, x0, Ltekst2861@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
@@ -75531,8 +76927,8 @@ L3592:
 L3593:
     bl _r_prawda
     cbz x0, L3590
-    adrp x0, Ltekst2668@PAGE
-    add x0, x0, Ltekst2668@PAGEOFF
+    adrp x0, Ltekst2862@PAGE
+    add x0, x0, Ltekst2862@PAGEOFF
     str x0, [sp, #-16]!
     ldur x0, [x29, #-8]
     mov x1, x0
@@ -75546,8 +76942,8 @@ L3594:
     bl _r_dodaj
 L3595:
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2669@PAGE
-    add x0, x0, Ltekst2669@PAGEOFF
+    adrp x0, Ltekst2863@PAGE
+    add x0, x0, Ltekst2863@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
@@ -75571,8 +76967,8 @@ L3598:
     bl _r_dodaj
 L3599:
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2670@PAGE
-    add x0, x0, Ltekst2670@PAGEOFF
+    adrp x0, Ltekst2864@PAGE
+    add x0, x0, Ltekst2864@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
@@ -76313,8 +77709,8 @@ L3661:
     bl _r_dodaj
 L3662:
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2662@PAGE
-    add x0, x0, Ltekst2662@PAGEOFF
+    adrp x0, Ltekst2856@PAGE
+    add x0, x0, Ltekst2856@PAGEOFF
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
@@ -76634,8 +78030,8 @@ L3693:
     add x0, x0, #2
     bl _r_prawda
     cbz x0, L3691
-    adrp x0, Ltekst2671@PAGE
-    add x0, x0, Ltekst2671@PAGEOFF
+    adrp x0, Ltekst2865@PAGE
+    add x0, x0, Ltekst2865@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     bl _r_blad_tu
@@ -76966,8 +78362,8 @@ L3710:
     add x0, x0, #2
     bl _r_prawda
     cbz x0, L3708
-    adrp x0, Ltekst2672@PAGE
-    add x0, x0, Ltekst2672@PAGEOFF
+    adrp x0, Ltekst2866@PAGE
+    add x0, x0, Ltekst2866@PAGEOFF
     str x0, [sp, #-16]!
     ldur x0, [x29, #-16]
     mov x1, x0
@@ -77027,8 +78423,8 @@ L3718:
     add x0, x0, #2
     bl _r_prawda
     cbz x0, L3719
-    adrp x0, Ltekst2673@PAGE
-    add x0, x0, Ltekst2673@PAGEOFF
+    adrp x0, Ltekst2867@PAGE
+    add x0, x0, Ltekst2867@PAGEOFF
     str x0, [sp, #-16]!
     ldur x0, [x29, #-16]
     mov x1, x0
@@ -77232,8 +78628,8 @@ L3725:
 L3726:
     bl _r_prawda
     cbz x0, L3723
-    adrp x0, Ltekst2674@PAGE
-    add x0, x0, Ltekst2674@PAGEOFF
+    adrp x0, Ltekst2868@PAGE
+    add x0, x0, Ltekst2868@PAGEOFF
     mov sp, x29
     ldp x29, x30, [sp], #16
     ret
@@ -77479,8 +78875,8 @@ L3750:
     bl _r_dodaj
 L3751:
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2656@PAGE
-    add x0, x0, Ltekst2656@PAGEOFF
+    adrp x0, Ltekst2850@PAGE
+    add x0, x0, Ltekst2850@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
@@ -77563,16 +78959,16 @@ L3760:
 L3761:
     bl _r_prawda
     cbz x0, L3758
-    adrp x0, Ltekst2674@PAGE
-    add x0, x0, Ltekst2674@PAGEOFF
+    adrp x0, Ltekst2868@PAGE
+    add x0, x0, Ltekst2868@PAGEOFF
     mov sp, x29
     ldp x29, x30, [sp], #16
     ret
     b L3759
 L3758:
 L3759:
-    adrp x0, Ltekst2675@PAGE
-    add x0, x0, Ltekst2675@PAGEOFF
+    adrp x0, Ltekst2869@PAGE
+    add x0, x0, Ltekst2869@PAGEOFF
     str x0, [sp, #-16]!
     ldur x0, [x29, #-64]
     mov x1, x0
@@ -77712,8 +79108,8 @@ L3772:
 L3773:
     bl _r_prawda
     cbz x0, L3770
-    adrp x0, Ltekst2456@PAGE
-    add x0, x0, Ltekst2456@PAGEOFF
+    adrp x0, Ltekst2648@PAGE
+    add x0, x0, Ltekst2648@PAGEOFF
     mov sp, x29
     ldp x29, x30, [sp], #16
     ret
@@ -77906,8 +79302,8 @@ L3800:
     b L3798
 L3797:
     add sp, sp, #16
-    adrp x0, Ltekst2676@PAGE
-    add x0, x0, Ltekst2676@PAGEOFF
+    adrp x0, Ltekst2870@PAGE
+    add x0, x0, Ltekst2870@PAGEOFF
     b L3778
 L3798:
     movz x0, #15
@@ -77933,8 +79329,8 @@ L3804:
     b L3802
 L3801:
     add sp, sp, #16
-    adrp x0, Ltekst2677@PAGE
-    add x0, x0, Ltekst2677@PAGEOFF
+    adrp x0, Ltekst2871@PAGE
+    add x0, x0, Ltekst2871@PAGEOFF
     b L3778
 L3802:
     movz x0, #17
@@ -77965,8 +79361,8 @@ L3805:
     b L3778
 L3806:
     add sp, sp, #16
-    adrp x0, Ltekst2470@PAGE
-    add x0, x0, Ltekst2470@PAGEOFF
+    adrp x0, Ltekst2662@PAGE
+    add x0, x0, Ltekst2662@PAGEOFF
 L3778:
     mov sp, x29
     ldp x29, x30, [sp], #16
@@ -78270,8 +79666,8 @@ L3842:
     b L3840
 L3839:
     add sp, sp, #16
-    adrp x0, Ltekst2678@PAGE
-    add x0, x0, Ltekst2678@PAGEOFF
+    adrp x0, Ltekst2872@PAGE
+    add x0, x0, Ltekst2872@PAGEOFF
     b L3838
 L3840:
     adrp x0, Ltekst40@PAGE
@@ -78298,8 +79694,8 @@ L3846:
     b L3844
 L3843:
     add sp, sp, #16
-    adrp x0, Ltekst2679@PAGE
-    add x0, x0, Ltekst2679@PAGEOFF
+    adrp x0, Ltekst2873@PAGE
+    add x0, x0, Ltekst2873@PAGEOFF
     b L3838
 L3844:
     adrp x0, Ltekst42@PAGE
@@ -78326,8 +79722,8 @@ L3850:
     b L3848
 L3847:
     add sp, sp, #16
-    adrp x0, Ltekst2680@PAGE
-    add x0, x0, Ltekst2680@PAGEOFF
+    adrp x0, Ltekst2874@PAGE
+    add x0, x0, Ltekst2874@PAGEOFF
     b L3838
 L3848:
     adrp x0, Ltekst45@PAGE
@@ -78354,12 +79750,12 @@ L3854:
     b L3852
 L3851:
     add sp, sp, #16
-    adrp x0, Ltekst2681@PAGE
-    add x0, x0, Ltekst2681@PAGEOFF
+    adrp x0, Ltekst2875@PAGE
+    add x0, x0, Ltekst2875@PAGEOFF
     b L3838
 L3852:
-    adrp x0, Ltekst2456@PAGE
-    add x0, x0, Ltekst2456@PAGEOFF
+    adrp x0, Ltekst2648@PAGE
+    add x0, x0, Ltekst2648@PAGEOFF
     mov x1, x0
     ldr x0, [sp]
     and x9, x0, x1
@@ -78382,8 +79778,8 @@ L3858:
     b L3856
 L3855:
     add sp, sp, #16
-    adrp x0, Ltekst2682@PAGE
-    add x0, x0, Ltekst2682@PAGEOFF
+    adrp x0, Ltekst2876@PAGE
+    add x0, x0, Ltekst2876@PAGEOFF
     b L3838
 L3856:
     adrp x0, Ltekst47@PAGE
@@ -78410,8 +79806,8 @@ L3862:
     b L3860
 L3859:
     add sp, sp, #16
-    adrp x0, Ltekst2683@PAGE
-    add x0, x0, Ltekst2683@PAGEOFF
+    adrp x0, Ltekst2877@PAGE
+    add x0, x0, Ltekst2877@PAGEOFF
     b L3838
 L3860:
     adrp x0, Ltekst49@PAGE
@@ -78438,8 +79834,8 @@ L3866:
     b L3864
 L3863:
     add sp, sp, #16
-    adrp x0, Ltekst2684@PAGE
-    add x0, x0, Ltekst2684@PAGEOFF
+    adrp x0, Ltekst2878@PAGE
+    add x0, x0, Ltekst2878@PAGEOFF
     b L3838
 L3864:
     adrp x0, Ltekst51@PAGE
@@ -78466,12 +79862,12 @@ L3870:
     b L3868
 L3867:
     add sp, sp, #16
-    adrp x0, Ltekst2685@PAGE
-    add x0, x0, Ltekst2685@PAGEOFF
+    adrp x0, Ltekst2879@PAGE
+    add x0, x0, Ltekst2879@PAGEOFF
     b L3838
 L3868:
-    adrp x0, Ltekst2676@PAGE
-    add x0, x0, Ltekst2676@PAGEOFF
+    adrp x0, Ltekst2870@PAGE
+    add x0, x0, Ltekst2870@PAGEOFF
     mov x1, x0
     ldr x0, [sp]
     and x9, x0, x1
@@ -78494,19 +79890,19 @@ L3874:
     b L3872
 L3871:
     add sp, sp, #16
-    adrp x0, Ltekst2686@PAGE
-    add x0, x0, Ltekst2686@PAGEOFF
+    adrp x0, Ltekst2880@PAGE
+    add x0, x0, Ltekst2880@PAGEOFF
     b L3838
 L3872:
     add sp, sp, #16
-    adrp x0, Ltekst2687@PAGE
-    add x0, x0, Ltekst2687@PAGEOFF
+    adrp x0, Ltekst2881@PAGE
+    add x0, x0, Ltekst2881@PAGEOFF
 L3838:
     stur x0, [x29, #-64]
     ldur x0, [x29, #-24]
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2656@PAGE
-    add x0, x0, Ltekst2656@PAGEOFF
+    adrp x0, Ltekst2850@PAGE
+    add x0, x0, Ltekst2850@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
@@ -78530,8 +79926,8 @@ L3877:
     bl _r_dodaj
 L3878:
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2688@PAGE
-    add x0, x0, Ltekst2688@PAGEOFF
+    adrp x0, Ltekst2882@PAGE
+    add x0, x0, Ltekst2882@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
@@ -78638,8 +80034,8 @@ L3887:
     b L3885
 L3884:
     add sp, sp, #16
-    adrp x0, Ltekst2689@PAGE
-    add x0, x0, Ltekst2689@PAGEOFF
+    adrp x0, Ltekst2883@PAGE
+    add x0, x0, Ltekst2883@PAGEOFF
     b L3883
 L3885:
     adrp x0, Ltekst40@PAGE
@@ -78666,8 +80062,8 @@ L3891:
     b L3889
 L3888:
     add sp, sp, #16
-    adrp x0, Ltekst2690@PAGE
-    add x0, x0, Ltekst2690@PAGEOFF
+    adrp x0, Ltekst2884@PAGE
+    add x0, x0, Ltekst2884@PAGEOFF
     b L3883
 L3889:
     adrp x0, Ltekst42@PAGE
@@ -78722,12 +80118,12 @@ L3899:
     b L3897
 L3896:
     add sp, sp, #16
-    adrp x0, Ltekst2691@PAGE
-    add x0, x0, Ltekst2691@PAGEOFF
+    adrp x0, Ltekst2885@PAGE
+    add x0, x0, Ltekst2885@PAGEOFF
     b L3883
 L3897:
-    adrp x0, Ltekst2456@PAGE
-    add x0, x0, Ltekst2456@PAGEOFF
+    adrp x0, Ltekst2648@PAGE
+    add x0, x0, Ltekst2648@PAGEOFF
     mov x1, x0
     ldr x0, [sp]
     and x9, x0, x1
@@ -78750,8 +80146,8 @@ L3903:
     b L3901
 L3900:
     add sp, sp, #16
-    adrp x0, Ltekst2692@PAGE
-    add x0, x0, Ltekst2692@PAGEOFF
+    adrp x0, Ltekst2886@PAGE
+    add x0, x0, Ltekst2886@PAGEOFF
     b L3883
 L3901:
     adrp x0, Ltekst47@PAGE
@@ -78806,8 +80202,8 @@ L3911:
     b L3909
 L3908:
     add sp, sp, #16
-    adrp x0, Ltekst2693@PAGE
-    add x0, x0, Ltekst2693@PAGEOFF
+    adrp x0, Ltekst2887@PAGE
+    add x0, x0, Ltekst2887@PAGEOFF
     b L3883
 L3909:
     adrp x0, Ltekst51@PAGE
@@ -78834,12 +80230,12 @@ L3915:
     b L3913
 L3912:
     add sp, sp, #16
-    adrp x0, Ltekst2694@PAGE
-    add x0, x0, Ltekst2694@PAGEOFF
+    adrp x0, Ltekst2888@PAGE
+    add x0, x0, Ltekst2888@PAGEOFF
     b L3883
 L3913:
-    adrp x0, Ltekst2677@PAGE
-    add x0, x0, Ltekst2677@PAGEOFF
+    adrp x0, Ltekst2871@PAGE
+    add x0, x0, Ltekst2871@PAGEOFF
     mov x1, x0
     ldr x0, [sp]
     and x9, x0, x1
@@ -78862,13 +80258,13 @@ L3919:
     b L3917
 L3916:
     add sp, sp, #16
-    adrp x0, Ltekst2695@PAGE
-    add x0, x0, Ltekst2695@PAGEOFF
+    adrp x0, Ltekst2889@PAGE
+    add x0, x0, Ltekst2889@PAGEOFF
     b L3883
 L3917:
     add sp, sp, #16
-    adrp x0, Ltekst2696@PAGE
-    add x0, x0, Ltekst2696@PAGEOFF
+    adrp x0, Ltekst2890@PAGE
+    add x0, x0, Ltekst2890@PAGEOFF
 L3883:
     mov sp, x29
     ldp x29, x30, [sp], #16
@@ -78976,8 +80372,8 @@ L3920:
 L3921:
     ldur x0, [x29, #-32]
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2456@PAGE
-    add x0, x0, Ltekst2456@PAGEOFF
+    adrp x0, Ltekst2648@PAGE
+    add x0, x0, Ltekst2648@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
@@ -79061,8 +80457,8 @@ L3935:
 L3936:
     bl _r_prawda
     cbz x0, L3933
-    adrp x0, Ltekst2697@PAGE
-    add x0, x0, Ltekst2697@PAGEOFF
+    adrp x0, Ltekst2891@PAGE
+    add x0, x0, Ltekst2891@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     bl _r_blad_tu
@@ -79386,8 +80782,8 @@ L3953:
     add x0, x0, #2
     bl _r_prawda
     cbz x0, L3971
-    adrp x0, Ltekst2698@PAGE
-    add x0, x0, Ltekst2698@PAGEOFF
+    adrp x0, Ltekst2892@PAGE
+    add x0, x0, Ltekst2892@PAGEOFF
     str x0, [sp, #-16]!
     ldur x0, [x29, #-8]
     mov x1, x0
@@ -79401,8 +80797,8 @@ L3973:
     bl _r_dodaj
 L3974:
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2699@PAGE
-    add x0, x0, Ltekst2699@PAGEOFF
+    adrp x0, Ltekst2893@PAGE
+    add x0, x0, Ltekst2893@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
@@ -79446,8 +80842,8 @@ L3978:
     b L3938
 L3937:
 L3938:
-    adrp x0, Ltekst2472@PAGE
-    add x0, x0, Ltekst2472@PAGEOFF
+    adrp x0, Ltekst2664@PAGE
+    add x0, x0, Ltekst2664@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     bl _r_blad_tu
@@ -79583,8 +80979,8 @@ L3983:
     cbz x0, L3981
     ldur x0, [x29, #-8]
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2700@PAGE
-    add x0, x0, Ltekst2700@PAGEOFF
+    adrp x0, Ltekst2894@PAGE
+    add x0, x0, Ltekst2894@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
@@ -79965,8 +81361,8 @@ L4009:
 L4010:
     bl _r_prawda
     cbz x0, L4007
-    adrp x0, Ltekst2701@PAGE
-    add x0, x0, Ltekst2701@PAGEOFF
+    adrp x0, Ltekst2895@PAGE
+    add x0, x0, Ltekst2895@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     bl _r_blad_tu
@@ -80243,8 +81639,8 @@ L4014:
     add x0, x0, #2
     bl _r_prawda
     cbz x0, L4011
-    adrp x0, Ltekst2702@PAGE
-    add x0, x0, Ltekst2702@PAGEOFF
+    adrp x0, Ltekst2896@PAGE
+    add x0, x0, Ltekst2896@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     bl _r_blad_tu
@@ -81034,8 +82430,8 @@ L4062:
     add x0, x0, #2
     bl _r_prawda
     cbz x0, L4060
-    adrp x0, Ltekst2703@PAGE
-    add x0, x0, Ltekst2703@PAGEOFF
+    adrp x0, Ltekst2897@PAGE
+    add x0, x0, Ltekst2897@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     bl _r_blad_tu
@@ -81253,8 +82649,8 @@ L4074:
 L4075:
     bl _r_prawda
     cbz x0, L4072
-    adrp x0, Ltekst2704@PAGE
-    add x0, x0, Ltekst2704@PAGEOFF
+    adrp x0, Ltekst2898@PAGE
+    add x0, x0, Ltekst2898@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     bl _r_blad_tu
@@ -83512,8 +84908,8 @@ L4253:
     add x0, x0, #2
     bl _r_prawda
     cbz x0, L4251
-    adrp x0, Ltekst2705@PAGE
-    add x0, x0, Ltekst2705@PAGEOFF
+    adrp x0, Ltekst2899@PAGE
+    add x0, x0, Ltekst2899@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     bl _r_blad_tu
@@ -83568,8 +84964,8 @@ L4260:
     add x0, x0, #2
     bl _r_prawda
     cbz x0, L4258
-    adrp x0, Ltekst2706@PAGE
-    add x0, x0, Ltekst2706@PAGEOFF
+    adrp x0, Ltekst2900@PAGE
+    add x0, x0, Ltekst2900@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     bl _r_blad_tu
@@ -84627,8 +86023,8 @@ L4335:
     add x0, x0, #2
     bl _r_prawda
     cbz x0, L4333
-    adrp x0, Ltekst2707@PAGE
-    add x0, x0, Ltekst2707@PAGEOFF
+    adrp x0, Ltekst2901@PAGE
+    add x0, x0, Ltekst2901@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     bl _r_blad_tu
@@ -84947,32 +86343,32 @@ L4350:
     mov x0, #4
     bl _r_prawda
     cbz x0, L4363
-    adrp x0, Ltekst2708@PAGE
-    add x0, x0, Ltekst2708@PAGEOFF
+    adrp x0, Ltekst2902@PAGE
+    add x0, x0, Ltekst2902@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2709@PAGE
-    add x0, x0, Ltekst2709@PAGEOFF
+    adrp x0, Ltekst2903@PAGE
+    add x0, x0, Ltekst2903@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2710@PAGE
-    add x0, x0, Ltekst2710@PAGEOFF
+    adrp x0, Ltekst2904@PAGE
+    add x0, x0, Ltekst2904@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2711@PAGE
-    add x0, x0, Ltekst2711@PAGEOFF
+    adrp x0, Ltekst2905@PAGE
+    add x0, x0, Ltekst2905@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2712@PAGE
-    add x0, x0, Ltekst2712@PAGEOFF
+    adrp x0, Ltekst2906@PAGE
+    add x0, x0, Ltekst2906@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2713@PAGE
-    add x0, x0, Ltekst2713@PAGEOFF
+    adrp x0, Ltekst2907@PAGE
+    add x0, x0, Ltekst2907@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2714@PAGE
-    add x0, x0, Ltekst2714@PAGEOFF
+    adrp x0, Ltekst2908@PAGE
+    add x0, x0, Ltekst2908@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2715@PAGE
-    add x0, x0, Ltekst2715@PAGEOFF
+    adrp x0, Ltekst2909@PAGE
+    add x0, x0, Ltekst2909@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2716@PAGE
-    add x0, x0, Ltekst2716@PAGEOFF
+    adrp x0, Ltekst2910@PAGE
+    add x0, x0, Ltekst2910@PAGEOFF
     str x0, [sp, #-16]!
     mov x0, #9
     bl _r_nowa_tablica
@@ -84995,32 +86391,32 @@ L4350:
     ldr x1, [sp], #16
     str x1, [x0, #8]
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2717@PAGE
-    add x0, x0, Ltekst2717@PAGEOFF
+    adrp x0, Ltekst2911@PAGE
+    add x0, x0, Ltekst2911@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2718@PAGE
-    add x0, x0, Ltekst2718@PAGEOFF
+    adrp x0, Ltekst2912@PAGE
+    add x0, x0, Ltekst2912@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2719@PAGE
-    add x0, x0, Ltekst2719@PAGEOFF
+    adrp x0, Ltekst2913@PAGE
+    add x0, x0, Ltekst2913@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2720@PAGE
-    add x0, x0, Ltekst2720@PAGEOFF
+    adrp x0, Ltekst2914@PAGE
+    add x0, x0, Ltekst2914@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2721@PAGE
-    add x0, x0, Ltekst2721@PAGEOFF
+    adrp x0, Ltekst2915@PAGE
+    add x0, x0, Ltekst2915@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2722@PAGE
-    add x0, x0, Ltekst2722@PAGEOFF
+    adrp x0, Ltekst2916@PAGE
+    add x0, x0, Ltekst2916@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2723@PAGE
-    add x0, x0, Ltekst2723@PAGEOFF
+    adrp x0, Ltekst2917@PAGE
+    add x0, x0, Ltekst2917@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2724@PAGE
-    add x0, x0, Ltekst2724@PAGEOFF
+    adrp x0, Ltekst2918@PAGE
+    add x0, x0, Ltekst2918@PAGEOFF
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2725@PAGE
-    add x0, x0, Ltekst2725@PAGEOFF
+    adrp x0, Ltekst2919@PAGE
+    add x0, x0, Ltekst2919@PAGEOFF
     str x0, [sp, #-16]!
     mov x0, #9
     bl _r_nowa_tablica
@@ -85365,8 +86761,8 @@ L4373:
 L4374:
     bl _r_prawda
     cbz x0, L4371
-    adrp x0, Ltekst2726@PAGE
-    add x0, x0, Ltekst2726@PAGEOFF
+    adrp x0, Ltekst2920@PAGE
+    add x0, x0, Ltekst2920@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     bl _r_blad_tu
@@ -85429,8 +86825,8 @@ L4381:
 L4382:
     bl _r_prawda
     cbz x0, L4377
-    adrp x0, Ltekst2727@PAGE
-    add x0, x0, Ltekst2727@PAGEOFF
+    adrp x0, Ltekst2921@PAGE
+    add x0, x0, Ltekst2921@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     bl _r_blad_tu
@@ -86145,8 +87541,8 @@ L4418:
     cbz x0, L4416
     ldur x0, [x29, #-16]
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2728@PAGE
-    add x0, x0, Ltekst2728@PAGEOFF
+    adrp x0, Ltekst2922@PAGE
+    add x0, x0, Ltekst2922@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
@@ -86249,8 +87645,8 @@ L4427:
 L4428:
     bl _r_prawda
     cbz x0, L4425
-    adrp x0, Ltekst2729@PAGE
-    add x0, x0, Ltekst2729@PAGEOFF
+    adrp x0, Ltekst2923@PAGE
+    add x0, x0, Ltekst2923@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     bl _r_blad_tu
@@ -86779,8 +88175,8 @@ L4452:
     add x0, x0, #2
     bl _r_prawda
     cbz x0, L4450
-    adrp x0, Ltekst2730@PAGE
-    add x0, x0, Ltekst2730@PAGEOFF
+    adrp x0, Ltekst2924@PAGE
+    add x0, x0, Ltekst2924@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     bl _r_blad_tu
@@ -87230,8 +88626,8 @@ L4481:
 L4482:
     bl _r_prawda
     cbz x0, L4479
-    adrp x0, Ltekst2731@PAGE
-    add x0, x0, Ltekst2731@PAGEOFF
+    adrp x0, Ltekst2925@PAGE
+    add x0, x0, Ltekst2925@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     bl _r_blad_tu
@@ -87409,8 +88805,8 @@ L4495:
 L4496:
     bl _r_prawda
     cbz x0, L4493
-    adrp x0, Ltekst2732@PAGE
-    add x0, x0, Ltekst2732@PAGEOFF
+    adrp x0, Ltekst2926@PAGE
+    add x0, x0, Ltekst2926@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     bl _r_blad_tu
@@ -87617,8 +89013,8 @@ L4512:
     cbz x0, L4509
     ldur x0, [x29, #-24]
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2733@PAGE
-    add x0, x0, Ltekst2733@PAGEOFF
+    adrp x0, Ltekst2927@PAGE
+    add x0, x0, Ltekst2927@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
@@ -87662,8 +89058,8 @@ L4518:
     cbz x0, L4515
     ldur x0, [x29, #-24]
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2734@PAGE
-    add x0, x0, Ltekst2734@PAGEOFF
+    adrp x0, Ltekst2928@PAGE
+    add x0, x0, Ltekst2928@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
@@ -88052,8 +89448,8 @@ L4535:
     add x0, x0, #2
     bl _r_prawda
     cbz x0, L4533
-    adrp x0, Ltekst2735@PAGE
-    add x0, x0, Ltekst2735@PAGEOFF
+    adrp x0, Ltekst2929@PAGE
+    add x0, x0, Ltekst2929@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     bl _r_blad_tu
@@ -88267,8 +89663,8 @@ L4560:
 L4561:
     bl _r_prawda
     cbz x0, L4558
-    adrp x0, Ltekst2736@PAGE
-    add x0, x0, Ltekst2736@PAGEOFF
+    adrp x0, Ltekst2930@PAGE
+    add x0, x0, Ltekst2930@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     bl _r_blad_tu
@@ -88300,8 +89696,8 @@ L4564:
 L4565:
     bl _r_prawda
     cbz x0, L4562
-    adrp x0, Ltekst2737@PAGE
-    add x0, x0, Ltekst2737@PAGEOFF
+    adrp x0, Ltekst2931@PAGE
+    add x0, x0, Ltekst2931@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     bl _r_blad_tu
@@ -88490,8 +89886,8 @@ L4571:
     add x0, x0, #2
     bl _r_prawda
     cbz x0, L4569
-    adrp x0, Ltekst2738@PAGE
-    add x0, x0, Ltekst2738@PAGEOFF
+    adrp x0, Ltekst2932@PAGE
+    add x0, x0, Ltekst2932@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     bl _r_blad_tu
@@ -88697,8 +90093,8 @@ L4587:
     add x0, x0, #2
     bl _r_prawda
     cbz x0, L4585
-    adrp x0, Ltekst2739@PAGE
-    add x0, x0, Ltekst2739@PAGEOFF
+    adrp x0, Ltekst2933@PAGE
+    add x0, x0, Ltekst2933@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     bl _r_blad_tu
@@ -89068,8 +90464,8 @@ L4610:
     cbz x0, L4609
     ldur x0, [x29, #-32]
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2676@PAGE
-    add x0, x0, Ltekst2676@PAGEOFF
+    adrp x0, Ltekst2870@PAGE
+    add x0, x0, Ltekst2870@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
@@ -89122,8 +90518,8 @@ L4608:
     cbz x0, L4607
     ldur x0, [x29, #-32]
     str x0, [sp, #-16]!
-    adrp x0, Ltekst2677@PAGE
-    add x0, x0, Ltekst2677@PAGEOFF
+    adrp x0, Ltekst2871@PAGE
+    add x0, x0, Ltekst2871@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
@@ -90257,8 +91653,8 @@ L4702:
     b L4723
 L4722:
 L4723:
-    adrp x0, Ltekst2512@PAGE
-    add x0, x0, Ltekst2512@PAGEOFF
+    adrp x0, Ltekst2706@PAGE
+    add x0, x0, Ltekst2706@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     bl _r_blad_tu
@@ -90323,8 +91719,8 @@ _f__28lambda_200_29:
 L4724:
     lsl x1, x8, #1
     orr x1, x1, #1
-    adrp x0, Ltekst2740@PAGE
-    add x0, x0, Ltekst2740@PAGEOFF
+    adrp x0, Ltekst2934@PAGE
+    add x0, x0, Ltekst2934@PAGEOFF
     bl _r_dodaj
     bl _r_blad_tu
 L4725:
@@ -90333,16 +91729,16 @@ L4725:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2741@PAGE
-    add x9, x9, Ltekst2741@PAGEOFF
+    adrp x9, Ltekst2935@PAGE
+    add x9, x9, Ltekst2935@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_indeks
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
-    adrp x9, Ltekst2741@PAGE
-    add x9, x9, Ltekst2741@PAGEOFF
+    adrp x9, Ltekst2935@PAGE
+    add x9, x9, Ltekst2935@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -90353,16 +91749,16 @@ L4725:
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
-    adrp x9, Ltekst2741@PAGE
-    add x9, x9, Ltekst2741@PAGEOFF
+    adrp x9, Ltekst2935@PAGE
+    add x9, x9, Ltekst2935@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
     bl _r_indeks
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
-    adrp x9, Ltekst2741@PAGE
-    add x9, x9, Ltekst2741@PAGEOFF
+    adrp x9, Ltekst2935@PAGE
+    add x9, x9, Ltekst2935@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -90375,8 +91771,8 @@ L4725:
     add x0, x0, #1
     b L4727
 L4726:
-    adrp x9, Ltekst2741@PAGE
-    add x9, x9, Ltekst2741@PAGEOFF
+    adrp x9, Ltekst2935@PAGE
+    add x9, x9, Ltekst2935@PAGEOFF
     adrp x10, _r_miejsce@PAGE
     add x10, x10, _r_miejsce@PAGEOFF
     str x9, [x10]
@@ -90394,35 +91790,292 @@ L4727:
 // ===== runtime ferdek0 =====
 .section __TEXT,__text
 
-// przydział pamięci: x0 = bajtów -> x0 = wskaźnik (wyrównany do 8)
+// ===== pamięć i odśmiecacz (mark-sweep, bez przesuwania) =====
+// Blok: [słowo rozmiaru][obiekt...]; rozmiar z blokiem, bit 63 = zaznaczony, bit 62 = wolny. Wskaźnik na obiekt
+// to adres za słowem rozmiaru. Mapa bitowa: bit na każde 8 bajtów sterty - początek żywego bloku.
+// Korzenie zachowawczo: każde słowo stosu (od sp do dna z _main) i danych programu (_r_wolne.._r_dane_do), które
+// wskazuje na początek obiektu. Obiekty przeglądane tak samo (poza tekstem i ułamkiem). Wolne bloki: listy
+// według rozmiaru (do 4096 bajtów), większe - jedna lista (pierwszy pasujący).
+// przydział: x0 = bajtów -> x0 = obiekt (wyzerowany, wyrównany do 8)
 .p2align 2
 _r_przydziel:
-    add x0, x0, #7
+    stp x29, x30, [sp, #-32]!
+    mov x29, sp
+    add x0, x0, #15
     and x0, x0, #-8
+    str x0, [sp, #16]
     adrp x9, _r_wolne@PAGE
     add x9, x9, _r_wolne@PAGEOFF
     ldr x10, [x9]
     cbnz x10, 1f
-    // pierwszy raz: 32 GB pamięci wirtualnej z mmap (system daje strony dopiero przy użyciu)
-    stp x29, x30, [sp, #-32]!
-    mov x29, sp
+    bl _r_sterta_start
+    ldr x0, [sp, #16]
+1:  adrp x9, _r_gc_licznik@PAGE
+    add x9, x9, _r_gc_licznik@PAGEOFF
+    ldr x10, [x9]
+    add x10, x10, x0
+    str x10, [x9]
+    adrp x11, _r_gc_prog@PAGE
+    add x11, x11, _r_gc_prog@PAGEOFF
+    ldr x11, [x11]
+    cmp x10, x11
+    b.lo 2f
+    bl _r_gc
+    ldr x0, [sp, #16]
+2:  cmp x0, #4096
+    b.hi 5f
+    lsr x12, x0, #3
+    adrp x9, _r_listy@PAGE
+    add x9, x9, _r_listy@PAGEOFF
+    ldr x10, [x9, x12, lsl #3]
+    cbz x10, 3f
+    ldr x11, [x10, #8]
+    str x11, [x9, x12, lsl #3]
+    b 4f
+5:  adrp x13, _r_duze@PAGE
+    add x13, x13, _r_duze@PAGEOFF
+6:  ldr x10, [x13]
+    cbz x10, 3f
+    ldr x11, [x10]
+    and x11, x11, #0x3fffffffffffffff
+    cmp x11, x0
+    b.hs 7f
+    add x13, x10, #8
+    b 6b
+7:  ldr x11, [x10, #8]
+    str x11, [x13]
+    ldr x0, [x10]
+    and x0, x0, #0x3fffffffffffffff
     str x0, [sp, #16]
+4:  str x0, [x10]
+    str x10, [sp, #24]
+    add x0, x10, #8
+    ldr x1, [sp, #16]
+    sub x1, x1, #8
+    bl _bzero
+    ldr x10, [sp, #24]
+    b 8f
+3:  adrp x9, _r_wolne@PAGE
+    add x9, x9, _r_wolne@PAGEOFF
+    ldr x10, [x9]
+    ldr x0, [sp, #16]
+    add x11, x10, x0
+    str x11, [x9]
+    str x0, [x10]
+8:  adrp x9, _r_sterta_od@PAGE
+    add x9, x9, _r_sterta_od@PAGEOFF
+    ldr x9, [x9]
+    sub x11, x10, x9
+    lsr x11, x11, #3
+    lsr x12, x11, #3
+    and x13, x11, #7
+    adrp x14, _r_mapa@PAGE
+    add x14, x14, _r_mapa@PAGEOFF
+    ldr x14, [x14]
+    ldrb w15, [x14, x12]
+    mov w16, #1
+    lsl w16, w16, w13
+    orr w15, w15, w16
+    strb w15, [x14, x12]
+    add x0, x10, #8
+    ldp x29, x30, [sp], #32
+    ret
+
+// pierwszy przydział: sterta 32 GB, mapa bitowa 512 MB, stos zaznaczania 1 GB (pamięć wirtualna z mmap)
+.p2align 2
+_r_sterta_start:
+    stp x29, x30, [sp, #-16]!
+    mov x29, sp
+    mov x0, #34359738368
+    bl _r_mmap
+    adrp x9, _r_sterta_od@PAGE
+    add x9, x9, _r_sterta_od@PAGEOFF
+    str x0, [x9]
+    adrp x9, _r_wolne@PAGE
+    add x9, x9, _r_wolne@PAGEOFF
+    str x0, [x9]
+    mov x0, #536870912
+    bl _r_mmap
+    adrp x9, _r_mapa@PAGE
+    add x9, x9, _r_mapa@PAGEOFF
+    str x0, [x9]
+    mov x0, #1073741824
+    bl _r_mmap
+    adrp x9, _r_stos_gc@PAGE
+    add x9, x9, _r_stos_gc@PAGEOFF
+    str x0, [x9]
+    // FERDEK_GC_STRESS: odśmiecanie co 4 KB (do testów)
+    adrp x0, Lr_stres@PAGE
+    add x0, x0, Lr_stres@PAGEOFF
+    add x0, x0, #8
+    bl _getenv
+    cbz x0, 1f
+    mov x10, #4096
+    adrp x9, _r_gc_prog@PAGE
+    add x9, x9, _r_gc_prog@PAGEOFF
+    str x10, [x9]
+    adrp x9, _r_gc_min@PAGE
+    add x9, x9, _r_gc_min@PAGEOFF
+    str x10, [x9]
+1:  ldp x29, x30, [sp], #16
+    ret
+
+.p2align 2
+_r_mmap:
+    stp x29, x30, [sp, #-16]!
+    mov x29, sp
+    mov x1, x0
     mov x0, #0
-    mov x1, #34359738368
     mov x2, #3
     mov x3, #0x1002
     mov x4, #-1
     mov x5, #0
     bl _mmap
-    mov x10, x0
-    ldr x0, [sp, #16]
-    ldp x29, x30, [sp], #32
+    ldp x29, x30, [sp], #16
+    ret
+
+// odśmiecanie; rejestry x19-x28 wołającego lądują na stosie i są przeglądane jak reszta stosu
+.p2align 2
+_r_gc:
+    stp x29, x30, [sp, #-112]!
+    mov x29, sp
+    stp x19, x20, [sp, #16]
+    stp x21, x22, [sp, #32]
+    stp x23, x24, [sp, #48]
+    stp x25, x26, [sp, #64]
+    stp x27, x28, [sp, #80]
+    adrp x9, _r_sterta_od@PAGE
+    add x9, x9, _r_sterta_od@PAGEOFF
+    ldr x19, [x9]
     adrp x9, _r_wolne@PAGE
     add x9, x9, _r_wolne@PAGEOFF
-1:  add x11, x10, x0
-    str x11, [x9]
-    mov x0, x10
+    ldr x20, [x9]
+    adrp x9, _r_mapa@PAGE
+    add x9, x9, _r_mapa@PAGEOFF
+    ldr x21, [x9]
+    adrp x9, _r_stos_gc@PAGE
+    add x9, x9, _r_stos_gc@PAGEOFF
+    ldr x22, [x9]
+    mov x23, x22
+    mov x0, sp
+    adrp x1, _r_stos_dno@PAGE
+    add x1, x1, _r_stos_dno@PAGEOFF
+    ldr x1, [x1]
+    add x1, x1, #16
+    bl _r_gc_zakres
+    adrp x0, _r_wolne@PAGE
+    add x0, x0, _r_wolne@PAGEOFF
+    adrp x1, _r_dane_do@PAGE
+    add x1, x1, _r_dane_do@PAGEOFF
+    bl _r_gc_zakres
+1:  cmp x23, x22
+    b.eq 3f
+    ldr x0, [x23, #-8]!
+    ldrb w9, [x0]
+    cmp w9, #1
+    b.eq 1b
+    cmp w9, #8
+    b.eq 1b
+    ldr x1, [x0, #-8]
+    and x1, x1, #0x3fffffffffffffff
+    add x1, x0, x1
+    sub x1, x1, #8
+    bl _r_gc_zakres
+    b 1b
+3:  adrp x26, _r_listy@PAGE
+    add x26, x26, _r_listy@PAGEOFF
+    adrp x27, _r_duze@PAGE
+    add x27, x27, _r_duze@PAGEOFF
+    str xzr, [x27]
+    mov x0, x26
+    mov x1, #4104
+    bl _bzero
+    mov x24, x19
+    mov x25, #0
+4:  cmp x24, x20
+    b.hs 9f
+    ldr x9, [x24]
+    and x10, x9, #0x3fffffffffffffff
+    tbnz x9, #63, 5f
+    orr x11, x10, #0x4000000000000000
+    str x11, [x24]
+    sub x11, x24, x19
+    lsr x11, x11, #3
+    lsr x12, x11, #3
+    and x13, x11, #7
+    ldrb w14, [x21, x12]
+    mov w15, #1
+    lsl w15, w15, w13
+    bic w14, w14, w15
+    strb w14, [x21, x12]
+    cmp x10, #4096
+    b.hi 6f
+    lsr x12, x10, #3
+    ldr x13, [x26, x12, lsl #3]
+    str x13, [x24, #8]
+    str x24, [x26, x12, lsl #3]
+    b 7f
+6:  ldr x13, [x27]
+    str x13, [x24, #8]
+    str x24, [x27]
+    b 7f
+5:  and x9, x9, #0x7fffffffffffffff
+    str x9, [x24]
+    add x25, x25, x10
+7:  add x24, x24, x10
+    b 4b
+9:  lsl x25, x25, #1
+    adrp x9, _r_gc_min@PAGE
+    add x9, x9, _r_gc_min@PAGEOFF
+    ldr x9, [x9]
+    cmp x25, x9
+    csel x25, x25, x9, hi
+    // tryb stresu (próg minimalny poniżej 64 MB): zawsze minimalny
+    mov x10, #67108864
+    cmp x9, x10
+    csel x25, x9, x25, lo
+    adrp x9, _r_gc_prog@PAGE
+    add x9, x9, _r_gc_prog@PAGEOFF
+    str x25, [x9]
+    adrp x9, _r_gc_licznik@PAGE
+    add x9, x9, _r_gc_licznik@PAGEOFF
+    str xzr, [x9]
+    ldp x27, x28, [sp, #80]
+    ldp x25, x26, [sp, #64]
+    ldp x23, x24, [sp, #48]
+    ldp x21, x22, [sp, #32]
+    ldp x19, x20, [sp, #16]
+    ldp x29, x30, [sp], #112
     ret
+
+// przegląd słów [x0, x1): wskaźnik na początek obiektu na stercie -> zaznacz i na stos zaznaczania (x23)
+.p2align 2
+_r_gc_zakres:
+    and x0, x0, #-8
+1:  cmp x0, x1
+    b.hs 9f
+    ldr x9, [x0], #8
+    tst x9, #7
+    b.ne 1b
+    sub x10, x9, #8
+    cmp x10, x19
+    b.lo 1b
+    cmp x10, x20
+    b.hs 1b
+    sub x11, x10, x19
+    lsr x11, x11, #3
+    lsr x12, x11, #3
+    and x13, x11, #7
+    ldrb w14, [x21, x12]
+    lsr w14, w14, w13
+    tbz w14, #0, 1b
+    ldr x15, [x10]
+    tbnz x15, #63, 1b
+    orr x15, x15, #0x8000000000000000
+    str x15, [x10]
+    str x9, [x23], #8
+    b 1b
+9:  ret
 
 // kopiowanie bajtów: x0 dokąd, x1 skąd, x2 ile
 .p2align 2
@@ -91307,12 +92960,12 @@ _r_rzuc:
     add x9, x9, _r_obsluga@PAGEOFF
     ldr x10, [x9]
     cbz x10, 1f
-    ldr x11, [x10]
-    str x11, [x9]
     ldr x11, [x10, #8]
+    str x11, [x9]
+    ldr x11, [x10, #16]
     mov sp, x11
-    ldr x29, [x10, #16]
-    ldr x11, [x10, #24]
+    ldr x29, [x10, #24]
+    ldr x11, [x10, #32]
     br x11
 1:  mov x1, x0
     adrp x0, Lr_nikt@PAGE
@@ -91561,6 +93214,15 @@ _r_zwiaz:
 .section __DATA,__data
 .p2align 3
 _r_wolne: .quad 0
+_r_sterta_od: .quad 0
+_r_mapa: .quad 0
+_r_stos_gc: .quad 0
+_r_stos_dno: .quad 0
+_r_gc_licznik: .quad 0
+_r_gc_prog: .quad 67108864
+_r_gc_min: .quad 67108864
+_r_duze: .quad 0
+.zerofill __DATA,__bss,_r_listy,4104,3
 _r_miejsce: .quad Lr_nieznane
 // _r_argc i _r_argv zapisywane razem (stp) - muszą leżeć obok siebie
 _r_argc: .quad 0
@@ -91650,6 +93312,10 @@ Lr_lnawias:
 Lr_klasa:
     .quad 1793
     .byte 60, 99, 108, 97, 115, 115, 62, 0
+.p2align 3
+Lr_stres:
+    .quad 4097
+    .byte 70, 69, 82, 68, 69, 75, 95, 71, 67, 95, 83, 84, 82, 69, 83, 83, 0
 .p2align 3
 Lr_fmt:
     .quad 1281
@@ -98135,103 +99801,103 @@ Ltekst1585:
 .p2align 3
 Ltekst1586:
     .quad 2817
-    .byte 109, 111, 118, 32, 120, 48, 44, 32, 35, 51, 50, 0
+    .byte 109, 111, 118, 32, 120, 48, 44, 32, 35, 52, 48, 0
 .p2align 3
 Ltekst1587:
-    .quad 2561
-    .byte 95, 114, 95, 111, 98, 115, 108, 117, 103, 97, 0
+    .quad 3585
+    .byte 109, 111, 118, 32, 120, 49, 50, 44, 32, 35, 49, 48, 51, 51, 0
 .p2align 3
 Ltekst1588:
     .quad 3329
-    .byte 108, 100, 114, 32, 120, 49, 48, 44, 32, 91, 120, 57, 93, 0
+    .byte 115, 116, 114, 32, 120, 49, 50, 44, 32, 91, 120, 48, 93, 0
 .p2align 3
 Ltekst1589:
-    .quad 3329
-    .byte 115, 116, 114, 32, 120, 49, 48, 44, 32, 91, 120, 48, 93, 0
+    .quad 2561
+    .byte 95, 114, 95, 111, 98, 115, 108, 117, 103, 97, 0
 .p2align 3
 Ltekst1590:
-    .quad 2817
-    .byte 109, 111, 118, 32, 120, 49, 49, 44, 32, 115, 112, 0
+    .quad 3329
+    .byte 108, 100, 114, 32, 120, 49, 48, 44, 32, 91, 120, 57, 93, 0
 .p2align 3
 Ltekst1591:
     .quad 4353
-    .byte 115, 116, 114, 32, 120, 49, 49, 44, 32, 91, 120, 48, 44, 32, 35, 56, 93, 0
+    .byte 115, 116, 114, 32, 120, 49, 48, 44, 32, 91, 120, 48, 44, 32, 35, 56, 93, 0
 .p2align 3
 Ltekst1592:
-    .quad 4609
-    .byte 115, 116, 114, 32, 120, 50, 57, 44, 32, 91, 120, 48, 44, 32, 35, 49, 54, 93, 0
+    .quad 2817
+    .byte 109, 111, 118, 32, 120, 49, 49, 44, 32, 115, 112, 0
 .p2align 3
 Ltekst1593:
+    .quad 4609
+    .byte 115, 116, 114, 32, 120, 49, 49, 44, 32, 91, 120, 48, 44, 32, 35, 49, 54, 93, 0
+.p2align 3
+Ltekst1594:
+    .quad 4609
+    .byte 115, 116, 114, 32, 120, 50, 57, 44, 32, 91, 120, 48, 44, 32, 35, 50, 52, 93, 0
+.p2align 3
+Ltekst1595:
     .quad 2305
     .byte 97, 100, 114, 32, 120, 49, 49, 44, 32, 0
 .p2align 3
-Ltekst1594:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 49, 53, 51, 0
-.p2align 3
-Ltekst1595:
-    .quad 4609
-    .byte 115, 116, 114, 32, 120, 49, 49, 44, 32, 91, 120, 48, 44, 32, 35, 50, 52, 93, 0
-.p2align 3
 Ltekst1596:
-    .quad 3329
-    .byte 108, 100, 114, 32, 120, 49, 48, 44, 32, 91, 120, 48, 93, 0
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 49, 53, 54, 0
 .p2align 3
 Ltekst1597:
+    .quad 4609
+    .byte 115, 116, 114, 32, 120, 49, 49, 44, 32, 91, 120, 48, 44, 32, 35, 51, 50, 93, 0
+.p2align 3
+Ltekst1598:
+    .quad 4353
+    .byte 108, 100, 114, 32, 120, 49, 48, 44, 32, 91, 120, 48, 44, 32, 35, 56, 93, 0
+.p2align 3
+Ltekst1599:
     .quad 3329
     .byte 115, 116, 114, 32, 120, 49, 48, 44, 32, 91, 120, 57, 93, 0
 .p2align 3
-Ltekst1598:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 49, 55, 48, 0
-.p2align 3
-Ltekst1599:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 49, 55, 50, 0
-.p2align 3
 Ltekst1600:
-    .quad 1793
-    .byte 40, 112, 114, 111, 98, 97, 32, 0
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 49, 55, 51, 0
 .p2align 3
 Ltekst1601:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 49, 55, 57, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 49, 55, 53, 0
 .p2align 3
 Ltekst1602:
+    .quad 1793
+    .byte 40, 112, 114, 111, 98, 97, 32, 0
+.p2align 3
+Ltekst1603:
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 49, 56, 50, 0
+.p2align 3
+Ltekst1604:
     .quad 2305
     .byte 40, 108, 97, 112, 97, 110, 105, 101, 32, 0
 .p2align 3
-Ltekst1603:
+Ltekst1605:
     .quad 2305
     .byte 40, 119, 121, 106, 97, 116, 101, 107, 32, 0
 .p2align 3
-Ltekst1604:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 49, 56, 52, 0
-.p2align 3
-Ltekst1605:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 49, 56, 54, 0
-.p2align 3
 Ltekst1606:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 49, 56, 57, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 49, 56, 55, 0
 .p2align 3
 Ltekst1607:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 49, 57, 49, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 49, 56, 57, 0
 .p2align 3
 Ltekst1608:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 49, 57, 52, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 49, 57, 50, 0
 .p2align 3
 Ltekst1609:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 49, 57, 57, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 49, 57, 52, 0
 .p2align 3
 Ltekst1610:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 48, 48, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 49, 57, 55, 0
 .p2align 3
 Ltekst1611:
     .quad 8193
@@ -98247,19 +99913,19 @@ Ltekst1613:
 .p2align 3
 Ltekst1614:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 49, 50, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 48, 54, 0
 .p2align 3
 Ltekst1615:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 49, 53, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 48, 56, 0
 .p2align 3
 Ltekst1616:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 50, 54, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 49, 53, 0
 .p2align 3
 Ltekst1617:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 50, 56, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 49, 56, 0
 .p2align 3
 Ltekst1618:
     .quad 8193
@@ -98267,15 +99933,15 @@ Ltekst1618:
 .p2align 3
 Ltekst1619:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 51, 48, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 51, 49, 0
 .p2align 3
 Ltekst1620:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 51, 49, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 51, 50, 0
 .p2align 3
 Ltekst1621:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 51, 50, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 51, 51, 0
 .p2align 3
 Ltekst1622:
     .quad 8193
@@ -98283,31 +99949,31 @@ Ltekst1622:
 .p2align 3
 Ltekst1623:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 52, 51, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 51, 53, 0
 .p2align 3
 Ltekst1624:
-    .quad 1793
-    .byte 40, 122, 97, 112, 97, 115, 41, 0
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 51, 55, 0
 .p2align 3
 Ltekst1625:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 52, 52, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 52, 54, 0
 .p2align 3
 Ltekst1626:
+    .quad 1793
+    .byte 40, 122, 97, 112, 97, 115, 41, 0
+.p2align 3
+Ltekst1627:
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 52, 55, 0
+.p2align 3
+Ltekst1628:
     .quad 3841
     .byte 40, 107, 111, 110, 105, 101, 99, 32, 122, 97, 112, 97, 115, 117, 41, 0
 .p2align 3
-Ltekst1627:
+Ltekst1629:
     .quad 14081
     .byte 102, 101, 114, 100, 101, 107, 48, 58, 32, 122, 97, 32, 109, 97, 197, 130, 111, 32, 109, 105, 101, 106, 115, 99, 97, 32, 110, 97, 32, 117, 107, 114, 121, 116, 101, 32, 122, 109, 105, 101, 110, 110, 101, 32, 119, 32, 102, 117, 110, 107, 99, 106, 105, 32, 40, 0
-.p2align 3
-Ltekst1628:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 52, 53, 0
-.p2align 3
-Ltekst1629:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 52, 55, 0
 .p2align 3
 Ltekst1630:
     .quad 8193
@@ -98315,35 +99981,35 @@ Ltekst1630:
 .p2align 3
 Ltekst1631:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 53, 56, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 53, 48, 0
 .p2align 3
 Ltekst1632:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 53, 57, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 53, 49, 0
 .p2align 3
 Ltekst1633:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 54, 48, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 54, 49, 0
 .p2align 3
 Ltekst1634:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 54, 49, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 54, 50, 0
 .p2align 3
 Ltekst1635:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 54, 50, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 54, 51, 0
 .p2align 3
 Ltekst1636:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 54, 51, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 54, 52, 0
 .p2align 3
 Ltekst1637:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 54, 52, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 54, 53, 0
 .p2align 3
 Ltekst1638:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 54, 53, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 54, 54, 0
 .p2align 3
 Ltekst1639:
     .quad 8193
@@ -98355,31 +100021,31 @@ Ltekst1640:
 .p2align 3
 Ltekst1641:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 54, 57, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 55, 48, 0
 .p2align 3
 Ltekst1642:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 55, 48, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 55, 49, 0
 .p2align 3
 Ltekst1643:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 55, 49, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 55, 50, 0
 .p2align 3
 Ltekst1644:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 55, 53, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 55, 51, 0
 .p2align 3
 Ltekst1645:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 55, 54, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 55, 52, 0
 .p2align 3
 Ltekst1646:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 55, 55, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 55, 56, 0
 .p2align 3
 Ltekst1647:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 55, 56, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 55, 57, 0
 .p2align 3
 Ltekst1648:
     .quad 8193
@@ -98391,51 +100057,51 @@ Ltekst1649:
 .p2align 3
 Ltekst1650:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 56, 50, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 56, 51, 0
 .p2align 3
 Ltekst1651:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 56, 51, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 56, 52, 0
 .p2align 3
 Ltekst1652:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 56, 52, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 56, 53, 0
 .p2align 3
 Ltekst1653:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 56, 53, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 56, 54, 0
 .p2align 3
 Ltekst1654:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 57, 50, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 56, 55, 0
 .p2align 3
 Ltekst1655:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 57, 51, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 56, 56, 0
 .p2align 3
 Ltekst1656:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 48, 51, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 57, 53, 0
 .p2align 3
 Ltekst1657:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 48, 52, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 57, 54, 0
 .p2align 3
 Ltekst1658:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 48, 53, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 48, 54, 0
 .p2align 3
 Ltekst1659:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 48, 54, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 48, 55, 0
 .p2align 3
 Ltekst1660:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 48, 55, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 48, 56, 0
 .p2align 3
 Ltekst1661:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 48, 56, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 48, 57, 0
 .p2align 3
 Ltekst1662:
     .quad 8193
@@ -98447,55 +100113,55 @@ Ltekst1663:
 .p2align 3
 Ltekst1664:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 49, 50, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 49, 51, 0
 .p2align 3
 Ltekst1665:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 49, 51, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 49, 52, 0
 .p2align 3
 Ltekst1666:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 49, 52, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 49, 53, 0
 .p2align 3
 Ltekst1667:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 49, 53, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 49, 54, 0
 .p2align 3
 Ltekst1668:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 49, 54, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 49, 55, 0
 .p2align 3
 Ltekst1669:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 49, 55, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 49, 56, 0
 .p2align 3
 Ltekst1670:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 50, 53, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 49, 57, 0
 .p2align 3
 Ltekst1671:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 50, 56, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 50, 48, 0
 .p2align 3
 Ltekst1672:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 51, 50, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 50, 56, 0
 .p2align 3
 Ltekst1673:
-    .quad 1281
-    .byte 40, 105, 108, 101, 41, 0
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 51, 49, 0
 .p2align 3
 Ltekst1674:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 52, 48, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 51, 53, 0
 .p2align 3
 Ltekst1675:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 52, 51, 0
+    .quad 1281
+    .byte 40, 105, 108, 101, 41, 0
 .p2align 3
 Ltekst1676:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 52, 53, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 52, 51, 0
 .p2align 3
 Ltekst1677:
     .quad 8193
@@ -98503,407 +100169,407 @@ Ltekst1677:
 .p2align 3
 Ltekst1678:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 52, 55, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 52, 56, 0
 .p2align 3
 Ltekst1679:
-    .quad 2561
-    .byte 46, 112, 50, 97, 108, 105, 103, 110, 32, 50, 0
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 52, 57, 0
 .p2align 3
 Ltekst1680:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 53, 49, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 53, 48, 0
 .p2align 3
 Ltekst1681:
-    .quad 6401
-    .byte 115, 116, 112, 32, 120, 50, 57, 44, 32, 120, 51, 48, 44, 32, 91, 115, 112, 44, 32, 35, 45, 49, 54, 93, 33, 0
+    .quad 2561
+    .byte 46, 112, 50, 97, 108, 105, 103, 110, 32, 50, 0
 .p2align 3
 Ltekst1682:
-    .quad 2817
-    .byte 109, 111, 118, 32, 120, 50, 57, 44, 32, 115, 112, 0
-.p2align 3
-Ltekst1683:
-    .quad 3329
-    .byte 115, 117, 98, 32, 115, 112, 44, 32, 115, 112, 44, 32, 35, 0
-.p2align 3
-Ltekst1684:
     .quad 8193
     .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 53, 52, 0
 .p2align 3
+Ltekst1683:
+    .quad 6401
+    .byte 115, 116, 112, 32, 120, 50, 57, 44, 32, 120, 51, 48, 44, 32, 91, 115, 112, 44, 32, 35, 45, 49, 54, 93, 33, 0
+.p2align 3
+Ltekst1684:
+    .quad 2817
+    .byte 109, 111, 118, 32, 120, 50, 57, 44, 32, 115, 112, 0
+.p2align 3
 Ltekst1685:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 53, 54, 0
+    .quad 3329
+    .byte 115, 117, 98, 32, 115, 112, 44, 32, 115, 112, 44, 32, 35, 0
 .p2align 3
 Ltekst1686:
-    .quad 4609
-    .byte 115, 116, 117, 114, 32, 120, 122, 114, 44, 32, 91, 120, 50, 57, 44, 32, 35, 45, 0
-.p2align 3
-Ltekst1687:
     .quad 8193
     .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 53, 55, 0
 .p2align 3
-Ltekst1688:
+Ltekst1687:
     .quad 8193
     .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 53, 57, 0
 .p2align 3
-Ltekst1689:
-    .quad 1537
-    .byte 115, 116, 117, 114, 32, 120, 0
+Ltekst1688:
+    .quad 4609
+    .byte 115, 116, 117, 114, 32, 120, 122, 114, 44, 32, 91, 120, 50, 57, 44, 32, 35, 45, 0
 .p2align 3
-Ltekst1690:
+Ltekst1689:
     .quad 8193
     .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 54, 48, 0
 .p2align 3
-Ltekst1691:
-    .quad 2561
-    .byte 44, 32, 91, 120, 50, 57, 44, 32, 35, 45, 0
-.p2align 3
-Ltekst1692:
-    .quad 4353
-    .byte 115, 116, 117, 114, 32, 120, 56, 44, 32, 91, 120, 50, 57, 44, 32, 35, 45, 0
-.p2align 3
-Ltekst1693:
+Ltekst1690:
     .quad 8193
     .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 54, 50, 0
 .p2align 3
-Ltekst1694:
-    .quad 4353
-    .byte 115, 116, 117, 114, 32, 120, 57, 44, 32, 91, 120, 50, 57, 44, 32, 35, 45, 0
+Ltekst1691:
+    .quad 1537
+    .byte 115, 116, 117, 114, 32, 120, 0
 .p2align 3
-Ltekst1695:
+Ltekst1692:
     .quad 8193
     .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 54, 51, 0
 .p2align 3
-Ltekst1696:
+Ltekst1693:
+    .quad 2561
+    .byte 44, 32, 91, 120, 50, 57, 44, 32, 35, 45, 0
+.p2align 3
+Ltekst1694:
+    .quad 4353
+    .byte 115, 116, 117, 114, 32, 120, 56, 44, 32, 91, 120, 50, 57, 44, 32, 35, 45, 0
+.p2align 3
+Ltekst1695:
     .quad 8193
     .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 54, 53, 0
 .p2align 3
+Ltekst1696:
+    .quad 4353
+    .byte 115, 116, 117, 114, 32, 120, 57, 44, 32, 91, 120, 50, 57, 44, 32, 35, 45, 0
+.p2align 3
 Ltekst1697:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 54, 55, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 54, 54, 0
 .p2align 3
 Ltekst1698:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 54, 57, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 54, 56, 0
 .p2align 3
 Ltekst1699:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 55, 50, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 55, 48, 0
 .p2align 3
 Ltekst1700:
-    .quad 2305
-    .byte 99, 109, 112, 32, 120, 56, 44, 32, 35, 0
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 55, 50, 0
 .p2align 3
 Ltekst1701:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 55, 52, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 55, 53, 0
 .p2align 3
 Ltekst1702:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 55, 53, 0
+    .quad 2305
+    .byte 99, 109, 112, 32, 120, 56, 44, 32, 35, 0
 .p2align 3
 Ltekst1703:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 55, 54, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 55, 55, 0
 .p2align 3
 Ltekst1704:
-    .quad 1281
-    .byte 98, 46, 108, 101, 32, 0
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 55, 56, 0
 .p2align 3
 Ltekst1705:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 55, 55, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 55, 57, 0
 .p2align 3
 Ltekst1706:
+    .quad 1281
+    .byte 98, 46, 108, 101, 32, 0
+.p2align 3
+Ltekst1707:
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 56, 48, 0
+.p2align 3
+Ltekst1708:
     .quad 3585
     .byte 108, 115, 108, 32, 120, 49, 44, 32, 120, 56, 44, 32, 35, 49, 0
 .p2align 3
-Ltekst1707:
+Ltekst1709:
     .quad 3585
     .byte 111, 114, 114, 32, 120, 49, 44, 32, 120, 49, 44, 32, 35, 49, 0
 .p2align 3
-Ltekst1708:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 56, 49, 0
-.p2align 3
-Ltekst1709:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 56, 55, 0
-.p2align 3
 Ltekst1710:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 57, 50, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 56, 52, 0
 .p2align 3
 Ltekst1711:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 57, 51, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 57, 48, 0
 .p2align 3
 Ltekst1712:
-    .quad 4353
-    .byte 108, 100, 117, 114, 32, 120, 56, 44, 32, 91, 120, 50, 57, 44, 32, 35, 45, 0
-.p2align 3
-Ltekst1713:
     .quad 8193
     .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 57, 53, 0
 .p2align 3
-Ltekst1714:
+Ltekst1713:
     .quad 8193
     .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 57, 54, 0
 .p2align 3
-Ltekst1715:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 57, 55, 0
+Ltekst1714:
+    .quad 4353
+    .byte 108, 100, 117, 114, 32, 120, 56, 44, 32, 91, 120, 50, 57, 44, 32, 35, 45, 0
 .p2align 3
-Ltekst1716:
+Ltekst1715:
     .quad 8193
     .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 57, 56, 0
 .p2align 3
-Ltekst1717:
+Ltekst1716:
     .quad 8193
     .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 57, 57, 0
 .p2align 3
+Ltekst1717:
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 48, 48, 0
+.p2align 3
 Ltekst1718:
-    .quad 769
-    .byte 95, 109, 95, 0
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 48, 49, 0
 .p2align 3
 Ltekst1719:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 49, 57, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 48, 50, 0
 .p2align 3
 Ltekst1720:
-    .quad 513
-    .byte 95, 95, 0
+    .quad 769
+    .byte 95, 109, 95, 0
 .p2align 3
 Ltekst1721:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 50, 54, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 50, 50, 0
 .p2align 3
 Ltekst1722:
+    .quad 513
+    .byte 95, 95, 0
+.p2align 3
+Ltekst1723:
     .quad 8193
     .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 50, 57, 0
 .p2align 3
-Ltekst1723:
-    .quad 5889
-    .byte 78, 105, 101, 122, 110, 97, 110, 97, 32, 107, 108, 97, 115, 97, 32, 98, 97, 122, 111, 119, 97, 58, 32, 0
-.p2align 3
 Ltekst1724:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 51, 48, 0
-.p2align 3
-Ltekst1725:
     .quad 8193
     .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 51, 50, 0
 .p2align 3
+Ltekst1725:
+    .quad 5889
+    .byte 78, 105, 101, 122, 110, 97, 110, 97, 32, 107, 108, 97, 115, 97, 32, 98, 97, 122, 111, 119, 97, 58, 32, 0
+.p2align 3
 Ltekst1726:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 51, 55, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 51, 51, 0
 .p2align 3
 Ltekst1727:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 52, 52, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 51, 53, 0
 .p2align 3
 Ltekst1728:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 52, 53, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 52, 48, 0
 .p2align 3
 Ltekst1729:
-    .quad 1025
-    .byte 112, 111, 108, 101, 0
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 52, 55, 0
 .p2align 3
 Ltekst1730:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 52, 54, 0
-.p2align 3
-Ltekst1731:
-    .quad 8193
     .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 52, 56, 0
 .p2align 3
-Ltekst1732:
-    .quad 1537
-    .byte 109, 101, 116, 111, 100, 97, 0
+Ltekst1731:
+    .quad 1025
+    .byte 112, 111, 108, 101, 0
 .p2align 3
-Ltekst1733:
+Ltekst1732:
     .quad 8193
     .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 52, 57, 0
 .p2align 3
-Ltekst1734:
+Ltekst1733:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 53, 48, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 53, 49, 0
+.p2align 3
+Ltekst1734:
+    .quad 1537
+    .byte 109, 101, 116, 111, 100, 97, 0
 .p2align 3
 Ltekst1735:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 53, 52, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 53, 50, 0
 .p2align 3
 Ltekst1736:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 53, 55, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 53, 51, 0
 .p2align 3
 Ltekst1737:
-    .quad 1793
-    .byte 60, 99, 108, 97, 115, 115, 32, 0
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 53, 55, 0
 .p2align 3
 Ltekst1738:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 54, 53, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 54, 48, 0
 .p2align 3
 Ltekst1739:
+    .quad 1793
+    .byte 60, 99, 108, 97, 115, 115, 32, 0
+.p2align 3
+Ltekst1740:
     .quad 8193
     .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 54, 56, 0
 .p2align 3
-Ltekst1740:
-    .quad 3329
-    .byte 32, 32, 32, 32, 46, 113, 117, 97, 100, 32, 53, 49, 57, 0
-.p2align 3
 Ltekst1741:
-    .quad 3329
-    .byte 32, 32, 32, 32, 46, 113, 117, 97, 100, 32, 95, 107, 95, 0
-.p2align 3
-Ltekst1742:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 55, 48, 0
-.p2align 3
-Ltekst1743:
     .quad 8193
     .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 55, 49, 0
 .p2align 3
+Ltekst1742:
+    .quad 3329
+    .byte 32, 32, 32, 32, 46, 113, 117, 97, 100, 32, 53, 49, 57, 0
+.p2align 3
+Ltekst1743:
+    .quad 3329
+    .byte 32, 32, 32, 32, 46, 113, 117, 97, 100, 32, 95, 107, 95, 0
+.p2align 3
 Ltekst1744:
-    .quad 769
-    .byte 95, 107, 95, 0
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 55, 51, 0
 .p2align 3
 Ltekst1745:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 55, 54, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 55, 52, 0
 .p2align 3
 Ltekst1746:
+    .quad 769
+    .byte 95, 107, 95, 0
+.p2align 3
+Ltekst1747:
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 55, 57, 0
+.p2align 3
+Ltekst1748:
     .quad 3841
     .byte 115, 117, 98, 32, 115, 112, 44, 32, 115, 112, 44, 32, 35, 56, 48, 0
 .p2align 3
-Ltekst1747:
+Ltekst1749:
     .quad 5889
     .byte 115, 116, 112, 32, 120, 48, 44, 32, 120, 49, 44, 32, 91, 120, 50, 57, 44, 32, 35, 45, 49, 54, 93, 0
 .p2align 3
-Ltekst1748:
+Ltekst1750:
     .quad 5889
     .byte 115, 116, 112, 32, 120, 50, 44, 32, 120, 51, 44, 32, 91, 120, 50, 57, 44, 32, 35, 45, 51, 50, 93, 0
 .p2align 3
-Ltekst1749:
+Ltekst1751:
     .quad 5889
     .byte 115, 116, 112, 32, 120, 52, 44, 32, 120, 53, 44, 32, 91, 120, 50, 57, 44, 32, 35, 45, 52, 56, 93, 0
 .p2align 3
-Ltekst1750:
+Ltekst1752:
     .quad 5889
     .byte 115, 116, 112, 32, 120, 54, 44, 32, 120, 56, 44, 32, 91, 120, 50, 57, 44, 32, 35, 45, 54, 52, 93, 0
 .p2align 3
-Ltekst1751:
+Ltekst1753:
     .quad 3841
     .byte 98, 108, 32, 95, 102, 95, 114, 116, 95, 111, 98, 105, 101, 107, 116, 0
 .p2align 3
-Ltekst1752:
+Ltekst1754:
     .quad 5121
     .byte 115, 116, 117, 114, 32, 120, 48, 44, 32, 91, 120, 50, 57, 44, 32, 35, 45, 55, 50, 93, 0
 .p2align 3
-Ltekst1753:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 56, 54, 0
-.p2align 3
-Ltekst1754:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 56, 55, 0
-.p2align 3
 Ltekst1755:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 56, 56, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 56, 57, 0
 .p2align 3
 Ltekst1756:
-    .quad 5121
-    .byte 108, 100, 117, 114, 32, 120, 48, 44, 32, 91, 120, 50, 57, 44, 32, 35, 45, 55, 50, 93, 0
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 57, 48, 0
 .p2align 3
 Ltekst1757:
     .quad 8193
     .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 57, 49, 0
 .p2align 3
 Ltekst1758:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 57, 53, 0
+    .quad 5121
+    .byte 108, 100, 117, 114, 32, 120, 48, 44, 32, 91, 120, 50, 57, 44, 32, 35, 45, 55, 50, 93, 0
 .p2align 3
 Ltekst1759:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 57, 55, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 57, 52, 0
 .p2align 3
 Ltekst1760:
-    .quad 2817
-    .byte 98, 108, 32, 95, 114, 95, 122, 119, 105, 97, 122, 0
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 57, 56, 0
 .p2align 3
 Ltekst1761:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 48, 52, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 48, 48, 0
 .p2align 3
 Ltekst1762:
-    .quad 5889
-    .byte 108, 100, 112, 32, 120, 49, 44, 32, 120, 50, 44, 32, 91, 120, 50, 57, 44, 32, 35, 45, 49, 54, 93, 0
+    .quad 2817
+    .byte 98, 108, 32, 95, 114, 95, 122, 119, 105, 97, 122, 0
 .p2align 3
 Ltekst1763:
-    .quad 5889
-    .byte 108, 100, 112, 32, 120, 51, 44, 32, 120, 52, 44, 32, 91, 120, 50, 57, 44, 32, 35, 45, 51, 50, 93, 0
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 48, 55, 0
 .p2align 3
 Ltekst1764:
     .quad 5889
-    .byte 108, 100, 112, 32, 120, 53, 44, 32, 120, 54, 44, 32, 91, 120, 50, 57, 44, 32, 35, 45, 52, 56, 93, 0
+    .byte 108, 100, 112, 32, 120, 49, 44, 32, 120, 50, 44, 32, 91, 120, 50, 57, 44, 32, 35, 45, 49, 54, 93, 0
 .p2align 3
 Ltekst1765:
     .quad 5889
-    .byte 108, 100, 112, 32, 120, 55, 44, 32, 120, 56, 44, 32, 91, 120, 50, 57, 44, 32, 35, 45, 54, 52, 93, 0
+    .byte 108, 100, 112, 32, 120, 51, 44, 32, 120, 52, 44, 32, 91, 120, 50, 57, 44, 32, 35, 45, 51, 50, 93, 0
 .p2align 3
 Ltekst1766:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 49, 48, 0
+    .quad 5889
+    .byte 108, 100, 112, 32, 120, 53, 44, 32, 120, 54, 44, 32, 91, 120, 50, 57, 44, 32, 35, 45, 52, 56, 93, 0
 .p2align 3
 Ltekst1767:
+    .quad 5889
+    .byte 108, 100, 112, 32, 120, 55, 44, 32, 120, 56, 44, 32, 91, 120, 50, 57, 44, 32, 35, 45, 54, 52, 93, 0
+.p2align 3
+Ltekst1768:
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 49, 51, 0
+.p2align 3
+Ltekst1769:
     .quad 5121
     .byte 108, 100, 117, 114, 32, 120, 56, 44, 32, 91, 120, 50, 57, 44, 32, 35, 45, 53, 54, 93, 0
 .p2align 3
-Ltekst1768:
+Ltekst1770:
     .quad 2049
     .byte 99, 98, 122, 32, 120, 56, 44, 32, 0
-.p2align 3
-Ltekst1769:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 49, 53, 0
-.p2align 3
-Ltekst1770:
-    .quad 1537
-    .byte 75, 108, 97, 115, 97, 32, 0
 .p2align 3
 Ltekst1771:
     .quad 8193
     .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 49, 56, 0
 .p2align 3
 Ltekst1772:
-    .quad 17153
-    .byte 32, 110, 105, 101, 32, 109, 97, 32, 109, 101, 116, 111, 100, 121, 32, 78, 65, 32, 68, 90, 73, 69, 197, 131, 32, 68, 79, 66, 82, 89, 32, 45, 32, 110, 105, 101, 32, 112, 114, 122, 121, 106, 109, 117, 106, 101, 32, 97, 114, 103, 117, 109, 101, 110, 116, 195, 179, 119, 32, 40, 112, 111, 100, 97, 110, 111, 32, 0
+    .quad 1537
+    .byte 75, 108, 97, 115, 97, 32, 0
 .p2align 3
 Ltekst1773:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 52, 57, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 50, 49, 0
 .p2align 3
 Ltekst1774:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 53, 48, 0
+    .quad 17153
+    .byte 32, 110, 105, 101, 32, 109, 97, 32, 109, 101, 116, 111, 100, 121, 32, 78, 65, 32, 68, 90, 73, 69, 197, 131, 32, 68, 79, 66, 82, 89, 32, 45, 32, 110, 105, 101, 32, 112, 114, 122, 121, 106, 109, 117, 106, 101, 32, 97, 114, 103, 117, 109, 101, 110, 116, 195, 179, 119, 32, 40, 112, 111, 100, 97, 110, 111, 32, 0
 .p2align 3
 Ltekst1775:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 53, 49, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 53, 50, 0
 .p2align 3
 Ltekst1776:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 53, 50, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 53, 51, 0
 .p2align 3
 Ltekst1777:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 53, 51, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 53, 52, 0
 .p2align 3
 Ltekst1778:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 53, 52, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 53, 53, 0
 .p2align 3
 Ltekst1779:
     .quad 8193
@@ -98915,63 +100581,63 @@ Ltekst1780:
 .p2align 3
 Ltekst1781:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 53, 56, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 53, 57, 0
 .p2align 3
 Ltekst1782:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 53, 57, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 54, 48, 0
 .p2align 3
 Ltekst1783:
     .quad 8193
     .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 54, 49, 0
 .p2align 3
 Ltekst1784:
-    .quad 1025
-    .byte 70, 105, 108, 101, 0
-.p2align 3
-Ltekst1785:
     .quad 8193
     .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 54, 50, 0
 .p2align 3
+Ltekst1785:
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 54, 52, 0
+.p2align 3
 Ltekst1786:
+    .quad 1025
+    .byte 70, 105, 108, 101, 0
+.p2align 3
+Ltekst1787:
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 54, 53, 0
+.p2align 3
+Ltekst1788:
     .quad 5633
     .byte 46, 115, 101, 99, 116, 105, 111, 110, 32, 95, 95, 84, 69, 88, 84, 44, 95, 95, 116, 101, 120, 116, 0
 .p2align 3
-Ltekst1787:
+Ltekst1789:
     .quad 3073
     .byte 46, 103, 108, 111, 98, 108, 32, 95, 109, 97, 105, 110, 0
 .p2align 3
-Ltekst1788:
+Ltekst1790:
     .quad 1281
     .byte 95, 109, 97, 105, 110, 0
 .p2align 3
-Ltekst1789:
+Ltekst1791:
     .quad 1793
     .byte 95, 114, 95, 97, 114, 103, 99, 0
 .p2align 3
-Ltekst1790:
+Ltekst1792:
     .quad 4097
     .byte 115, 116, 112, 32, 120, 48, 44, 32, 120, 49, 44, 32, 91, 120, 57, 93, 0
 .p2align 3
-Ltekst1791:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 55, 52, 0
-.p2align 3
-Ltekst1792:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 55, 55, 0
-.p2align 3
 Ltekst1793:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 55, 56, 0
+    .quad 2817
+    .byte 95, 114, 95, 115, 116, 111, 115, 95, 100, 110, 111, 0
 .p2align 3
 Ltekst1794:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 55, 57, 0
+    .quad 3329
+    .byte 115, 116, 114, 32, 120, 50, 57, 44, 32, 91, 120, 57, 93, 0
 .p2align 3
 Ltekst1795:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 56, 50, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 56, 48, 0
 .p2align 3
 Ltekst1796:
     .quad 8193
@@ -98979,3613 +100645,4389 @@ Ltekst1796:
 .p2align 3
 Ltekst1797:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 56, 55, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 56, 52, 0
 .p2align 3
 Ltekst1798:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 56, 56, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 56, 53, 0
 .p2align 3
 Ltekst1799:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 56, 57, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 56, 56, 0
 .p2align 3
 Ltekst1800:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 57, 48, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 56, 57, 0
 .p2align 3
 Ltekst1801:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 57, 49, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 57, 51, 0
 .p2align 3
 Ltekst1802:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 57, 55, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 57, 52, 0
 .p2align 3
 Ltekst1803:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 57, 56, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 57, 53, 0
 .p2align 3
 Ltekst1804:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 57, 57, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 57, 54, 0
 .p2align 3
 Ltekst1805:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 48, 48, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 57, 55, 0
 .p2align 3
 Ltekst1806:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 48, 49, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 48, 51, 0
 .p2align 3
 Ltekst1807:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 48, 50, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 48, 52, 0
 .p2align 3
 Ltekst1808:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 48, 51, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 48, 53, 0
 .p2align 3
 Ltekst1809:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 48, 56, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 48, 54, 0
 .p2align 3
 Ltekst1810:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 48, 57, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 48, 55, 0
 .p2align 3
 Ltekst1811:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 49, 51, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 48, 56, 0
 .p2align 3
 Ltekst1812:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 49, 52, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 48, 57, 0
 .p2align 3
 Ltekst1813:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 50, 49, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 49, 52, 0
 .p2align 3
 Ltekst1814:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 50, 50, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 49, 53, 0
 .p2align 3
 Ltekst1815:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 50, 54, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 49, 57, 0
 .p2align 3
 Ltekst1816:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 50, 55, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 50, 48, 0
 .p2align 3
 Ltekst1817:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 50, 57, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 50, 55, 0
 .p2align 3
 Ltekst1818:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 51, 52, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 50, 56, 0
 .p2align 3
 Ltekst1819:
-    .quad 5633
-    .byte 46, 115, 101, 99, 116, 105, 111, 110, 32, 95, 95, 68, 65, 84, 65, 44, 95, 95, 100, 97, 116, 97, 0
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 51, 50, 0
 .p2align 3
 Ltekst1820:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 51, 57, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 51, 51, 0
 .p2align 3
 Ltekst1821:
-    .quad 2305
-    .byte 58, 32, 46, 113, 117, 97, 100, 32, 48, 0
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 51, 53, 0
 .p2align 3
 Ltekst1822:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 52, 49, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 52, 48, 0
 .p2align 3
 Ltekst1823:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 52, 51, 0
+    .quad 5633
+    .byte 46, 115, 101, 99, 116, 105, 111, 110, 32, 95, 95, 68, 65, 84, 65, 44, 95, 95, 100, 97, 116, 97, 0
 .p2align 3
 Ltekst1824:
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 52, 53, 0
+.p2align 3
+Ltekst1825:
+    .quad 2305
+    .byte 58, 32, 46, 113, 117, 97, 100, 32, 48, 0
+.p2align 3
+Ltekst1826:
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 52, 55, 0
+.p2align 3
+Ltekst1827:
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 52, 57, 0
+.p2align 3
+Ltekst1828:
+    .quad 4865
+    .byte 95, 114, 95, 100, 97, 110, 101, 95, 100, 111, 58, 32, 46, 113, 117, 97, 100, 32, 48, 0
+.p2align 3
+Ltekst1829:
     .quad 257
     .byte 10, 0
 .p2align 3
-Ltekst1825:
+Ltekst1830:
     .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 52, 54, 0
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 53, 53, 0
 .p2align 3
-Ltekst1826:
+Ltekst1831:
     .quad 7681
     .byte 47, 47, 32, 61, 61, 61, 61, 61, 32, 114, 117, 110, 116, 105, 109, 101, 32, 102, 101, 114, 100, 101, 107, 48, 32, 61, 61, 61, 61, 61, 0
 .p2align 3
-Ltekst1827:
-    .quad 18433
-    .byte 47, 47, 32, 112, 114, 122, 121, 100, 122, 105, 97, 197, 130, 32, 112, 97, 109, 105, 196, 153, 99, 105, 58, 32, 120, 48, 32, 61, 32, 98, 97, 106, 116, 195, 179, 119, 32, 45, 62, 32, 120, 48, 32, 61, 32, 119, 115, 107, 97, 197, 186, 110, 105, 107, 32, 40, 119, 121, 114, 195, 179, 119, 110, 97, 110, 121, 32, 100, 111, 32, 56, 41, 0
+Ltekst1832:
+    .quad 17153
+    .byte 47, 47, 32, 61, 61, 61, 61, 61, 32, 112, 97, 109, 105, 196, 153, 196, 135, 32, 105, 32, 111, 100, 197, 155, 109, 105, 101, 99, 97, 99, 122, 32, 40, 109, 97, 114, 107, 45, 115, 119, 101, 101, 112, 44, 32, 98, 101, 122, 32, 112, 114, 122, 101, 115, 117, 119, 97, 110, 105, 97, 41, 32, 61, 61, 61, 61, 61, 0
 .p2align 3
-Ltekst1828:
+Ltekst1833:
+    .quad 29185
+    .byte 47, 47, 32, 66, 108, 111, 107, 58, 32, 91, 115, 197, 130, 111, 119, 111, 32, 114, 111, 122, 109, 105, 97, 114, 117, 93, 91, 111, 98, 105, 101, 107, 116, 46, 46, 46, 93, 59, 32, 114, 111, 122, 109, 105, 97, 114, 32, 122, 32, 98, 108, 111, 107, 105, 101, 109, 44, 32, 98, 105, 116, 32, 54, 51, 32, 61, 32, 122, 97, 122, 110, 97, 99, 122, 111, 110, 121, 44, 32, 98, 105, 116, 32, 54, 50, 32, 61, 32, 119, 111, 108, 110, 121, 46, 32, 87, 115, 107, 97, 197, 186, 110, 105, 107, 32, 110, 97, 32, 111, 98, 105, 101, 107, 116, 0
+.p2align 3
+Ltekst1834:
+    .quad 26369
+    .byte 47, 47, 32, 116, 111, 32, 97, 100, 114, 101, 115, 32, 122, 97, 32, 115, 197, 130, 111, 119, 101, 109, 32, 114, 111, 122, 109, 105, 97, 114, 117, 46, 32, 77, 97, 112, 97, 32, 98, 105, 116, 111, 119, 97, 58, 32, 98, 105, 116, 32, 110, 97, 32, 107, 97, 197, 188, 100, 101, 32, 56, 32, 98, 97, 106, 116, 195, 179, 119, 32, 115, 116, 101, 114, 116, 121, 32, 45, 32, 112, 111, 99, 122, 196, 133, 116, 101, 107, 32, 197, 188, 121, 119, 101, 103, 111, 32, 98, 108, 111, 107, 117, 46, 0
+.p2align 3
+Ltekst1835:
+    .quad 29697
+    .byte 47, 47, 32, 75, 111, 114, 122, 101, 110, 105, 101, 32, 122, 97, 99, 104, 111, 119, 97, 119, 99, 122, 111, 58, 32, 107, 97, 197, 188, 100, 101, 32, 115, 197, 130, 111, 119, 111, 32, 115, 116, 111, 115, 117, 32, 40, 111, 100, 32, 115, 112, 32, 100, 111, 32, 100, 110, 97, 32, 122, 32, 95, 109, 97, 105, 110, 41, 32, 105, 32, 100, 97, 110, 121, 99, 104, 32, 112, 114, 111, 103, 114, 97, 109, 117, 32, 40, 95, 114, 95, 119, 111, 108, 110, 101, 46, 46, 95, 114, 95, 100, 97, 110, 101, 95, 100, 111, 41, 44, 32, 107, 116, 195, 179, 114, 101, 0
+.p2align 3
+Ltekst1836:
+    .quad 28161
+    .byte 47, 47, 32, 119, 115, 107, 97, 122, 117, 106, 101, 32, 110, 97, 32, 112, 111, 99, 122, 196, 133, 116, 101, 107, 32, 111, 98, 105, 101, 107, 116, 117, 46, 32, 79, 98, 105, 101, 107, 116, 121, 32, 112, 114, 122, 101, 103, 108, 196, 133, 100, 97, 110, 101, 32, 116, 97, 107, 32, 115, 97, 109, 111, 32, 40, 112, 111, 122, 97, 32, 116, 101, 107, 115, 116, 101, 109, 32, 105, 32, 117, 197, 130, 97, 109, 107, 105, 101, 109, 41, 46, 32, 87, 111, 108, 110, 101, 32, 98, 108, 111, 107, 105, 58, 32, 108, 105, 115, 116, 121, 0
+.p2align 3
+Ltekst1837:
+    .quad 21249
+    .byte 47, 47, 32, 119, 101, 100, 197, 130, 117, 103, 32, 114, 111, 122, 109, 105, 97, 114, 117, 32, 40, 100, 111, 32, 52, 48, 57, 54, 32, 98, 97, 106, 116, 195, 179, 119, 41, 44, 32, 119, 105, 196, 153, 107, 115, 122, 101, 32, 45, 32, 106, 101, 100, 110, 97, 32, 108, 105, 115, 116, 97, 32, 40, 112, 105, 101, 114, 119, 115, 122, 121, 32, 112, 97, 115, 117, 106, 196, 133, 99, 121, 41, 46, 0
+.p2align 3
+Ltekst1838:
+    .quad 18433
+    .byte 47, 47, 32, 112, 114, 122, 121, 100, 122, 105, 97, 197, 130, 58, 32, 120, 48, 32, 61, 32, 98, 97, 106, 116, 195, 179, 119, 32, 45, 62, 32, 120, 48, 32, 61, 32, 111, 98, 105, 101, 107, 116, 32, 40, 119, 121, 122, 101, 114, 111, 119, 97, 110, 121, 44, 32, 119, 121, 114, 195, 179, 119, 110, 97, 110, 121, 32, 100, 111, 32, 56, 41, 0
+.p2align 3
+Ltekst1839:
     .quad 3329
     .byte 95, 114, 95, 112, 114, 122, 121, 100, 122, 105, 101, 108, 58, 0
 .p2align 3
-Ltekst1829:
-    .quad 4609
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 35, 55, 0
-.p2align 3
-Ltekst1830:
-    .quad 4865
-    .byte 32, 32, 32, 32, 97, 110, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 35, 45, 56, 0
-.p2align 3
-Ltekst1831:
-    .quad 6657
-    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 57, 44, 32, 95, 114, 95, 119, 111, 108, 110, 101, 64, 80, 65, 71, 69, 0
-.p2align 3
-Ltekst1832:
-    .quad 8193
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 57, 44, 32, 120, 57, 44, 32, 95, 114, 95, 119, 111, 108, 110, 101, 64, 80, 65, 71, 69, 79, 70, 70, 0
-.p2align 3
-Ltekst1833:
-    .quad 4353
-    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 49, 48, 44, 32, 91, 120, 57, 93, 0
-.p2align 3
-Ltekst1834:
-    .quad 4097
-    .byte 32, 32, 32, 32, 99, 98, 110, 122, 32, 120, 49, 48, 44, 32, 49, 102, 0
-.p2align 3
-Ltekst1835:
-    .quad 24321
-    .byte 32, 32, 32, 32, 47, 47, 32, 112, 105, 101, 114, 119, 115, 122, 121, 32, 114, 97, 122, 58, 32, 51, 50, 32, 71, 66, 32, 112, 97, 109, 105, 196, 153, 99, 105, 32, 119, 105, 114, 116, 117, 97, 108, 110, 101, 106, 32, 122, 32, 109, 109, 97, 112, 32, 40, 115, 121, 115, 116, 101, 109, 32, 100, 97, 106, 101, 32, 115, 116, 114, 111, 110, 121, 32, 100, 111, 112, 105, 101, 114, 111, 32, 112, 114, 122, 121, 32, 117, 197, 188, 121, 99, 105, 117, 41, 0
-.p2align 3
-Ltekst1836:
+Ltekst1840:
     .quad 7425
     .byte 32, 32, 32, 32, 115, 116, 112, 32, 120, 50, 57, 44, 32, 120, 51, 48, 44, 32, 91, 115, 112, 44, 32, 35, 45, 51, 50, 93, 33, 0
 .p2align 3
-Ltekst1837:
+Ltekst1841:
     .quad 3841
     .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 50, 57, 44, 32, 115, 112, 0
 .p2align 3
-Ltekst1838:
+Ltekst1842:
+    .quad 4865
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 35, 49, 53, 0
+.p2align 3
+Ltekst1843:
+    .quad 4865
+    .byte 32, 32, 32, 32, 97, 110, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 35, 45, 56, 0
+.p2align 3
+Ltekst1844:
     .quad 5377
     .byte 32, 32, 32, 32, 115, 116, 114, 32, 120, 48, 44, 32, 91, 115, 112, 44, 32, 35, 49, 54, 93, 0
 .p2align 3
-Ltekst1839:
-    .quad 3585
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 35, 48, 0
-.p2align 3
-Ltekst1840:
-    .quad 6145
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 44, 32, 35, 51, 52, 51, 53, 57, 55, 51, 56, 51, 54, 56, 0
-.p2align 3
-Ltekst1841:
-    .quad 3585
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 50, 44, 32, 35, 51, 0
-.p2align 3
-Ltekst1842:
-    .quad 4865
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 51, 44, 32, 35, 48, 120, 49, 48, 48, 50, 0
-.p2align 3
-Ltekst1843:
-    .quad 3841
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 52, 44, 32, 35, 45, 49, 0
-.p2align 3
-Ltekst1844:
-    .quad 3585
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 53, 44, 32, 35, 48, 0
-.p2align 3
 Ltekst1845:
-    .quad 3073
-    .byte 32, 32, 32, 32, 98, 108, 32, 95, 109, 109, 97, 112, 0
+    .quad 6657
+    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 57, 44, 32, 95, 114, 95, 119, 111, 108, 110, 101, 64, 80, 65, 71, 69, 0
 .p2align 3
 Ltekst1846:
-    .quad 3841
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 48, 44, 32, 120, 48, 0
+    .quad 8193
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 57, 44, 32, 120, 57, 44, 32, 95, 114, 95, 119, 111, 108, 110, 101, 64, 80, 65, 71, 69, 79, 70, 70, 0
 .p2align 3
 Ltekst1847:
+    .quad 4353
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 49, 48, 44, 32, 91, 120, 57, 93, 0
+.p2align 3
+Ltekst1848:
+    .quad 4097
+    .byte 32, 32, 32, 32, 99, 98, 110, 122, 32, 120, 49, 48, 44, 32, 49, 102, 0
+.p2align 3
+Ltekst1849:
+    .quad 5633
+    .byte 32, 32, 32, 32, 98, 108, 32, 95, 114, 95, 115, 116, 101, 114, 116, 97, 95, 115, 116, 97, 114, 116, 0
+.p2align 3
+Ltekst1850:
     .quad 5377
     .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 48, 44, 32, 91, 115, 112, 44, 32, 35, 49, 54, 93, 0
 .p2align 3
-Ltekst1848:
-    .quad 6913
-    .byte 32, 32, 32, 32, 108, 100, 112, 32, 120, 50, 57, 44, 32, 120, 51, 48, 44, 32, 91, 115, 112, 93, 44, 32, 35, 51, 50, 0
-.p2align 3
-Ltekst1849:
-    .quad 5121
-    .byte 49, 58, 32, 32, 97, 100, 100, 32, 120, 49, 49, 44, 32, 120, 49, 48, 44, 32, 120, 48, 0
-.p2align 3
-Ltekst1850:
-    .quad 4353
-    .byte 32, 32, 32, 32, 115, 116, 114, 32, 120, 49, 49, 44, 32, 91, 120, 57, 93, 0
-.p2align 3
 Ltekst1851:
-    .quad 3841
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 120, 49, 48, 0
+    .quad 7937
+    .byte 49, 58, 32, 32, 97, 100, 114, 112, 32, 120, 57, 44, 32, 95, 114, 95, 103, 99, 95, 108, 105, 99, 122, 110, 105, 107, 64, 80, 65, 71, 69, 0
 .p2align 3
 Ltekst1852:
-    .quad 1793
-    .byte 32, 32, 32, 32, 114, 101, 116, 0
+    .quad 9473
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 57, 44, 32, 120, 57, 44, 32, 95, 114, 95, 103, 99, 95, 108, 105, 99, 122, 110, 105, 107, 64, 80, 65, 71, 69, 79, 70, 70, 0
 .p2align 3
 Ltekst1853:
-    .quad 12801
-    .byte 47, 47, 32, 107, 111, 112, 105, 111, 119, 97, 110, 105, 101, 32, 98, 97, 106, 116, 195, 179, 119, 58, 32, 120, 48, 32, 100, 111, 107, 196, 133, 100, 44, 32, 120, 49, 32, 115, 107, 196, 133, 100, 44, 32, 120, 50, 32, 105, 108, 101, 0
+    .quad 5121
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 48, 44, 32, 120, 49, 48, 44, 32, 120, 48, 0
 .p2align 3
 Ltekst1854:
-    .quad 2561
-    .byte 95, 114, 95, 107, 111, 112, 105, 117, 106, 58, 0
+    .quad 4353
+    .byte 32, 32, 32, 32, 115, 116, 114, 32, 120, 49, 48, 44, 32, 91, 120, 57, 93, 0
 .p2align 3
 Ltekst1855:
-    .quad 3585
-    .byte 32, 32, 32, 32, 99, 98, 122, 32, 120, 50, 44, 32, 50, 102, 0
+    .quad 7425
+    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 49, 49, 44, 32, 95, 114, 95, 103, 99, 95, 112, 114, 111, 103, 64, 80, 65, 71, 69, 0
 .p2align 3
 Ltekst1856:
-    .quad 5377
-    .byte 49, 58, 32, 32, 108, 100, 114, 98, 32, 119, 57, 44, 32, 91, 120, 49, 93, 44, 32, 35, 49, 0
+    .quad 9217
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 49, 44, 32, 120, 49, 49, 44, 32, 95, 114, 95, 103, 99, 95, 112, 114, 111, 103, 64, 80, 65, 71, 69, 79, 70, 70, 0
 .p2align 3
 Ltekst1857:
-    .quad 5377
-    .byte 32, 32, 32, 32, 115, 116, 114, 98, 32, 119, 57, 44, 32, 91, 120, 48, 93, 44, 32, 35, 49, 0
+    .quad 4609
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 49, 49, 44, 32, 91, 120, 49, 49, 93, 0
 .p2align 3
 Ltekst1858:
-    .quad 4865
-    .byte 32, 32, 32, 32, 115, 117, 98, 115, 32, 120, 50, 44, 32, 120, 50, 44, 32, 35, 49, 0
+    .quad 4097
+    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 49, 48, 44, 32, 120, 49, 49, 0
 .p2align 3
 Ltekst1859:
     .quad 2817
-    .byte 32, 32, 32, 32, 98, 46, 110, 101, 32, 49, 98, 0
+    .byte 32, 32, 32, 32, 98, 46, 108, 111, 32, 50, 102, 0
 .p2align 3
 Ltekst1860:
-    .quad 1793
-    .byte 50, 58, 32, 32, 114, 101, 116, 0
+    .quad 3073
+    .byte 32, 32, 32, 32, 98, 108, 32, 95, 114, 95, 103, 99, 0
 .p2align 3
 Ltekst1861:
-    .quad 21761
-    .byte 47, 47, 32, 110, 111, 119, 121, 32, 116, 101, 107, 115, 116, 58, 32, 120, 48, 32, 61, 32, 98, 97, 106, 116, 121, 44, 32, 120, 49, 32, 61, 32, 100, 197, 130, 117, 103, 111, 197, 155, 196, 135, 32, 45, 62, 32, 120, 48, 32, 61, 32, 111, 98, 105, 101, 107, 116, 32, 40, 110, 97, 103, 197, 130, 195, 179, 119, 101, 107, 44, 32, 98, 97, 106, 116, 121, 44, 32, 98, 97, 106, 116, 32, 48, 41, 0
+    .quad 4353
+    .byte 50, 58, 32, 32, 99, 109, 112, 32, 120, 48, 44, 32, 35, 52, 48, 57, 54, 0
 .p2align 3
 Ltekst1862:
-    .quad 3585
-    .byte 95, 114, 95, 110, 111, 119, 121, 95, 116, 101, 107, 115, 116, 58, 0
+    .quad 2817
+    .byte 32, 32, 32, 32, 98, 46, 104, 105, 32, 53, 102, 0
 .p2align 3
 Ltekst1863:
-    .quad 6913
-    .byte 32, 32, 32, 32, 115, 116, 112, 32, 120, 49, 57, 44, 32, 120, 50, 48, 44, 32, 91, 115, 112, 44, 32, 35, 49, 54, 93, 0
+    .quad 4865
+    .byte 32, 32, 32, 32, 108, 115, 114, 32, 120, 49, 50, 44, 32, 120, 48, 44, 32, 35, 51, 0
 .p2align 3
 Ltekst1864:
-    .quad 3841
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 57, 44, 32, 120, 48, 0
+    .quad 6657
+    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 57, 44, 32, 95, 114, 95, 108, 105, 115, 116, 121, 64, 80, 65, 71, 69, 0
 .p2align 3
 Ltekst1865:
-    .quad 3841
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 50, 48, 44, 32, 120, 49, 0
+    .quad 8193
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 57, 44, 32, 120, 57, 44, 32, 95, 114, 95, 108, 105, 115, 116, 121, 64, 80, 65, 71, 69, 79, 70, 70, 0
 .p2align 3
 Ltekst1866:
-    .quad 4609
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 49, 44, 32, 35, 57, 0
+    .quad 7681
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 49, 48, 44, 32, 91, 120, 57, 44, 32, 120, 49, 50, 44, 32, 108, 115, 108, 32, 35, 51, 93, 0
 .p2align 3
 Ltekst1867:
-    .quad 4865
-    .byte 32, 32, 32, 32, 98, 108, 32, 95, 114, 95, 112, 114, 122, 121, 100, 122, 105, 101, 108, 0
+    .quad 3841
+    .byte 32, 32, 32, 32, 99, 98, 122, 32, 120, 49, 48, 44, 32, 51, 102, 0
 .p2align 3
 Ltekst1868:
-    .quad 4865
-    .byte 32, 32, 32, 32, 108, 115, 108, 32, 120, 57, 44, 32, 120, 50, 48, 44, 32, 35, 56, 0
-.p2align 3
-Ltekst1869:
-    .quad 4609
-    .byte 32, 32, 32, 32, 111, 114, 114, 32, 120, 57, 44, 32, 120, 57, 44, 32, 35, 49, 0
-.p2align 3
-Ltekst1870:
-    .quad 4097
-    .byte 32, 32, 32, 32, 115, 116, 114, 32, 120, 57, 44, 32, 91, 120, 48, 93, 0
-.p2align 3
-Ltekst1871:
-    .quad 4609
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 35, 56, 0
-.p2align 3
-Ltekst1872:
-    .quad 3841
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 44, 32, 120, 49, 57, 0
-.p2align 3
-Ltekst1873:
-    .quad 3841
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 50, 44, 32, 120, 50, 48, 0
-.p2align 3
-Ltekst1874:
-    .quad 4097
-    .byte 32, 32, 32, 32, 98, 108, 32, 95, 114, 95, 107, 111, 112, 105, 117, 106, 0
-.p2align 3
-Ltekst1875:
-    .quad 4609
-    .byte 32, 32, 32, 32, 115, 116, 114, 98, 32, 119, 122, 114, 44, 32, 91, 120, 48, 93, 0
-.p2align 3
-Ltekst1876:
-    .quad 6913
-    .byte 32, 32, 32, 32, 108, 100, 112, 32, 120, 49, 57, 44, 32, 120, 50, 48, 44, 32, 91, 115, 112, 44, 32, 35, 49, 54, 93, 0
-.p2align 3
-Ltekst1877:
-    .quad 14081
-    .byte 47, 47, 32, 108, 105, 99, 122, 98, 97, 32, 40, 115, 197, 130, 111, 119, 111, 32, 122, 101, 32, 122, 110, 97, 99, 122, 110, 105, 107, 105, 101, 109, 41, 32, 45, 62, 32, 116, 101, 107, 115, 116, 32, 100, 122, 105, 101, 115, 105, 196, 153, 116, 110, 105, 101, 0
-.p2align 3
-Ltekst1878:
-    .quad 4097
-    .byte 95, 114, 95, 108, 105, 99, 122, 98, 97, 95, 116, 101, 107, 115, 116, 58, 0
-.p2align 3
-Ltekst1879:
-    .quad 7425
-    .byte 32, 32, 32, 32, 115, 116, 112, 32, 120, 50, 57, 44, 32, 120, 51, 48, 44, 32, 91, 115, 112, 44, 32, 35, 45, 54, 52, 93, 33, 0
-.p2align 3
-Ltekst1880:
-    .quad 4609
-    .byte 32, 32, 32, 32, 97, 115, 114, 32, 120, 57, 44, 32, 120, 48, 44, 32, 35, 49, 0
-.p2align 3
-Ltekst1881:
-    .quad 5377
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 48, 44, 32, 120, 50, 57, 44, 32, 35, 54, 51, 0
-.p2align 3
-Ltekst1882:
-    .quad 4097
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 49, 44, 32, 120, 49, 48, 0
-.p2align 3
-Ltekst1883:
-    .quad 3841
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 50, 44, 32, 35, 48, 0
-.p2align 3
-Ltekst1884:
-    .quad 3585
-    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 57, 44, 32, 35, 48, 0
-.p2align 3
-Ltekst1885:
-    .quad 2817
-    .byte 32, 32, 32, 32, 98, 46, 103, 101, 32, 49, 102, 0
-.p2align 3
-Ltekst1886:
-    .quad 3841
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 50, 44, 32, 35, 49, 0
-.p2align 3
-Ltekst1887:
-    .quad 3585
-    .byte 32, 32, 32, 32, 110, 101, 103, 32, 120, 57, 44, 32, 120, 57, 0
-.p2align 3
-Ltekst1888:
-    .quad 4097
-    .byte 49, 58, 32, 32, 109, 111, 118, 32, 120, 49, 51, 44, 32, 35, 49, 48, 0
-.p2align 3
-Ltekst1889:
-    .quad 5377
-    .byte 50, 58, 32, 32, 117, 100, 105, 118, 32, 120, 49, 52, 44, 32, 120, 57, 44, 32, 120, 49, 51, 0
-.p2align 3
-Ltekst1890:
-    .quad 6657
-    .byte 32, 32, 32, 32, 109, 115, 117, 98, 32, 120, 49, 53, 44, 32, 120, 49, 52, 44, 32, 120, 49, 51, 44, 32, 120, 57, 0
-.p2align 3
-Ltekst1891:
-    .quad 5377
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 53, 44, 32, 120, 49, 53, 44, 32, 35, 52, 56, 0
-.p2align 3
-Ltekst1892:
-    .quad 6401
-    .byte 32, 32, 32, 32, 115, 116, 114, 98, 32, 119, 49, 53, 44, 32, 91, 120, 49, 49, 44, 32, 35, 45, 49, 93, 33, 0
-.p2align 3
-Ltekst1893:
-    .quad 3841
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 57, 44, 32, 120, 49, 52, 0
-.p2align 3
-Ltekst1894:
-    .quad 3841
-    .byte 32, 32, 32, 32, 99, 98, 110, 122, 32, 120, 57, 44, 32, 50, 98, 0
-.p2align 3
-Ltekst1895:
-    .quad 3841
-    .byte 32, 32, 32, 32, 99, 98, 122, 32, 120, 49, 50, 44, 32, 51, 102, 0
-.p2align 3
-Ltekst1896:
-    .quad 4097
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 53, 44, 32, 35, 52, 53, 0
-.p2align 3
-Ltekst1897:
-    .quad 3841
-    .byte 51, 58, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 120, 49, 49, 0
-.p2align 3
-Ltekst1898:
-    .quad 5121
-    .byte 32, 32, 32, 32, 115, 117, 98, 32, 120, 49, 44, 32, 120, 49, 48, 44, 32, 120, 49, 49, 0
-.p2align 3
-Ltekst1899:
-    .quad 5121
-    .byte 32, 32, 32, 32, 98, 108, 32, 95, 114, 95, 110, 111, 119, 121, 95, 116, 101, 107, 115, 116, 0
-.p2align 3
-Ltekst1900:
-    .quad 6913
-    .byte 32, 32, 32, 32, 108, 100, 112, 32, 120, 50, 57, 44, 32, 120, 51, 48, 44, 32, 91, 115, 112, 93, 44, 32, 35, 54, 52, 0
-.p2align 3
-Ltekst1901:
-    .quad 14337
-    .byte 47, 47, 32, 99, 122, 121, 32, 119, 97, 114, 116, 111, 197, 155, 196, 135, 32, 116, 111, 32, 116, 101, 107, 115, 116, 58, 32, 120, 48, 32, 45, 62, 32, 120, 48, 32, 61, 32, 48, 47, 49, 32, 40, 120, 57, 32, 110, 105, 115, 122, 99, 122, 111, 110, 101, 41, 0
-.p2align 3
-Ltekst1902:
-    .quad 3329
-    .byte 95, 114, 95, 99, 122, 121, 95, 116, 101, 107, 115, 116, 58, 0
-.p2align 3
-Ltekst1903:
-    .quad 4865
-    .byte 32, 32, 32, 32, 116, 98, 110, 122, 32, 120, 48, 44, 32, 35, 48, 44, 32, 49, 102, 0
-.p2align 3
-Ltekst1904:
-    .quad 3585
-    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 48, 44, 32, 35, 52, 0
-.p2align 3
-Ltekst1905:
-    .quad 2817
-    .byte 32, 32, 32, 32, 98, 46, 108, 115, 32, 49, 102, 0
-.p2align 3
-Ltekst1906:
-    .quad 4097
-    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 57, 44, 32, 91, 120, 48, 93, 0
-.p2align 3
-Ltekst1907:
-    .quad 5121
-    .byte 32, 32, 32, 32, 97, 110, 100, 32, 120, 57, 44, 32, 120, 57, 44, 32, 35, 50, 53, 53, 0
-.p2align 3
-Ltekst1908:
-    .quad 3585
-    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 57, 44, 32, 35, 49, 0
-.p2align 3
-Ltekst1909:
-    .quad 3841
-    .byte 32, 32, 32, 32, 99, 115, 101, 116, 32, 120, 48, 44, 32, 101, 113, 0
-.p2align 3
-Ltekst1910:
-    .quad 3585
-    .byte 49, 58, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 35, 48, 0
-.p2align 3
-Ltekst1911:
-    .quad 20225
-    .byte 47, 47, 32, 119, 97, 114, 116, 111, 197, 155, 196, 135, 32, 106, 97, 107, 111, 32, 116, 101, 107, 115, 116, 58, 32, 108, 105, 99, 122, 98, 97, 44, 32, 110, 117, 108, 108, 44, 32, 112, 114, 97, 119, 100, 97, 47, 102, 97, 197, 130, 115, 122, 44, 32, 116, 101, 107, 115, 116, 32, 40, 105, 110, 110, 101, 32, 111, 98, 105, 101, 107, 116, 121, 58, 32, 60, 63, 62, 41, 0
-.p2align 3
-Ltekst1912:
-    .quad 2305
-    .byte 95, 114, 95, 116, 101, 107, 115, 116, 58, 0
-.p2align 3
-Ltekst1913:
-    .quad 4609
-    .byte 32, 32, 32, 32, 116, 98, 122, 32, 120, 48, 44, 32, 35, 48, 44, 32, 49, 102, 0
-.p2align 3
-Ltekst1914:
-    .quad 5377
-    .byte 32, 32, 32, 32, 98, 32, 95, 114, 95, 108, 105, 99, 122, 98, 97, 95, 116, 101, 107, 115, 116, 0
-.p2align 3
-Ltekst1915:
-    .quad 3841
-    .byte 49, 58, 32, 32, 99, 98, 110, 122, 32, 120, 48, 44, 32, 50, 102, 0
-.p2align 3
-Ltekst1916:
-    .quad 6401
-    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 110, 117, 108, 108, 64, 80, 65, 71, 69, 0
-.p2align 3
-Ltekst1917:
-    .quad 7937
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 110, 117, 108, 108, 64, 80, 65, 71, 69, 79, 70, 70, 0
-.p2align 3
-Ltekst1918:
-    .quad 3585
-    .byte 50, 58, 32, 32, 99, 109, 112, 32, 120, 48, 44, 32, 35, 50, 0
-.p2align 3
-Ltekst1919:
-    .quad 2817
-    .byte 32, 32, 32, 32, 98, 46, 110, 101, 32, 51, 102, 0
-.p2align 3
-Ltekst1920:
-    .quad 6657
-    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 102, 97, 108, 115, 122, 64, 80, 65, 71, 69, 0
-.p2align 3
-Ltekst1921:
-    .quad 8193
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 102, 97, 108, 115, 122, 64, 80, 65, 71, 69, 79, 70, 70, 0
-.p2align 3
-Ltekst1922:
-    .quad 3585
-    .byte 51, 58, 32, 32, 99, 109, 112, 32, 120, 48, 44, 32, 35, 52, 0
-.p2align 3
-Ltekst1923:
-    .quad 2817
-    .byte 32, 32, 32, 32, 98, 46, 110, 101, 32, 52, 102, 0
-.p2align 3
-Ltekst1924:
-    .quad 6913
-    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 112, 114, 97, 119, 100, 97, 64, 80, 65, 71, 69, 0
-.p2align 3
-Ltekst1925:
-    .quad 8449
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 112, 114, 97, 119, 100, 97, 64, 80, 65, 71, 69, 79, 70, 70, 0
-.p2align 3
-Ltekst1926:
-    .quad 4097
-    .byte 52, 58, 32, 32, 108, 100, 114, 32, 120, 57, 44, 32, 91, 120, 48, 93, 0
-.p2align 3
-Ltekst1927:
-    .quad 3585
-    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 57, 44, 32, 35, 50, 0
-.p2align 3
-Ltekst1928:
-    .quad 6401
-    .byte 32, 32, 32, 32, 98, 46, 101, 113, 32, 95, 114, 95, 116, 97, 98, 108, 105, 99, 97, 95, 116, 101, 107, 115, 116, 0
-.p2align 3
-Ltekst1929:
-    .quad 3585
-    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 57, 44, 32, 35, 51, 0
-.p2align 3
-Ltekst1930:
-    .quad 3073
-    .byte 32, 32, 32, 32, 98, 46, 110, 101, 32, 55, 55, 102, 0
-.p2align 3
-Ltekst1931:
-    .quad 6145
-    .byte 32, 32, 32, 32, 98, 32, 95, 102, 95, 114, 116, 95, 115, 122, 97, 102, 107, 97, 95, 116, 101, 107, 115, 116, 0
-.p2align 3
-Ltekst1932:
-    .quad 769
-    .byte 55, 55, 58, 0
-.p2align 3
-Ltekst1933:
-    .quad 3585
-    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 57, 44, 32, 35, 53, 0
-.p2align 3
-Ltekst1934:
-    .quad 6145
-    .byte 32, 32, 32, 32, 98, 32, 95, 102, 95, 114, 116, 95, 111, 98, 105, 101, 107, 116, 95, 116, 101, 107, 115, 116, 0
-.p2align 3
-Ltekst1935:
-    .quad 2817
-    .byte 32, 32, 32, 32, 98, 46, 110, 101, 32, 53, 102, 0
-.p2align 3
-Ltekst1936:
-    .quad 3585
-    .byte 53, 58, 32, 32, 99, 109, 112, 32, 120, 57, 44, 32, 35, 56, 0
-.p2align 3
-Ltekst1937:
-    .quad 6145
-    .byte 32, 32, 32, 32, 98, 46, 101, 113, 32, 95, 114, 95, 117, 108, 97, 109, 101, 107, 95, 116, 101, 107, 115, 116, 0
-.p2align 3
-Ltekst1938:
-    .quad 3585
-    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 57, 44, 32, 35, 55, 0
-.p2align 3
-Ltekst1939:
-    .quad 2817
-    .byte 32, 32, 32, 32, 98, 46, 110, 101, 32, 54, 102, 0
-.p2align 3
-Ltekst1940:
-    .quad 5377
-    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 48, 44, 32, 91, 120, 48, 44, 32, 35, 49, 54, 93, 0
-.p2align 3
-Ltekst1941:
-    .quad 3585
-    .byte 54, 58, 32, 32, 99, 109, 112, 32, 120, 57, 44, 32, 35, 52, 0
-.p2align 3
-Ltekst1942:
-    .quad 2817
-    .byte 32, 32, 32, 32, 98, 46, 108, 111, 32, 55, 102, 0
-.p2align 3
-Ltekst1943:
-    .quad 7169
-    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 102, 117, 110, 107, 99, 106, 97, 64, 80, 65, 71, 69, 0
-.p2align 3
-Ltekst1944:
-    .quad 8705
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 102, 117, 110, 107, 99, 106, 97, 64, 80, 65, 71, 69, 79, 70, 70, 0
-.p2align 3
-Ltekst1945:
-    .quad 6913
-    .byte 55, 58, 32, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 111, 98, 105, 101, 107, 116, 64, 80, 65, 71, 69, 0
-.p2align 3
-Ltekst1946:
-    .quad 8449
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 111, 98, 105, 101, 107, 116, 64, 80, 65, 71, 69, 79, 70, 70, 0
-.p2align 3
-Ltekst1947:
-    .quad 17153
-    .byte 47, 47, 32, 122, 97, 112, 105, 115, 32, 116, 101, 107, 115, 116, 117, 32, 100, 111, 32, 100, 101, 115, 107, 114, 121, 112, 116, 111, 114, 97, 58, 32, 120, 48, 32, 61, 32, 100, 101, 115, 107, 114, 121, 112, 116, 111, 114, 44, 32, 120, 49, 32, 61, 32, 111, 98, 105, 101, 107, 116, 32, 116, 101, 107, 115, 116, 117, 0
-.p2align 3
-Ltekst1948:
-    .quad 3585
-    .byte 95, 114, 95, 112, 105, 115, 122, 95, 116, 101, 107, 115, 116, 58, 0
-.p2align 3
-Ltekst1949:
-    .quad 7425
-    .byte 32, 32, 32, 32, 115, 116, 112, 32, 120, 50, 57, 44, 32, 120, 51, 48, 44, 32, 91, 115, 112, 44, 32, 35, 45, 49, 54, 93, 33, 0
-.p2align 3
-Ltekst1950:
-    .quad 4097
-    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 50, 44, 32, 91, 120, 49, 93, 0
-.p2align 3
-Ltekst1951:
-    .quad 4609
-    .byte 32, 32, 32, 32, 108, 115, 114, 32, 120, 50, 44, 32, 120, 50, 44, 32, 35, 56, 0
-.p2align 3
-Ltekst1952:
-    .quad 4609
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 44, 32, 120, 49, 44, 32, 35, 56, 0
-.p2align 3
-Ltekst1953:
-    .quad 3329
-    .byte 32, 32, 32, 32, 98, 108, 32, 95, 119, 114, 105, 116, 101, 0
-.p2align 3
-Ltekst1954:
-    .quad 6913
-    .byte 32, 32, 32, 32, 108, 100, 112, 32, 120, 50, 57, 44, 32, 120, 51, 48, 44, 32, 91, 115, 112, 93, 44, 32, 35, 49, 54, 0
-.p2align 3
-Ltekst1955:
-    .quad 9729
-    .byte 47, 47, 32, 119, 121, 112, 105, 115, 97, 110, 105, 101, 32, 119, 97, 114, 116, 111, 197, 155, 99, 105, 32, 98, 101, 122, 32, 110, 111, 119, 101, 106, 32, 108, 105, 110, 105, 105, 0
-.p2align 3
-Ltekst1956:
-    .quad 2561
-    .byte 95, 114, 95, 119, 121, 112, 105, 115, 122, 58, 0
-.p2align 3
-Ltekst1957:
-    .quad 3841
-    .byte 32, 32, 32, 32, 98, 108, 32, 95, 114, 95, 116, 101, 107, 115, 116, 0
-.p2align 3
-Ltekst1958:
-    .quad 3585
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 44, 32, 120, 48, 0
-.p2align 3
-Ltekst1959:
-    .quad 3585
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 35, 49, 0
-.p2align 3
-Ltekst1960:
-    .quad 5121
-    .byte 32, 32, 32, 32, 98, 108, 32, 95, 114, 95, 112, 105, 115, 122, 95, 116, 101, 107, 115, 116, 0
-.p2align 3
-Ltekst1961:
-    .quad 3585
-    .byte 95, 114, 95, 110, 111, 119, 97, 95, 108, 105, 110, 105, 97, 58, 0
-.p2align 3
-Ltekst1962:
-    .quad 5889
-    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 49, 44, 32, 76, 114, 95, 110, 108, 64, 80, 65, 71, 69, 0
-.p2align 3
-Ltekst1963:
-    .quad 7425
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 44, 32, 120, 49, 44, 32, 76, 114, 95, 110, 108, 64, 80, 65, 71, 69, 79, 70, 70, 0
-.p2align 3
-Ltekst1964:
-    .quad 17665
-    .byte 47, 47, 32, 112, 114, 97, 119, 100, 122, 105, 119, 111, 197, 155, 196, 135, 58, 32, 48, 44, 32, 110, 117, 108, 108, 44, 32, 102, 97, 197, 130, 115, 122, 32, 105, 32, 112, 117, 115, 116, 121, 32, 116, 101, 107, 115, 116, 32, 116, 111, 32, 102, 97, 197, 130, 115, 122, 32, 45, 62, 32, 120, 48, 32, 61, 32, 48, 47, 49, 0
-.p2align 3
-Ltekst1965:
-    .quad 2561
-    .byte 95, 114, 95, 112, 114, 97, 119, 100, 97, 58, 0
-.p2align 3
-Ltekst1966:
-    .quad 3585
-    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 48, 44, 32, 35, 49, 0
-.p2align 3
-Ltekst1967:
-    .quad 3841
-    .byte 32, 32, 32, 32, 99, 115, 101, 116, 32, 120, 48, 44, 32, 110, 101, 0
-.p2align 3
-Ltekst1968:
-    .quad 3585
-    .byte 49, 58, 32, 32, 99, 109, 112, 32, 120, 48, 44, 32, 35, 50, 0
-.p2align 3
-Ltekst1969:
-    .quad 2817
-    .byte 32, 32, 32, 32, 98, 46, 108, 115, 32, 50, 102, 0
-.p2align 3
-Ltekst1970:
-    .quad 2817
-    .byte 32, 32, 32, 32, 98, 46, 101, 113, 32, 51, 102, 0
-.p2align 3
-Ltekst1971:
-    .quad 5377
-    .byte 32, 32, 32, 32, 97, 110, 100, 32, 120, 49, 48, 44, 32, 120, 57, 44, 32, 35, 50, 53, 53, 0
-.p2align 3
-Ltekst1972:
-    .quad 3841
-    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 49, 48, 44, 32, 35, 56, 0
-.p2align 3
-Ltekst1973:
-    .quad 5121
-    .byte 32, 32, 32, 32, 108, 100, 114, 32, 100, 48, 44, 32, 91, 120, 48, 44, 32, 35, 56, 93, 0
-.p2align 3
-Ltekst1974:
-    .quad 4353
-    .byte 32, 32, 32, 32, 102, 99, 109, 112, 32, 100, 48, 44, 32, 35, 48, 46, 48, 0
-.p2align 3
-Ltekst1975:
-    .quad 3841
-    .byte 52, 58, 32, 32, 99, 109, 112, 32, 120, 49, 48, 44, 32, 35, 49, 0
-.p2align 3
-Ltekst1976:
-    .quad 4609
-    .byte 32, 32, 32, 32, 108, 115, 114, 32, 120, 57, 44, 32, 120, 57, 44, 32, 35, 56, 0
-.p2align 3
-Ltekst1977:
-    .quad 3585
-    .byte 50, 58, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 35, 48, 0
-.p2align 3
-Ltekst1978:
-    .quad 3585
-    .byte 51, 58, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 35, 49, 0
-.p2align 3
-Ltekst1979:
-    .quad 28161
-    .byte 47, 47, 32, 108, 105, 99, 122, 98, 97, 32, 122, 32, 119, 97, 114, 116, 111, 197, 155, 99, 105, 32, 108, 105, 99, 122, 98, 111, 119, 101, 106, 58, 32, 120, 48, 32, 45, 62, 32, 120, 48, 32, 61, 32, 110, 32, 40, 98, 101, 122, 32, 122, 110, 97, 99, 122, 110, 105, 107, 97, 41, 44, 32, 120, 49, 32, 61, 32, 49, 32, 103, 100, 121, 32, 115, 105, 196, 153, 32, 100, 97, 32, 40, 110, 117, 108, 108, 32, 48, 44, 32, 102, 97, 197, 130, 115, 122, 32, 48, 44, 32, 112, 114, 97, 119, 100, 97, 32, 49, 41, 0
-.p2align 3
-Ltekst1980:
-    .quad 3841
-    .byte 95, 114, 95, 106, 97, 107, 111, 95, 108, 105, 99, 122, 98, 97, 58, 0
-.p2align 3
-Ltekst1981:
-    .quad 4609
-    .byte 32, 32, 32, 32, 97, 115, 114, 32, 120, 48, 44, 32, 120, 48, 44, 32, 35, 49, 0
-.p2align 3
-Ltekst1982:
-    .quad 3585
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 44, 32, 35, 49, 0
-.p2align 3
-Ltekst1983:
-    .quad 3585
-    .byte 49, 58, 32, 32, 109, 111, 118, 32, 120, 49, 44, 32, 35, 49, 0
-.p2align 3
-Ltekst1984:
-    .quad 3585
-    .byte 32, 32, 32, 32, 99, 98, 122, 32, 120, 48, 44, 32, 50, 102, 0
-.p2align 3
-Ltekst1985:
-    .quad 3585
-    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 48, 44, 32, 35, 50, 0
-.p2align 3
-Ltekst1986:
-    .quad 2817
-    .byte 32, 32, 32, 32, 98, 46, 101, 113, 32, 50, 102, 0
-.p2align 3
-Ltekst1987:
-    .quad 3585
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 44, 32, 35, 48, 0
-.p2align 3
-Ltekst1988:
-    .quad 26113
-    .byte 47, 47, 32, 43, 32, 112, 111, 122, 97, 32, 108, 105, 99, 122, 98, 97, 109, 105, 58, 32, 122, 32, 116, 101, 107, 115, 116, 101, 109, 32, 115, 107, 108, 101, 106, 97, 32, 40, 100, 114, 117, 103, 97, 32, 115, 116, 114, 111, 110, 97, 32, 106, 97, 107, 111, 32, 116, 101, 107, 115, 116, 41, 44, 32, 105, 110, 97, 99, 122, 101, 106, 32, 110, 117, 108, 108, 47, 112, 114, 97, 119, 100, 97, 47, 102, 97, 197, 130, 115, 122, 32, 106, 97, 107, 111, 32, 108, 105, 99, 122, 98, 121, 0
-.p2align 3
-Ltekst1989:
-    .quad 2305
-    .byte 95, 114, 95, 100, 111, 100, 97, 106, 58, 0
-.p2align 3
-Ltekst1990:
-    .quad 7425
-    .byte 32, 32, 32, 32, 115, 116, 112, 32, 120, 50, 57, 44, 32, 120, 51, 48, 44, 32, 91, 115, 112, 44, 32, 35, 45, 52, 56, 93, 33, 0
-.p2align 3
-Ltekst1991:
-    .quad 6913
-    .byte 32, 32, 32, 32, 115, 116, 112, 32, 120, 50, 49, 44, 32, 120, 50, 50, 44, 32, 91, 115, 112, 44, 32, 35, 51, 50, 93, 0
-.p2align 3
-Ltekst1992:
-    .quad 4865
-    .byte 32, 32, 32, 32, 98, 108, 32, 95, 114, 95, 99, 122, 121, 95, 116, 101, 107, 115, 116, 0
-.p2align 3
-Ltekst1993:
-    .quad 3841
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 50, 49, 44, 32, 120, 48, 0
-.p2align 3
-Ltekst1994:
-    .quad 3841
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 120, 50, 48, 0
-.p2align 3
-Ltekst1995:
-    .quad 5121
-    .byte 32, 32, 32, 32, 111, 114, 114, 32, 120, 50, 49, 44, 32, 120, 50, 49, 44, 32, 120, 48, 0
-.p2align 3
-Ltekst1996:
-    .quad 4097
-    .byte 32, 32, 32, 32, 99, 98, 110, 122, 32, 120, 50, 49, 44, 32, 50, 102, 0
-.p2align 3
-Ltekst1997:
-    .quad 3841
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 120, 49, 57, 0
-.p2align 3
-Ltekst1998:
-    .quad 3841
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 44, 32, 120, 50, 48, 0
-.p2align 3
-Ltekst1999:
-    .quad 3585
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 50, 44, 32, 35, 48, 0
-.p2align 3
-Ltekst2000:
-    .quad 4609
-    .byte 32, 32, 32, 32, 98, 108, 32, 95, 114, 95, 108, 105, 99, 122, 98, 111, 119, 111, 0
-.p2align 3
-Ltekst2001:
-    .quad 2049
-    .byte 32, 32, 32, 32, 98, 32, 56, 102, 0
-.p2align 3
-Ltekst2002:
-    .quad 3841
-    .byte 50, 58, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 120, 49, 57, 0
-.p2align 3
-Ltekst2003:
-    .quad 3841
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 50, 48, 44, 32, 120, 48, 0
-.p2align 3
-Ltekst2004:
-    .quad 4609
-    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 50, 49, 44, 32, 91, 120, 49, 57, 93, 0
-.p2align 3
-Ltekst2005:
-    .quad 5121
-    .byte 32, 32, 32, 32, 108, 115, 114, 32, 120, 50, 49, 44, 32, 120, 50, 49, 44, 32, 35, 56, 0
-.p2align 3
-Ltekst2006:
-    .quad 4609
-    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 50, 50, 44, 32, 91, 120, 50, 48, 93, 0
-.p2align 3
-Ltekst2007:
-    .quad 5121
-    .byte 32, 32, 32, 32, 108, 115, 114, 32, 120, 50, 50, 44, 32, 120, 50, 50, 44, 32, 35, 56, 0
-.p2align 3
-Ltekst2008:
-    .quad 5121
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 50, 49, 44, 32, 120, 50, 50, 0
-.p2align 3
-Ltekst2009:
-    .quad 4609
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 35, 57, 0
-.p2align 3
-Ltekst2010:
-    .quad 5121
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 57, 44, 32, 120, 50, 49, 44, 32, 120, 50, 50, 0
-.p2align 3
-Ltekst2011:
-    .quad 4609
-    .byte 32, 32, 32, 32, 108, 115, 108, 32, 120, 57, 44, 32, 120, 57, 44, 32, 35, 56, 0
-.p2align 3
-Ltekst2012:
-    .quad 5889
-    .byte 32, 32, 32, 32, 115, 116, 114, 32, 120, 48, 44, 32, 91, 115, 112, 44, 32, 35, 45, 49, 54, 93, 33, 0
-.p2align 3
-Ltekst2013:
-    .quad 4865
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 44, 32, 120, 49, 57, 44, 32, 35, 56, 0
-.p2align 3
-Ltekst2014:
-    .quad 3841
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 50, 44, 32, 120, 50, 49, 0
-.p2align 3
-Ltekst2015:
-    .quad 4865
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 44, 32, 120, 50, 48, 44, 32, 35, 56, 0
-.p2align 3
-Ltekst2016:
-    .quad 3841
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 50, 44, 32, 120, 50, 50, 0
-.p2align 3
-Ltekst2017:
-    .quad 5377
-    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 48, 44, 32, 91, 115, 112, 93, 44, 32, 35, 49, 54, 0
-.p2align 3
-Ltekst2018:
-    .quad 6913
-    .byte 56, 58, 32, 32, 108, 100, 112, 32, 120, 50, 49, 44, 32, 120, 50, 50, 44, 32, 91, 115, 112, 44, 32, 35, 51, 50, 93, 0
-.p2align 3
-Ltekst2019:
-    .quad 6913
-    .byte 32, 32, 32, 32, 108, 100, 112, 32, 120, 50, 57, 44, 32, 120, 51, 48, 44, 32, 91, 115, 112, 93, 44, 32, 35, 52, 56, 0
-.p2align 3
-Ltekst2020:
-    .quad 7937
-    .byte 57, 58, 32, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 110, 105, 101, 95, 108, 105, 99, 122, 98, 97, 64, 80, 65, 71, 69, 0
-.p2align 3
-Ltekst2021:
-    .quad 9473
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 110, 105, 101, 95, 108, 105, 99, 122, 98, 97, 64, 80, 65, 71, 69, 79, 70, 70, 0
-.p2align 3
-Ltekst2022:
-    .quad 4353
-    .byte 32, 32, 32, 32, 98, 108, 32, 95, 114, 95, 98, 108, 97, 100, 95, 116, 117, 0
-.p2align 3
-Ltekst2023:
-    .quad 26625
-    .byte 47, 47, 32, 112, 111, 114, 195, 179, 119, 110, 97, 110, 105, 101, 32, 112, 111, 122, 97, 32, 100, 119, 105, 101, 109, 97, 32, 108, 105, 99, 122, 98, 97, 109, 105, 32, 40, 106, 97, 107, 32, 99, 111, 109, 112, 97, 114, 101, 95, 118, 97, 108, 117, 101, 115, 41, 58, 32, 116, 101, 107, 115, 116, 121, 32, 98, 97, 106, 116, 32, 112, 111, 32, 98, 97, 106, 99, 105, 101, 44, 32, 119, 97, 114, 116, 111, 197, 155, 99, 105, 32, 108, 105, 99, 122, 98, 111, 119, 101, 32, 106, 97, 107, 111, 0
-.p2align 3
-Ltekst2024:
-    .quad 28673
-    .byte 47, 47, 32, 108, 105, 99, 122, 98, 121, 44, 32, 112, 114, 122, 121, 32, 114, 195, 179, 119, 110, 111, 197, 155, 99, 105, 32, 40, 120, 50, 32, 61, 32, 49, 41, 32, 114, 195, 179, 197, 188, 110, 101, 32, 114, 111, 100, 122, 97, 106, 101, 32, 116, 111, 32, 112, 111, 32, 112, 114, 111, 115, 116, 117, 32, 114, 195, 179, 197, 188, 110, 101, 44, 32, 112, 114, 122, 121, 32, 112, 111, 114, 122, 196, 133, 100, 107, 117, 32, 45, 32, 98, 197, 130, 196, 133, 100, 32, 45, 62, 32, 120, 48, 32, 61, 32, 45, 49, 47, 48, 47, 49, 0
-.p2align 3
-Ltekst2025:
-    .quad 3073
-    .byte 95, 114, 95, 112, 111, 114, 111, 119, 110, 97, 106, 58, 0
-.p2align 3
-Ltekst2026:
-    .quad 3841
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 50, 50, 44, 32, 120, 50, 0
-.p2align 3
-Ltekst2027:
-    .quad 4865
-    .byte 32, 32, 32, 32, 97, 110, 100, 32, 120, 57, 44, 32, 120, 50, 49, 44, 32, 120, 48, 0
-.p2align 3
-Ltekst2028:
-    .quad 3841
-    .byte 32, 32, 32, 32, 99, 98, 110, 122, 32, 120, 57, 44, 32, 53, 102, 0
-.p2align 3
-Ltekst2029:
-    .quad 18945
-    .byte 32, 32, 32, 32, 47, 47, 32, 117, 197, 130, 97, 109, 101, 107, 32, 112, 111, 32, 107, 116, 195, 179, 114, 101, 106, 197, 155, 32, 115, 116, 114, 111, 110, 105, 101, 58, 32, 112, 111, 114, 195, 179, 119, 110, 97, 110, 105, 101, 32, 106, 97, 107, 111, 32, 108, 105, 99, 122, 98, 121, 32, 122, 32, 112, 114, 122, 101, 99, 105, 110, 107, 105, 101, 109, 0
-.p2align 3
-Ltekst2030:
-    .quad 5121
-    .byte 32, 32, 32, 32, 98, 108, 32, 95, 114, 95, 99, 122, 121, 95, 117, 108, 97, 109, 101, 107, 0
-.p2align 3
-Ltekst2031:
-    .quad 3841
-    .byte 32, 32, 32, 32, 99, 98, 122, 32, 120, 50, 49, 44, 32, 52, 102, 0
-.p2align 3
-Ltekst2032:
-    .quad 5377
-    .byte 32, 32, 32, 32, 98, 108, 32, 95, 114, 95, 106, 97, 107, 111, 95, 100, 111, 117, 98, 108, 101, 0
-.p2align 3
-Ltekst2033:
-    .quad 3585
-    .byte 32, 32, 32, 32, 99, 98, 122, 32, 120, 49, 44, 32, 51, 102, 0
-.p2align 3
-Ltekst2034:
-    .quad 4097
-    .byte 32, 32, 32, 32, 102, 109, 111, 118, 32, 120, 50, 49, 44, 32, 100, 48, 0
-.p2align 3
-Ltekst2035:
-    .quad 4097
-    .byte 32, 32, 32, 32, 102, 109, 111, 118, 32, 100, 49, 44, 32, 120, 50, 49, 0
-.p2align 3
-Ltekst2036:
-    .quad 3841
-    .byte 32, 32, 32, 32, 102, 99, 109, 112, 32, 100, 49, 44, 32, 100, 48, 0
-.p2align 3
-Ltekst2037:
-    .quad 2049
-    .byte 32, 32, 32, 32, 98, 32, 55, 102, 0
-.p2align 3
-Ltekst2038:
-    .quad 3841
-    .byte 52, 58, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 120, 49, 57, 0
-.p2align 3
-Ltekst2039:
-    .quad 5377
-    .byte 32, 32, 32, 32, 98, 108, 32, 95, 114, 95, 106, 97, 107, 111, 95, 108, 105, 99, 122, 98, 97, 0
-.p2align 3
-Ltekst2040:
-    .quad 3841
-    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 50, 49, 44, 32, 120, 48, 0
-.p2align 3
-Ltekst2041:
-    .quad 21505
-    .byte 32, 32, 32, 32, 47, 47, 32, 116, 101, 107, 115, 116, 32, 122, 32, 108, 105, 99, 122, 98, 196, 133, 44, 32, 111, 98, 105, 101, 107, 116, 121, 44, 32, 116, 97, 98, 108, 105, 99, 101, 32, 45, 32, 119, 32, 114, 116, 46, 102, 101, 114, 100, 101, 107, 32, 40, 99, 111, 109, 112, 97, 114, 101, 95, 118, 97, 108, 117, 101, 115, 32, 105, 110, 116, 101, 114, 112, 114, 101, 116, 101, 114, 97, 41, 0
-.p2align 3
-Ltekst2042:
-    .quad 3841
-    .byte 51, 58, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 120, 49, 57, 0
-.p2align 3
-Ltekst2043:
-    .quad 4865
-    .byte 32, 32, 32, 32, 108, 115, 108, 32, 120, 50, 44, 32, 120, 50, 50, 44, 32, 35, 49, 0
-.p2align 3
-Ltekst2044:
-    .quad 4609
-    .byte 32, 32, 32, 32, 111, 114, 114, 32, 120, 50, 44, 32, 120, 50, 44, 32, 35, 49, 0
-.p2align 3
-Ltekst2045:
-    .quad 6913
-    .byte 32, 32, 32, 32, 98, 108, 32, 95, 102, 95, 114, 116, 95, 112, 111, 114, 111, 119, 110, 97, 106, 95, 119, 111, 108, 110, 111, 0
-.p2align 3
-Ltekst2046:
-    .quad 4353
-    .byte 53, 58, 32, 32, 108, 100, 114, 32, 120, 57, 44, 32, 91, 120, 49, 57, 93, 0
-.p2align 3
-Ltekst2047:
-    .quad 4609
-    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 49, 48, 44, 32, 91, 120, 50, 48, 93, 0
-.p2align 3
-Ltekst2048:
-    .quad 5121
-    .byte 32, 32, 32, 32, 108, 115, 114, 32, 120, 49, 48, 44, 32, 120, 49, 48, 44, 32, 35, 56, 0
-.p2align 3
-Ltekst2049:
-    .quad 5121
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 49, 44, 32, 120, 49, 57, 44, 32, 35, 56, 0
-.p2align 3
-Ltekst2050:
-    .quad 5121
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 50, 44, 32, 120, 50, 48, 44, 32, 35, 56, 0
-.p2align 3
-Ltekst2051:
-    .quad 3841
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 51, 44, 32, 35, 48, 0
-.p2align 3
-Ltekst2052:
-    .quad 3841
-    .byte 54, 58, 32, 32, 99, 109, 112, 32, 120, 49, 51, 44, 32, 120, 57, 0
-.p2align 3
-Ltekst2053:
-    .quad 3073
-    .byte 32, 32, 32, 32, 98, 46, 101, 113, 32, 54, 49, 102, 0
-.p2align 3
-Ltekst2054:
-    .quad 4097
-    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 49, 51, 44, 32, 120, 49, 48, 0
-.p2align 3
-Ltekst2055:
-    .quad 3073
-    .byte 32, 32, 32, 32, 98, 46, 101, 113, 32, 54, 50, 102, 0
-.p2align 3
-Ltekst2056:
-    .quad 6145
-    .byte 32, 32, 32, 32, 108, 100, 114, 98, 32, 119, 49, 52, 44, 32, 91, 120, 49, 49, 44, 32, 120, 49, 51, 93, 0
-.p2align 3
-Ltekst2057:
-    .quad 6145
-    .byte 32, 32, 32, 32, 108, 100, 114, 98, 32, 119, 49, 53, 44, 32, 91, 120, 49, 50, 44, 32, 120, 49, 51, 93, 0
-.p2align 3
-Ltekst2058:
-    .quad 4097
-    .byte 32, 32, 32, 32, 99, 109, 112, 32, 119, 49, 52, 44, 32, 119, 49, 53, 0
-.p2align 3
-Ltekst2059:
-    .quad 2817
-    .byte 32, 32, 32, 32, 98, 46, 110, 101, 32, 55, 102, 0
-.p2align 3
-Ltekst2060:
-    .quad 5121
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 51, 44, 32, 120, 49, 51, 44, 32, 35, 49, 0
-.p2align 3
-Ltekst2061:
-    .quad 2049
-    .byte 32, 32, 32, 32, 98, 32, 54, 98, 0
-.p2align 3
-Ltekst2062:
-    .quad 3841
-    .byte 54, 49, 58, 32, 99, 109, 112, 32, 120, 57, 44, 32, 120, 49, 48, 0
-.p2align 3
-Ltekst2063:
-    .quad 3585
-    .byte 54, 50, 58, 32, 109, 111, 118, 32, 120, 48, 44, 32, 35, 49, 0
-.p2align 3
-Ltekst2064:
-    .quad 3841
-    .byte 55, 58, 32, 32, 99, 115, 101, 116, 32, 120, 48, 44, 32, 103, 116, 0
-.p2align 3
-Ltekst2065:
-    .quad 6401
-    .byte 32, 32, 32, 32, 99, 115, 105, 110, 118, 32, 120, 48, 44, 32, 120, 48, 44, 32, 120, 122, 114, 44, 32, 103, 101, 0
-.p2align 3
-Ltekst2066:
-    .quad 7937
-    .byte 57, 58, 32, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 112, 111, 114, 111, 119, 110, 97, 110, 105, 101, 64, 80, 65, 71, 69, 0
-.p2align 3
-Ltekst2067:
-    .quad 9473
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 112, 111, 114, 111, 119, 110, 97, 110, 105, 101, 64, 80, 65, 71, 69, 79, 70, 70, 0
-.p2align 3
-Ltekst2068:
-    .quad 26881
-    .byte 47, 47, 32, 98, 197, 130, 196, 133, 100, 32, 119, 121, 107, 111, 110, 97, 110, 105, 97, 32, 106, 97, 107, 32, 119, 32, 105, 110, 116, 101, 114, 112, 114, 101, 116, 101, 114, 122, 101, 58, 32, 107, 111, 109, 117, 110, 105, 107, 97, 116, 32, 110, 97, 32, 115, 116, 100, 101, 114, 114, 44, 32, 107, 111, 100, 32, 119, 121, 106, 197, 155, 99, 105, 97, 32, 49, 46, 32, 95, 114, 95, 98, 108, 97, 100, 32, 45, 32, 107, 111, 109, 117, 110, 105, 107, 97, 116, 32, 109, 97, 32, 106, 117, 197, 188, 0
-.p2align 3
-Ltekst2069:
-    .quad 11521
-    .byte 47, 47, 32, 109, 105, 101, 106, 115, 99, 101, 59, 32, 95, 114, 95, 98, 108, 97, 100, 95, 116, 117, 32, 45, 32, 109, 105, 101, 106, 115, 99, 101, 32, 122, 32, 95, 114, 95, 109, 105, 101, 106, 115, 99, 101, 0
-.p2align 3
-Ltekst2070:
-    .quad 2049
-    .byte 95, 114, 95, 98, 108, 97, 100, 58, 0
-.p2align 3
-Ltekst2071:
-    .quad 3585
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 35, 50, 0
-.p2align 3
-Ltekst2072:
-    .quad 6401
-    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 49, 44, 32, 76, 114, 95, 98, 108, 97, 100, 64, 80, 65, 71, 69, 0
-.p2align 3
-Ltekst2073:
-    .quad 7937
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 44, 32, 120, 49, 44, 32, 76, 114, 95, 98, 108, 97, 100, 64, 80, 65, 71, 69, 79, 70, 70, 0
-.p2align 3
-Ltekst2074:
-    .quad 5377
-    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 49, 44, 32, 91, 115, 112, 44, 32, 35, 49, 54, 93, 0
-.p2align 3
-Ltekst2075:
-    .quad 3073
-    .byte 32, 32, 32, 32, 98, 108, 32, 95, 101, 120, 105, 116, 0
-.p2align 3
-Ltekst2076:
-    .quad 2817
-    .byte 95, 114, 95, 98, 108, 97, 100, 95, 116, 117, 58, 0
-.p2align 3
-Ltekst2077:
-    .quad 24321
-    .byte 32, 32, 32, 32, 47, 47, 32, 106, 101, 115, 116, 32, 197, 129, 65, 80, 65, 78, 73, 69, 32, 45, 32, 98, 197, 130, 196, 133, 100, 32, 108, 101, 99, 105, 32, 116, 97, 109, 32, 106, 97, 107, 111, 32, 116, 101, 107, 115, 116, 32, 107, 111, 109, 117, 110, 105, 107, 97, 116, 117, 32, 40, 106, 97, 107, 32, 82, 117, 110, 116, 105, 109, 101, 69, 114, 114, 111, 114, 32, 119, 32, 105, 110, 116, 101, 114, 112, 114, 101, 116, 101, 114, 122, 101, 41, 0
-.p2align 3
-Ltekst2078:
-    .quad 7169
-    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 57, 44, 32, 95, 114, 95, 111, 98, 115, 108, 117, 103, 97, 64, 80, 65, 71, 69, 0
-.p2align 3
-Ltekst2079:
-    .quad 8705
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 57, 44, 32, 120, 57, 44, 32, 95, 114, 95, 111, 98, 115, 108, 117, 103, 97, 64, 80, 65, 71, 69, 79, 70, 70, 0
-.p2align 3
-Ltekst2080:
-    .quad 5377
-    .byte 32, 32, 32, 32, 99, 98, 110, 122, 32, 120, 49, 48, 44, 32, 95, 114, 95, 114, 122, 117, 99, 0
-.p2align 3
-Ltekst2081:
-    .quad 3841
-    .byte 95, 114, 95, 98, 108, 97, 100, 95, 100, 114, 117, 107, 117, 106, 58, 0
-.p2align 3
-Ltekst2082:
-    .quad 6913
-    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 49, 44, 32, 76, 114, 95, 110, 97, 119, 105, 97, 115, 64, 80, 65, 71, 69, 0
-.p2align 3
-Ltekst2083:
-    .quad 8449
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 44, 32, 120, 49, 44, 32, 76, 114, 95, 110, 97, 119, 105, 97, 115, 64, 80, 65, 71, 69, 79, 70, 70, 0
-.p2align 3
-Ltekst2084:
-    .quad 7169
-    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 49, 44, 32, 95, 114, 95, 109, 105, 101, 106, 115, 99, 101, 64, 80, 65, 71, 69, 0
-.p2align 3
-Ltekst2085:
-    .quad 8705
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 44, 32, 120, 49, 44, 32, 95, 114, 95, 109, 105, 101, 106, 115, 99, 101, 64, 80, 65, 71, 69, 79, 70, 70, 0
-.p2align 3
-Ltekst2086:
-    .quad 4097
-    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 49, 44, 32, 91, 120, 49, 93, 0
-.p2align 3
-Ltekst2087:
-    .quad 8449
-    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 49, 44, 32, 76, 114, 95, 107, 111, 110, 105, 101, 99, 95, 98, 108, 101, 100, 117, 64, 80, 65, 71, 69, 0
-.p2align 3
-Ltekst2088:
-    .quad 9985
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 44, 32, 120, 49, 44, 32, 76, 114, 95, 107, 111, 110, 105, 101, 99, 95, 98, 108, 101, 100, 117, 64, 80, 65, 71, 69, 79, 70, 70, 0
-.p2align 3
-Ltekst2089:
-    .quad 15617
-    .byte 47, 47, 32, 61, 61, 61, 61, 61, 32, 116, 97, 98, 108, 105, 99, 101, 32, 40, 114, 111, 100, 122, 97, 106, 32, 50, 58, 32, 110, 97, 103, 197, 130, 195, 179, 119, 101, 107, 44, 32, 112, 111, 116, 101, 109, 32, 101, 108, 101, 109, 101, 110, 116, 121, 41, 32, 61, 61, 61, 61, 61, 0
-.p2align 3
-Ltekst2090:
-    .quad 26113
-    .byte 47, 47, 32, 110, 111, 119, 97, 32, 116, 97, 98, 108, 105, 99, 97, 58, 32, 120, 48, 32, 61, 32, 110, 32, 45, 62, 32, 111, 98, 105, 101, 107, 116, 59, 32, 101, 108, 101, 109, 101, 110, 116, 121, 32, 110, 117, 108, 108, 44, 32, 98, 111, 32, 115, 116, 101, 114, 116, 97, 32, 106, 101, 115, 116, 32, 119, 121, 122, 101, 114, 111, 119, 97, 110, 97, 32, 105, 32, 110, 105, 99, 32, 110, 105, 101, 32, 119, 114, 97, 99, 97, 32, 100, 111, 32, 117, 197, 188, 121, 116, 107, 117, 0
-.p2align 3
-Ltekst2091:
-    .quad 23553
-    .byte 47, 47, 32, 112, 111, 110, 121, 116, 97, 105, 108, 58, 32, 122, 101, 114, 111, 119, 97, 110, 105, 101, 32, 122, 32, 98, 115, 115, 32, 100, 122, 105, 97, 197, 130, 97, 44, 32, 100, 111, 112, 195, 179, 107, 105, 32, 110, 105, 101, 32, 109, 97, 32, 111, 100, 197, 155, 109, 105, 101, 99, 97, 99, 122, 97, 32, 45, 32, 119, 116, 101, 100, 121, 32, 116, 114, 122, 101, 98, 97, 32, 122, 101, 114, 111, 119, 97, 196, 135, 32, 116, 117, 0
-.p2align 3
-Ltekst2092:
-    .quad 4097
-    .byte 95, 114, 95, 110, 111, 119, 97, 95, 116, 97, 98, 108, 105, 99, 97, 58, 0
-.p2align 3
-Ltekst2093:
-    .quad 5633
-    .byte 32, 32, 32, 32, 115, 116, 114, 32, 120, 49, 57, 44, 32, 91, 115, 112, 44, 32, 35, 49, 54, 93, 0
-.p2align 3
-Ltekst2094:
-    .quad 4609
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 35, 49, 0
-.p2align 3
-Ltekst2095:
-    .quad 4609
-    .byte 32, 32, 32, 32, 108, 115, 108, 32, 120, 48, 44, 32, 120, 48, 44, 32, 35, 51, 0
-.p2align 3
-Ltekst2096:
-    .quad 4865
-    .byte 32, 32, 32, 32, 108, 115, 108, 32, 120, 57, 44, 32, 120, 49, 57, 44, 32, 35, 56, 0
-.p2align 3
-Ltekst2097:
-    .quad 4609
-    .byte 32, 32, 32, 32, 111, 114, 114, 32, 120, 57, 44, 32, 120, 57, 44, 32, 35, 50, 0
-.p2align 3
-Ltekst2098:
-    .quad 5633
-    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 49, 57, 44, 32, 91, 115, 112, 44, 32, 35, 49, 54, 93, 0
-.p2align 3
-Ltekst2099:
-    .quad 20481
-    .byte 47, 47, 32, 114, 111, 100, 122, 97, 106, 32, 111, 98, 105, 101, 107, 116, 117, 58, 32, 120, 48, 32, 45, 62, 32, 120, 57, 32, 40, 48, 32, 103, 100, 121, 32, 116, 111, 32, 110, 105, 101, 32, 111, 98, 105, 101, 107, 116, 41, 44, 32, 120, 49, 48, 32, 61, 32, 100, 197, 130, 117, 103, 111, 197, 155, 196, 135, 32, 122, 32, 110, 97, 103, 197, 130, 195, 179, 119, 107, 97, 0
-.p2align 3
-Ltekst2100:
-    .quad 2561
-    .byte 95, 114, 95, 114, 111, 100, 122, 97, 106, 58, 0
-.p2align 3
-Ltekst2101:
-    .quad 3585
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 57, 44, 32, 35, 48, 0
-.p2align 3
-Ltekst2102:
-    .quad 4353
-    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 49, 48, 44, 32, 91, 120, 48, 93, 0
-.p2align 3
-Ltekst2103:
-    .quad 5377
-    .byte 32, 32, 32, 32, 97, 110, 100, 32, 120, 57, 44, 32, 120, 49, 48, 44, 32, 35, 50, 53, 53, 0
-.p2align 3
-Ltekst2104:
-    .quad 1793
-    .byte 49, 58, 32, 32, 114, 101, 116, 0
-.p2align 3
-Ltekst2105:
-    .quad 10241
-    .byte 47, 47, 32, 108, 105, 99, 122, 98, 97, 32, 122, 110, 97, 107, 195, 179, 119, 32, 85, 84, 70, 45, 56, 32, 116, 101, 107, 115, 116, 117, 58, 32, 120, 48, 32, 45, 62, 32, 120, 48, 0
-.p2align 3
-Ltekst2106:
-    .quad 2305
-    .byte 95, 114, 95, 122, 110, 97, 107, 105, 58, 0
-.p2align 3
-Ltekst2107:
-    .quad 4865
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 48, 44, 32, 120, 48, 44, 32, 35, 56, 0
-.p2align 3
-Ltekst2108:
-    .quad 3585
-    .byte 49, 58, 32, 32, 99, 98, 122, 32, 120, 57, 44, 32, 50, 102, 0
-.p2align 3
-Ltekst2109:
-    .quad 5889
-    .byte 32, 32, 32, 32, 108, 100, 114, 98, 32, 119, 49, 49, 44, 32, 91, 120, 49, 48, 93, 44, 32, 35, 49, 0
-.p2align 3
-Ltekst2110:
-    .quad 5889
-    .byte 32, 32, 32, 32, 97, 110, 100, 32, 119, 49, 49, 44, 32, 119, 49, 49, 44, 32, 35, 48, 120, 67, 48, 0
-.p2align 3
-Ltekst2111:
-    .quad 4609
-    .byte 32, 32, 32, 32, 99, 109, 112, 32, 119, 49, 49, 44, 32, 35, 48, 120, 56, 48, 0
-.p2align 3
-Ltekst2112:
-    .quad 4865
-    .byte 32, 32, 32, 32, 99, 105, 110, 99, 32, 120, 48, 44, 32, 120, 48, 44, 32, 110, 101, 0
-.p2align 3
-Ltekst2113:
-    .quad 4609
-    .byte 32, 32, 32, 32, 115, 117, 98, 32, 120, 57, 44, 32, 120, 57, 44, 32, 35, 49, 0
-.p2align 3
-Ltekst2114:
-    .quad 2049
-    .byte 32, 32, 32, 32, 98, 32, 49, 98, 0
-.p2align 3
-Ltekst2115:
-    .quad 24065
-    .byte 47, 47, 32, 73, 76, 69, 32, 78, 65, 32, 87, 69, 82, 83, 65, 76, 67, 69, 32, 47, 32, 100, 197, 130, 117, 103, 111, 197, 155, 196, 135, 32, 119, 32, 112, 196, 153, 116, 108, 105, 58, 32, 116, 97, 98, 108, 105, 99, 97, 32, 45, 62, 32, 101, 108, 101, 109, 101, 110, 116, 121, 44, 32, 116, 101, 107, 115, 116, 32, 45, 62, 32, 122, 110, 97, 107, 105, 32, 40, 116, 121, 108, 107, 111, 32, 119, 32, 112, 196, 153, 116, 108, 105, 41, 0
-.p2align 3
-Ltekst2116:
-    .quad 2817
-    .byte 95, 114, 95, 100, 108, 117, 103, 111, 115, 99, 58, 0
-.p2align 3
-Ltekst2117:
-    .quad 3841
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 49, 44, 32, 120, 48, 0
-.p2align 3
-Ltekst2118:
-    .quad 4097
-    .byte 32, 32, 32, 32, 98, 108, 32, 95, 114, 95, 114, 111, 100, 122, 97, 106, 0
-.p2align 3
-Ltekst2119:
-    .quad 2817
-    .byte 32, 32, 32, 32, 98, 46, 110, 101, 32, 49, 102, 0
-.p2align 3
-Ltekst2120:
-    .quad 2049
-    .byte 32, 32, 32, 32, 98, 32, 50, 102, 0
-.p2align 3
-Ltekst2121:
-    .quad 3585
-    .byte 49, 58, 32, 32, 99, 109, 112, 32, 120, 57, 44, 32, 35, 49, 0
-.p2align 3
-Ltekst2122:
-    .quad 2817
-    .byte 32, 32, 32, 32, 98, 46, 110, 101, 32, 57, 102, 0
-.p2align 3
-Ltekst2123:
-    .quad 3841
-    .byte 32, 32, 32, 32, 98, 108, 32, 95, 114, 95, 122, 110, 97, 107, 105, 0
-.p2align 3
-Ltekst2124:
-    .quad 4609
-    .byte 50, 58, 32, 32, 108, 115, 108, 32, 120, 48, 44, 32, 120, 48, 44, 32, 35, 49, 0
-.p2align 3
-Ltekst2125:
-    .quad 4609
-    .byte 32, 32, 32, 32, 111, 114, 114, 32, 120, 48, 44, 32, 120, 48, 44, 32, 35, 49, 0
-.p2align 3
-Ltekst2126:
-    .quad 8193
-    .byte 57, 58, 32, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 110, 105, 101, 95, 116, 97, 98, 108, 105, 99, 97, 64, 80, 65, 71, 69, 0
-.p2align 3
-Ltekst2127:
-    .quad 9729
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 110, 105, 101, 95, 116, 97, 98, 108, 105, 99, 97, 64, 80, 65, 71, 69, 79, 70, 70, 0
-.p2align 3
-Ltekst2128:
-    .quad 20225
-    .byte 47, 47, 32, 115, 112, 114, 97, 119, 100, 122, 101, 110, 105, 101, 32, 107, 111, 108, 101, 107, 99, 106, 105, 32, 112, 196, 153, 116, 108, 105, 32, 75, 82, 196, 152, 67, 73, 32, 46, 46, 46, 32, 90, 58, 32, 116, 97, 98, 108, 105, 99, 97, 32, 97, 108, 98, 111, 32, 116, 101, 107, 115, 116, 44, 32, 105, 110, 97, 99, 122, 101, 106, 32, 98, 197, 130, 196, 133, 100, 0
-.p2align 3
-Ltekst2129:
-    .quad 3073
-    .byte 95, 114, 95, 100, 111, 95, 112, 101, 116, 108, 105, 58, 0
-.p2align 3
-Ltekst2130:
-    .quad 2817
-    .byte 32, 32, 32, 32, 98, 46, 110, 101, 32, 50, 102, 0
-.p2align 3
-Ltekst2131:
-    .quad 5377
-    .byte 32, 32, 32, 32, 98, 32, 95, 102, 95, 114, 116, 95, 115, 122, 117, 102, 108, 97, 100, 107, 105, 0
-.p2align 3
-Ltekst2132:
-    .quad 513
-    .byte 50, 58, 0
-.p2align 3
-Ltekst2133:
-    .quad 2817
-    .byte 32, 32, 32, 32, 98, 46, 101, 113, 32, 49, 102, 0
-.p2align 3
-Ltekst2134:
-    .quad 18177
-    .byte 32, 32, 32, 32, 47, 47, 32, 116, 97, 98, 108, 105, 99, 97, 58, 32, 112, 196, 153, 116, 108, 97, 32, 105, 100, 122, 105, 101, 32, 112, 111, 32, 107, 111, 112, 105, 105, 32, 122, 32, 99, 104, 119, 105, 108, 105, 32, 115, 116, 97, 114, 116, 117, 32, 40, 106, 97, 107, 32, 105, 110, 116, 101, 114, 112, 114, 101, 116, 101, 114, 41, 0
-.p2align 3
-Ltekst2135:
-    .quad 5889
-    .byte 32, 32, 32, 32, 98, 32, 95, 102, 95, 114, 116, 95, 107, 111, 112, 105, 97, 95, 99, 97, 108, 101, 106, 0
-.p2align 3
-Ltekst2136:
-    .quad 513
-    .byte 51, 58, 0
-.p2align 3
-Ltekst2137:
-    .quad 8449
-    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 110, 105, 101, 95, 107, 111, 108, 101, 107, 99, 106, 97, 64, 80, 65, 71, 69, 0
-.p2align 3
-Ltekst2138:
-    .quad 9985
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 110, 105, 101, 95, 107, 111, 108, 101, 107, 99, 106, 97, 64, 80, 65, 71, 69, 79, 70, 70, 0
-.p2align 3
-Ltekst2139:
-    .quad 6913
-    .byte 49, 58, 32, 32, 108, 100, 112, 32, 120, 50, 57, 44, 32, 120, 51, 48, 44, 32, 91, 115, 112, 93, 44, 32, 35, 49, 54, 0
-.p2align 3
-Ltekst2140:
-    .quad 19457
-    .byte 47, 47, 32, 120, 91, 105, 93, 58, 32, 120, 48, 32, 61, 32, 116, 97, 98, 108, 105, 99, 97, 32, 97, 108, 98, 111, 32, 116, 101, 107, 115, 116, 44, 32, 120, 49, 32, 61, 32, 105, 110, 100, 101, 107, 115, 32, 45, 62, 32, 120, 48, 32, 40, 117, 106, 101, 109, 110, 121, 32, 108, 105, 99, 122, 121, 32, 111, 100, 32, 107, 111, 197, 132, 99, 97, 41, 0
-.p2align 3
-Ltekst2141:
-    .quad 2561
-    .byte 95, 114, 95, 105, 110, 100, 101, 107, 115, 58, 0
-.p2align 3
-Ltekst2142:
-    .quad 4609
-    .byte 32, 32, 32, 32, 98, 32, 95, 102, 95, 114, 116, 95, 119, 121, 106, 109, 105, 106, 0
-.p2align 3
-Ltekst2143:
-    .quad 4097
-    .byte 32, 32, 32, 32, 98, 32, 95, 102, 95, 114, 116, 95, 112, 111, 108, 101, 0
-.p2align 3
-Ltekst2144:
-    .quad 513
-    .byte 49, 58, 0
-.p2align 3
-Ltekst2145:
-    .quad 3585
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 120, 49, 0
-.p2align 3
-Ltekst2146:
-    .quad 3841
-    .byte 32, 32, 32, 32, 99, 98, 122, 32, 120, 49, 44, 32, 57, 49, 102, 0
-.p2align 3
-Ltekst2147:
-    .quad 3073
-    .byte 32, 32, 32, 32, 98, 46, 110, 101, 32, 49, 48, 102, 0
-.p2align 3
-Ltekst2148:
-    .quad 3841
-    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 50, 48, 44, 32, 35, 48, 0
-.p2align 3
-Ltekst2149:
-    .quad 5377
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 50, 48, 44, 32, 120, 50, 48, 44, 32, 120, 49, 48, 0
-.p2align 3
-Ltekst2150:
-    .quad 3841
-    .byte 49, 58, 32, 32, 99, 109, 112, 32, 120, 50, 48, 44, 32, 35, 48, 0
-.p2align 3
-Ltekst2151:
-    .quad 3073
-    .byte 32, 32, 32, 32, 98, 46, 108, 116, 32, 57, 50, 102, 0
-.p2align 3
-Ltekst2152:
-    .quad 4097
-    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 50, 48, 44, 32, 120, 49, 48, 0
-.p2align 3
-Ltekst2153:
-    .quad 3073
-    .byte 32, 32, 32, 32, 98, 46, 103, 101, 32, 57, 50, 102, 0
-.p2align 3
-Ltekst2154:
-    .quad 5121
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 48, 44, 32, 120, 49, 57, 44, 32, 35, 56, 0
-.p2align 3
-Ltekst2155:
-    .quad 7681
-    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 48, 44, 32, 91, 120, 49, 48, 44, 32, 120, 50, 48, 44, 32, 108, 115, 108, 32, 35, 51, 93, 0
-.p2align 3
-Ltekst2156:
-    .quad 2305
-    .byte 32, 32, 32, 32, 98, 32, 57, 57, 102, 0
-.p2align 3
-Ltekst2157:
-    .quad 3585
-    .byte 49, 48, 58, 32, 99, 109, 112, 32, 120, 57, 44, 32, 35, 49, 0
-.p2align 3
-Ltekst2158:
-    .quad 3073
-    .byte 32, 32, 32, 32, 98, 46, 110, 101, 32, 57, 49, 102, 0
-.p2align 3
-Ltekst2159:
-    .quad 3073
-    .byte 32, 32, 32, 32, 98, 46, 103, 101, 32, 49, 49, 102, 0
-.p2align 3
-Ltekst2160:
-    .quad 5121
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 50, 48, 44, 32, 120, 50, 48, 44, 32, 120, 48, 0
-.p2align 3
-Ltekst2161:
-    .quad 3841
-    .byte 49, 49, 58, 32, 99, 109, 112, 32, 120, 50, 48, 44, 32, 35, 48, 0
-.p2align 3
-Ltekst2162:
-    .quad 3073
-    .byte 32, 32, 32, 32, 98, 46, 108, 116, 32, 57, 51, 102, 0
-.p2align 3
-Ltekst2163:
-    .quad 3841
-    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 50, 48, 44, 32, 120, 48, 0
-.p2align 3
-Ltekst2164:
-    .quad 3073
-    .byte 32, 32, 32, 32, 98, 46, 103, 101, 32, 57, 51, 102, 0
-.p2align 3
-Ltekst2165:
-    .quad 5121
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 50, 49, 44, 32, 120, 49, 57, 44, 32, 35, 56, 0
-.p2align 3
-Ltekst2166:
-    .quad 4097
-    .byte 49, 50, 58, 32, 99, 98, 122, 32, 120, 50, 48, 44, 32, 49, 52, 102, 0
-.p2align 3
-Ltekst2167:
-    .quad 5121
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 50, 49, 44, 32, 120, 50, 49, 44, 32, 35, 49, 0
-.p2align 3
-Ltekst2168:
-    .quad 4609
-    .byte 49, 51, 58, 32, 108, 100, 114, 98, 32, 119, 57, 44, 32, 91, 120, 50, 49, 93, 0
-.p2align 3
-Ltekst2169:
-    .quad 5377
-    .byte 32, 32, 32, 32, 97, 110, 100, 32, 119, 57, 44, 32, 119, 57, 44, 32, 35, 48, 120, 67, 48, 0
-.p2align 3
-Ltekst2170:
-    .quad 4353
-    .byte 32, 32, 32, 32, 99, 109, 112, 32, 119, 57, 44, 32, 35, 48, 120, 56, 48, 0
-.p2align 3
-Ltekst2171:
-    .quad 3073
-    .byte 32, 32, 32, 32, 98, 46, 110, 101, 32, 49, 53, 102, 0
-.p2align 3
-Ltekst2172:
-    .quad 2305
-    .byte 32, 32, 32, 32, 98, 32, 49, 51, 98, 0
-.p2align 3
-Ltekst2173:
-    .quad 5121
-    .byte 49, 53, 58, 32, 115, 117, 98, 32, 120, 50, 48, 44, 32, 120, 50, 48, 44, 32, 35, 49, 0
-.p2align 3
-Ltekst2174:
-    .quad 2305
-    .byte 32, 32, 32, 32, 98, 32, 49, 50, 98, 0
-.p2align 3
-Ltekst2175:
-    .quad 5121
-    .byte 49, 52, 58, 32, 97, 100, 100, 32, 120, 49, 48, 44, 32, 120, 50, 49, 44, 32, 35, 49, 0
-.p2align 3
-Ltekst2176:
-    .quad 4609
-    .byte 49, 54, 58, 32, 108, 100, 114, 98, 32, 119, 57, 44, 32, 91, 120, 49, 48, 93, 0
-.p2align 3
-Ltekst2177:
-    .quad 3073
-    .byte 32, 32, 32, 32, 98, 46, 110, 101, 32, 49, 55, 102, 0
-.p2align 3
-Ltekst2178:
-    .quad 5121
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 48, 44, 32, 120, 49, 48, 44, 32, 35, 49, 0
-.p2align 3
-Ltekst2179:
-    .quad 2305
-    .byte 32, 32, 32, 32, 98, 32, 49, 54, 98, 0
-.p2align 3
-Ltekst2180:
-    .quad 3841
-    .byte 49, 55, 58, 32, 109, 111, 118, 32, 120, 48, 44, 32, 120, 50, 49, 0
-.p2align 3
-Ltekst2181:
-    .quad 5121
-    .byte 32, 32, 32, 32, 115, 117, 98, 32, 120, 49, 44, 32, 120, 49, 48, 44, 32, 120, 50, 49, 0
-.p2align 3
-Ltekst2182:
-    .quad 6913
-    .byte 57, 57, 58, 32, 108, 100, 112, 32, 120, 50, 49, 44, 32, 120, 50, 50, 44, 32, 91, 115, 112, 44, 32, 35, 51, 50, 93, 0
-.p2align 3
-Ltekst2183:
-    .quad 9729
-    .byte 57, 49, 58, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 110, 105, 101, 95, 116, 97, 98, 108, 105, 99, 97, 95, 116, 101, 107, 115, 116, 64, 80, 65, 71, 69, 0
-.p2align 3
-Ltekst2184:
-    .quad 11265
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 110, 105, 101, 95, 116, 97, 98, 108, 105, 99, 97, 95, 116, 101, 107, 115, 116, 64, 80, 65, 71, 69, 79, 70, 70, 0
-.p2align 3
-Ltekst2185:
-    .quad 8449
-    .byte 57, 50, 58, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 112, 111, 122, 97, 95, 116, 97, 98, 108, 105, 99, 97, 64, 80, 65, 71, 69, 0
-.p2align 3
-Ltekst2186:
-    .quad 9985
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 112, 111, 122, 97, 95, 116, 97, 98, 108, 105, 99, 97, 64, 80, 65, 71, 69, 79, 70, 70, 0
-.p2align 3
-Ltekst2187:
-    .quad 8449
-    .byte 57, 51, 58, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 112, 111, 122, 97, 95, 116, 101, 107, 115, 116, 101, 109, 64, 80, 65, 71, 69, 0
-.p2align 3
-Ltekst2188:
-    .quad 9985
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 112, 111, 122, 97, 95, 116, 101, 107, 115, 116, 101, 109, 64, 80, 65, 71, 69, 79, 70, 70, 0
-.p2align 3
-Ltekst2189:
-    .quad 12289
-    .byte 47, 47, 32, 120, 91, 105, 93, 32, 61, 32, 118, 58, 32, 120, 48, 32, 116, 97, 98, 108, 105, 99, 97, 44, 32, 120, 49, 32, 105, 110, 100, 101, 107, 115, 44, 32, 120, 50, 32, 119, 97, 114, 116, 111, 197, 155, 196, 135, 0
-.p2align 3
-Ltekst2190:
-    .quad 2305
-    .byte 95, 114, 95, 117, 115, 116, 97, 119, 58, 0
-.p2align 3
-Ltekst2191:
-    .quad 4097
-    .byte 32, 32, 32, 32, 98, 32, 95, 102, 95, 114, 116, 95, 119, 108, 111, 122, 0
-.p2align 3
-Ltekst2192:
-    .quad 5633
-    .byte 32, 32, 32, 32, 98, 32, 95, 102, 95, 114, 116, 95, 117, 115, 116, 97, 119, 95, 112, 111, 108, 101, 0
-.p2align 3
-Ltekst2193:
-    .quad 3841
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 57, 44, 32, 120, 49, 0
-.p2align 3
-Ltekst2194:
-    .quad 3841
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 50, 48, 44, 32, 120, 50, 0
-.p2align 3
-Ltekst2195:
-    .quad 3073
-    .byte 32, 32, 32, 32, 98, 46, 101, 113, 32, 57, 51, 102, 0
-.p2align 3
-Ltekst2196:
-    .quad 5121
-    .byte 32, 32, 32, 32, 116, 98, 122, 32, 120, 49, 57, 44, 32, 35, 48, 44, 32, 57, 52, 102, 0
-.p2align 3
-Ltekst2197:
-    .quad 5121
-    .byte 32, 32, 32, 32, 97, 115, 114, 32, 120, 49, 50, 44, 32, 120, 49, 57, 44, 32, 35, 49, 0
-.p2align 3
-Ltekst2198:
-    .quad 3841
-    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 49, 50, 44, 32, 35, 48, 0
-.p2align 3
-Ltekst2199:
-    .quad 5377
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 50, 44, 32, 120, 49, 50, 44, 32, 120, 49, 48, 0
-.p2align 3
-Ltekst2200:
-    .quad 3841
-    .byte 49, 58, 32, 32, 99, 109, 112, 32, 120, 49, 50, 44, 32, 35, 48, 0
-.p2align 3
-Ltekst2201:
-    .quad 4097
-    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 49, 50, 44, 32, 120, 49, 48, 0
-.p2align 3
-Ltekst2202:
-    .quad 5121
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 49, 44, 32, 120, 49, 49, 44, 32, 35, 56, 0
-.p2align 3
-Ltekst2203:
-    .quad 7937
-    .byte 32, 32, 32, 32, 115, 116, 114, 32, 120, 50, 48, 44, 32, 91, 120, 49, 49, 44, 32, 120, 49, 50, 44, 32, 108, 115, 108, 32, 35, 51, 93, 0
-.p2align 3
-Ltekst2204:
-    .quad 9985
-    .byte 57, 49, 58, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 110, 105, 101, 95, 116, 97, 98, 108, 105, 99, 97, 95, 115, 122, 97, 102, 107, 97, 64, 80, 65, 71, 69, 0
-.p2align 3
-Ltekst2205:
-    .quad 11521
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 110, 105, 101, 95, 116, 97, 98, 108, 105, 99, 97, 95, 115, 122, 97, 102, 107, 97, 64, 80, 65, 71, 69, 79, 70, 70, 0
-.p2align 3
-Ltekst2206:
-    .quad 8705
-    .byte 57, 50, 58, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 112, 111, 122, 97, 95, 122, 97, 107, 114, 101, 115, 101, 109, 64, 80, 65, 71, 69, 0
-.p2align 3
-Ltekst2207:
-    .quad 10241
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 112, 111, 122, 97, 95, 122, 97, 107, 114, 101, 115, 101, 109, 64, 80, 65, 71, 69, 79, 70, 70, 0
-.p2align 3
-Ltekst2208:
-    .quad 3841
-    .byte 32, 32, 32, 32, 98, 108, 32, 95, 114, 95, 100, 111, 100, 97, 106, 0
-.p2align 3
-Ltekst2209:
-    .quad 8193
-    .byte 57, 51, 58, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 116, 101, 107, 115, 116, 95, 115, 116, 97, 108, 121, 64, 80, 65, 71, 69, 0
-.p2align 3
-Ltekst2210:
-    .quad 9729
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 116, 101, 107, 115, 116, 95, 115, 116, 97, 108, 121, 64, 80, 65, 71, 69, 79, 70, 70, 0
-.p2align 3
-Ltekst2211:
-    .quad 8705
-    .byte 57, 52, 58, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 105, 110, 100, 101, 107, 115, 95, 108, 105, 99, 122, 98, 97, 64, 80, 65, 71, 69, 0
-.p2align 3
-Ltekst2212:
-    .quad 10241
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 105, 110, 100, 101, 107, 115, 95, 108, 105, 99, 122, 98, 97, 64, 80, 65, 71, 69, 79, 70, 70, 0
-.p2align 3
-Ltekst2213:
-    .quad 16129
-    .byte 47, 47, 32, 116, 97, 98, 108, 105, 99, 97, 32, 106, 97, 107, 111, 32, 116, 101, 107, 115, 116, 58, 32, 34, 91, 97, 44, 32, 98, 93, 34, 32, 40, 101, 108, 101, 109, 101, 110, 116, 121, 32, 106, 97, 107, 32, 112, 114, 122, 121, 32, 119, 121, 112, 105, 115, 121, 119, 97, 110, 105, 117, 41, 0
-.p2align 3
-Ltekst2214:
-    .quad 4353
-    .byte 95, 114, 95, 116, 97, 98, 108, 105, 99, 97, 95, 116, 101, 107, 115, 116, 58, 0
-.p2align 3
-Ltekst2215:
-    .quad 4353
-    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 50, 50, 44, 32, 91, 120, 48, 93, 0
-.p2align 3
-Ltekst2216:
-    .quad 3841
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 50, 48, 44, 32, 35, 48, 0
-.p2align 3
-Ltekst2217:
-    .quad 7425
-    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 50, 49, 44, 32, 76, 114, 95, 108, 110, 97, 119, 105, 97, 115, 64, 80, 65, 71, 69, 0
-.p2align 3
-Ltekst2218:
-    .quad 9217
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 50, 49, 44, 32, 120, 50, 49, 44, 32, 76, 114, 95, 108, 110, 97, 119, 105, 97, 115, 64, 80, 65, 71, 69, 79, 70, 70, 0
-.p2align 3
-Ltekst2219:
-    .quad 4097
-    .byte 49, 58, 32, 32, 99, 109, 112, 32, 120, 50, 48, 44, 32, 120, 50, 50, 0
-.p2align 3
-Ltekst2220:
-    .quad 3841
-    .byte 32, 32, 32, 32, 99, 98, 122, 32, 120, 50, 48, 44, 32, 50, 102, 0
-.p2align 3
-Ltekst2221:
-    .quad 3841
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 120, 50, 49, 0
-.p2align 3
-Ltekst2222:
-    .quad 7681
-    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 49, 44, 32, 76, 114, 95, 112, 114, 122, 101, 99, 105, 110, 101, 107, 64, 80, 65, 71, 69, 0
-.p2align 3
-Ltekst2223:
-    .quad 9217
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 44, 32, 120, 49, 44, 32, 76, 114, 95, 112, 114, 122, 101, 99, 105, 110, 101, 107, 64, 80, 65, 71, 69, 79, 70, 70, 0
-.p2align 3
-Ltekst2224:
-    .quad 4865
-    .byte 50, 58, 32, 32, 97, 100, 100, 32, 120, 57, 44, 32, 120, 49, 57, 44, 32, 35, 56, 0
-.p2align 3
-Ltekst2225:
-    .quad 7425
-    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 49, 44, 32, 91, 120, 57, 44, 32, 120, 50, 48, 44, 32, 108, 115, 108, 32, 35, 51, 93, 0
-.p2align 3
-Ltekst2226:
-    .quad 5121
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 50, 48, 44, 32, 120, 50, 48, 44, 32, 35, 49, 0
-.p2align 3
-Ltekst2227:
-    .quad 3841
-    .byte 51, 58, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 120, 50, 49, 0
-.p2align 3
-Ltekst2228:
-    .quad 7169
-    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 49, 44, 32, 76, 114, 95, 112, 110, 97, 119, 105, 97, 115, 64, 80, 65, 71, 69, 0
-.p2align 3
-Ltekst2229:
-    .quad 8705
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 44, 32, 120, 49, 44, 32, 76, 114, 95, 112, 110, 97, 119, 105, 97, 115, 64, 80, 65, 71, 69, 79, 70, 70, 0
-.p2align 3
-Ltekst2230:
-    .quad 6913
-    .byte 32, 32, 32, 32, 108, 100, 112, 32, 120, 50, 49, 44, 32, 120, 50, 50, 44, 32, 91, 115, 112, 44, 32, 35, 51, 50, 93, 0
-.p2align 3
-Ltekst2231:
-    .quad 17921
-    .byte 47, 47, 32, 61, 61, 61, 61, 61, 32, 112, 114, 121, 109, 105, 116, 121, 119, 121, 32, 100, 108, 97, 32, 114, 116, 46, 102, 101, 114, 100, 101, 107, 32, 40, 97, 114, 103, 117, 109, 101, 110, 116, 121, 32, 116, 111, 32, 119, 97, 114, 116, 111, 197, 155, 99, 105, 32, 70, 101, 114, 100, 107, 97, 41, 32, 61, 61, 61, 61, 61, 0
-.p2align 3
-Ltekst2232:
-    .quad 11265
-    .byte 47, 47, 32, 82, 95, 78, 79, 87, 89, 40, 114, 111, 100, 122, 97, 106, 44, 32, 110, 41, 58, 32, 111, 98, 105, 101, 107, 116, 32, 122, 32, 110, 32, 112, 111, 108, 97, 109, 105, 32, 110, 117, 108, 108, 0
-.p2align 3
-Ltekst2233:
-    .quad 2561
-    .byte 95, 114, 95, 82, 95, 78, 79, 87, 89, 58, 0
-.p2align 3
-Ltekst2234:
-    .quad 4865
-    .byte 32, 32, 32, 32, 97, 115, 114, 32, 120, 49, 57, 44, 32, 120, 48, 44, 32, 35, 49, 0
-.p2align 3
-Ltekst2235:
-    .quad 4865
-    .byte 32, 32, 32, 32, 97, 115, 114, 32, 120, 50, 48, 44, 32, 120, 49, 44, 32, 35, 49, 0
-.p2align 3
-Ltekst2236:
-    .quad 4865
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 50, 48, 44, 32, 35, 49, 0
-.p2align 3
-Ltekst2237:
-    .quad 4865
-    .byte 32, 32, 32, 32, 111, 114, 114, 32, 120, 57, 44, 32, 120, 57, 44, 32, 120, 49, 57, 0
-.p2align 3
-Ltekst2238:
-    .quad 3073
-    .byte 95, 114, 95, 82, 95, 82, 79, 68, 90, 65, 74, 58, 0
-.p2align 3
-Ltekst2239:
-    .quad 4609
-    .byte 32, 32, 32, 32, 108, 115, 108, 32, 120, 48, 44, 32, 120, 57, 44, 32, 35, 49, 0
-.p2align 3
-Ltekst2240:
-    .quad 2561
-    .byte 95, 114, 95, 82, 95, 80, 79, 76, 69, 58, 0
-.p2align 3
-Ltekst2241:
-    .quad 4609
-    .byte 32, 32, 32, 32, 97, 115, 114, 32, 120, 49, 44, 32, 120, 49, 44, 32, 35, 49, 0
-.p2align 3
-Ltekst2242:
-    .quad 7169
-    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 48, 44, 32, 91, 120, 48, 44, 32, 120, 49, 44, 32, 108, 115, 108, 32, 35, 51, 93, 0
-.p2align 3
-Ltekst2243:
-    .quad 4097
-    .byte 95, 114, 95, 82, 95, 85, 83, 84, 65, 87, 95, 80, 79, 76, 69, 58, 0
-.p2align 3
-Ltekst2244:
-    .quad 7169
-    .byte 32, 32, 32, 32, 115, 116, 114, 32, 120, 50, 44, 32, 91, 120, 48, 44, 32, 120, 49, 44, 32, 108, 115, 108, 32, 35, 51, 93, 0
-.p2align 3
-Ltekst2245:
-    .quad 26881
-    .byte 47, 47, 32, 82, 95, 66, 65, 74, 84, 40, 116, 101, 107, 115, 116, 44, 32, 105, 41, 44, 32, 82, 95, 85, 83, 84, 65, 87, 95, 66, 65, 74, 84, 40, 116, 101, 107, 115, 116, 44, 32, 105, 44, 32, 98, 41, 44, 32, 82, 95, 68, 76, 85, 71, 79, 83, 67, 95, 66, 65, 74, 84, 79, 87, 40, 116, 101, 107, 115, 116, 41, 44, 32, 82, 95, 78, 79, 87, 89, 95, 84, 69, 75, 83, 84, 40, 110, 41, 32, 45, 32, 110, 32, 98, 97, 106, 116, 195, 179, 119, 32, 122, 101, 114, 111, 0
-.p2align 3
-Ltekst2246:
-    .quad 2561
-    .byte 95, 114, 95, 82, 95, 66, 65, 74, 84, 58, 0
-.p2align 3
-Ltekst2247:
-    .quad 5377
-    .byte 32, 32, 32, 32, 108, 100, 114, 98, 32, 119, 48, 44, 32, 91, 120, 48, 44, 32, 120, 49, 93, 0
-.p2align 3
-Ltekst2248:
-    .quad 4609
-    .byte 32, 32, 32, 32, 108, 115, 108, 32, 120, 48, 44, 32, 120, 48, 44, 32, 35, 49, 0
-.p2align 3
-Ltekst2249:
-    .quad 4097
-    .byte 95, 114, 95, 82, 95, 85, 83, 84, 65, 87, 95, 66, 65, 74, 84, 58, 0
-.p2align 3
-Ltekst2250:
-    .quad 4609
-    .byte 32, 32, 32, 32, 97, 115, 114, 32, 120, 50, 44, 32, 120, 50, 44, 32, 35, 49, 0
-.p2align 3
-Ltekst2251:
-    .quad 5377
-    .byte 32, 32, 32, 32, 115, 116, 114, 98, 32, 119, 50, 44, 32, 91, 120, 48, 44, 32, 120, 49, 93, 0
-.p2align 3
-Ltekst2252:
-    .quad 5121
-    .byte 95, 114, 95, 82, 95, 68, 76, 85, 71, 79, 83, 67, 95, 66, 65, 74, 84, 79, 87, 58, 0
-.p2align 3
-Ltekst2253:
-    .quad 4097
-    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 48, 44, 32, 91, 120, 48, 93, 0
-.p2align 3
-Ltekst2254:
-    .quad 4609
-    .byte 32, 32, 32, 32, 108, 115, 114, 32, 120, 48, 44, 32, 120, 48, 44, 32, 35, 56, 0
-.p2align 3
-Ltekst2255:
-    .quad 4097
-    .byte 95, 114, 95, 82, 95, 78, 79, 87, 89, 95, 84, 69, 75, 83, 84, 58, 0
-.p2align 3
-Ltekst2256:
-    .quad 4865
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 49, 57, 44, 32, 35, 57, 0
-.p2align 3
-Ltekst2257:
-    .quad 16385
-    .byte 47, 47, 32, 82, 95, 75, 79, 80, 73, 85, 74, 40, 100, 111, 107, 196, 133, 100, 44, 32, 111, 100, 44, 32, 115, 107, 196, 133, 100, 44, 32, 111, 100, 44, 32, 105, 108, 101, 41, 32, 45, 32, 98, 97, 106, 116, 121, 32, 109, 105, 196, 153, 100, 122, 121, 32, 116, 101, 107, 115, 116, 97, 109, 105, 0
-.p2align 3
-Ltekst2258:
-    .quad 3073
-    .byte 95, 114, 95, 82, 95, 75, 79, 80, 73, 85, 74, 58, 0
-.p2align 3
-Ltekst2259:
-    .quad 4609
-    .byte 32, 32, 32, 32, 97, 115, 114, 32, 120, 51, 44, 32, 120, 51, 44, 32, 35, 49, 0
-.p2align 3
-Ltekst2260:
-    .quad 4609
-    .byte 32, 32, 32, 32, 97, 115, 114, 32, 120, 52, 44, 32, 120, 52, 44, 32, 35, 49, 0
-.p2align 3
-Ltekst2261:
-    .quad 4609
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 120, 49, 0
-.p2align 3
-Ltekst2262:
-    .quad 4609
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 50, 44, 32, 120, 50, 44, 32, 35, 56, 0
-.p2align 3
-Ltekst2263:
-    .quad 4609
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 44, 32, 120, 50, 44, 32, 120, 51, 0
-.p2align 3
-Ltekst2264:
-    .quad 3585
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 50, 44, 32, 120, 52, 0
-.p2align 3
-Ltekst2265:
-    .quad 3841
-    .byte 32, 32, 32, 32, 98, 32, 95, 114, 95, 107, 111, 112, 105, 117, 106, 0
-.p2align 3
-Ltekst2266:
-    .quad 17665
-    .byte 47, 47, 32, 82, 95, 83, 85, 82, 79, 87, 69, 40, 120, 41, 32, 45, 32, 115, 197, 130, 111, 119, 111, 32, 119, 97, 114, 116, 111, 197, 155, 99, 105, 32, 106, 97, 107, 111, 32, 108, 105, 99, 122, 98, 97, 32, 40, 98, 101, 122, 32, 110, 97, 106, 115, 116, 97, 114, 115, 122, 101, 103, 111, 32, 98, 105, 116, 117, 41, 0
-.p2align 3
-Ltekst2267:
-    .quad 3073
-    .byte 95, 114, 95, 82, 95, 83, 85, 82, 79, 87, 69, 58, 0
-.p2align 3
-Ltekst2268:
-    .quad 2561
-    .byte 95, 114, 95, 82, 95, 65, 82, 71, 67, 58, 0
-.p2align 3
-Ltekst2269:
-    .quad 6401
-    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 95, 114, 95, 97, 114, 103, 99, 64, 80, 65, 71, 69, 0
-.p2align 3
-Ltekst2270:
-    .quad 7937
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 95, 114, 95, 97, 114, 103, 99, 64, 80, 65, 71, 69, 79, 70, 70, 0
-.p2align 3
-Ltekst2271:
-    .quad 11009
-    .byte 47, 47, 32, 82, 95, 65, 82, 71, 86, 40, 105, 41, 32, 45, 32, 97, 114, 103, 117, 109, 101, 110, 116, 32, 112, 114, 111, 103, 114, 97, 109, 117, 32, 106, 97, 107, 111, 32, 116, 101, 107, 115, 116, 0
-.p2align 3
-Ltekst2272:
-    .quad 2561
-    .byte 95, 114, 95, 82, 95, 65, 82, 71, 86, 58, 0
-.p2align 3
-Ltekst2273:
-    .quad 6401
-    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 57, 44, 32, 95, 114, 95, 97, 114, 103, 118, 64, 80, 65, 71, 69, 0
-.p2align 3
-Ltekst2274:
-    .quad 7937
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 57, 44, 32, 120, 57, 44, 32, 95, 114, 95, 97, 114, 103, 118, 64, 80, 65, 71, 69, 79, 70, 70, 0
-.p2align 3
-Ltekst2275:
-    .quad 4097
-    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 57, 44, 32, 91, 120, 57, 93, 0
-.p2align 3
-Ltekst2276:
-    .quad 7169
-    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 48, 44, 32, 91, 120, 57, 44, 32, 120, 48, 44, 32, 108, 115, 108, 32, 35, 51, 93, 0
-.p2align 3
-Ltekst2277:
-    .quad 5377
-    .byte 49, 58, 32, 32, 108, 100, 114, 98, 32, 119, 57, 44, 32, 91, 120, 48, 44, 32, 120, 49, 93, 0
-.p2align 3
-Ltekst2278:
-    .quad 3585
-    .byte 32, 32, 32, 32, 99, 98, 122, 32, 119, 57, 44, 32, 50, 102, 0
-.p2align 3
-Ltekst2279:
-    .quad 4609
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 44, 32, 120, 49, 44, 32, 35, 49, 0
-.p2align 3
-Ltekst2280:
-    .quad 4865
-    .byte 50, 58, 32, 32, 98, 32, 95, 114, 95, 110, 111, 119, 121, 95, 116, 101, 107, 115, 116, 0
-.p2align 3
-Ltekst2281:
-    .quad 17921
-    .byte 47, 47, 32, 119, 121, 119, 111, 197, 130, 97, 110, 105, 101, 32, 119, 97, 114, 116, 111, 197, 155, 99, 105, 32, 102, 117, 110, 107, 99, 106, 105, 58, 32, 120, 57, 32, 102, 117, 110, 107, 99, 106, 97, 44, 32, 120, 48, 46, 46, 32, 97, 114, 103, 117, 109, 101, 110, 116, 121, 44, 32, 120, 56, 32, 108, 105, 99, 122, 98, 97, 0
-.p2align 3
-Ltekst2282:
-    .quad 2817
-    .byte 95, 114, 95, 119, 121, 119, 111, 108, 97, 106, 58, 0
-.p2align 3
-Ltekst2283:
-    .quad 4865
-    .byte 32, 32, 32, 32, 116, 98, 110, 122, 32, 120, 57, 44, 32, 35, 48, 44, 32, 57, 102, 0
-.p2align 3
-Ltekst2284:
-    .quad 3585
-    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 57, 44, 32, 35, 52, 0
-.p2align 3
-Ltekst2285:
-    .quad 2817
-    .byte 32, 32, 32, 32, 98, 46, 108, 115, 32, 57, 102, 0
-.p2align 3
-Ltekst2286:
-    .quad 5633
-    .byte 32, 32, 32, 32, 97, 110, 100, 32, 120, 49, 48, 44, 32, 120, 49, 48, 44, 32, 35, 50, 53, 53, 0
-.p2align 3
-Ltekst2287:
-    .quad 3841
-    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 49, 48, 44, 32, 35, 54, 0
-.p2align 3
-Ltekst2288:
-    .quad 16641
-    .byte 32, 32, 32, 32, 47, 47, 32, 109, 101, 116, 111, 100, 97, 32, 122, 119, 105, 196, 133, 122, 97, 110, 97, 32, 122, 32, 111, 98, 105, 101, 107, 116, 101, 109, 58, 32, 111, 98, 105, 101, 107, 116, 32, 106, 97, 107, 111, 32, 112, 105, 101, 114, 119, 115, 122, 121, 32, 97, 114, 103, 117, 109, 101, 110, 116, 0
-.p2align 3
-Ltekst2289:
-    .quad 3585
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 55, 44, 32, 120, 54, 0
-.p2align 3
-Ltekst2290:
-    .quad 3585
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 54, 44, 32, 120, 53, 0
-.p2align 3
-Ltekst2291:
-    .quad 3585
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 53, 44, 32, 120, 52, 0
-.p2align 3
-Ltekst2292:
-    .quad 3585
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 52, 44, 32, 120, 51, 0
-.p2align 3
-Ltekst2293:
-    .quad 3585
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 51, 44, 32, 120, 50, 0
-.p2align 3
-Ltekst2294:
-    .quad 3585
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 50, 44, 32, 120, 49, 0
-.p2align 3
-Ltekst2295:
-    .quad 5377
-    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 48, 44, 32, 91, 120, 57, 44, 32, 35, 49, 54, 93, 0
-.p2align 3
-Ltekst2296:
-    .quad 5377
-    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 49, 48, 44, 32, 91, 120, 57, 44, 32, 35, 56, 93, 0
-.p2align 3
-Ltekst2297:
-    .quad 2561
-    .byte 32, 32, 32, 32, 98, 114, 32, 120, 49, 48, 0
-.p2align 3
-Ltekst2298:
-    .quad 3841
-    .byte 49, 58, 32, 32, 99, 109, 112, 32, 120, 49, 48, 44, 32, 35, 52, 0
-.p2align 3
-Ltekst2299:
-    .quad 8193
-    .byte 57, 58, 32, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 110, 105, 101, 95, 102, 117, 110, 107, 99, 106, 97, 64, 80, 65, 71, 69, 0
-.p2align 3
-Ltekst2300:
-    .quad 9729
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 110, 105, 101, 95, 102, 117, 110, 107, 99, 106, 97, 64, 80, 65, 71, 69, 79, 70, 70, 0
-.p2align 3
-Ltekst2301:
-    .quad 28417
-    .byte 47, 47, 32, 112, 111, 108, 101, 32, 111, 98, 105, 101, 107, 116, 117, 32, 106, 97, 107, 111, 32, 102, 117, 110, 107, 99, 106, 97, 58, 32, 120, 48, 32, 111, 98, 105, 101, 107, 116, 44, 32, 120, 49, 46, 46, 32, 97, 114, 103, 117, 109, 101, 110, 116, 121, 44, 32, 120, 57, 32, 102, 117, 110, 107, 99, 106, 97, 59, 32, 109, 101, 116, 111, 100, 97, 32, 40, 54, 41, 32, 100, 111, 115, 116, 97, 106, 101, 32, 111, 98, 105, 101, 107, 116, 44, 32, 122, 119, 121, 107, 197, 130, 97, 32, 40, 52, 41, 32, 110, 105, 101, 0
-.p2align 3
-Ltekst2302:
-    .quad 4097
-    .byte 95, 114, 95, 119, 121, 119, 111, 108, 97, 106, 95, 112, 111, 108, 101, 58, 0
-.p2align 3
-Ltekst2303:
-    .quad 2049
-    .byte 32, 32, 32, 32, 98, 32, 49, 102, 0
-.p2align 3
-Ltekst2304:
-    .quad 3841
-    .byte 50, 58, 32, 32, 99, 109, 112, 32, 120, 49, 48, 44, 32, 35, 52, 0
-.p2align 3
-Ltekst2305:
-    .quad 3585
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 44, 32, 120, 50, 0
-.p2align 3
-Ltekst2306:
-    .quad 3585
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 50, 44, 32, 120, 51, 0
-.p2align 3
-Ltekst2307:
-    .quad 3585
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 51, 44, 32, 120, 52, 0
-.p2align 3
-Ltekst2308:
-    .quad 3585
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 52, 44, 32, 120, 53, 0
-.p2align 3
-Ltekst2309:
-    .quad 3585
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 53, 44, 32, 120, 54, 0
-.p2align 3
-Ltekst2310:
-    .quad 3585
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 54, 44, 32, 120, 55, 0
-.p2align 3
-Ltekst2311:
-    .quad 5377
-    .byte 49, 58, 32, 32, 108, 100, 114, 32, 120, 49, 48, 44, 32, 91, 120, 57, 44, 32, 35, 56, 93, 0
-.p2align 3
-Ltekst2312:
-    .quad 15617
-    .byte 47, 47, 32, 68, 90, 73, 65, 68, 32, 90, 68, 90, 73, 65, 68, 90, 73, 65, 197, 129, 89, 32, 74, 69, 68, 69, 78, 32, 122, 109, 105, 101, 110, 110, 97, 40, 46, 46, 46, 41, 58, 32, 120, 57, 32, 107, 108, 97, 115, 97, 32, 40, 114, 111, 100, 122, 97, 106, 32, 55, 41, 0
-.p2align 3
-Ltekst2313:
-    .quad 4097
-    .byte 95, 114, 95, 110, 111, 119, 121, 95, 122, 95, 107, 108, 97, 115, 121, 58, 0
-.p2align 3
-Ltekst2314:
-    .quad 3841
-    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 49, 48, 44, 32, 35, 55, 0
-.p2align 3
-Ltekst2315:
-    .quad 5121
-    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 57, 44, 32, 91, 120, 57, 44, 32, 35, 56, 93, 0
-.p2align 3
-Ltekst2316:
-    .quad 2305
-    .byte 32, 32, 32, 32, 98, 114, 32, 120, 57, 0
-.p2align 3
-Ltekst2317:
-    .quad 7681
-    .byte 57, 58, 32, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 110, 105, 101, 95, 107, 108, 97, 115, 97, 64, 80, 65, 71, 69, 0
-.p2align 3
-Ltekst2318:
-    .quad 9217
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 110, 105, 101, 95, 107, 108, 97, 115, 97, 64, 80, 65, 71, 69, 79, 70, 70, 0
-.p2align 3
-Ltekst2319:
-    .quad 28673
-    .byte 47, 47, 32, 114, 122, 117, 99, 101, 110, 105, 101, 32, 119, 97, 114, 116, 111, 197, 155, 99, 105, 32, 120, 48, 58, 32, 100, 111, 32, 110, 97, 106, 98, 108, 105, 197, 188, 115, 122, 101, 103, 111, 32, 197, 129, 65, 80, 65, 78, 73, 65, 32, 40, 114, 101, 107, 111, 114, 100, 58, 32, 112, 111, 112, 114, 122, 101, 100, 110, 105, 44, 32, 115, 112, 44, 32, 120, 50, 57, 44, 32, 97, 100, 114, 101, 115, 41, 44, 32, 105, 110, 97, 99, 122, 101, 106, 32, 107, 111, 110, 105, 101, 99, 32, 112, 114, 111, 103, 114, 97, 109, 117, 0
-.p2align 3
-Ltekst2320:
-    .quad 2049
-    .byte 95, 114, 95, 114, 122, 117, 99, 58, 0
-.p2align 3
-Ltekst2321:
-    .quad 3841
-    .byte 32, 32, 32, 32, 99, 98, 122, 32, 120, 49, 48, 44, 32, 49, 102, 0
-.p2align 3
-Ltekst2322:
-    .quad 4609
-    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 49, 49, 44, 32, 91, 120, 49, 48, 93, 0
-.p2align 3
-Ltekst2323:
     .quad 5633
     .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 49, 49, 44, 32, 91, 120, 49, 48, 44, 32, 35, 56, 93, 0
 .p2align 3
-Ltekst2324:
+Ltekst1869:
+    .quad 7681
+    .byte 32, 32, 32, 32, 115, 116, 114, 32, 120, 49, 49, 44, 32, 91, 120, 57, 44, 32, 120, 49, 50, 44, 32, 108, 115, 108, 32, 35, 51, 93, 0
+.p2align 3
+Ltekst1870:
+    .quad 2049
+    .byte 32, 32, 32, 32, 98, 32, 52, 102, 0
+.p2align 3
+Ltekst1871:
+    .quad 6657
+    .byte 53, 58, 32, 32, 97, 100, 114, 112, 32, 120, 49, 51, 44, 32, 95, 114, 95, 100, 117, 122, 101, 64, 80, 65, 71, 69, 0
+.p2align 3
+Ltekst1872:
+    .quad 8449
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 51, 44, 32, 120, 49, 51, 44, 32, 95, 114, 95, 100, 117, 122, 101, 64, 80, 65, 71, 69, 79, 70, 70, 0
+.p2align 3
+Ltekst1873:
+    .quad 4609
+    .byte 54, 58, 32, 32, 108, 100, 114, 32, 120, 49, 48, 44, 32, 91, 120, 49, 51, 93, 0
+.p2align 3
+Ltekst1874:
+    .quad 4609
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 49, 49, 44, 32, 91, 120, 49, 48, 93, 0
+.p2align 3
+Ltekst1875:
+    .quad 9473
+    .byte 32, 32, 32, 32, 97, 110, 100, 32, 120, 49, 49, 44, 32, 120, 49, 49, 44, 32, 35, 48, 120, 51, 102, 102, 102, 102, 102, 102, 102, 102, 102, 102, 102, 102, 102, 102, 102, 0
+.p2align 3
+Ltekst1876:
     .quad 3841
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 115, 112, 44, 32, 120, 49, 49, 0
+    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 49, 49, 44, 32, 120, 48, 0
+.p2align 3
+Ltekst1877:
+    .quad 2817
+    .byte 32, 32, 32, 32, 98, 46, 104, 115, 32, 55, 102, 0
+.p2align 3
+Ltekst1878:
+    .quad 5121
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 51, 44, 32, 120, 49, 48, 44, 32, 35, 56, 0
+.p2align 3
+Ltekst1879:
+    .quad 2049
+    .byte 32, 32, 32, 32, 98, 32, 54, 98, 0
+.p2align 3
+Ltekst1880:
+    .quad 5633
+    .byte 55, 58, 32, 32, 108, 100, 114, 32, 120, 49, 49, 44, 32, 91, 120, 49, 48, 44, 32, 35, 56, 93, 0
+.p2align 3
+Ltekst1881:
+    .quad 4609
+    .byte 32, 32, 32, 32, 115, 116, 114, 32, 120, 49, 49, 44, 32, 91, 120, 49, 51, 93, 0
+.p2align 3
+Ltekst1882:
+    .quad 4353
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 48, 44, 32, 91, 120, 49, 48, 93, 0
+.p2align 3
+Ltekst1883:
+    .quad 8961
+    .byte 32, 32, 32, 32, 97, 110, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 35, 48, 120, 51, 102, 102, 102, 102, 102, 102, 102, 102, 102, 102, 102, 102, 102, 102, 102, 0
+.p2align 3
+Ltekst1884:
+    .quad 4353
+    .byte 52, 58, 32, 32, 115, 116, 114, 32, 120, 48, 44, 32, 91, 120, 49, 48, 93, 0
+.p2align 3
+Ltekst1885:
+    .quad 5633
+    .byte 32, 32, 32, 32, 115, 116, 114, 32, 120, 49, 48, 44, 32, 91, 115, 112, 44, 32, 35, 50, 52, 93, 0
+.p2align 3
+Ltekst1886:
+    .quad 4865
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 49, 48, 44, 32, 35, 56, 0
+.p2align 3
+Ltekst1887:
+    .quad 5377
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 49, 44, 32, 91, 115, 112, 44, 32, 35, 49, 54, 93, 0
+.p2align 3
+Ltekst1888:
+    .quad 4609
+    .byte 32, 32, 32, 32, 115, 117, 98, 32, 120, 49, 44, 32, 120, 49, 44, 32, 35, 56, 0
+.p2align 3
+Ltekst1889:
+    .quad 3329
+    .byte 32, 32, 32, 32, 98, 108, 32, 95, 98, 122, 101, 114, 111, 0
+.p2align 3
+Ltekst1890:
+    .quad 5633
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 49, 48, 44, 32, 91, 115, 112, 44, 32, 35, 50, 52, 93, 0
+.p2align 3
+Ltekst1891:
+    .quad 2049
+    .byte 32, 32, 32, 32, 98, 32, 56, 102, 0
+.p2align 3
+Ltekst1892:
+    .quad 6657
+    .byte 51, 58, 32, 32, 97, 100, 114, 112, 32, 120, 57, 44, 32, 95, 114, 95, 119, 111, 108, 110, 101, 64, 80, 65, 71, 69, 0
+.p2align 3
+Ltekst1893:
+    .quad 5121
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 49, 44, 32, 120, 49, 48, 44, 32, 120, 48, 0
+.p2align 3
+Ltekst1894:
+    .quad 4353
+    .byte 32, 32, 32, 32, 115, 116, 114, 32, 120, 49, 49, 44, 32, 91, 120, 57, 93, 0
+.p2align 3
+Ltekst1895:
+    .quad 4353
+    .byte 32, 32, 32, 32, 115, 116, 114, 32, 120, 48, 44, 32, 91, 120, 49, 48, 93, 0
+.p2align 3
+Ltekst1896:
+    .quad 7681
+    .byte 56, 58, 32, 32, 97, 100, 114, 112, 32, 120, 57, 44, 32, 95, 114, 95, 115, 116, 101, 114, 116, 97, 95, 111, 100, 64, 80, 65, 71, 69, 0
+.p2align 3
+Ltekst1897:
+    .quad 9217
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 57, 44, 32, 120, 57, 44, 32, 95, 114, 95, 115, 116, 101, 114, 116, 97, 95, 111, 100, 64, 80, 65, 71, 69, 79, 70, 70, 0
+.p2align 3
+Ltekst1898:
+    .quad 4097
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 57, 44, 32, 91, 120, 57, 93, 0
+.p2align 3
+Ltekst1899:
+    .quad 5121
+    .byte 32, 32, 32, 32, 115, 117, 98, 32, 120, 49, 49, 44, 32, 120, 49, 48, 44, 32, 120, 57, 0
+.p2align 3
+Ltekst1900:
+    .quad 5121
+    .byte 32, 32, 32, 32, 108, 115, 114, 32, 120, 49, 49, 44, 32, 120, 49, 49, 44, 32, 35, 51, 0
+.p2align 3
+Ltekst1901:
+    .quad 5121
+    .byte 32, 32, 32, 32, 108, 115, 114, 32, 120, 49, 50, 44, 32, 120, 49, 49, 44, 32, 35, 51, 0
+.p2align 3
+Ltekst1902:
+    .quad 5121
+    .byte 32, 32, 32, 32, 97, 110, 100, 32, 120, 49, 51, 44, 32, 120, 49, 49, 44, 32, 35, 55, 0
+.p2align 3
+Ltekst1903:
+    .quad 6657
+    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 49, 52, 44, 32, 95, 114, 95, 109, 97, 112, 97, 64, 80, 65, 71, 69, 0
+.p2align 3
+Ltekst1904:
+    .quad 8449
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 52, 44, 32, 120, 49, 52, 44, 32, 95, 114, 95, 109, 97, 112, 97, 64, 80, 65, 71, 69, 79, 70, 70, 0
+.p2align 3
+Ltekst1905:
+    .quad 4609
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 49, 52, 44, 32, 91, 120, 49, 52, 93, 0
+.p2align 3
+Ltekst1906:
+    .quad 6145
+    .byte 32, 32, 32, 32, 108, 100, 114, 98, 32, 119, 49, 53, 44, 32, 91, 120, 49, 52, 44, 32, 120, 49, 50, 93, 0
+.p2align 3
+Ltekst1907:
+    .quad 3841
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 119, 49, 54, 44, 32, 35, 49, 0
+.p2align 3
+Ltekst1908:
+    .quad 5377
+    .byte 32, 32, 32, 32, 108, 115, 108, 32, 119, 49, 54, 44, 32, 119, 49, 54, 44, 32, 119, 49, 51, 0
+.p2align 3
+Ltekst1909:
+    .quad 5377
+    .byte 32, 32, 32, 32, 111, 114, 114, 32, 119, 49, 53, 44, 32, 119, 49, 53, 44, 32, 119, 49, 54, 0
+.p2align 3
+Ltekst1910:
+    .quad 6145
+    .byte 32, 32, 32, 32, 115, 116, 114, 98, 32, 119, 49, 53, 44, 32, 91, 120, 49, 52, 44, 32, 120, 49, 50, 93, 0
+.p2align 3
+Ltekst1911:
+    .quad 6913
+    .byte 32, 32, 32, 32, 108, 100, 112, 32, 120, 50, 57, 44, 32, 120, 51, 48, 44, 32, 91, 115, 112, 93, 44, 32, 35, 51, 50, 0
+.p2align 3
+Ltekst1912:
+    .quad 1793
+    .byte 32, 32, 32, 32, 114, 101, 116, 0
+.p2align 3
+Ltekst1913:
+    .quad 27393
+    .byte 47, 47, 32, 112, 105, 101, 114, 119, 115, 122, 121, 32, 112, 114, 122, 121, 100, 122, 105, 97, 197, 130, 58, 32, 115, 116, 101, 114, 116, 97, 32, 51, 50, 32, 71, 66, 44, 32, 109, 97, 112, 97, 32, 98, 105, 116, 111, 119, 97, 32, 53, 49, 50, 32, 77, 66, 44, 32, 115, 116, 111, 115, 32, 122, 97, 122, 110, 97, 99, 122, 97, 110, 105, 97, 32, 49, 32, 71, 66, 32, 40, 112, 97, 109, 105, 196, 153, 196, 135, 32, 119, 105, 114, 116, 117, 97, 108, 110, 97, 32, 122, 32, 109, 109, 97, 112, 41, 0
+.p2align 3
+Ltekst1914:
+    .quad 4097
+    .byte 95, 114, 95, 115, 116, 101, 114, 116, 97, 95, 115, 116, 97, 114, 116, 58, 0
+.p2align 3
+Ltekst1915:
+    .quad 7425
+    .byte 32, 32, 32, 32, 115, 116, 112, 32, 120, 50, 57, 44, 32, 120, 51, 48, 44, 32, 91, 115, 112, 44, 32, 35, 45, 49, 54, 93, 33, 0
+.p2align 3
+Ltekst1916:
+    .quad 6145
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 35, 51, 52, 51, 53, 57, 55, 51, 56, 51, 54, 56, 0
+.p2align 3
+Ltekst1917:
+    .quad 3585
+    .byte 32, 32, 32, 32, 98, 108, 32, 95, 114, 95, 109, 109, 97, 112, 0
+.p2align 3
+Ltekst1918:
+    .quad 7681
+    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 57, 44, 32, 95, 114, 95, 115, 116, 101, 114, 116, 97, 95, 111, 100, 64, 80, 65, 71, 69, 0
+.p2align 3
+Ltekst1919:
+    .quad 4097
+    .byte 32, 32, 32, 32, 115, 116, 114, 32, 120, 48, 44, 32, 91, 120, 57, 93, 0
+.p2align 3
+Ltekst1920:
+    .quad 5633
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 35, 53, 51, 54, 56, 55, 48, 57, 49, 50, 0
+.p2align 3
+Ltekst1921:
+    .quad 6401
+    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 57, 44, 32, 95, 114, 95, 109, 97, 112, 97, 64, 80, 65, 71, 69, 0
+.p2align 3
+Ltekst1922:
+    .quad 7937
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 57, 44, 32, 120, 57, 44, 32, 95, 114, 95, 109, 97, 112, 97, 64, 80, 65, 71, 69, 79, 70, 70, 0
+.p2align 3
+Ltekst1923:
+    .quad 5889
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 35, 49, 48, 55, 51, 55, 52, 49, 56, 50, 52, 0
+.p2align 3
+Ltekst1924:
+    .quad 7169
+    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 57, 44, 32, 95, 114, 95, 115, 116, 111, 115, 95, 103, 99, 64, 80, 65, 71, 69, 0
+.p2align 3
+Ltekst1925:
+    .quad 8705
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 57, 44, 32, 120, 57, 44, 32, 95, 114, 95, 115, 116, 111, 115, 95, 103, 99, 64, 80, 65, 71, 69, 79, 70, 70, 0
+.p2align 3
+Ltekst1926:
+    .quad 14849
+    .byte 32, 32, 32, 32, 47, 47, 32, 70, 69, 82, 68, 69, 75, 95, 71, 67, 95, 83, 84, 82, 69, 83, 83, 58, 32, 111, 100, 197, 155, 109, 105, 101, 99, 97, 110, 105, 101, 32, 99, 111, 32, 52, 32, 75, 66, 32, 40, 100, 111, 32, 116, 101, 115, 116, 195, 179, 119, 41, 0
+.p2align 3
+Ltekst1927:
+    .quad 6657
+    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 115, 116, 114, 101, 115, 64, 80, 65, 71, 69, 0
+.p2align 3
+Ltekst1928:
+    .quad 8193
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 115, 116, 114, 101, 115, 64, 80, 65, 71, 69, 79, 70, 70, 0
+.p2align 3
+Ltekst1929:
+    .quad 4609
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 35, 56, 0
+.p2align 3
+Ltekst1930:
+    .quad 3585
+    .byte 32, 32, 32, 32, 98, 108, 32, 95, 103, 101, 116, 101, 110, 118, 0
+.p2align 3
+Ltekst1931:
+    .quad 3585
+    .byte 32, 32, 32, 32, 99, 98, 122, 32, 120, 48, 44, 32, 49, 102, 0
+.p2align 3
+Ltekst1932:
+    .quad 4609
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 48, 44, 32, 35, 52, 48, 57, 54, 0
+.p2align 3
+Ltekst1933:
+    .quad 7169
+    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 57, 44, 32, 95, 114, 95, 103, 99, 95, 112, 114, 111, 103, 64, 80, 65, 71, 69, 0
+.p2align 3
+Ltekst1934:
+    .quad 8705
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 57, 44, 32, 120, 57, 44, 32, 95, 114, 95, 103, 99, 95, 112, 114, 111, 103, 64, 80, 65, 71, 69, 79, 70, 70, 0
+.p2align 3
+Ltekst1935:
+    .quad 6913
+    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 57, 44, 32, 95, 114, 95, 103, 99, 95, 109, 105, 110, 64, 80, 65, 71, 69, 0
+.p2align 3
+Ltekst1936:
+    .quad 8449
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 57, 44, 32, 120, 57, 44, 32, 95, 114, 95, 103, 99, 95, 109, 105, 110, 64, 80, 65, 71, 69, 79, 70, 70, 0
+.p2align 3
+Ltekst1937:
+    .quad 6913
+    .byte 49, 58, 32, 32, 108, 100, 112, 32, 120, 50, 57, 44, 32, 120, 51, 48, 44, 32, 91, 115, 112, 93, 44, 32, 35, 49, 54, 0
+.p2align 3
+Ltekst1938:
+    .quad 2049
+    .byte 95, 114, 95, 109, 109, 97, 112, 58, 0
+.p2align 3
+Ltekst1939:
+    .quad 3585
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 44, 32, 120, 48, 0
+.p2align 3
+Ltekst1940:
+    .quad 3585
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 35, 48, 0
+.p2align 3
+Ltekst1941:
+    .quad 3585
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 50, 44, 32, 35, 51, 0
+.p2align 3
+Ltekst1942:
+    .quad 4865
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 51, 44, 32, 35, 48, 120, 49, 48, 48, 50, 0
+.p2align 3
+Ltekst1943:
+    .quad 3841
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 52, 44, 32, 35, 45, 49, 0
+.p2align 3
+Ltekst1944:
+    .quad 3585
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 53, 44, 32, 35, 48, 0
+.p2align 3
+Ltekst1945:
+    .quad 3073
+    .byte 32, 32, 32, 32, 98, 108, 32, 95, 109, 109, 97, 112, 0
+.p2align 3
+Ltekst1946:
+    .quad 6913
+    .byte 32, 32, 32, 32, 108, 100, 112, 32, 120, 50, 57, 44, 32, 120, 51, 48, 44, 32, 91, 115, 112, 93, 44, 32, 35, 49, 54, 0
+.p2align 3
+Ltekst1947:
+    .quad 25857
+    .byte 47, 47, 32, 111, 100, 197, 155, 109, 105, 101, 99, 97, 110, 105, 101, 59, 32, 114, 101, 106, 101, 115, 116, 114, 121, 32, 120, 49, 57, 45, 120, 50, 56, 32, 119, 111, 197, 130, 97, 106, 196, 133, 99, 101, 103, 111, 32, 108, 196, 133, 100, 117, 106, 196, 133, 32, 110, 97, 32, 115, 116, 111, 115, 105, 101, 32, 105, 32, 115, 196, 133, 32, 112, 114, 122, 101, 103, 108, 196, 133, 100, 97, 110, 101, 32, 106, 97, 107, 32, 114, 101, 115, 122, 116, 97, 32, 115, 116, 111, 115, 117, 0
+.p2align 3
+Ltekst1948:
+    .quad 1537
+    .byte 95, 114, 95, 103, 99, 58, 0
+.p2align 3
+Ltekst1949:
+    .quad 7681
+    .byte 32, 32, 32, 32, 115, 116, 112, 32, 120, 50, 57, 44, 32, 120, 51, 48, 44, 32, 91, 115, 112, 44, 32, 35, 45, 49, 49, 50, 93, 33, 0
+.p2align 3
+Ltekst1950:
+    .quad 6913
+    .byte 32, 32, 32, 32, 115, 116, 112, 32, 120, 49, 57, 44, 32, 120, 50, 48, 44, 32, 91, 115, 112, 44, 32, 35, 49, 54, 93, 0
+.p2align 3
+Ltekst1951:
+    .quad 6913
+    .byte 32, 32, 32, 32, 115, 116, 112, 32, 120, 50, 49, 44, 32, 120, 50, 50, 44, 32, 91, 115, 112, 44, 32, 35, 51, 50, 93, 0
+.p2align 3
+Ltekst1952:
+    .quad 6913
+    .byte 32, 32, 32, 32, 115, 116, 112, 32, 120, 50, 51, 44, 32, 120, 50, 52, 44, 32, 91, 115, 112, 44, 32, 35, 52, 56, 93, 0
+.p2align 3
+Ltekst1953:
+    .quad 6913
+    .byte 32, 32, 32, 32, 115, 116, 112, 32, 120, 50, 53, 44, 32, 120, 50, 54, 44, 32, 91, 115, 112, 44, 32, 35, 54, 52, 93, 0
+.p2align 3
+Ltekst1954:
+    .quad 6913
+    .byte 32, 32, 32, 32, 115, 116, 112, 32, 120, 50, 55, 44, 32, 120, 50, 56, 44, 32, 91, 115, 112, 44, 32, 35, 56, 48, 93, 0
+.p2align 3
+Ltekst1955:
+    .quad 4353
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 49, 57, 44, 32, 91, 120, 57, 93, 0
+.p2align 3
+Ltekst1956:
+    .quad 4353
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 50, 48, 44, 32, 91, 120, 57, 93, 0
+.p2align 3
+Ltekst1957:
+    .quad 4353
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 50, 49, 44, 32, 91, 120, 57, 93, 0
+.p2align 3
+Ltekst1958:
+    .quad 4353
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 50, 50, 44, 32, 91, 120, 57, 93, 0
+.p2align 3
+Ltekst1959:
+    .quad 4097
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 50, 51, 44, 32, 120, 50, 50, 0
+.p2align 3
+Ltekst1960:
+    .quad 3585
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 115, 112, 0
+.p2align 3
+Ltekst1961:
+    .quad 7425
+    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 49, 44, 32, 95, 114, 95, 115, 116, 111, 115, 95, 100, 110, 111, 64, 80, 65, 71, 69, 0
+.p2align 3
+Ltekst1962:
+    .quad 8961
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 44, 32, 120, 49, 44, 32, 95, 114, 95, 115, 116, 111, 115, 95, 100, 110, 111, 64, 80, 65, 71, 69, 79, 70, 70, 0
+.p2align 3
+Ltekst1963:
+    .quad 4097
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 49, 44, 32, 91, 120, 49, 93, 0
+.p2align 3
+Ltekst1964:
+    .quad 4865
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 44, 32, 120, 49, 44, 32, 35, 49, 54, 0
+.p2align 3
+Ltekst1965:
+    .quad 4865
+    .byte 32, 32, 32, 32, 98, 108, 32, 95, 114, 95, 103, 99, 95, 122, 97, 107, 114, 101, 115, 0
+.p2align 3
+Ltekst1966:
+    .quad 6657
+    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 95, 114, 95, 119, 111, 108, 110, 101, 64, 80, 65, 71, 69, 0
+.p2align 3
+Ltekst1967:
+    .quad 8193
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 95, 114, 95, 119, 111, 108, 110, 101, 64, 80, 65, 71, 69, 79, 70, 70, 0
+.p2align 3
+Ltekst1968:
+    .quad 7169
+    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 49, 44, 32, 95, 114, 95, 100, 97, 110, 101, 95, 100, 111, 64, 80, 65, 71, 69, 0
+.p2align 3
+Ltekst1969:
+    .quad 8705
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 44, 32, 120, 49, 44, 32, 95, 114, 95, 100, 97, 110, 101, 95, 100, 111, 64, 80, 65, 71, 69, 79, 70, 70, 0
+.p2align 3
+Ltekst1970:
+    .quad 4097
+    .byte 49, 58, 32, 32, 99, 109, 112, 32, 120, 50, 51, 44, 32, 120, 50, 50, 0
+.p2align 3
+Ltekst1971:
+    .quad 2817
+    .byte 32, 32, 32, 32, 98, 46, 101, 113, 32, 51, 102, 0
+.p2align 3
+Ltekst1972:
+    .quad 5889
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 48, 44, 32, 91, 120, 50, 51, 44, 32, 35, 45, 56, 93, 33, 0
+.p2align 3
+Ltekst1973:
+    .quad 4353
+    .byte 32, 32, 32, 32, 108, 100, 114, 98, 32, 119, 57, 44, 32, 91, 120, 48, 93, 0
+.p2align 3
+Ltekst1974:
+    .quad 3585
+    .byte 32, 32, 32, 32, 99, 109, 112, 32, 119, 57, 44, 32, 35, 49, 0
+.p2align 3
+Ltekst1975:
+    .quad 2817
+    .byte 32, 32, 32, 32, 98, 46, 101, 113, 32, 49, 98, 0
+.p2align 3
+Ltekst1976:
+    .quad 3585
+    .byte 32, 32, 32, 32, 99, 109, 112, 32, 119, 57, 44, 32, 35, 56, 0
+.p2align 3
+Ltekst1977:
+    .quad 5377
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 49, 44, 32, 91, 120, 48, 44, 32, 35, 45, 56, 93, 0
+.p2align 3
+Ltekst1978:
+    .quad 8961
+    .byte 32, 32, 32, 32, 97, 110, 100, 32, 120, 49, 44, 32, 120, 49, 44, 32, 35, 48, 120, 51, 102, 102, 102, 102, 102, 102, 102, 102, 102, 102, 102, 102, 102, 102, 102, 0
+.p2align 3
+Ltekst1979:
+    .quad 4609
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 44, 32, 120, 48, 44, 32, 120, 49, 0
+.p2align 3
+Ltekst1980:
+    .quad 2049
+    .byte 32, 32, 32, 32, 98, 32, 49, 98, 0
+.p2align 3
+Ltekst1981:
+    .quad 6913
+    .byte 51, 58, 32, 32, 97, 100, 114, 112, 32, 120, 50, 54, 44, 32, 95, 114, 95, 108, 105, 115, 116, 121, 64, 80, 65, 71, 69, 0
+.p2align 3
+Ltekst1982:
+    .quad 8705
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 50, 54, 44, 32, 120, 50, 54, 44, 32, 95, 114, 95, 108, 105, 115, 116, 121, 64, 80, 65, 71, 69, 79, 70, 70, 0
+.p2align 3
+Ltekst1983:
+    .quad 6657
+    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 50, 55, 44, 32, 95, 114, 95, 100, 117, 122, 101, 64, 80, 65, 71, 69, 0
+.p2align 3
+Ltekst1984:
+    .quad 8449
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 50, 55, 44, 32, 120, 50, 55, 44, 32, 95, 114, 95, 100, 117, 122, 101, 64, 80, 65, 71, 69, 79, 70, 70, 0
+.p2align 3
+Ltekst1985:
+    .quad 4609
+    .byte 32, 32, 32, 32, 115, 116, 114, 32, 120, 122, 114, 44, 32, 91, 120, 50, 55, 93, 0
+.p2align 3
+Ltekst1986:
+    .quad 3841
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 120, 50, 54, 0
+.p2align 3
+Ltekst1987:
+    .quad 4353
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 44, 32, 35, 52, 49, 48, 52, 0
+.p2align 3
+Ltekst1988:
+    .quad 4097
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 50, 52, 44, 32, 120, 49, 57, 0
+.p2align 3
+Ltekst1989:
+    .quad 3841
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 50, 53, 44, 32, 35, 48, 0
+.p2align 3
+Ltekst1990:
+    .quad 4097
+    .byte 52, 58, 32, 32, 99, 109, 112, 32, 120, 50, 52, 44, 32, 120, 50, 48, 0
+.p2align 3
+Ltekst1991:
+    .quad 2817
+    .byte 32, 32, 32, 32, 98, 46, 104, 115, 32, 57, 102, 0
+.p2align 3
+Ltekst1992:
+    .quad 4353
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 57, 44, 32, 91, 120, 50, 52, 93, 0
+.p2align 3
+Ltekst1993:
+    .quad 9217
+    .byte 32, 32, 32, 32, 97, 110, 100, 32, 120, 49, 48, 44, 32, 120, 57, 44, 32, 35, 48, 120, 51, 102, 102, 102, 102, 102, 102, 102, 102, 102, 102, 102, 102, 102, 102, 102, 0
+.p2align 3
+Ltekst1994:
+    .quad 5121
+    .byte 32, 32, 32, 32, 116, 98, 110, 122, 32, 120, 57, 44, 32, 35, 54, 51, 44, 32, 53, 102, 0
+.p2align 3
+Ltekst1995:
+    .quad 9473
+    .byte 32, 32, 32, 32, 111, 114, 114, 32, 120, 49, 49, 44, 32, 120, 49, 48, 44, 32, 35, 48, 120, 52, 48, 48, 48, 48, 48, 48, 48, 48, 48, 48, 48, 48, 48, 48, 48, 0
+.p2align 3
+Ltekst1996:
+    .quad 4609
+    .byte 32, 32, 32, 32, 115, 116, 114, 32, 120, 49, 49, 44, 32, 91, 120, 50, 52, 93, 0
+.p2align 3
+Ltekst1997:
+    .quad 5377
+    .byte 32, 32, 32, 32, 115, 117, 98, 32, 120, 49, 49, 44, 32, 120, 50, 52, 44, 32, 120, 49, 57, 0
+.p2align 3
+Ltekst1998:
+    .quad 6145
+    .byte 32, 32, 32, 32, 108, 100, 114, 98, 32, 119, 49, 52, 44, 32, 91, 120, 50, 49, 44, 32, 120, 49, 50, 93, 0
+.p2align 3
+Ltekst1999:
+    .quad 3841
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 119, 49, 53, 44, 32, 35, 49, 0
+.p2align 3
+Ltekst2000:
+    .quad 5377
+    .byte 32, 32, 32, 32, 108, 115, 108, 32, 119, 49, 53, 44, 32, 119, 49, 53, 44, 32, 119, 49, 51, 0
+.p2align 3
+Ltekst2001:
+    .quad 5377
+    .byte 32, 32, 32, 32, 98, 105, 99, 32, 119, 49, 52, 44, 32, 119, 49, 52, 44, 32, 119, 49, 53, 0
+.p2align 3
+Ltekst2002:
+    .quad 6145
+    .byte 32, 32, 32, 32, 115, 116, 114, 98, 32, 119, 49, 52, 44, 32, 91, 120, 50, 49, 44, 32, 120, 49, 50, 93, 0
+.p2align 3
+Ltekst2003:
+    .quad 4609
+    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 49, 48, 44, 32, 35, 52, 48, 57, 54, 0
+.p2align 3
+Ltekst2004:
+    .quad 2817
+    .byte 32, 32, 32, 32, 98, 46, 104, 105, 32, 54, 102, 0
+.p2align 3
+Ltekst2005:
+    .quad 5121
+    .byte 32, 32, 32, 32, 108, 115, 114, 32, 120, 49, 50, 44, 32, 120, 49, 48, 44, 32, 35, 51, 0
+.p2align 3
+Ltekst2006:
+    .quad 7937
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 49, 51, 44, 32, 91, 120, 50, 54, 44, 32, 120, 49, 50, 44, 32, 108, 115, 108, 32, 35, 51, 93, 0
+.p2align 3
+Ltekst2007:
+    .quad 5633
+    .byte 32, 32, 32, 32, 115, 116, 114, 32, 120, 49, 51, 44, 32, 91, 120, 50, 52, 44, 32, 35, 56, 93, 0
+.p2align 3
+Ltekst2008:
+    .quad 7937
+    .byte 32, 32, 32, 32, 115, 116, 114, 32, 120, 50, 52, 44, 32, 91, 120, 50, 54, 44, 32, 120, 49, 50, 44, 32, 108, 115, 108, 32, 35, 51, 93, 0
+.p2align 3
+Ltekst2009:
+    .quad 2049
+    .byte 32, 32, 32, 32, 98, 32, 55, 102, 0
+.p2align 3
+Ltekst2010:
+    .quad 4609
+    .byte 54, 58, 32, 32, 108, 100, 114, 32, 120, 49, 51, 44, 32, 91, 120, 50, 55, 93, 0
+.p2align 3
+Ltekst2011:
+    .quad 4609
+    .byte 32, 32, 32, 32, 115, 116, 114, 32, 120, 50, 52, 44, 32, 91, 120, 50, 55, 93, 0
+.p2align 3
+Ltekst2012:
+    .quad 8961
+    .byte 53, 58, 32, 32, 97, 110, 100, 32, 120, 57, 44, 32, 120, 57, 44, 32, 35, 48, 120, 55, 102, 102, 102, 102, 102, 102, 102, 102, 102, 102, 102, 102, 102, 102, 102, 0
+.p2align 3
+Ltekst2013:
+    .quad 4353
+    .byte 32, 32, 32, 32, 115, 116, 114, 32, 120, 57, 44, 32, 91, 120, 50, 52, 93, 0
+.p2align 3
+Ltekst2014:
+    .quad 5377
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 50, 53, 44, 32, 120, 50, 53, 44, 32, 120, 49, 48, 0
+.p2align 3
+Ltekst2015:
+    .quad 5377
+    .byte 55, 58, 32, 32, 97, 100, 100, 32, 120, 50, 52, 44, 32, 120, 50, 52, 44, 32, 120, 49, 48, 0
+.p2align 3
+Ltekst2016:
+    .quad 2049
+    .byte 32, 32, 32, 32, 98, 32, 52, 98, 0
+.p2align 3
+Ltekst2017:
+    .quad 5121
+    .byte 57, 58, 32, 32, 108, 115, 108, 32, 120, 50, 53, 44, 32, 120, 50, 53, 44, 32, 35, 49, 0
+.p2align 3
+Ltekst2018:
+    .quad 3841
+    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 50, 53, 44, 32, 120, 57, 0
+.p2align 3
+Ltekst2019:
+    .quad 6401
+    .byte 32, 32, 32, 32, 99, 115, 101, 108, 32, 120, 50, 53, 44, 32, 120, 50, 53, 44, 32, 120, 57, 44, 32, 104, 105, 0
+.p2align 3
+Ltekst2020:
+    .quad 17665
+    .byte 32, 32, 32, 32, 47, 47, 32, 116, 114, 121, 98, 32, 115, 116, 114, 101, 115, 117, 32, 40, 112, 114, 195, 179, 103, 32, 109, 105, 110, 105, 109, 97, 108, 110, 121, 32, 112, 111, 110, 105, 197, 188, 101, 106, 32, 54, 52, 32, 77, 66, 41, 58, 32, 122, 97, 119, 115, 122, 101, 32, 109, 105, 110, 105, 109, 97, 108, 110, 121, 0
+.p2align 3
+Ltekst2021:
+    .quad 5633
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 48, 44, 32, 35, 54, 55, 49, 48, 56, 56, 54, 52, 0
+.p2align 3
+Ltekst2022:
+    .quad 3841
+    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 57, 44, 32, 120, 49, 48, 0
+.p2align 3
+Ltekst2023:
+    .quad 6401
+    .byte 32, 32, 32, 32, 99, 115, 101, 108, 32, 120, 50, 53, 44, 32, 120, 57, 44, 32, 120, 50, 53, 44, 32, 108, 111, 0
+.p2align 3
+Ltekst2024:
+    .quad 4353
+    .byte 32, 32, 32, 32, 115, 116, 114, 32, 120, 50, 53, 44, 32, 91, 120, 57, 93, 0
+.p2align 3
+Ltekst2025:
+    .quad 7937
+    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 57, 44, 32, 95, 114, 95, 103, 99, 95, 108, 105, 99, 122, 110, 105, 107, 64, 80, 65, 71, 69, 0
+.p2align 3
+Ltekst2026:
+    .quad 4353
+    .byte 32, 32, 32, 32, 115, 116, 114, 32, 120, 122, 114, 44, 32, 91, 120, 57, 93, 0
+.p2align 3
+Ltekst2027:
+    .quad 6913
+    .byte 32, 32, 32, 32, 108, 100, 112, 32, 120, 50, 55, 44, 32, 120, 50, 56, 44, 32, 91, 115, 112, 44, 32, 35, 56, 48, 93, 0
+.p2align 3
+Ltekst2028:
+    .quad 6913
+    .byte 32, 32, 32, 32, 108, 100, 112, 32, 120, 50, 53, 44, 32, 120, 50, 54, 44, 32, 91, 115, 112, 44, 32, 35, 54, 52, 93, 0
+.p2align 3
+Ltekst2029:
+    .quad 6913
+    .byte 32, 32, 32, 32, 108, 100, 112, 32, 120, 50, 51, 44, 32, 120, 50, 52, 44, 32, 91, 115, 112, 44, 32, 35, 52, 56, 93, 0
+.p2align 3
+Ltekst2030:
+    .quad 6913
+    .byte 32, 32, 32, 32, 108, 100, 112, 32, 120, 50, 49, 44, 32, 120, 50, 50, 44, 32, 91, 115, 112, 44, 32, 35, 51, 50, 93, 0
+.p2align 3
+Ltekst2031:
+    .quad 6913
+    .byte 32, 32, 32, 32, 108, 100, 112, 32, 120, 49, 57, 44, 32, 120, 50, 48, 44, 32, 91, 115, 112, 44, 32, 35, 49, 54, 93, 0
+.p2align 3
+Ltekst2032:
+    .quad 7169
+    .byte 32, 32, 32, 32, 108, 100, 112, 32, 120, 50, 57, 44, 32, 120, 51, 48, 44, 32, 91, 115, 112, 93, 44, 32, 35, 49, 49, 50, 0
+.p2align 3
+Ltekst2033:
+    .quad 28161
+    .byte 47, 47, 32, 112, 114, 122, 101, 103, 108, 196, 133, 100, 32, 115, 197, 130, 195, 179, 119, 32, 91, 120, 48, 44, 32, 120, 49, 41, 58, 32, 119, 115, 107, 97, 197, 186, 110, 105, 107, 32, 110, 97, 32, 112, 111, 99, 122, 196, 133, 116, 101, 107, 32, 111, 98, 105, 101, 107, 116, 117, 32, 110, 97, 32, 115, 116, 101, 114, 99, 105, 101, 32, 45, 62, 32, 122, 97, 122, 110, 97, 99, 122, 32, 105, 32, 110, 97, 32, 115, 116, 111, 115, 32, 122, 97, 122, 110, 97, 99, 122, 97, 110, 105, 97, 32, 40, 120, 50, 51, 41, 0
+.p2align 3
+Ltekst2034:
+    .quad 3329
+    .byte 95, 114, 95, 103, 99, 95, 122, 97, 107, 114, 101, 115, 58, 0
+.p2align 3
+Ltekst2035:
+    .quad 3585
+    .byte 49, 58, 32, 32, 99, 109, 112, 32, 120, 48, 44, 32, 120, 49, 0
+.p2align 3
+Ltekst2036:
+    .quad 5121
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 57, 44, 32, 91, 120, 48, 93, 44, 32, 35, 56, 0
+.p2align 3
+Ltekst2037:
+    .quad 3585
+    .byte 32, 32, 32, 32, 116, 115, 116, 32, 120, 57, 44, 32, 35, 55, 0
+.p2align 3
+Ltekst2038:
+    .quad 2817
+    .byte 32, 32, 32, 32, 98, 46, 110, 101, 32, 49, 98, 0
+.p2align 3
+Ltekst2039:
+    .quad 4865
+    .byte 32, 32, 32, 32, 115, 117, 98, 32, 120, 49, 48, 44, 32, 120, 57, 44, 32, 35, 56, 0
+.p2align 3
+Ltekst2040:
+    .quad 4097
+    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 49, 48, 44, 32, 120, 49, 57, 0
+.p2align 3
+Ltekst2041:
+    .quad 2817
+    .byte 32, 32, 32, 32, 98, 46, 108, 111, 32, 49, 98, 0
+.p2align 3
+Ltekst2042:
+    .quad 4097
+    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 49, 48, 44, 32, 120, 50, 48, 0
+.p2align 3
+Ltekst2043:
+    .quad 2817
+    .byte 32, 32, 32, 32, 98, 46, 104, 115, 32, 49, 98, 0
+.p2align 3
+Ltekst2044:
+    .quad 5377
+    .byte 32, 32, 32, 32, 115, 117, 98, 32, 120, 49, 49, 44, 32, 120, 49, 48, 44, 32, 120, 49, 57, 0
+.p2align 3
+Ltekst2045:
+    .quad 5377
+    .byte 32, 32, 32, 32, 108, 115, 114, 32, 119, 49, 52, 44, 32, 119, 49, 52, 44, 32, 119, 49, 51, 0
+.p2align 3
+Ltekst2046:
+    .quad 4865
+    .byte 32, 32, 32, 32, 116, 98, 122, 32, 119, 49, 52, 44, 32, 35, 48, 44, 32, 49, 98, 0
+.p2align 3
+Ltekst2047:
+    .quad 4609
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 49, 53, 44, 32, 91, 120, 49, 48, 93, 0
+.p2align 3
+Ltekst2048:
+    .quad 5377
+    .byte 32, 32, 32, 32, 116, 98, 110, 122, 32, 120, 49, 53, 44, 32, 35, 54, 51, 44, 32, 49, 98, 0
+.p2align 3
+Ltekst2049:
+    .quad 9473
+    .byte 32, 32, 32, 32, 111, 114, 114, 32, 120, 49, 53, 44, 32, 120, 49, 53, 44, 32, 35, 48, 120, 56, 48, 48, 48, 48, 48, 48, 48, 48, 48, 48, 48, 48, 48, 48, 48, 0
+.p2align 3
+Ltekst2050:
+    .quad 4609
+    .byte 32, 32, 32, 32, 115, 116, 114, 32, 120, 49, 53, 44, 32, 91, 120, 49, 48, 93, 0
+.p2align 3
+Ltekst2051:
+    .quad 5377
+    .byte 32, 32, 32, 32, 115, 116, 114, 32, 120, 57, 44, 32, 91, 120, 50, 51, 93, 44, 32, 35, 56, 0
+.p2align 3
+Ltekst2052:
+    .quad 1793
+    .byte 57, 58, 32, 32, 114, 101, 116, 0
+.p2align 3
+Ltekst2053:
+    .quad 12801
+    .byte 47, 47, 32, 107, 111, 112, 105, 111, 119, 97, 110, 105, 101, 32, 98, 97, 106, 116, 195, 179, 119, 58, 32, 120, 48, 32, 100, 111, 107, 196, 133, 100, 44, 32, 120, 49, 32, 115, 107, 196, 133, 100, 44, 32, 120, 50, 32, 105, 108, 101, 0
+.p2align 3
+Ltekst2054:
+    .quad 2561
+    .byte 95, 114, 95, 107, 111, 112, 105, 117, 106, 58, 0
+.p2align 3
+Ltekst2055:
+    .quad 3585
+    .byte 32, 32, 32, 32, 99, 98, 122, 32, 120, 50, 44, 32, 50, 102, 0
+.p2align 3
+Ltekst2056:
+    .quad 5377
+    .byte 49, 58, 32, 32, 108, 100, 114, 98, 32, 119, 57, 44, 32, 91, 120, 49, 93, 44, 32, 35, 49, 0
+.p2align 3
+Ltekst2057:
+    .quad 5377
+    .byte 32, 32, 32, 32, 115, 116, 114, 98, 32, 119, 57, 44, 32, 91, 120, 48, 93, 44, 32, 35, 49, 0
+.p2align 3
+Ltekst2058:
+    .quad 4865
+    .byte 32, 32, 32, 32, 115, 117, 98, 115, 32, 120, 50, 44, 32, 120, 50, 44, 32, 35, 49, 0
+.p2align 3
+Ltekst2059:
+    .quad 1793
+    .byte 50, 58, 32, 32, 114, 101, 116, 0
+.p2align 3
+Ltekst2060:
+    .quad 21761
+    .byte 47, 47, 32, 110, 111, 119, 121, 32, 116, 101, 107, 115, 116, 58, 32, 120, 48, 32, 61, 32, 98, 97, 106, 116, 121, 44, 32, 120, 49, 32, 61, 32, 100, 197, 130, 117, 103, 111, 197, 155, 196, 135, 32, 45, 62, 32, 120, 48, 32, 61, 32, 111, 98, 105, 101, 107, 116, 32, 40, 110, 97, 103, 197, 130, 195, 179, 119, 101, 107, 44, 32, 98, 97, 106, 116, 121, 44, 32, 98, 97, 106, 116, 32, 48, 41, 0
+.p2align 3
+Ltekst2061:
+    .quad 3585
+    .byte 95, 114, 95, 110, 111, 119, 121, 95, 116, 101, 107, 115, 116, 58, 0
+.p2align 3
+Ltekst2062:
+    .quad 3841
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 57, 44, 32, 120, 48, 0
+.p2align 3
+Ltekst2063:
+    .quad 3841
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 50, 48, 44, 32, 120, 49, 0
+.p2align 3
+Ltekst2064:
+    .quad 4609
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 49, 44, 32, 35, 57, 0
+.p2align 3
+Ltekst2065:
+    .quad 4865
+    .byte 32, 32, 32, 32, 98, 108, 32, 95, 114, 95, 112, 114, 122, 121, 100, 122, 105, 101, 108, 0
+.p2align 3
+Ltekst2066:
+    .quad 4865
+    .byte 32, 32, 32, 32, 108, 115, 108, 32, 120, 57, 44, 32, 120, 50, 48, 44, 32, 35, 56, 0
+.p2align 3
+Ltekst2067:
+    .quad 4609
+    .byte 32, 32, 32, 32, 111, 114, 114, 32, 120, 57, 44, 32, 120, 57, 44, 32, 35, 49, 0
+.p2align 3
+Ltekst2068:
+    .quad 4097
+    .byte 32, 32, 32, 32, 115, 116, 114, 32, 120, 57, 44, 32, 91, 120, 48, 93, 0
+.p2align 3
+Ltekst2069:
+    .quad 3841
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 48, 44, 32, 120, 48, 0
+.p2align 3
+Ltekst2070:
+    .quad 3841
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 44, 32, 120, 49, 57, 0
+.p2align 3
+Ltekst2071:
+    .quad 3841
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 50, 44, 32, 120, 50, 48, 0
+.p2align 3
+Ltekst2072:
+    .quad 4097
+    .byte 32, 32, 32, 32, 98, 108, 32, 95, 114, 95, 107, 111, 112, 105, 117, 106, 0
+.p2align 3
+Ltekst2073:
+    .quad 4609
+    .byte 32, 32, 32, 32, 115, 116, 114, 98, 32, 119, 122, 114, 44, 32, 91, 120, 48, 93, 0
+.p2align 3
+Ltekst2074:
+    .quad 3841
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 120, 49, 48, 0
+.p2align 3
+Ltekst2075:
+    .quad 14081
+    .byte 47, 47, 32, 108, 105, 99, 122, 98, 97, 32, 40, 115, 197, 130, 111, 119, 111, 32, 122, 101, 32, 122, 110, 97, 99, 122, 110, 105, 107, 105, 101, 109, 41, 32, 45, 62, 32, 116, 101, 107, 115, 116, 32, 100, 122, 105, 101, 115, 105, 196, 153, 116, 110, 105, 101, 0
+.p2align 3
+Ltekst2076:
+    .quad 4097
+    .byte 95, 114, 95, 108, 105, 99, 122, 98, 97, 95, 116, 101, 107, 115, 116, 58, 0
+.p2align 3
+Ltekst2077:
+    .quad 7425
+    .byte 32, 32, 32, 32, 115, 116, 112, 32, 120, 50, 57, 44, 32, 120, 51, 48, 44, 32, 91, 115, 112, 44, 32, 35, 45, 54, 52, 93, 33, 0
+.p2align 3
+Ltekst2078:
+    .quad 4609
+    .byte 32, 32, 32, 32, 97, 115, 114, 32, 120, 57, 44, 32, 120, 48, 44, 32, 35, 49, 0
+.p2align 3
+Ltekst2079:
+    .quad 5377
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 48, 44, 32, 120, 50, 57, 44, 32, 35, 54, 51, 0
+.p2align 3
+Ltekst2080:
+    .quad 4097
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 49, 44, 32, 120, 49, 48, 0
+.p2align 3
+Ltekst2081:
+    .quad 3841
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 50, 44, 32, 35, 48, 0
+.p2align 3
+Ltekst2082:
+    .quad 3585
+    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 57, 44, 32, 35, 48, 0
+.p2align 3
+Ltekst2083:
+    .quad 2817
+    .byte 32, 32, 32, 32, 98, 46, 103, 101, 32, 49, 102, 0
+.p2align 3
+Ltekst2084:
+    .quad 3841
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 50, 44, 32, 35, 49, 0
+.p2align 3
+Ltekst2085:
+    .quad 3585
+    .byte 32, 32, 32, 32, 110, 101, 103, 32, 120, 57, 44, 32, 120, 57, 0
+.p2align 3
+Ltekst2086:
+    .quad 4097
+    .byte 49, 58, 32, 32, 109, 111, 118, 32, 120, 49, 51, 44, 32, 35, 49, 48, 0
+.p2align 3
+Ltekst2087:
+    .quad 5377
+    .byte 50, 58, 32, 32, 117, 100, 105, 118, 32, 120, 49, 52, 44, 32, 120, 57, 44, 32, 120, 49, 51, 0
+.p2align 3
+Ltekst2088:
+    .quad 6657
+    .byte 32, 32, 32, 32, 109, 115, 117, 98, 32, 120, 49, 53, 44, 32, 120, 49, 52, 44, 32, 120, 49, 51, 44, 32, 120, 57, 0
+.p2align 3
+Ltekst2089:
+    .quad 5377
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 53, 44, 32, 120, 49, 53, 44, 32, 35, 52, 56, 0
+.p2align 3
+Ltekst2090:
+    .quad 6401
+    .byte 32, 32, 32, 32, 115, 116, 114, 98, 32, 119, 49, 53, 44, 32, 91, 120, 49, 49, 44, 32, 35, 45, 49, 93, 33, 0
+.p2align 3
+Ltekst2091:
+    .quad 3841
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 57, 44, 32, 120, 49, 52, 0
+.p2align 3
+Ltekst2092:
+    .quad 3841
+    .byte 32, 32, 32, 32, 99, 98, 110, 122, 32, 120, 57, 44, 32, 50, 98, 0
+.p2align 3
+Ltekst2093:
+    .quad 3841
+    .byte 32, 32, 32, 32, 99, 98, 122, 32, 120, 49, 50, 44, 32, 51, 102, 0
+.p2align 3
+Ltekst2094:
+    .quad 4097
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 53, 44, 32, 35, 52, 53, 0
+.p2align 3
+Ltekst2095:
+    .quad 3841
+    .byte 51, 58, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 120, 49, 49, 0
+.p2align 3
+Ltekst2096:
+    .quad 5121
+    .byte 32, 32, 32, 32, 115, 117, 98, 32, 120, 49, 44, 32, 120, 49, 48, 44, 32, 120, 49, 49, 0
+.p2align 3
+Ltekst2097:
+    .quad 5121
+    .byte 32, 32, 32, 32, 98, 108, 32, 95, 114, 95, 110, 111, 119, 121, 95, 116, 101, 107, 115, 116, 0
+.p2align 3
+Ltekst2098:
+    .quad 6913
+    .byte 32, 32, 32, 32, 108, 100, 112, 32, 120, 50, 57, 44, 32, 120, 51, 48, 44, 32, 91, 115, 112, 93, 44, 32, 35, 54, 52, 0
+.p2align 3
+Ltekst2099:
+    .quad 14337
+    .byte 47, 47, 32, 99, 122, 121, 32, 119, 97, 114, 116, 111, 197, 155, 196, 135, 32, 116, 111, 32, 116, 101, 107, 115, 116, 58, 32, 120, 48, 32, 45, 62, 32, 120, 48, 32, 61, 32, 48, 47, 49, 32, 40, 120, 57, 32, 110, 105, 115, 122, 99, 122, 111, 110, 101, 41, 0
+.p2align 3
+Ltekst2100:
+    .quad 3329
+    .byte 95, 114, 95, 99, 122, 121, 95, 116, 101, 107, 115, 116, 58, 0
+.p2align 3
+Ltekst2101:
+    .quad 4865
+    .byte 32, 32, 32, 32, 116, 98, 110, 122, 32, 120, 48, 44, 32, 35, 48, 44, 32, 49, 102, 0
+.p2align 3
+Ltekst2102:
+    .quad 3585
+    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 48, 44, 32, 35, 52, 0
+.p2align 3
+Ltekst2103:
+    .quad 2817
+    .byte 32, 32, 32, 32, 98, 46, 108, 115, 32, 49, 102, 0
+.p2align 3
+Ltekst2104:
+    .quad 4097
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 57, 44, 32, 91, 120, 48, 93, 0
+.p2align 3
+Ltekst2105:
+    .quad 5121
+    .byte 32, 32, 32, 32, 97, 110, 100, 32, 120, 57, 44, 32, 120, 57, 44, 32, 35, 50, 53, 53, 0
+.p2align 3
+Ltekst2106:
+    .quad 3585
+    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 57, 44, 32, 35, 49, 0
+.p2align 3
+Ltekst2107:
+    .quad 3841
+    .byte 32, 32, 32, 32, 99, 115, 101, 116, 32, 120, 48, 44, 32, 101, 113, 0
+.p2align 3
+Ltekst2108:
+    .quad 3585
+    .byte 49, 58, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 35, 48, 0
+.p2align 3
+Ltekst2109:
+    .quad 20225
+    .byte 47, 47, 32, 119, 97, 114, 116, 111, 197, 155, 196, 135, 32, 106, 97, 107, 111, 32, 116, 101, 107, 115, 116, 58, 32, 108, 105, 99, 122, 98, 97, 44, 32, 110, 117, 108, 108, 44, 32, 112, 114, 97, 119, 100, 97, 47, 102, 97, 197, 130, 115, 122, 44, 32, 116, 101, 107, 115, 116, 32, 40, 105, 110, 110, 101, 32, 111, 98, 105, 101, 107, 116, 121, 58, 32, 60, 63, 62, 41, 0
+.p2align 3
+Ltekst2110:
+    .quad 2305
+    .byte 95, 114, 95, 116, 101, 107, 115, 116, 58, 0
+.p2align 3
+Ltekst2111:
+    .quad 4609
+    .byte 32, 32, 32, 32, 116, 98, 122, 32, 120, 48, 44, 32, 35, 48, 44, 32, 49, 102, 0
+.p2align 3
+Ltekst2112:
+    .quad 5377
+    .byte 32, 32, 32, 32, 98, 32, 95, 114, 95, 108, 105, 99, 122, 98, 97, 95, 116, 101, 107, 115, 116, 0
+.p2align 3
+Ltekst2113:
+    .quad 3841
+    .byte 49, 58, 32, 32, 99, 98, 110, 122, 32, 120, 48, 44, 32, 50, 102, 0
+.p2align 3
+Ltekst2114:
+    .quad 6401
+    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 110, 117, 108, 108, 64, 80, 65, 71, 69, 0
+.p2align 3
+Ltekst2115:
+    .quad 7937
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 110, 117, 108, 108, 64, 80, 65, 71, 69, 79, 70, 70, 0
+.p2align 3
+Ltekst2116:
+    .quad 3585
+    .byte 50, 58, 32, 32, 99, 109, 112, 32, 120, 48, 44, 32, 35, 50, 0
+.p2align 3
+Ltekst2117:
+    .quad 2817
+    .byte 32, 32, 32, 32, 98, 46, 110, 101, 32, 51, 102, 0
+.p2align 3
+Ltekst2118:
+    .quad 6657
+    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 102, 97, 108, 115, 122, 64, 80, 65, 71, 69, 0
+.p2align 3
+Ltekst2119:
+    .quad 8193
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 102, 97, 108, 115, 122, 64, 80, 65, 71, 69, 79, 70, 70, 0
+.p2align 3
+Ltekst2120:
+    .quad 3585
+    .byte 51, 58, 32, 32, 99, 109, 112, 32, 120, 48, 44, 32, 35, 52, 0
+.p2align 3
+Ltekst2121:
+    .quad 2817
+    .byte 32, 32, 32, 32, 98, 46, 110, 101, 32, 52, 102, 0
+.p2align 3
+Ltekst2122:
+    .quad 6913
+    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 112, 114, 97, 119, 100, 97, 64, 80, 65, 71, 69, 0
+.p2align 3
+Ltekst2123:
+    .quad 8449
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 112, 114, 97, 119, 100, 97, 64, 80, 65, 71, 69, 79, 70, 70, 0
+.p2align 3
+Ltekst2124:
+    .quad 4097
+    .byte 52, 58, 32, 32, 108, 100, 114, 32, 120, 57, 44, 32, 91, 120, 48, 93, 0
+.p2align 3
+Ltekst2125:
+    .quad 3585
+    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 57, 44, 32, 35, 50, 0
+.p2align 3
+Ltekst2126:
+    .quad 6401
+    .byte 32, 32, 32, 32, 98, 46, 101, 113, 32, 95, 114, 95, 116, 97, 98, 108, 105, 99, 97, 95, 116, 101, 107, 115, 116, 0
+.p2align 3
+Ltekst2127:
+    .quad 3585
+    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 57, 44, 32, 35, 51, 0
+.p2align 3
+Ltekst2128:
+    .quad 3073
+    .byte 32, 32, 32, 32, 98, 46, 110, 101, 32, 55, 55, 102, 0
+.p2align 3
+Ltekst2129:
+    .quad 6145
+    .byte 32, 32, 32, 32, 98, 32, 95, 102, 95, 114, 116, 95, 115, 122, 97, 102, 107, 97, 95, 116, 101, 107, 115, 116, 0
+.p2align 3
+Ltekst2130:
+    .quad 769
+    .byte 55, 55, 58, 0
+.p2align 3
+Ltekst2131:
+    .quad 3585
+    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 57, 44, 32, 35, 53, 0
+.p2align 3
+Ltekst2132:
+    .quad 6145
+    .byte 32, 32, 32, 32, 98, 32, 95, 102, 95, 114, 116, 95, 111, 98, 105, 101, 107, 116, 95, 116, 101, 107, 115, 116, 0
+.p2align 3
+Ltekst2133:
+    .quad 2817
+    .byte 32, 32, 32, 32, 98, 46, 110, 101, 32, 53, 102, 0
+.p2align 3
+Ltekst2134:
+    .quad 3585
+    .byte 53, 58, 32, 32, 99, 109, 112, 32, 120, 57, 44, 32, 35, 56, 0
+.p2align 3
+Ltekst2135:
+    .quad 6145
+    .byte 32, 32, 32, 32, 98, 46, 101, 113, 32, 95, 114, 95, 117, 108, 97, 109, 101, 107, 95, 116, 101, 107, 115, 116, 0
+.p2align 3
+Ltekst2136:
+    .quad 3585
+    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 57, 44, 32, 35, 55, 0
+.p2align 3
+Ltekst2137:
+    .quad 2817
+    .byte 32, 32, 32, 32, 98, 46, 110, 101, 32, 54, 102, 0
+.p2align 3
+Ltekst2138:
+    .quad 5377
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 48, 44, 32, 91, 120, 48, 44, 32, 35, 49, 54, 93, 0
+.p2align 3
+Ltekst2139:
+    .quad 3585
+    .byte 54, 58, 32, 32, 99, 109, 112, 32, 120, 57, 44, 32, 35, 52, 0
+.p2align 3
+Ltekst2140:
+    .quad 2817
+    .byte 32, 32, 32, 32, 98, 46, 108, 111, 32, 55, 102, 0
+.p2align 3
+Ltekst2141:
+    .quad 7169
+    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 102, 117, 110, 107, 99, 106, 97, 64, 80, 65, 71, 69, 0
+.p2align 3
+Ltekst2142:
+    .quad 8705
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 102, 117, 110, 107, 99, 106, 97, 64, 80, 65, 71, 69, 79, 70, 70, 0
+.p2align 3
+Ltekst2143:
+    .quad 6913
+    .byte 55, 58, 32, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 111, 98, 105, 101, 107, 116, 64, 80, 65, 71, 69, 0
+.p2align 3
+Ltekst2144:
+    .quad 8449
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 111, 98, 105, 101, 107, 116, 64, 80, 65, 71, 69, 79, 70, 70, 0
+.p2align 3
+Ltekst2145:
+    .quad 17153
+    .byte 47, 47, 32, 122, 97, 112, 105, 115, 32, 116, 101, 107, 115, 116, 117, 32, 100, 111, 32, 100, 101, 115, 107, 114, 121, 112, 116, 111, 114, 97, 58, 32, 120, 48, 32, 61, 32, 100, 101, 115, 107, 114, 121, 112, 116, 111, 114, 44, 32, 120, 49, 32, 61, 32, 111, 98, 105, 101, 107, 116, 32, 116, 101, 107, 115, 116, 117, 0
+.p2align 3
+Ltekst2146:
+    .quad 3585
+    .byte 95, 114, 95, 112, 105, 115, 122, 95, 116, 101, 107, 115, 116, 58, 0
+.p2align 3
+Ltekst2147:
+    .quad 4097
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 50, 44, 32, 91, 120, 49, 93, 0
+.p2align 3
+Ltekst2148:
+    .quad 4609
+    .byte 32, 32, 32, 32, 108, 115, 114, 32, 120, 50, 44, 32, 120, 50, 44, 32, 35, 56, 0
+.p2align 3
+Ltekst2149:
+    .quad 4609
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 44, 32, 120, 49, 44, 32, 35, 56, 0
+.p2align 3
+Ltekst2150:
+    .quad 3329
+    .byte 32, 32, 32, 32, 98, 108, 32, 95, 119, 114, 105, 116, 101, 0
+.p2align 3
+Ltekst2151:
+    .quad 9729
+    .byte 47, 47, 32, 119, 121, 112, 105, 115, 97, 110, 105, 101, 32, 119, 97, 114, 116, 111, 197, 155, 99, 105, 32, 98, 101, 122, 32, 110, 111, 119, 101, 106, 32, 108, 105, 110, 105, 105, 0
+.p2align 3
+Ltekst2152:
+    .quad 2561
+    .byte 95, 114, 95, 119, 121, 112, 105, 115, 122, 58, 0
+.p2align 3
+Ltekst2153:
+    .quad 3841
+    .byte 32, 32, 32, 32, 98, 108, 32, 95, 114, 95, 116, 101, 107, 115, 116, 0
+.p2align 3
+Ltekst2154:
+    .quad 3585
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 35, 49, 0
+.p2align 3
+Ltekst2155:
+    .quad 5121
+    .byte 32, 32, 32, 32, 98, 108, 32, 95, 114, 95, 112, 105, 115, 122, 95, 116, 101, 107, 115, 116, 0
+.p2align 3
+Ltekst2156:
+    .quad 3585
+    .byte 95, 114, 95, 110, 111, 119, 97, 95, 108, 105, 110, 105, 97, 58, 0
+.p2align 3
+Ltekst2157:
+    .quad 5889
+    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 49, 44, 32, 76, 114, 95, 110, 108, 64, 80, 65, 71, 69, 0
+.p2align 3
+Ltekst2158:
+    .quad 7425
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 44, 32, 120, 49, 44, 32, 76, 114, 95, 110, 108, 64, 80, 65, 71, 69, 79, 70, 70, 0
+.p2align 3
+Ltekst2159:
+    .quad 17665
+    .byte 47, 47, 32, 112, 114, 97, 119, 100, 122, 105, 119, 111, 197, 155, 196, 135, 58, 32, 48, 44, 32, 110, 117, 108, 108, 44, 32, 102, 97, 197, 130, 115, 122, 32, 105, 32, 112, 117, 115, 116, 121, 32, 116, 101, 107, 115, 116, 32, 116, 111, 32, 102, 97, 197, 130, 115, 122, 32, 45, 62, 32, 120, 48, 32, 61, 32, 48, 47, 49, 0
+.p2align 3
+Ltekst2160:
+    .quad 2561
+    .byte 95, 114, 95, 112, 114, 97, 119, 100, 97, 58, 0
+.p2align 3
+Ltekst2161:
+    .quad 3585
+    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 48, 44, 32, 35, 49, 0
+.p2align 3
+Ltekst2162:
+    .quad 3841
+    .byte 32, 32, 32, 32, 99, 115, 101, 116, 32, 120, 48, 44, 32, 110, 101, 0
+.p2align 3
+Ltekst2163:
+    .quad 3585
+    .byte 49, 58, 32, 32, 99, 109, 112, 32, 120, 48, 44, 32, 35, 50, 0
+.p2align 3
+Ltekst2164:
+    .quad 2817
+    .byte 32, 32, 32, 32, 98, 46, 108, 115, 32, 50, 102, 0
+.p2align 3
+Ltekst2165:
+    .quad 5377
+    .byte 32, 32, 32, 32, 97, 110, 100, 32, 120, 49, 48, 44, 32, 120, 57, 44, 32, 35, 50, 53, 53, 0
+.p2align 3
+Ltekst2166:
+    .quad 3841
+    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 49, 48, 44, 32, 35, 56, 0
+.p2align 3
+Ltekst2167:
+    .quad 5121
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 100, 48, 44, 32, 91, 120, 48, 44, 32, 35, 56, 93, 0
+.p2align 3
+Ltekst2168:
+    .quad 4353
+    .byte 32, 32, 32, 32, 102, 99, 109, 112, 32, 100, 48, 44, 32, 35, 48, 46, 48, 0
+.p2align 3
+Ltekst2169:
+    .quad 3841
+    .byte 52, 58, 32, 32, 99, 109, 112, 32, 120, 49, 48, 44, 32, 35, 49, 0
+.p2align 3
+Ltekst2170:
+    .quad 4609
+    .byte 32, 32, 32, 32, 108, 115, 114, 32, 120, 57, 44, 32, 120, 57, 44, 32, 35, 56, 0
+.p2align 3
+Ltekst2171:
+    .quad 3585
+    .byte 50, 58, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 35, 48, 0
+.p2align 3
+Ltekst2172:
+    .quad 3585
+    .byte 51, 58, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 35, 49, 0
+.p2align 3
+Ltekst2173:
+    .quad 28161
+    .byte 47, 47, 32, 108, 105, 99, 122, 98, 97, 32, 122, 32, 119, 97, 114, 116, 111, 197, 155, 99, 105, 32, 108, 105, 99, 122, 98, 111, 119, 101, 106, 58, 32, 120, 48, 32, 45, 62, 32, 120, 48, 32, 61, 32, 110, 32, 40, 98, 101, 122, 32, 122, 110, 97, 99, 122, 110, 105, 107, 97, 41, 44, 32, 120, 49, 32, 61, 32, 49, 32, 103, 100, 121, 32, 115, 105, 196, 153, 32, 100, 97, 32, 40, 110, 117, 108, 108, 32, 48, 44, 32, 102, 97, 197, 130, 115, 122, 32, 48, 44, 32, 112, 114, 97, 119, 100, 97, 32, 49, 41, 0
+.p2align 3
+Ltekst2174:
+    .quad 3841
+    .byte 95, 114, 95, 106, 97, 107, 111, 95, 108, 105, 99, 122, 98, 97, 58, 0
+.p2align 3
+Ltekst2175:
+    .quad 4609
+    .byte 32, 32, 32, 32, 97, 115, 114, 32, 120, 48, 44, 32, 120, 48, 44, 32, 35, 49, 0
+.p2align 3
+Ltekst2176:
+    .quad 3585
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 44, 32, 35, 49, 0
+.p2align 3
+Ltekst2177:
+    .quad 3585
+    .byte 49, 58, 32, 32, 109, 111, 118, 32, 120, 49, 44, 32, 35, 49, 0
+.p2align 3
+Ltekst2178:
+    .quad 3585
+    .byte 32, 32, 32, 32, 99, 98, 122, 32, 120, 48, 44, 32, 50, 102, 0
+.p2align 3
+Ltekst2179:
+    .quad 3585
+    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 48, 44, 32, 35, 50, 0
+.p2align 3
+Ltekst2180:
+    .quad 2817
+    .byte 32, 32, 32, 32, 98, 46, 101, 113, 32, 50, 102, 0
+.p2align 3
+Ltekst2181:
+    .quad 3585
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 44, 32, 35, 48, 0
+.p2align 3
+Ltekst2182:
+    .quad 26113
+    .byte 47, 47, 32, 43, 32, 112, 111, 122, 97, 32, 108, 105, 99, 122, 98, 97, 109, 105, 58, 32, 122, 32, 116, 101, 107, 115, 116, 101, 109, 32, 115, 107, 108, 101, 106, 97, 32, 40, 100, 114, 117, 103, 97, 32, 115, 116, 114, 111, 110, 97, 32, 106, 97, 107, 111, 32, 116, 101, 107, 115, 116, 41, 44, 32, 105, 110, 97, 99, 122, 101, 106, 32, 110, 117, 108, 108, 47, 112, 114, 97, 119, 100, 97, 47, 102, 97, 197, 130, 115, 122, 32, 106, 97, 107, 111, 32, 108, 105, 99, 122, 98, 121, 0
+.p2align 3
+Ltekst2183:
+    .quad 2305
+    .byte 95, 114, 95, 100, 111, 100, 97, 106, 58, 0
+.p2align 3
+Ltekst2184:
+    .quad 7425
+    .byte 32, 32, 32, 32, 115, 116, 112, 32, 120, 50, 57, 44, 32, 120, 51, 48, 44, 32, 91, 115, 112, 44, 32, 35, 45, 52, 56, 93, 33, 0
+.p2align 3
+Ltekst2185:
+    .quad 4865
+    .byte 32, 32, 32, 32, 98, 108, 32, 95, 114, 95, 99, 122, 121, 95, 116, 101, 107, 115, 116, 0
+.p2align 3
+Ltekst2186:
+    .quad 3841
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 50, 49, 44, 32, 120, 48, 0
+.p2align 3
+Ltekst2187:
+    .quad 3841
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 120, 50, 48, 0
+.p2align 3
+Ltekst2188:
+    .quad 5121
+    .byte 32, 32, 32, 32, 111, 114, 114, 32, 120, 50, 49, 44, 32, 120, 50, 49, 44, 32, 120, 48, 0
+.p2align 3
+Ltekst2189:
+    .quad 4097
+    .byte 32, 32, 32, 32, 99, 98, 110, 122, 32, 120, 50, 49, 44, 32, 50, 102, 0
+.p2align 3
+Ltekst2190:
+    .quad 3841
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 120, 49, 57, 0
+.p2align 3
+Ltekst2191:
+    .quad 3841
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 44, 32, 120, 50, 48, 0
+.p2align 3
+Ltekst2192:
+    .quad 3585
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 50, 44, 32, 35, 48, 0
+.p2align 3
+Ltekst2193:
+    .quad 4609
+    .byte 32, 32, 32, 32, 98, 108, 32, 95, 114, 95, 108, 105, 99, 122, 98, 111, 119, 111, 0
+.p2align 3
+Ltekst2194:
+    .quad 3841
+    .byte 50, 58, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 120, 49, 57, 0
+.p2align 3
+Ltekst2195:
+    .quad 3841
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 50, 48, 44, 32, 120, 48, 0
+.p2align 3
+Ltekst2196:
+    .quad 4609
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 50, 49, 44, 32, 91, 120, 49, 57, 93, 0
+.p2align 3
+Ltekst2197:
+    .quad 5121
+    .byte 32, 32, 32, 32, 108, 115, 114, 32, 120, 50, 49, 44, 32, 120, 50, 49, 44, 32, 35, 56, 0
+.p2align 3
+Ltekst2198:
+    .quad 4609
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 50, 50, 44, 32, 91, 120, 50, 48, 93, 0
+.p2align 3
+Ltekst2199:
+    .quad 5121
+    .byte 32, 32, 32, 32, 108, 115, 114, 32, 120, 50, 50, 44, 32, 120, 50, 50, 44, 32, 35, 56, 0
+.p2align 3
+Ltekst2200:
+    .quad 5121
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 50, 49, 44, 32, 120, 50, 50, 0
+.p2align 3
+Ltekst2201:
+    .quad 4609
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 35, 57, 0
+.p2align 3
+Ltekst2202:
+    .quad 5121
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 57, 44, 32, 120, 50, 49, 44, 32, 120, 50, 50, 0
+.p2align 3
+Ltekst2203:
+    .quad 4609
+    .byte 32, 32, 32, 32, 108, 115, 108, 32, 120, 57, 44, 32, 120, 57, 44, 32, 35, 56, 0
+.p2align 3
+Ltekst2204:
+    .quad 5889
+    .byte 32, 32, 32, 32, 115, 116, 114, 32, 120, 48, 44, 32, 91, 115, 112, 44, 32, 35, 45, 49, 54, 93, 33, 0
+.p2align 3
+Ltekst2205:
+    .quad 4865
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 44, 32, 120, 49, 57, 44, 32, 35, 56, 0
+.p2align 3
+Ltekst2206:
+    .quad 3841
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 50, 44, 32, 120, 50, 49, 0
+.p2align 3
+Ltekst2207:
+    .quad 4865
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 44, 32, 120, 50, 48, 44, 32, 35, 56, 0
+.p2align 3
+Ltekst2208:
+    .quad 3841
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 50, 44, 32, 120, 50, 50, 0
+.p2align 3
+Ltekst2209:
+    .quad 5377
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 48, 44, 32, 91, 115, 112, 93, 44, 32, 35, 49, 54, 0
+.p2align 3
+Ltekst2210:
+    .quad 6913
+    .byte 56, 58, 32, 32, 108, 100, 112, 32, 120, 50, 49, 44, 32, 120, 50, 50, 44, 32, 91, 115, 112, 44, 32, 35, 51, 50, 93, 0
+.p2align 3
+Ltekst2211:
+    .quad 6913
+    .byte 32, 32, 32, 32, 108, 100, 112, 32, 120, 50, 57, 44, 32, 120, 51, 48, 44, 32, 91, 115, 112, 93, 44, 32, 35, 52, 56, 0
+.p2align 3
+Ltekst2212:
+    .quad 7937
+    .byte 57, 58, 32, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 110, 105, 101, 95, 108, 105, 99, 122, 98, 97, 64, 80, 65, 71, 69, 0
+.p2align 3
+Ltekst2213:
+    .quad 9473
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 110, 105, 101, 95, 108, 105, 99, 122, 98, 97, 64, 80, 65, 71, 69, 79, 70, 70, 0
+.p2align 3
+Ltekst2214:
+    .quad 4353
+    .byte 32, 32, 32, 32, 98, 108, 32, 95, 114, 95, 98, 108, 97, 100, 95, 116, 117, 0
+.p2align 3
+Ltekst2215:
+    .quad 26625
+    .byte 47, 47, 32, 112, 111, 114, 195, 179, 119, 110, 97, 110, 105, 101, 32, 112, 111, 122, 97, 32, 100, 119, 105, 101, 109, 97, 32, 108, 105, 99, 122, 98, 97, 109, 105, 32, 40, 106, 97, 107, 32, 99, 111, 109, 112, 97, 114, 101, 95, 118, 97, 108, 117, 101, 115, 41, 58, 32, 116, 101, 107, 115, 116, 121, 32, 98, 97, 106, 116, 32, 112, 111, 32, 98, 97, 106, 99, 105, 101, 44, 32, 119, 97, 114, 116, 111, 197, 155, 99, 105, 32, 108, 105, 99, 122, 98, 111, 119, 101, 32, 106, 97, 107, 111, 0
+.p2align 3
+Ltekst2216:
+    .quad 28673
+    .byte 47, 47, 32, 108, 105, 99, 122, 98, 121, 44, 32, 112, 114, 122, 121, 32, 114, 195, 179, 119, 110, 111, 197, 155, 99, 105, 32, 40, 120, 50, 32, 61, 32, 49, 41, 32, 114, 195, 179, 197, 188, 110, 101, 32, 114, 111, 100, 122, 97, 106, 101, 32, 116, 111, 32, 112, 111, 32, 112, 114, 111, 115, 116, 117, 32, 114, 195, 179, 197, 188, 110, 101, 44, 32, 112, 114, 122, 121, 32, 112, 111, 114, 122, 196, 133, 100, 107, 117, 32, 45, 32, 98, 197, 130, 196, 133, 100, 32, 45, 62, 32, 120, 48, 32, 61, 32, 45, 49, 47, 48, 47, 49, 0
+.p2align 3
+Ltekst2217:
+    .quad 3073
+    .byte 95, 114, 95, 112, 111, 114, 111, 119, 110, 97, 106, 58, 0
+.p2align 3
+Ltekst2218:
+    .quad 3841
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 50, 50, 44, 32, 120, 50, 0
+.p2align 3
+Ltekst2219:
+    .quad 4865
+    .byte 32, 32, 32, 32, 97, 110, 100, 32, 120, 57, 44, 32, 120, 50, 49, 44, 32, 120, 48, 0
+.p2align 3
+Ltekst2220:
+    .quad 3841
+    .byte 32, 32, 32, 32, 99, 98, 110, 122, 32, 120, 57, 44, 32, 53, 102, 0
+.p2align 3
+Ltekst2221:
+    .quad 18945
+    .byte 32, 32, 32, 32, 47, 47, 32, 117, 197, 130, 97, 109, 101, 107, 32, 112, 111, 32, 107, 116, 195, 179, 114, 101, 106, 197, 155, 32, 115, 116, 114, 111, 110, 105, 101, 58, 32, 112, 111, 114, 195, 179, 119, 110, 97, 110, 105, 101, 32, 106, 97, 107, 111, 32, 108, 105, 99, 122, 98, 121, 32, 122, 32, 112, 114, 122, 101, 99, 105, 110, 107, 105, 101, 109, 0
+.p2align 3
+Ltekst2222:
+    .quad 5121
+    .byte 32, 32, 32, 32, 98, 108, 32, 95, 114, 95, 99, 122, 121, 95, 117, 108, 97, 109, 101, 107, 0
+.p2align 3
+Ltekst2223:
+    .quad 3841
+    .byte 32, 32, 32, 32, 99, 98, 122, 32, 120, 50, 49, 44, 32, 52, 102, 0
+.p2align 3
+Ltekst2224:
+    .quad 5377
+    .byte 32, 32, 32, 32, 98, 108, 32, 95, 114, 95, 106, 97, 107, 111, 95, 100, 111, 117, 98, 108, 101, 0
+.p2align 3
+Ltekst2225:
+    .quad 3585
+    .byte 32, 32, 32, 32, 99, 98, 122, 32, 120, 49, 44, 32, 51, 102, 0
+.p2align 3
+Ltekst2226:
+    .quad 4097
+    .byte 32, 32, 32, 32, 102, 109, 111, 118, 32, 120, 50, 49, 44, 32, 100, 48, 0
+.p2align 3
+Ltekst2227:
+    .quad 4097
+    .byte 32, 32, 32, 32, 102, 109, 111, 118, 32, 100, 49, 44, 32, 120, 50, 49, 0
+.p2align 3
+Ltekst2228:
+    .quad 3841
+    .byte 32, 32, 32, 32, 102, 99, 109, 112, 32, 100, 49, 44, 32, 100, 48, 0
+.p2align 3
+Ltekst2229:
+    .quad 3841
+    .byte 52, 58, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 120, 49, 57, 0
+.p2align 3
+Ltekst2230:
+    .quad 5377
+    .byte 32, 32, 32, 32, 98, 108, 32, 95, 114, 95, 106, 97, 107, 111, 95, 108, 105, 99, 122, 98, 97, 0
+.p2align 3
+Ltekst2231:
+    .quad 3841
+    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 50, 49, 44, 32, 120, 48, 0
+.p2align 3
+Ltekst2232:
+    .quad 21505
+    .byte 32, 32, 32, 32, 47, 47, 32, 116, 101, 107, 115, 116, 32, 122, 32, 108, 105, 99, 122, 98, 196, 133, 44, 32, 111, 98, 105, 101, 107, 116, 121, 44, 32, 116, 97, 98, 108, 105, 99, 101, 32, 45, 32, 119, 32, 114, 116, 46, 102, 101, 114, 100, 101, 107, 32, 40, 99, 111, 109, 112, 97, 114, 101, 95, 118, 97, 108, 117, 101, 115, 32, 105, 110, 116, 101, 114, 112, 114, 101, 116, 101, 114, 97, 41, 0
+.p2align 3
+Ltekst2233:
+    .quad 3841
+    .byte 51, 58, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 120, 49, 57, 0
+.p2align 3
+Ltekst2234:
+    .quad 4865
+    .byte 32, 32, 32, 32, 108, 115, 108, 32, 120, 50, 44, 32, 120, 50, 50, 44, 32, 35, 49, 0
+.p2align 3
+Ltekst2235:
+    .quad 4609
+    .byte 32, 32, 32, 32, 111, 114, 114, 32, 120, 50, 44, 32, 120, 50, 44, 32, 35, 49, 0
+.p2align 3
+Ltekst2236:
+    .quad 6913
+    .byte 32, 32, 32, 32, 98, 108, 32, 95, 102, 95, 114, 116, 95, 112, 111, 114, 111, 119, 110, 97, 106, 95, 119, 111, 108, 110, 111, 0
+.p2align 3
+Ltekst2237:
+    .quad 4353
+    .byte 53, 58, 32, 32, 108, 100, 114, 32, 120, 57, 44, 32, 91, 120, 49, 57, 93, 0
+.p2align 3
+Ltekst2238:
+    .quad 4609
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 49, 48, 44, 32, 91, 120, 50, 48, 93, 0
+.p2align 3
+Ltekst2239:
+    .quad 5121
+    .byte 32, 32, 32, 32, 108, 115, 114, 32, 120, 49, 48, 44, 32, 120, 49, 48, 44, 32, 35, 56, 0
+.p2align 3
+Ltekst2240:
+    .quad 5121
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 49, 44, 32, 120, 49, 57, 44, 32, 35, 56, 0
+.p2align 3
+Ltekst2241:
+    .quad 5121
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 50, 44, 32, 120, 50, 48, 44, 32, 35, 56, 0
+.p2align 3
+Ltekst2242:
+    .quad 3841
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 51, 44, 32, 35, 48, 0
+.p2align 3
+Ltekst2243:
+    .quad 3841
+    .byte 54, 58, 32, 32, 99, 109, 112, 32, 120, 49, 51, 44, 32, 120, 57, 0
+.p2align 3
+Ltekst2244:
+    .quad 3073
+    .byte 32, 32, 32, 32, 98, 46, 101, 113, 32, 54, 49, 102, 0
+.p2align 3
+Ltekst2245:
+    .quad 4097
+    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 49, 51, 44, 32, 120, 49, 48, 0
+.p2align 3
+Ltekst2246:
+    .quad 3073
+    .byte 32, 32, 32, 32, 98, 46, 101, 113, 32, 54, 50, 102, 0
+.p2align 3
+Ltekst2247:
+    .quad 6145
+    .byte 32, 32, 32, 32, 108, 100, 114, 98, 32, 119, 49, 52, 44, 32, 91, 120, 49, 49, 44, 32, 120, 49, 51, 93, 0
+.p2align 3
+Ltekst2248:
+    .quad 6145
+    .byte 32, 32, 32, 32, 108, 100, 114, 98, 32, 119, 49, 53, 44, 32, 91, 120, 49, 50, 44, 32, 120, 49, 51, 93, 0
+.p2align 3
+Ltekst2249:
+    .quad 4097
+    .byte 32, 32, 32, 32, 99, 109, 112, 32, 119, 49, 52, 44, 32, 119, 49, 53, 0
+.p2align 3
+Ltekst2250:
+    .quad 2817
+    .byte 32, 32, 32, 32, 98, 46, 110, 101, 32, 55, 102, 0
+.p2align 3
+Ltekst2251:
+    .quad 5121
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 51, 44, 32, 120, 49, 51, 44, 32, 35, 49, 0
+.p2align 3
+Ltekst2252:
+    .quad 3841
+    .byte 54, 49, 58, 32, 99, 109, 112, 32, 120, 57, 44, 32, 120, 49, 48, 0
+.p2align 3
+Ltekst2253:
+    .quad 3585
+    .byte 54, 50, 58, 32, 109, 111, 118, 32, 120, 48, 44, 32, 35, 49, 0
+.p2align 3
+Ltekst2254:
+    .quad 3841
+    .byte 55, 58, 32, 32, 99, 115, 101, 116, 32, 120, 48, 44, 32, 103, 116, 0
+.p2align 3
+Ltekst2255:
+    .quad 6401
+    .byte 32, 32, 32, 32, 99, 115, 105, 110, 118, 32, 120, 48, 44, 32, 120, 48, 44, 32, 120, 122, 114, 44, 32, 103, 101, 0
+.p2align 3
+Ltekst2256:
+    .quad 7937
+    .byte 57, 58, 32, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 112, 111, 114, 111, 119, 110, 97, 110, 105, 101, 64, 80, 65, 71, 69, 0
+.p2align 3
+Ltekst2257:
+    .quad 9473
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 112, 111, 114, 111, 119, 110, 97, 110, 105, 101, 64, 80, 65, 71, 69, 79, 70, 70, 0
+.p2align 3
+Ltekst2258:
+    .quad 26881
+    .byte 47, 47, 32, 98, 197, 130, 196, 133, 100, 32, 119, 121, 107, 111, 110, 97, 110, 105, 97, 32, 106, 97, 107, 32, 119, 32, 105, 110, 116, 101, 114, 112, 114, 101, 116, 101, 114, 122, 101, 58, 32, 107, 111, 109, 117, 110, 105, 107, 97, 116, 32, 110, 97, 32, 115, 116, 100, 101, 114, 114, 44, 32, 107, 111, 100, 32, 119, 121, 106, 197, 155, 99, 105, 97, 32, 49, 46, 32, 95, 114, 95, 98, 108, 97, 100, 32, 45, 32, 107, 111, 109, 117, 110, 105, 107, 97, 116, 32, 109, 97, 32, 106, 117, 197, 188, 0
+.p2align 3
+Ltekst2259:
+    .quad 11521
+    .byte 47, 47, 32, 109, 105, 101, 106, 115, 99, 101, 59, 32, 95, 114, 95, 98, 108, 97, 100, 95, 116, 117, 32, 45, 32, 109, 105, 101, 106, 115, 99, 101, 32, 122, 32, 95, 114, 95, 109, 105, 101, 106, 115, 99, 101, 0
+.p2align 3
+Ltekst2260:
+    .quad 2049
+    .byte 95, 114, 95, 98, 108, 97, 100, 58, 0
+.p2align 3
+Ltekst2261:
+    .quad 3585
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 35, 50, 0
+.p2align 3
+Ltekst2262:
+    .quad 6401
+    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 49, 44, 32, 76, 114, 95, 98, 108, 97, 100, 64, 80, 65, 71, 69, 0
+.p2align 3
+Ltekst2263:
+    .quad 7937
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 44, 32, 120, 49, 44, 32, 76, 114, 95, 98, 108, 97, 100, 64, 80, 65, 71, 69, 79, 70, 70, 0
+.p2align 3
+Ltekst2264:
+    .quad 3073
+    .byte 32, 32, 32, 32, 98, 108, 32, 95, 101, 120, 105, 116, 0
+.p2align 3
+Ltekst2265:
+    .quad 2817
+    .byte 95, 114, 95, 98, 108, 97, 100, 95, 116, 117, 58, 0
+.p2align 3
+Ltekst2266:
+    .quad 24321
+    .byte 32, 32, 32, 32, 47, 47, 32, 106, 101, 115, 116, 32, 197, 129, 65, 80, 65, 78, 73, 69, 32, 45, 32, 98, 197, 130, 196, 133, 100, 32, 108, 101, 99, 105, 32, 116, 97, 109, 32, 106, 97, 107, 111, 32, 116, 101, 107, 115, 116, 32, 107, 111, 109, 117, 110, 105, 107, 97, 116, 117, 32, 40, 106, 97, 107, 32, 82, 117, 110, 116, 105, 109, 101, 69, 114, 114, 111, 114, 32, 119, 32, 105, 110, 116, 101, 114, 112, 114, 101, 116, 101, 114, 122, 101, 41, 0
+.p2align 3
+Ltekst2267:
+    .quad 7169
+    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 57, 44, 32, 95, 114, 95, 111, 98, 115, 108, 117, 103, 97, 64, 80, 65, 71, 69, 0
+.p2align 3
+Ltekst2268:
+    .quad 8705
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 57, 44, 32, 120, 57, 44, 32, 95, 114, 95, 111, 98, 115, 108, 117, 103, 97, 64, 80, 65, 71, 69, 79, 70, 70, 0
+.p2align 3
+Ltekst2269:
+    .quad 5377
+    .byte 32, 32, 32, 32, 99, 98, 110, 122, 32, 120, 49, 48, 44, 32, 95, 114, 95, 114, 122, 117, 99, 0
+.p2align 3
+Ltekst2270:
+    .quad 3841
+    .byte 95, 114, 95, 98, 108, 97, 100, 95, 100, 114, 117, 107, 117, 106, 58, 0
+.p2align 3
+Ltekst2271:
+    .quad 6913
+    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 49, 44, 32, 76, 114, 95, 110, 97, 119, 105, 97, 115, 64, 80, 65, 71, 69, 0
+.p2align 3
+Ltekst2272:
+    .quad 8449
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 44, 32, 120, 49, 44, 32, 76, 114, 95, 110, 97, 119, 105, 97, 115, 64, 80, 65, 71, 69, 79, 70, 70, 0
+.p2align 3
+Ltekst2273:
+    .quad 7169
+    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 49, 44, 32, 95, 114, 95, 109, 105, 101, 106, 115, 99, 101, 64, 80, 65, 71, 69, 0
+.p2align 3
+Ltekst2274:
+    .quad 8705
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 44, 32, 120, 49, 44, 32, 95, 114, 95, 109, 105, 101, 106, 115, 99, 101, 64, 80, 65, 71, 69, 79, 70, 70, 0
+.p2align 3
+Ltekst2275:
+    .quad 8449
+    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 49, 44, 32, 76, 114, 95, 107, 111, 110, 105, 101, 99, 95, 98, 108, 101, 100, 117, 64, 80, 65, 71, 69, 0
+.p2align 3
+Ltekst2276:
+    .quad 9985
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 44, 32, 120, 49, 44, 32, 76, 114, 95, 107, 111, 110, 105, 101, 99, 95, 98, 108, 101, 100, 117, 64, 80, 65, 71, 69, 79, 70, 70, 0
+.p2align 3
+Ltekst2277:
+    .quad 15617
+    .byte 47, 47, 32, 61, 61, 61, 61, 61, 32, 116, 97, 98, 108, 105, 99, 101, 32, 40, 114, 111, 100, 122, 97, 106, 32, 50, 58, 32, 110, 97, 103, 197, 130, 195, 179, 119, 101, 107, 44, 32, 112, 111, 116, 101, 109, 32, 101, 108, 101, 109, 101, 110, 116, 121, 41, 32, 61, 61, 61, 61, 61, 0
+.p2align 3
+Ltekst2278:
+    .quad 26113
+    .byte 47, 47, 32, 110, 111, 119, 97, 32, 116, 97, 98, 108, 105, 99, 97, 58, 32, 120, 48, 32, 61, 32, 110, 32, 45, 62, 32, 111, 98, 105, 101, 107, 116, 59, 32, 101, 108, 101, 109, 101, 110, 116, 121, 32, 110, 117, 108, 108, 44, 32, 98, 111, 32, 115, 116, 101, 114, 116, 97, 32, 106, 101, 115, 116, 32, 119, 121, 122, 101, 114, 111, 119, 97, 110, 97, 32, 105, 32, 110, 105, 99, 32, 110, 105, 101, 32, 119, 114, 97, 99, 97, 32, 100, 111, 32, 117, 197, 188, 121, 116, 107, 117, 0
+.p2align 3
+Ltekst2279:
+    .quad 23553
+    .byte 47, 47, 32, 112, 111, 110, 121, 116, 97, 105, 108, 58, 32, 122, 101, 114, 111, 119, 97, 110, 105, 101, 32, 122, 32, 98, 115, 115, 32, 100, 122, 105, 97, 197, 130, 97, 44, 32, 100, 111, 112, 195, 179, 107, 105, 32, 110, 105, 101, 32, 109, 97, 32, 111, 100, 197, 155, 109, 105, 101, 99, 97, 99, 122, 97, 32, 45, 32, 119, 116, 101, 100, 121, 32, 116, 114, 122, 101, 98, 97, 32, 122, 101, 114, 111, 119, 97, 196, 135, 32, 116, 117, 0
+.p2align 3
+Ltekst2280:
+    .quad 4097
+    .byte 95, 114, 95, 110, 111, 119, 97, 95, 116, 97, 98, 108, 105, 99, 97, 58, 0
+.p2align 3
+Ltekst2281:
+    .quad 5633
+    .byte 32, 32, 32, 32, 115, 116, 114, 32, 120, 49, 57, 44, 32, 91, 115, 112, 44, 32, 35, 49, 54, 93, 0
+.p2align 3
+Ltekst2282:
+    .quad 4609
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 35, 49, 0
+.p2align 3
+Ltekst2283:
+    .quad 4609
+    .byte 32, 32, 32, 32, 108, 115, 108, 32, 120, 48, 44, 32, 120, 48, 44, 32, 35, 51, 0
+.p2align 3
+Ltekst2284:
+    .quad 4865
+    .byte 32, 32, 32, 32, 108, 115, 108, 32, 120, 57, 44, 32, 120, 49, 57, 44, 32, 35, 56, 0
+.p2align 3
+Ltekst2285:
+    .quad 4609
+    .byte 32, 32, 32, 32, 111, 114, 114, 32, 120, 57, 44, 32, 120, 57, 44, 32, 35, 50, 0
+.p2align 3
+Ltekst2286:
+    .quad 5633
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 49, 57, 44, 32, 91, 115, 112, 44, 32, 35, 49, 54, 93, 0
+.p2align 3
+Ltekst2287:
+    .quad 20481
+    .byte 47, 47, 32, 114, 111, 100, 122, 97, 106, 32, 111, 98, 105, 101, 107, 116, 117, 58, 32, 120, 48, 32, 45, 62, 32, 120, 57, 32, 40, 48, 32, 103, 100, 121, 32, 116, 111, 32, 110, 105, 101, 32, 111, 98, 105, 101, 107, 116, 41, 44, 32, 120, 49, 48, 32, 61, 32, 100, 197, 130, 117, 103, 111, 197, 155, 196, 135, 32, 122, 32, 110, 97, 103, 197, 130, 195, 179, 119, 107, 97, 0
+.p2align 3
+Ltekst2288:
+    .quad 2561
+    .byte 95, 114, 95, 114, 111, 100, 122, 97, 106, 58, 0
+.p2align 3
+Ltekst2289:
+    .quad 3585
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 57, 44, 32, 35, 48, 0
+.p2align 3
+Ltekst2290:
+    .quad 4353
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 49, 48, 44, 32, 91, 120, 48, 93, 0
+.p2align 3
+Ltekst2291:
+    .quad 5377
+    .byte 32, 32, 32, 32, 97, 110, 100, 32, 120, 57, 44, 32, 120, 49, 48, 44, 32, 35, 50, 53, 53, 0
+.p2align 3
+Ltekst2292:
+    .quad 1793
+    .byte 49, 58, 32, 32, 114, 101, 116, 0
+.p2align 3
+Ltekst2293:
+    .quad 10241
+    .byte 47, 47, 32, 108, 105, 99, 122, 98, 97, 32, 122, 110, 97, 107, 195, 179, 119, 32, 85, 84, 70, 45, 56, 32, 116, 101, 107, 115, 116, 117, 58, 32, 120, 48, 32, 45, 62, 32, 120, 48, 0
+.p2align 3
+Ltekst2294:
+    .quad 2305
+    .byte 95, 114, 95, 122, 110, 97, 107, 105, 58, 0
+.p2align 3
+Ltekst2295:
+    .quad 4865
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 48, 44, 32, 120, 48, 44, 32, 35, 56, 0
+.p2align 3
+Ltekst2296:
+    .quad 3585
+    .byte 49, 58, 32, 32, 99, 98, 122, 32, 120, 57, 44, 32, 50, 102, 0
+.p2align 3
+Ltekst2297:
+    .quad 5889
+    .byte 32, 32, 32, 32, 108, 100, 114, 98, 32, 119, 49, 49, 44, 32, 91, 120, 49, 48, 93, 44, 32, 35, 49, 0
+.p2align 3
+Ltekst2298:
+    .quad 5889
+    .byte 32, 32, 32, 32, 97, 110, 100, 32, 119, 49, 49, 44, 32, 119, 49, 49, 44, 32, 35, 48, 120, 67, 48, 0
+.p2align 3
+Ltekst2299:
+    .quad 4609
+    .byte 32, 32, 32, 32, 99, 109, 112, 32, 119, 49, 49, 44, 32, 35, 48, 120, 56, 48, 0
+.p2align 3
+Ltekst2300:
+    .quad 4865
+    .byte 32, 32, 32, 32, 99, 105, 110, 99, 32, 120, 48, 44, 32, 120, 48, 44, 32, 110, 101, 0
+.p2align 3
+Ltekst2301:
+    .quad 4609
+    .byte 32, 32, 32, 32, 115, 117, 98, 32, 120, 57, 44, 32, 120, 57, 44, 32, 35, 49, 0
+.p2align 3
+Ltekst2302:
+    .quad 24065
+    .byte 47, 47, 32, 73, 76, 69, 32, 78, 65, 32, 87, 69, 82, 83, 65, 76, 67, 69, 32, 47, 32, 100, 197, 130, 117, 103, 111, 197, 155, 196, 135, 32, 119, 32, 112, 196, 153, 116, 108, 105, 58, 32, 116, 97, 98, 108, 105, 99, 97, 32, 45, 62, 32, 101, 108, 101, 109, 101, 110, 116, 121, 44, 32, 116, 101, 107, 115, 116, 32, 45, 62, 32, 122, 110, 97, 107, 105, 32, 40, 116, 121, 108, 107, 111, 32, 119, 32, 112, 196, 153, 116, 108, 105, 41, 0
+.p2align 3
+Ltekst2303:
+    .quad 2817
+    .byte 95, 114, 95, 100, 108, 117, 103, 111, 115, 99, 58, 0
+.p2align 3
+Ltekst2304:
+    .quad 3841
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 49, 44, 32, 120, 48, 0
+.p2align 3
+Ltekst2305:
+    .quad 4097
+    .byte 32, 32, 32, 32, 98, 108, 32, 95, 114, 95, 114, 111, 100, 122, 97, 106, 0
+.p2align 3
+Ltekst2306:
+    .quad 2817
+    .byte 32, 32, 32, 32, 98, 46, 110, 101, 32, 49, 102, 0
+.p2align 3
+Ltekst2307:
+    .quad 2049
+    .byte 32, 32, 32, 32, 98, 32, 50, 102, 0
+.p2align 3
+Ltekst2308:
+    .quad 3585
+    .byte 49, 58, 32, 32, 99, 109, 112, 32, 120, 57, 44, 32, 35, 49, 0
+.p2align 3
+Ltekst2309:
+    .quad 2817
+    .byte 32, 32, 32, 32, 98, 46, 110, 101, 32, 57, 102, 0
+.p2align 3
+Ltekst2310:
+    .quad 3841
+    .byte 32, 32, 32, 32, 98, 108, 32, 95, 114, 95, 122, 110, 97, 107, 105, 0
+.p2align 3
+Ltekst2311:
+    .quad 4609
+    .byte 50, 58, 32, 32, 108, 115, 108, 32, 120, 48, 44, 32, 120, 48, 44, 32, 35, 49, 0
+.p2align 3
+Ltekst2312:
+    .quad 4609
+    .byte 32, 32, 32, 32, 111, 114, 114, 32, 120, 48, 44, 32, 120, 48, 44, 32, 35, 49, 0
+.p2align 3
+Ltekst2313:
+    .quad 8193
+    .byte 57, 58, 32, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 110, 105, 101, 95, 116, 97, 98, 108, 105, 99, 97, 64, 80, 65, 71, 69, 0
+.p2align 3
+Ltekst2314:
+    .quad 9729
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 110, 105, 101, 95, 116, 97, 98, 108, 105, 99, 97, 64, 80, 65, 71, 69, 79, 70, 70, 0
+.p2align 3
+Ltekst2315:
+    .quad 20225
+    .byte 47, 47, 32, 115, 112, 114, 97, 119, 100, 122, 101, 110, 105, 101, 32, 107, 111, 108, 101, 107, 99, 106, 105, 32, 112, 196, 153, 116, 108, 105, 32, 75, 82, 196, 152, 67, 73, 32, 46, 46, 46, 32, 90, 58, 32, 116, 97, 98, 108, 105, 99, 97, 32, 97, 108, 98, 111, 32, 116, 101, 107, 115, 116, 44, 32, 105, 110, 97, 99, 122, 101, 106, 32, 98, 197, 130, 196, 133, 100, 0
+.p2align 3
+Ltekst2316:
+    .quad 3073
+    .byte 95, 114, 95, 100, 111, 95, 112, 101, 116, 108, 105, 58, 0
+.p2align 3
+Ltekst2317:
+    .quad 2817
+    .byte 32, 32, 32, 32, 98, 46, 110, 101, 32, 50, 102, 0
+.p2align 3
+Ltekst2318:
+    .quad 5377
+    .byte 32, 32, 32, 32, 98, 32, 95, 102, 95, 114, 116, 95, 115, 122, 117, 102, 108, 97, 100, 107, 105, 0
+.p2align 3
+Ltekst2319:
+    .quad 513
+    .byte 50, 58, 0
+.p2align 3
+Ltekst2320:
+    .quad 2817
+    .byte 32, 32, 32, 32, 98, 46, 101, 113, 32, 49, 102, 0
+.p2align 3
+Ltekst2321:
+    .quad 18177
+    .byte 32, 32, 32, 32, 47, 47, 32, 116, 97, 98, 108, 105, 99, 97, 58, 32, 112, 196, 153, 116, 108, 97, 32, 105, 100, 122, 105, 101, 32, 112, 111, 32, 107, 111, 112, 105, 105, 32, 122, 32, 99, 104, 119, 105, 108, 105, 32, 115, 116, 97, 114, 116, 117, 32, 40, 106, 97, 107, 32, 105, 110, 116, 101, 114, 112, 114, 101, 116, 101, 114, 41, 0
+.p2align 3
+Ltekst2322:
+    .quad 5889
+    .byte 32, 32, 32, 32, 98, 32, 95, 102, 95, 114, 116, 95, 107, 111, 112, 105, 97, 95, 99, 97, 108, 101, 106, 0
+.p2align 3
+Ltekst2323:
+    .quad 513
+    .byte 51, 58, 0
+.p2align 3
+Ltekst2324:
+    .quad 8449
+    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 110, 105, 101, 95, 107, 111, 108, 101, 107, 99, 106, 97, 64, 80, 65, 71, 69, 0
 .p2align 3
 Ltekst2325:
-    .quad 5889
-    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 50, 57, 44, 32, 91, 120, 49, 48, 44, 32, 35, 49, 54, 93, 0
+    .quad 9985
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 110, 105, 101, 95, 107, 111, 108, 101, 107, 99, 106, 97, 64, 80, 65, 71, 69, 79, 70, 70, 0
 .p2align 3
 Ltekst2326:
-    .quad 5889
-    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 49, 49, 44, 32, 91, 120, 49, 48, 44, 32, 35, 50, 52, 93, 0
+    .quad 19457
+    .byte 47, 47, 32, 120, 91, 105, 93, 58, 32, 120, 48, 32, 61, 32, 116, 97, 98, 108, 105, 99, 97, 32, 97, 108, 98, 111, 32, 116, 101, 107, 115, 116, 44, 32, 120, 49, 32, 61, 32, 105, 110, 100, 101, 107, 115, 32, 45, 62, 32, 120, 48, 32, 40, 117, 106, 101, 109, 110, 121, 32, 108, 105, 99, 122, 121, 32, 111, 100, 32, 107, 111, 197, 132, 99, 97, 41, 0
 .p2align 3
 Ltekst2327:
     .quad 2561
-    .byte 32, 32, 32, 32, 98, 114, 32, 120, 49, 49, 0
+    .byte 95, 114, 95, 105, 110, 100, 101, 107, 115, 58, 0
 .p2align 3
 Ltekst2328:
-    .quad 3585
-    .byte 49, 58, 32, 32, 109, 111, 118, 32, 120, 49, 44, 32, 120, 48, 0
+    .quad 4609
+    .byte 32, 32, 32, 32, 98, 32, 95, 102, 95, 114, 116, 95, 119, 121, 106, 109, 105, 106, 0
 .p2align 3
 Ltekst2329:
-    .quad 6401
-    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 110, 105, 107, 116, 64, 80, 65, 71, 69, 0
+    .quad 4097
+    .byte 32, 32, 32, 32, 98, 32, 95, 102, 95, 114, 116, 95, 112, 111, 108, 101, 0
 .p2align 3
 Ltekst2330:
-    .quad 7937
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 110, 105, 107, 116, 64, 80, 65, 71, 69, 79, 70, 70, 0
+    .quad 513
+    .byte 49, 58, 0
 .p2align 3
 Ltekst2331:
-    .quad 5121
-    .byte 32, 32, 32, 32, 98, 32, 95, 114, 95, 98, 108, 97, 100, 95, 100, 114, 117, 107, 117, 106, 0
+    .quad 3585
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 120, 49, 0
 .p2align 3
 Ltekst2332:
-    .quad 13569
-    .byte 47, 47, 32, 61, 61, 61, 61, 61, 32, 117, 197, 130, 97, 109, 107, 105, 32, 40, 114, 111, 100, 122, 97, 106, 32, 56, 58, 32, 110, 97, 103, 197, 130, 195, 179, 119, 101, 107, 44, 32, 100, 111, 117, 98, 108, 101, 41, 32, 61, 61, 61, 61, 61, 0
+    .quad 3841
+    .byte 32, 32, 32, 32, 99, 98, 122, 32, 120, 49, 44, 32, 57, 49, 102, 0
 .p2align 3
 Ltekst2333:
-    .quad 3585
-    .byte 95, 114, 95, 99, 122, 121, 95, 117, 108, 97, 109, 101, 107, 58, 0
+    .quad 3073
+    .byte 32, 32, 32, 32, 98, 46, 110, 101, 32, 49, 48, 102, 0
 .p2align 3
 Ltekst2334:
-    .quad 3585
-    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 57, 44, 32, 35, 56, 0
+    .quad 3841
+    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 50, 48, 44, 32, 35, 48, 0
 .p2align 3
 Ltekst2335:
-    .quad 19457
-    .byte 47, 47, 32, 119, 97, 114, 116, 111, 197, 155, 196, 135, 32, 45, 62, 32, 100, 48, 44, 32, 120, 49, 32, 61, 32, 49, 32, 103, 100, 121, 32, 108, 105, 99, 122, 98, 97, 32, 40, 108, 105, 99, 122, 98, 97, 44, 32, 117, 197, 130, 97, 109, 101, 107, 44, 32, 110, 117, 108, 108, 44, 32, 112, 114, 97, 119, 100, 97, 47, 102, 97, 197, 130, 115, 122, 41, 0
+    .quad 5377
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 50, 48, 44, 32, 120, 50, 48, 44, 32, 120, 49, 48, 0
 .p2align 3
 Ltekst2336:
     .quad 3841
-    .byte 95, 114, 95, 106, 97, 107, 111, 95, 100, 111, 117, 98, 108, 101, 58, 0
+    .byte 49, 58, 32, 32, 99, 109, 112, 32, 120, 50, 48, 44, 32, 35, 48, 0
 .p2align 3
 Ltekst2337:
-    .quad 4097
-    .byte 32, 32, 32, 32, 115, 99, 118, 116, 102, 32, 100, 48, 44, 32, 120, 57, 0
+    .quad 3073
+    .byte 32, 32, 32, 32, 98, 46, 108, 116, 32, 57, 50, 102, 0
 .p2align 3
 Ltekst2338:
-    .quad 3585
-    .byte 49, 58, 32, 32, 99, 109, 112, 32, 120, 48, 44, 32, 35, 52, 0
+    .quad 4097
+    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 50, 48, 44, 32, 120, 49, 48, 0
 .p2align 3
 Ltekst2339:
-    .quad 2817
-    .byte 32, 32, 32, 32, 98, 46, 104, 105, 32, 50, 102, 0
+    .quad 3073
+    .byte 32, 32, 32, 32, 98, 46, 103, 101, 32, 57, 50, 102, 0
 .p2align 3
 Ltekst2340:
-    .quad 3841
-    .byte 32, 32, 32, 32, 99, 115, 101, 116, 32, 120, 57, 44, 32, 101, 113, 0
+    .quad 5121
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 48, 44, 32, 120, 49, 57, 44, 32, 35, 56, 0
 .p2align 3
 Ltekst2341:
-    .quad 4097
-    .byte 50, 58, 32, 32, 108, 100, 114, 32, 120, 57, 44, 32, 91, 120, 48, 93, 0
+    .quad 7681
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 48, 44, 32, 91, 120, 49, 48, 44, 32, 120, 50, 48, 44, 32, 108, 115, 108, 32, 35, 51, 93, 0
 .p2align 3
 Ltekst2342:
-    .quad 3585
-    .byte 51, 58, 32, 32, 109, 111, 118, 32, 120, 49, 44, 32, 35, 48, 0
+    .quad 2305
+    .byte 32, 32, 32, 32, 98, 32, 57, 57, 102, 0
 .p2align 3
 Ltekst2343:
-    .quad 5121
-    .byte 47, 47, 32, 110, 111, 119, 121, 32, 117, 197, 130, 97, 109, 101, 107, 32, 122, 32, 100, 48, 0
+    .quad 3585
+    .byte 49, 48, 58, 32, 99, 109, 112, 32, 120, 57, 44, 32, 35, 49, 0
 .p2align 3
 Ltekst2344:
-    .quad 3841
-    .byte 95, 114, 95, 110, 111, 119, 121, 95, 117, 108, 97, 109, 101, 107, 58, 0
+    .quad 3073
+    .byte 32, 32, 32, 32, 98, 46, 110, 101, 32, 57, 49, 102, 0
 .p2align 3
 Ltekst2345:
-    .quad 5377
-    .byte 32, 32, 32, 32, 115, 116, 114, 32, 100, 48, 44, 32, 91, 115, 112, 44, 32, 35, 49, 54, 93, 0
+    .quad 3073
+    .byte 32, 32, 32, 32, 98, 46, 103, 101, 32, 49, 49, 102, 0
 .p2align 3
 Ltekst2346:
-    .quad 3841
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 35, 49, 54, 0
+    .quad 5121
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 50, 48, 44, 32, 120, 50, 48, 44, 32, 120, 48, 0
 .p2align 3
 Ltekst2347:
-    .quad 4097
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 57, 44, 32, 35, 50, 54, 52, 0
+    .quad 3841
+    .byte 49, 49, 58, 32, 99, 109, 112, 32, 120, 50, 48, 44, 32, 35, 48, 0
 .p2align 3
 Ltekst2348:
-    .quad 5377
-    .byte 32, 32, 32, 32, 108, 100, 114, 32, 100, 48, 44, 32, 91, 115, 112, 44, 32, 35, 49, 54, 93, 0
+    .quad 3073
+    .byte 32, 32, 32, 32, 98, 46, 108, 116, 32, 57, 51, 102, 0
 .p2align 3
 Ltekst2349:
-    .quad 5121
-    .byte 32, 32, 32, 32, 115, 116, 114, 32, 100, 48, 44, 32, 91, 120, 48, 44, 32, 35, 56, 93, 0
+    .quad 3841
+    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 50, 48, 44, 32, 120, 48, 0
 .p2align 3
 Ltekst2350:
-    .quad 29697
-    .byte 47, 47, 32, 100, 122, 105, 97, 197, 130, 97, 110, 105, 101, 32, 112, 111, 122, 97, 32, 100, 119, 105, 101, 109, 97, 32, 108, 105, 99, 122, 98, 97, 109, 105, 58, 32, 120, 48, 32, 111, 112, 32, 120, 49, 44, 32, 120, 50, 32, 61, 32, 48, 32, 43, 32, 49, 32, 45, 32, 50, 32, 42, 32, 51, 32, 47, 32, 52, 32, 37, 59, 32, 117, 197, 130, 97, 109, 101, 107, 32, 112, 111, 32, 107, 116, 195, 179, 114, 101, 106, 197, 155, 32, 115, 116, 114, 111, 110, 105, 101, 32, 61, 32, 119, 121, 110, 105, 107, 32, 117, 197, 130, 97, 109, 101, 107, 0
+    .quad 3073
+    .byte 32, 32, 32, 32, 98, 46, 103, 101, 32, 57, 51, 102, 0
 .p2align 3
 Ltekst2351:
-    .quad 3073
-    .byte 95, 114, 95, 108, 105, 99, 122, 98, 111, 119, 111, 58, 0
+    .quad 5121
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 50, 49, 44, 32, 120, 49, 57, 44, 32, 35, 56, 0
 .p2align 3
 Ltekst2352:
-    .quad 3841
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 50, 49, 44, 32, 120, 50, 0
+    .quad 4097
+    .byte 49, 50, 58, 32, 99, 98, 122, 32, 120, 50, 48, 44, 32, 49, 52, 102, 0
 .p2align 3
 Ltekst2353:
-    .quad 3841
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 50, 50, 44, 32, 120, 48, 0
+    .quad 5121
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 50, 49, 44, 32, 120, 50, 49, 44, 32, 35, 49, 0
 .p2align 3
 Ltekst2354:
-    .quad 5121
-    .byte 32, 32, 32, 32, 111, 114, 114, 32, 120, 50, 50, 44, 32, 120, 50, 50, 44, 32, 120, 48, 0
+    .quad 4609
+    .byte 49, 51, 58, 32, 108, 100, 114, 98, 32, 119, 57, 44, 32, 91, 120, 50, 49, 93, 0
 .p2align 3
 Ltekst2355:
-    .quad 4353
-    .byte 32, 32, 32, 32, 99, 98, 110, 122, 32, 120, 50, 50, 44, 32, 50, 48, 102, 0
+    .quad 5377
+    .byte 32, 32, 32, 32, 97, 110, 100, 32, 119, 57, 44, 32, 119, 57, 44, 32, 35, 48, 120, 67, 48, 0
 .p2align 3
 Ltekst2356:
-    .quad 3841
-    .byte 32, 32, 32, 32, 99, 98, 122, 32, 120, 49, 44, 32, 57, 48, 102, 0
+    .quad 4353
+    .byte 32, 32, 32, 32, 99, 109, 112, 32, 119, 57, 44, 32, 35, 48, 120, 56, 48, 0
 .p2align 3
 Ltekst2357:
-    .quad 3841
-    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 50, 49, 44, 32, 35, 49, 0
+    .quad 3073
+    .byte 32, 32, 32, 32, 98, 46, 110, 101, 32, 49, 53, 102, 0
 .p2align 3
 Ltekst2358:
-    .quad 3073
-    .byte 32, 32, 32, 32, 98, 46, 108, 116, 32, 49, 48, 102, 0
+    .quad 2305
+    .byte 32, 32, 32, 32, 98, 32, 49, 51, 98, 0
 .p2align 3
 Ltekst2359:
-    .quad 3073
-    .byte 32, 32, 32, 32, 98, 46, 101, 113, 32, 49, 49, 102, 0
+    .quad 5121
+    .byte 49, 53, 58, 32, 115, 117, 98, 32, 120, 50, 48, 44, 32, 120, 50, 48, 44, 32, 35, 49, 0
 .p2align 3
 Ltekst2360:
-    .quad 3841
-    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 50, 49, 44, 32, 35, 51, 0
+    .quad 2305
+    .byte 32, 32, 32, 32, 98, 32, 49, 50, 98, 0
 .p2align 3
 Ltekst2361:
-    .quad 3073
-    .byte 32, 32, 32, 32, 98, 46, 108, 116, 32, 49, 50, 102, 0
+    .quad 5121
+    .byte 49, 52, 58, 32, 97, 100, 100, 32, 120, 49, 48, 44, 32, 120, 50, 49, 44, 32, 35, 49, 0
 .p2align 3
 Ltekst2362:
-    .quad 3073
-    .byte 32, 32, 32, 32, 98, 46, 101, 113, 32, 49, 51, 102, 0
+    .quad 4609
+    .byte 49, 54, 58, 32, 108, 100, 114, 98, 32, 119, 57, 44, 32, 91, 120, 49, 48, 93, 0
 .p2align 3
 Ltekst2363:
-    .quad 3841
-    .byte 32, 32, 32, 32, 99, 98, 122, 32, 120, 48, 44, 32, 57, 50, 102, 0
+    .quad 3073
+    .byte 32, 32, 32, 32, 98, 46, 110, 101, 32, 49, 55, 102, 0
 .p2align 3
 Ltekst2364:
     .quad 5121
-    .byte 32, 32, 32, 32, 115, 100, 105, 118, 32, 120, 57, 44, 32, 120, 50, 50, 44, 32, 120, 48, 0
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 48, 44, 32, 120, 49, 48, 44, 32, 35, 49, 0
 .p2align 3
 Ltekst2365:
-    .quad 6145
-    .byte 32, 32, 32, 32, 109, 115, 117, 98, 32, 120, 48, 44, 32, 120, 57, 44, 32, 120, 48, 44, 32, 120, 50, 50, 0
+    .quad 2305
+    .byte 32, 32, 32, 32, 98, 32, 49, 54, 98, 0
 .p2align 3
 Ltekst2366:
-    .quad 2305
-    .byte 32, 32, 32, 32, 98, 32, 51, 48, 102, 0
+    .quad 3841
+    .byte 49, 55, 58, 32, 109, 111, 118, 32, 120, 48, 44, 32, 120, 50, 49, 0
 .p2align 3
 Ltekst2367:
-    .quad 4865
-    .byte 49, 48, 58, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 50, 50, 44, 32, 120, 48, 0
+    .quad 5121
+    .byte 32, 32, 32, 32, 115, 117, 98, 32, 120, 49, 44, 32, 120, 49, 48, 44, 32, 120, 50, 49, 0
 .p2align 3
 Ltekst2368:
-    .quad 4865
-    .byte 49, 49, 58, 32, 115, 117, 98, 32, 120, 48, 44, 32, 120, 50, 50, 44, 32, 120, 48, 0
+    .quad 6913
+    .byte 57, 57, 58, 32, 108, 100, 112, 32, 120, 50, 49, 44, 32, 120, 50, 50, 44, 32, 91, 115, 112, 44, 32, 35, 51, 50, 93, 0
 .p2align 3
 Ltekst2369:
-    .quad 4865
-    .byte 49, 50, 58, 32, 109, 117, 108, 32, 120, 48, 44, 32, 120, 50, 50, 44, 32, 120, 48, 0
+    .quad 9729
+    .byte 57, 49, 58, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 110, 105, 101, 95, 116, 97, 98, 108, 105, 99, 97, 95, 116, 101, 107, 115, 116, 64, 80, 65, 71, 69, 0
 .p2align 3
 Ltekst2370:
-    .quad 3841
-    .byte 49, 51, 58, 32, 99, 98, 122, 32, 120, 48, 44, 32, 57, 49, 102, 0
+    .quad 11265
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 110, 105, 101, 95, 116, 97, 98, 108, 105, 99, 97, 95, 116, 101, 107, 115, 116, 64, 80, 65, 71, 69, 79, 70, 70, 0
 .p2align 3
 Ltekst2371:
-    .quad 5121
-    .byte 32, 32, 32, 32, 115, 100, 105, 118, 32, 120, 48, 44, 32, 120, 50, 50, 44, 32, 120, 48, 0
+    .quad 8449
+    .byte 57, 50, 58, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 112, 111, 122, 97, 95, 116, 97, 98, 108, 105, 99, 97, 64, 80, 65, 71, 69, 0
 .p2align 3
 Ltekst2372:
-    .quad 4609
-    .byte 51, 48, 58, 32, 108, 115, 108, 32, 120, 48, 44, 32, 120, 48, 44, 32, 35, 49, 0
+    .quad 9985
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 112, 111, 122, 97, 95, 116, 97, 98, 108, 105, 99, 97, 64, 80, 65, 71, 69, 79, 70, 70, 0
 .p2align 3
 Ltekst2373:
-    .quad 3841
-    .byte 50, 48, 58, 32, 109, 111, 118, 32, 120, 48, 44, 32, 120, 49, 57, 0
+    .quad 8449
+    .byte 57, 51, 58, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 112, 111, 122, 97, 95, 116, 101, 107, 115, 116, 101, 109, 64, 80, 65, 71, 69, 0
 .p2align 3
 Ltekst2374:
-    .quad 4097
-    .byte 32, 32, 32, 32, 102, 109, 111, 118, 32, 120, 50, 50, 44, 32, 100, 48, 0
+    .quad 9985
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 112, 111, 122, 97, 95, 116, 101, 107, 115, 116, 101, 109, 64, 80, 65, 71, 69, 79, 70, 70, 0
 .p2align 3
 Ltekst2375:
-    .quad 3841
-    .byte 32, 32, 32, 32, 102, 109, 111, 118, 32, 100, 49, 44, 32, 100, 48, 0
+    .quad 12289
+    .byte 47, 47, 32, 120, 91, 105, 93, 32, 61, 32, 118, 58, 32, 120, 48, 32, 116, 97, 98, 108, 105, 99, 97, 44, 32, 120, 49, 32, 105, 110, 100, 101, 107, 115, 44, 32, 120, 50, 32, 119, 97, 114, 116, 111, 197, 155, 196, 135, 0
 .p2align 3
 Ltekst2376:
-    .quad 4097
-    .byte 32, 32, 32, 32, 102, 109, 111, 118, 32, 100, 48, 44, 32, 120, 50, 50, 0
+    .quad 2305
+    .byte 95, 114, 95, 117, 115, 116, 97, 119, 58, 0
 .p2align 3
 Ltekst2377:
-    .quad 3073
-    .byte 32, 32, 32, 32, 98, 46, 108, 116, 32, 50, 49, 102, 0
+    .quad 4097
+    .byte 32, 32, 32, 32, 98, 32, 95, 102, 95, 114, 116, 95, 119, 108, 111, 122, 0
 .p2align 3
 Ltekst2378:
-    .quad 3073
-    .byte 32, 32, 32, 32, 98, 46, 101, 113, 32, 50, 50, 102, 0
+    .quad 5633
+    .byte 32, 32, 32, 32, 98, 32, 95, 102, 95, 114, 116, 95, 117, 115, 116, 97, 119, 95, 112, 111, 108, 101, 0
 .p2align 3
 Ltekst2379:
-    .quad 3073
-    .byte 32, 32, 32, 32, 98, 46, 108, 116, 32, 50, 51, 102, 0
+    .quad 3841
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 57, 44, 32, 120, 49, 0
 .p2align 3
 Ltekst2380:
-    .quad 3073
-    .byte 32, 32, 32, 32, 98, 46, 101, 113, 32, 50, 52, 102, 0
+    .quad 3841
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 50, 48, 44, 32, 120, 50, 0
 .p2align 3
 Ltekst2381:
-    .quad 4353
-    .byte 32, 32, 32, 32, 102, 99, 109, 112, 32, 100, 49, 44, 32, 35, 48, 46, 48, 0
+    .quad 3073
+    .byte 32, 32, 32, 32, 98, 46, 101, 113, 32, 57, 51, 102, 0
 .p2align 3
 Ltekst2382:
-    .quad 3073
-    .byte 32, 32, 32, 32, 98, 46, 101, 113, 32, 57, 50, 102, 0
+    .quad 5121
+    .byte 32, 32, 32, 32, 116, 98, 122, 32, 120, 49, 57, 44, 32, 35, 48, 44, 32, 57, 52, 102, 0
 .p2align 3
 Ltekst2383:
-    .quad 3073
-    .byte 32, 32, 32, 32, 98, 108, 32, 95, 102, 109, 111, 100, 0
+    .quad 5121
+    .byte 32, 32, 32, 32, 97, 115, 114, 32, 120, 49, 50, 44, 32, 120, 49, 57, 44, 32, 35, 49, 0
 .p2align 3
 Ltekst2384:
-    .quad 2305
-    .byte 32, 32, 32, 32, 98, 32, 50, 57, 102, 0
+    .quad 3841
+    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 49, 50, 44, 32, 35, 48, 0
 .p2align 3
 Ltekst2385:
-    .quad 4865
-    .byte 50, 49, 58, 32, 102, 97, 100, 100, 32, 100, 48, 44, 32, 100, 48, 44, 32, 100, 49, 0
+    .quad 5377
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 50, 44, 32, 120, 49, 50, 44, 32, 120, 49, 48, 0
 .p2align 3
 Ltekst2386:
-    .quad 4865
-    .byte 50, 50, 58, 32, 102, 115, 117, 98, 32, 100, 48, 44, 32, 100, 48, 44, 32, 100, 49, 0
+    .quad 3841
+    .byte 49, 58, 32, 32, 99, 109, 112, 32, 120, 49, 50, 44, 32, 35, 48, 0
 .p2align 3
 Ltekst2387:
-    .quad 4865
-    .byte 50, 51, 58, 32, 102, 109, 117, 108, 32, 100, 48, 44, 32, 100, 48, 44, 32, 100, 49, 0
+    .quad 4097
+    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 49, 50, 44, 32, 120, 49, 48, 0
 .p2align 3
 Ltekst2388:
-    .quad 4353
-    .byte 50, 52, 58, 32, 102, 99, 109, 112, 32, 100, 49, 44, 32, 35, 48, 46, 48, 0
+    .quad 5121
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 49, 44, 32, 120, 49, 49, 44, 32, 35, 56, 0
 .p2align 3
 Ltekst2389:
-    .quad 3073
-    .byte 32, 32, 32, 32, 98, 46, 101, 113, 32, 57, 49, 102, 0
+    .quad 7937
+    .byte 32, 32, 32, 32, 115, 116, 114, 32, 120, 50, 48, 44, 32, 91, 120, 49, 49, 44, 32, 120, 49, 50, 44, 32, 108, 115, 108, 32, 35, 51, 93, 0
 .p2align 3
 Ltekst2390:
-    .quad 4865
-    .byte 32, 32, 32, 32, 102, 100, 105, 118, 32, 100, 48, 44, 32, 100, 48, 44, 32, 100, 49, 0
+    .quad 9985
+    .byte 57, 49, 58, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 110, 105, 101, 95, 116, 97, 98, 108, 105, 99, 97, 95, 115, 122, 97, 102, 107, 97, 64, 80, 65, 71, 69, 0
 .p2align 3
 Ltekst2391:
-    .quad 5377
-    .byte 50, 57, 58, 32, 98, 108, 32, 95, 114, 95, 110, 111, 119, 121, 95, 117, 108, 97, 109, 101, 107, 0
+    .quad 11521
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 110, 105, 101, 95, 116, 97, 98, 108, 105, 99, 97, 95, 115, 122, 97, 102, 107, 97, 64, 80, 65, 71, 69, 79, 70, 70, 0
 .p2align 3
 Ltekst2392:
-    .quad 21761
-    .byte 32, 32, 32, 32, 47, 47, 32, 116, 101, 107, 115, 116, 32, 122, 32, 108, 105, 99, 122, 98, 196, 133, 32, 40, 34, 53, 34, 32, 45, 32, 49, 41, 32, 97, 108, 98, 111, 32, 98, 197, 130, 196, 133, 100, 32, 106, 97, 107, 32, 116, 111, 95, 105, 110, 116, 32, 119, 32, 105, 110, 116, 101, 114, 112, 114, 101, 116, 101, 114, 122, 101, 32, 45, 32, 119, 32, 114, 116, 46, 102, 101, 114, 100, 101, 107, 0
+    .quad 8705
+    .byte 57, 50, 58, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 112, 111, 122, 97, 95, 122, 97, 107, 114, 101, 115, 101, 109, 64, 80, 65, 71, 69, 0
 .p2align 3
 Ltekst2393:
-    .quad 3841
-    .byte 57, 48, 58, 32, 109, 111, 118, 32, 120, 48, 44, 32, 120, 49, 57, 0
+    .quad 10241
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 112, 111, 122, 97, 95, 122, 97, 107, 114, 101, 115, 101, 109, 64, 80, 65, 71, 69, 79, 70, 70, 0
 .p2align 3
 Ltekst2394:
-    .quad 4865
-    .byte 32, 32, 32, 32, 108, 115, 108, 32, 120, 50, 44, 32, 120, 50, 49, 44, 32, 35, 49, 0
+    .quad 3841
+    .byte 32, 32, 32, 32, 98, 108, 32, 95, 114, 95, 100, 111, 100, 97, 106, 0
 .p2align 3
 Ltekst2395:
-    .quad 6657
-    .byte 32, 32, 32, 32, 98, 32, 95, 102, 95, 114, 116, 95, 108, 105, 99, 122, 98, 111, 119, 111, 95, 119, 111, 108, 110, 111, 0
+    .quad 8193
+    .byte 57, 51, 58, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 116, 101, 107, 115, 116, 95, 115, 116, 97, 108, 121, 64, 80, 65, 71, 69, 0
 .p2align 3
 Ltekst2396:
-    .quad 7937
-    .byte 57, 49, 58, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 100, 122, 105, 101, 108, 95, 122, 101, 114, 111, 64, 80, 65, 71, 69, 0
+    .quad 9729
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 116, 101, 107, 115, 116, 95, 115, 116, 97, 108, 121, 64, 80, 65, 71, 69, 79, 70, 70, 0
 .p2align 3
 Ltekst2397:
-    .quad 9473
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 100, 122, 105, 101, 108, 95, 122, 101, 114, 111, 64, 80, 65, 71, 69, 79, 70, 70, 0
+    .quad 8705
+    .byte 57, 52, 58, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 105, 110, 100, 101, 107, 115, 95, 108, 105, 99, 122, 98, 97, 64, 80, 65, 71, 69, 0
 .p2align 3
 Ltekst2398:
-    .quad 8193
-    .byte 57, 50, 58, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 114, 101, 115, 122, 116, 97, 95, 122, 101, 114, 111, 64, 80, 65, 71, 69, 0
+    .quad 10241
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 105, 110, 100, 101, 107, 115, 95, 108, 105, 99, 122, 98, 97, 64, 80, 65, 71, 69, 79, 70, 70, 0
 .p2align 3
 Ltekst2399:
-    .quad 9729
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 114, 101, 115, 122, 116, 97, 95, 122, 101, 114, 111, 64, 80, 65, 71, 69, 79, 70, 70, 0
+    .quad 16129
+    .byte 47, 47, 32, 116, 97, 98, 108, 105, 99, 97, 32, 106, 97, 107, 111, 32, 116, 101, 107, 115, 116, 58, 32, 34, 91, 97, 44, 32, 98, 93, 34, 32, 40, 101, 108, 101, 109, 101, 110, 116, 121, 32, 106, 97, 107, 32, 112, 114, 122, 121, 32, 119, 121, 112, 105, 115, 121, 119, 97, 110, 105, 117, 41, 0
 .p2align 3
 Ltekst2400:
-    .quad 22017
-    .byte 47, 47, 32, 117, 197, 130, 97, 109, 101, 107, 32, 106, 97, 107, 111, 32, 116, 101, 107, 115, 116, 58, 32, 37, 46, 49, 53, 103, 44, 32, 97, 32, 103, 100, 121, 32, 119, 121, 103, 108, 196, 133, 100, 97, 32, 106, 97, 107, 32, 99, 97, 197, 130, 107, 111, 119, 105, 116, 97, 32, 45, 32, 122, 32, 34, 46, 48, 34, 32, 40, 106, 97, 107, 32, 105, 110, 116, 101, 114, 112, 114, 101, 116, 101, 114, 41, 0
+    .quad 4353
+    .byte 95, 114, 95, 116, 97, 98, 108, 105, 99, 97, 95, 116, 101, 107, 115, 116, 58, 0
 .p2align 3
 Ltekst2401:
-    .quad 4097
-    .byte 95, 114, 95, 117, 108, 97, 109, 101, 107, 95, 116, 101, 107, 115, 116, 58, 0
+    .quad 4353
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 50, 50, 44, 32, 91, 120, 48, 93, 0
 .p2align 3
 Ltekst2402:
-    .quad 4865
-    .byte 32, 32, 32, 32, 115, 117, 98, 32, 115, 112, 44, 32, 115, 112, 44, 32, 35, 49, 54, 0
+    .quad 3841
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 50, 48, 44, 32, 35, 48, 0
 .p2align 3
 Ltekst2403:
-    .quad 4097
-    .byte 32, 32, 32, 32, 115, 116, 114, 32, 100, 48, 44, 32, 91, 115, 112, 93, 0
+    .quad 7425
+    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 50, 49, 44, 32, 76, 114, 95, 108, 110, 97, 119, 105, 97, 115, 64, 80, 65, 71, 69, 0
 .p2align 3
 Ltekst2404:
-    .quad 5121
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 50, 57, 44, 32, 35, 49, 54, 0
+    .quad 9217
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 50, 49, 44, 32, 120, 50, 49, 44, 32, 76, 114, 95, 108, 110, 97, 119, 105, 97, 115, 64, 80, 65, 71, 69, 79, 70, 70, 0
 .p2align 3
 Ltekst2405:
-    .quad 3841
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 44, 32, 35, 52, 48, 0
+    .quad 4097
+    .byte 49, 58, 32, 32, 99, 109, 112, 32, 120, 50, 48, 44, 32, 120, 50, 50, 0
 .p2align 3
 Ltekst2406:
-    .quad 6145
-    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 50, 44, 32, 76, 114, 95, 102, 109, 116, 64, 80, 65, 71, 69, 0
+    .quad 3841
+    .byte 32, 32, 32, 32, 99, 98, 122, 32, 120, 50, 48, 44, 32, 50, 102, 0
 .p2align 3
 Ltekst2407:
-    .quad 7681
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 50, 44, 32, 120, 50, 44, 32, 76, 114, 95, 102, 109, 116, 64, 80, 65, 71, 69, 79, 70, 70, 0
+    .quad 3841
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 120, 50, 49, 0
 .p2align 3
 Ltekst2408:
-    .quad 4097
-    .byte 32, 32, 32, 32, 98, 108, 32, 95, 115, 110, 112, 114, 105, 110, 116, 102, 0
+    .quad 7681
+    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 49, 44, 32, 76, 114, 95, 112, 114, 122, 101, 99, 105, 110, 101, 107, 64, 80, 65, 71, 69, 0
 .p2align 3
 Ltekst2409:
-    .quad 4865
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 115, 112, 44, 32, 115, 112, 44, 32, 35, 49, 54, 0
+    .quad 9217
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 44, 32, 120, 49, 44, 32, 76, 114, 95, 112, 114, 122, 101, 99, 105, 110, 101, 107, 64, 80, 65, 71, 69, 79, 70, 70, 0
 .p2align 3
 Ltekst2410:
-    .quad 5121
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 57, 44, 32, 120, 50, 57, 44, 32, 35, 49, 54, 0
+    .quad 4865
+    .byte 50, 58, 32, 32, 97, 100, 100, 32, 120, 57, 44, 32, 120, 49, 57, 44, 32, 35, 56, 0
 .p2align 3
 Ltekst2411:
-    .quad 3841
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 48, 44, 32, 35, 48, 0
+    .quad 7425
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 49, 44, 32, 91, 120, 57, 44, 32, 120, 50, 48, 44, 32, 108, 115, 108, 32, 35, 51, 93, 0
 .p2align 3
 Ltekst2412:
-    .quad 3841
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 49, 44, 32, 35, 48, 0
+    .quad 5121
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 50, 48, 44, 32, 120, 50, 48, 44, 32, 35, 49, 0
 .p2align 3
 Ltekst2413:
-    .quad 5889
-    .byte 49, 58, 32, 32, 108, 100, 114, 98, 32, 119, 49, 50, 44, 32, 91, 120, 57, 44, 32, 120, 49, 48, 93, 0
+    .quad 3841
+    .byte 51, 58, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 120, 50, 49, 0
 .p2align 3
 Ltekst2414:
-    .quad 3841
-    .byte 32, 32, 32, 32, 99, 98, 122, 32, 119, 49, 50, 44, 32, 50, 102, 0
+    .quad 7169
+    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 49, 44, 32, 76, 114, 95, 112, 110, 97, 119, 105, 97, 115, 64, 80, 65, 71, 69, 0
 .p2align 3
 Ltekst2415:
-    .quad 4097
-    .byte 32, 32, 32, 32, 99, 109, 112, 32, 119, 49, 50, 44, 32, 35, 52, 54, 0
+    .quad 8705
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 44, 32, 120, 49, 44, 32, 76, 114, 95, 112, 110, 97, 119, 105, 97, 115, 64, 80, 65, 71, 69, 79, 70, 70, 0
 .p2align 3
 Ltekst2416:
-    .quad 4353
-    .byte 32, 32, 32, 32, 99, 109, 112, 32, 119, 49, 50, 44, 32, 35, 49, 48, 49, 0
+    .quad 17921
+    .byte 47, 47, 32, 61, 61, 61, 61, 61, 32, 112, 114, 121, 109, 105, 116, 121, 119, 121, 32, 100, 108, 97, 32, 114, 116, 46, 102, 101, 114, 100, 101, 107, 32, 40, 97, 114, 103, 117, 109, 101, 110, 116, 121, 32, 116, 111, 32, 119, 97, 114, 116, 111, 197, 155, 99, 105, 32, 70, 101, 114, 100, 107, 97, 41, 32, 61, 61, 61, 61, 61, 0
 .p2align 3
 Ltekst2417:
-    .quad 4353
-    .byte 32, 32, 32, 32, 99, 109, 112, 32, 119, 49, 50, 44, 32, 35, 49, 49, 48, 0
+    .quad 11265
+    .byte 47, 47, 32, 82, 95, 78, 79, 87, 89, 40, 114, 111, 100, 122, 97, 106, 44, 32, 110, 41, 58, 32, 111, 98, 105, 101, 107, 116, 32, 122, 32, 110, 32, 112, 111, 108, 97, 109, 105, 32, 110, 117, 108, 108, 0
 .p2align 3
 Ltekst2418:
-    .quad 3841
-    .byte 51, 58, 32, 32, 109, 111, 118, 32, 120, 49, 49, 44, 32, 35, 49, 0
+    .quad 2561
+    .byte 95, 114, 95, 82, 95, 78, 79, 87, 89, 58, 0
 .p2align 3
 Ltekst2419:
-    .quad 5121
-    .byte 52, 58, 32, 32, 97, 100, 100, 32, 120, 49, 48, 44, 32, 120, 49, 48, 44, 32, 35, 49, 0
+    .quad 4865
+    .byte 32, 32, 32, 32, 97, 115, 114, 32, 120, 49, 57, 44, 32, 120, 48, 44, 32, 35, 49, 0
 .p2align 3
 Ltekst2420:
-    .quad 4097
-    .byte 50, 58, 32, 32, 99, 98, 110, 122, 32, 120, 49, 49, 44, 32, 53, 102, 0
+    .quad 4865
+    .byte 32, 32, 32, 32, 97, 115, 114, 32, 120, 50, 48, 44, 32, 120, 49, 44, 32, 35, 49, 0
 .p2align 3
 Ltekst2421:
-    .quad 4097
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 119, 49, 50, 44, 32, 35, 52, 54, 0
+    .quad 4865
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 50, 48, 44, 32, 35, 49, 0
 .p2align 3
 Ltekst2422:
-    .quad 5889
-    .byte 32, 32, 32, 32, 115, 116, 114, 98, 32, 119, 49, 50, 44, 32, 91, 120, 57, 44, 32, 120, 49, 48, 93, 0
+    .quad 4865
+    .byte 32, 32, 32, 32, 111, 114, 114, 32, 120, 57, 44, 32, 120, 57, 44, 32, 120, 49, 57, 0
 .p2align 3
 Ltekst2423:
-    .quad 4097
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 119, 49, 50, 44, 32, 35, 52, 56, 0
+    .quad 3073
+    .byte 95, 114, 95, 82, 95, 82, 79, 68, 90, 65, 74, 58, 0
 .p2align 3
 Ltekst2424:
-    .quad 3585
-    .byte 53, 58, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 120, 57, 0
+    .quad 4609
+    .byte 32, 32, 32, 32, 108, 115, 108, 32, 120, 48, 44, 32, 120, 57, 44, 32, 35, 49, 0
 .p2align 3
 Ltekst2425:
-    .quad 3841
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 44, 32, 120, 49, 48, 0
+    .quad 2561
+    .byte 95, 114, 95, 82, 95, 80, 79, 76, 69, 58, 0
 .p2align 3
 Ltekst2426:
-    .quad 16385
-    .byte 47, 47, 32, 82, 95, 79, 66, 69, 84, 78, 73, 74, 40, 117, 197, 130, 97, 109, 101, 107, 41, 32, 45, 32, 99, 122, 196, 153, 197, 155, 196, 135, 32, 99, 97, 197, 130, 107, 111, 119, 105, 116, 97, 32, 40, 122, 97, 107, 114, 101, 115, 32, 115, 112, 114, 97, 119, 100, 122, 97, 32, 114, 116, 41, 0
+    .quad 4609
+    .byte 32, 32, 32, 32, 97, 115, 114, 32, 120, 49, 44, 32, 120, 49, 44, 32, 35, 49, 0
 .p2align 3
 Ltekst2427:
-    .quad 3329
-    .byte 95, 114, 95, 82, 95, 79, 66, 69, 84, 78, 73, 74, 58, 0
+    .quad 7169
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 48, 44, 32, 91, 120, 48, 44, 32, 120, 49, 44, 32, 108, 115, 108, 32, 35, 51, 93, 0
 .p2align 3
 Ltekst2428:
-    .quad 4353
-    .byte 32, 32, 32, 32, 102, 99, 118, 116, 122, 115, 32, 120, 48, 44, 32, 100, 48, 0
+    .quad 4097
+    .byte 95, 114, 95, 82, 95, 85, 83, 84, 65, 87, 95, 80, 79, 76, 69, 58, 0
 .p2align 3
 Ltekst2429:
-    .quad 22017
-    .byte 47, 47, 32, 82, 95, 80, 82, 73, 77, 79, 40, 120, 44, 32, 110, 41, 32, 45, 32, 115, 110, 112, 114, 105, 110, 116, 102, 40, 34, 37, 46, 42, 102, 34, 44, 32, 110, 44, 32, 120, 41, 59, 32, 97, 114, 103, 117, 109, 101, 110, 116, 121, 32, 119, 97, 114, 105, 97, 100, 121, 99, 122, 110, 101, 32, 110, 97, 32, 115, 116, 111, 115, 105, 101, 32, 40, 65, 66, 73, 32, 65, 112, 112, 108, 101, 41, 0
+    .quad 7169
+    .byte 32, 32, 32, 32, 115, 116, 114, 32, 120, 50, 44, 32, 91, 120, 48, 44, 32, 120, 49, 44, 32, 108, 115, 108, 32, 35, 51, 93, 0
 .p2align 3
 Ltekst2430:
-    .quad 2817
-    .byte 95, 114, 95, 82, 95, 80, 82, 73, 77, 79, 58, 0
+    .quad 26881
+    .byte 47, 47, 32, 82, 95, 66, 65, 74, 84, 40, 116, 101, 107, 115, 116, 44, 32, 105, 41, 44, 32, 82, 95, 85, 83, 84, 65, 87, 95, 66, 65, 74, 84, 40, 116, 101, 107, 115, 116, 44, 32, 105, 44, 32, 98, 41, 44, 32, 82, 95, 68, 76, 85, 71, 79, 83, 67, 95, 66, 65, 74, 84, 79, 87, 40, 116, 101, 107, 115, 116, 41, 44, 32, 82, 95, 78, 79, 87, 89, 95, 84, 69, 75, 83, 84, 40, 110, 41, 32, 45, 32, 110, 32, 98, 97, 106, 116, 195, 179, 119, 32, 122, 101, 114, 111, 0
 .p2align 3
 Ltekst2431:
-    .quad 7425
-    .byte 32, 32, 32, 32, 115, 116, 112, 32, 120, 50, 57, 44, 32, 120, 51, 48, 44, 32, 91, 115, 112, 44, 32, 35, 45, 57, 54, 93, 33, 0
+    .quad 2561
+    .byte 95, 114, 95, 82, 95, 66, 65, 74, 84, 58, 0
 .p2align 3
 Ltekst2432:
     .quad 5377
-    .byte 32, 32, 32, 32, 115, 116, 114, 32, 120, 49, 44, 32, 91, 115, 112, 44, 32, 35, 49, 54, 93, 0
+    .byte 32, 32, 32, 32, 108, 100, 114, 98, 32, 119, 48, 44, 32, 91, 120, 48, 44, 32, 120, 49, 93, 0
 .p2align 3
 Ltekst2433:
-    .quad 4097
-    .byte 32, 32, 32, 32, 115, 116, 114, 32, 120, 49, 44, 32, 91, 115, 112, 93, 0
+    .quad 4609
+    .byte 32, 32, 32, 32, 108, 115, 108, 32, 120, 48, 44, 32, 120, 48, 44, 32, 35, 49, 0
 .p2align 3
 Ltekst2434:
-    .quad 5121
-    .byte 32, 32, 32, 32, 115, 116, 114, 32, 100, 48, 44, 32, 91, 115, 112, 44, 32, 35, 56, 93, 0
+    .quad 4097
+    .byte 95, 114, 95, 82, 95, 85, 83, 84, 65, 87, 95, 66, 65, 74, 84, 58, 0
 .p2align 3
 Ltekst2435:
-    .quad 5121
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 50, 57, 44, 32, 35, 50, 52, 0
+    .quad 4609
+    .byte 32, 32, 32, 32, 97, 115, 114, 32, 120, 50, 44, 32, 120, 50, 44, 32, 35, 49, 0
 .p2align 3
 Ltekst2436:
-    .quad 3841
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 44, 32, 35, 54, 52, 0
+    .quad 5377
+    .byte 32, 32, 32, 32, 115, 116, 114, 98, 32, 119, 50, 44, 32, 91, 120, 48, 44, 32, 120, 49, 93, 0
 .p2align 3
 Ltekst2437:
-    .quad 7681
-    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 50, 44, 32, 76, 114, 95, 102, 109, 116, 95, 112, 114, 105, 109, 111, 64, 80, 65, 71, 69, 0
+    .quad 5121
+    .byte 95, 114, 95, 82, 95, 68, 76, 85, 71, 79, 83, 67, 95, 66, 65, 74, 84, 79, 87, 58, 0
 .p2align 3
 Ltekst2438:
-    .quad 9217
-    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 50, 44, 32, 120, 50, 44, 32, 76, 114, 95, 102, 109, 116, 95, 112, 114, 105, 109, 111, 64, 80, 65, 71, 69, 79, 70, 70, 0
+    .quad 4097
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 48, 44, 32, 91, 120, 48, 93, 0
 .p2align 3
 Ltekst2439:
-    .quad 5121
-    .byte 50, 58, 32, 32, 98, 108, 32, 95, 114, 95, 110, 111, 119, 121, 95, 116, 101, 107, 115, 116, 0
+    .quad 4609
+    .byte 32, 32, 32, 32, 108, 115, 114, 32, 120, 48, 44, 32, 120, 48, 44, 32, 35, 56, 0
 .p2align 3
 Ltekst2440:
-    .quad 6913
-    .byte 32, 32, 32, 32, 108, 100, 112, 32, 120, 50, 57, 44, 32, 120, 51, 48, 44, 32, 91, 115, 112, 93, 44, 32, 35, 57, 54, 0
+    .quad 4097
+    .byte 95, 114, 95, 82, 95, 78, 79, 87, 89, 95, 84, 69, 75, 83, 84, 58, 0
 .p2align 3
 Ltekst2441:
-    .quad 18433
-    .byte 47, 47, 32, 109, 101, 116, 111, 100, 97, 32, 122, 119, 105, 196, 133, 122, 97, 110, 97, 32, 122, 32, 111, 98, 105, 101, 107, 116, 101, 109, 58, 32, 120, 48, 32, 111, 98, 105, 101, 107, 116, 44, 32, 120, 49, 32, 107, 111, 100, 32, 45, 62, 32, 119, 97, 114, 116, 111, 197, 155, 196, 135, 32, 114, 111, 100, 122, 97, 106, 117, 32, 54, 0
+    .quad 4865
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 49, 57, 44, 32, 35, 57, 0
 .p2align 3
 Ltekst2442:
-    .quad 2305
-    .byte 95, 114, 95, 122, 119, 105, 97, 122, 58, 0
+    .quad 16385
+    .byte 47, 47, 32, 82, 95, 75, 79, 80, 73, 85, 74, 40, 100, 111, 107, 196, 133, 100, 44, 32, 111, 100, 44, 32, 115, 107, 196, 133, 100, 44, 32, 111, 100, 44, 32, 105, 108, 101, 41, 32, 45, 32, 98, 97, 106, 116, 121, 32, 109, 105, 196, 153, 100, 122, 121, 32, 116, 101, 107, 115, 116, 97, 109, 105, 0
 .p2align 3
 Ltekst2443:
-    .quad 6401
-    .byte 32, 32, 32, 32, 115, 116, 112, 32, 120, 48, 44, 32, 120, 49, 44, 32, 91, 115, 112, 44, 32, 35, 49, 54, 93, 0
+    .quad 3073
+    .byte 95, 114, 95, 82, 95, 75, 79, 80, 73, 85, 74, 58, 0
 .p2align 3
 Ltekst2444:
-    .quad 3841
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 35, 50, 52, 0
+    .quad 4609
+    .byte 32, 32, 32, 32, 97, 115, 114, 32, 120, 51, 44, 32, 120, 51, 44, 32, 35, 49, 0
 .p2align 3
 Ltekst2445:
-    .quad 4097
-    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 57, 44, 32, 35, 53, 49, 56, 0
+    .quad 4609
+    .byte 32, 32, 32, 32, 97, 115, 114, 32, 120, 52, 44, 32, 120, 52, 44, 32, 35, 49, 0
 .p2align 3
 Ltekst2446:
-    .quad 6913
-    .byte 32, 32, 32, 32, 108, 100, 112, 32, 120, 49, 48, 44, 32, 120, 49, 49, 44, 32, 91, 115, 112, 44, 32, 35, 49, 54, 93, 0
+    .quad 4609
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 120, 49, 0
 .p2align 3
 Ltekst2447:
-    .quad 5377
-    .byte 32, 32, 32, 32, 115, 116, 114, 32, 120, 49, 49, 44, 32, 91, 120, 48, 44, 32, 35, 56, 93, 0
+    .quad 4609
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 50, 44, 32, 120, 50, 44, 32, 35, 56, 0
 .p2align 3
 Ltekst2448:
-    .quad 5633
-    .byte 32, 32, 32, 32, 115, 116, 114, 32, 120, 49, 48, 44, 32, 91, 120, 48, 44, 32, 35, 49, 54, 93, 0
+    .quad 4609
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 44, 32, 120, 50, 44, 32, 120, 51, 0
 .p2align 3
 Ltekst2449:
-    .quad 4353
-    .byte 95, 114, 95, 119, 111, 108, 110, 101, 58, 32, 46, 113, 117, 97, 100, 32, 48, 0
+    .quad 3585
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 50, 44, 32, 120, 52, 0
 .p2align 3
 Ltekst2450:
-    .quad 7425
-    .byte 95, 114, 95, 109, 105, 101, 106, 115, 99, 101, 58, 32, 46, 113, 117, 97, 100, 32, 76, 114, 95, 110, 105, 101, 122, 110, 97, 110, 101, 0
+    .quad 3841
+    .byte 32, 32, 32, 32, 98, 32, 95, 114, 95, 107, 111, 112, 105, 117, 106, 0
 .p2align 3
 Ltekst2451:
-    .quad 18433
-    .byte 47, 47, 32, 95, 114, 95, 97, 114, 103, 99, 32, 105, 32, 95, 114, 95, 97, 114, 103, 118, 32, 122, 97, 112, 105, 115, 121, 119, 97, 110, 101, 32, 114, 97, 122, 101, 109, 32, 40, 115, 116, 112, 41, 32, 45, 32, 109, 117, 115, 122, 196, 133, 32, 108, 101, 197, 188, 101, 196, 135, 32, 111, 98, 111, 107, 32, 115, 105, 101, 98, 105, 101, 0
+    .quad 17665
+    .byte 47, 47, 32, 82, 95, 83, 85, 82, 79, 87, 69, 40, 120, 41, 32, 45, 32, 115, 197, 130, 111, 119, 111, 32, 119, 97, 114, 116, 111, 197, 155, 99, 105, 32, 106, 97, 107, 111, 32, 108, 105, 99, 122, 98, 97, 32, 40, 98, 101, 122, 32, 110, 97, 106, 115, 116, 97, 114, 115, 122, 101, 103, 111, 32, 98, 105, 116, 117, 41, 0
 .p2align 3
 Ltekst2452:
-    .quad 4097
-    .byte 95, 114, 95, 97, 114, 103, 99, 58, 32, 46, 113, 117, 97, 100, 32, 48, 0
+    .quad 3073
+    .byte 95, 114, 95, 82, 95, 83, 85, 82, 79, 87, 69, 58, 0
 .p2align 3
 Ltekst2453:
-    .quad 4097
-    .byte 95, 114, 95, 97, 114, 103, 118, 58, 32, 46, 113, 117, 97, 100, 32, 48, 0
+    .quad 2561
+    .byte 95, 114, 95, 82, 95, 65, 82, 71, 67, 58, 0
 .p2align 3
 Ltekst2454:
-    .quad 4865
-    .byte 95, 114, 95, 111, 98, 115, 108, 117, 103, 97, 58, 32, 46, 113, 117, 97, 100, 32, 48, 0
+    .quad 6401
+    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 95, 114, 95, 97, 114, 103, 99, 64, 80, 65, 71, 69, 0
 .p2align 3
 Ltekst2455:
-    .quad 1793
-    .byte 76, 114, 95, 110, 117, 108, 108, 0
+    .quad 7937
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 95, 114, 95, 97, 114, 103, 99, 64, 80, 65, 71, 69, 79, 70, 70, 0
 .p2align 3
 Ltekst2456:
-    .quad 1025
-    .byte 110, 117, 108, 108, 0
+    .quad 11009
+    .byte 47, 47, 32, 82, 95, 65, 82, 71, 86, 40, 105, 41, 32, 45, 32, 97, 114, 103, 117, 109, 101, 110, 116, 32, 112, 114, 111, 103, 114, 97, 109, 117, 32, 106, 97, 107, 111, 32, 116, 101, 107, 115, 116, 0
 .p2align 3
 Ltekst2457:
-    .quad 2049
-    .byte 76, 114, 95, 102, 97, 108, 115, 122, 0
+    .quad 2561
+    .byte 95, 114, 95, 82, 95, 65, 82, 71, 86, 58, 0
 .p2align 3
 Ltekst2458:
-    .quad 1281
-    .byte 102, 97, 108, 115, 101, 0
+    .quad 6401
+    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 57, 44, 32, 95, 114, 95, 97, 114, 103, 118, 64, 80, 65, 71, 69, 0
 .p2align 3
 Ltekst2459:
-    .quad 2305
-    .byte 76, 114, 95, 112, 114, 97, 119, 100, 97, 0
+    .quad 7937
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 57, 44, 32, 120, 57, 44, 32, 95, 114, 95, 97, 114, 103, 118, 64, 80, 65, 71, 69, 79, 70, 70, 0
 .p2align 3
 Ltekst2460:
-    .quad 1025
-    .byte 116, 114, 117, 101, 0
+    .quad 7169
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 48, 44, 32, 91, 120, 57, 44, 32, 120, 48, 44, 32, 108, 115, 108, 32, 35, 51, 93, 0
 .p2align 3
 Ltekst2461:
-    .quad 2305
-    .byte 76, 114, 95, 111, 98, 105, 101, 107, 116, 0
+    .quad 5377
+    .byte 49, 58, 32, 32, 108, 100, 114, 98, 32, 119, 57, 44, 32, 91, 120, 48, 44, 32, 120, 49, 93, 0
 .p2align 3
 Ltekst2462:
-    .quad 769
-    .byte 60, 63, 62, 0
+    .quad 3585
+    .byte 32, 32, 32, 32, 99, 98, 122, 32, 119, 57, 44, 32, 50, 102, 0
 .p2align 3
 Ltekst2463:
-    .quad 1281
-    .byte 76, 114, 95, 110, 108, 0
+    .quad 4609
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 49, 44, 32, 120, 49, 44, 32, 35, 49, 0
 .p2align 3
 Ltekst2464:
-    .quad 1793
-    .byte 76, 114, 95, 98, 108, 97, 100, 0
+    .quad 4865
+    .byte 50, 58, 32, 32, 98, 32, 95, 114, 95, 110, 111, 119, 121, 95, 116, 101, 107, 115, 116, 0
 .p2align 3
 Ltekst2465:
-    .quad 13825
-    .byte 66, 197, 130, 196, 133, 100, 32, 87, 121, 107, 111, 110, 97, 110, 105, 97, 58, 32, 39, 87, 32, 109, 111, 114, 100, 196, 153, 32, 106, 101, 197, 188, 97, 33, 39, 46, 32, 78, 105, 101, 32, 100, 122, 105, 97, 197, 130, 97, 44, 32, 98, 111, 58, 32, 0
+    .quad 17921
+    .byte 47, 47, 32, 119, 121, 119, 111, 197, 130, 97, 110, 105, 101, 32, 119, 97, 114, 116, 111, 197, 155, 99, 105, 32, 102, 117, 110, 107, 99, 106, 105, 58, 32, 120, 57, 32, 102, 117, 110, 107, 99, 106, 97, 44, 32, 120, 48, 46, 46, 32, 97, 114, 103, 117, 109, 101, 110, 116, 121, 44, 32, 120, 56, 32, 108, 105, 99, 122, 98, 97, 0
 .p2align 3
 Ltekst2466:
-    .quad 2305
-    .byte 76, 114, 95, 110, 97, 119, 105, 97, 115, 0
+    .quad 2817
+    .byte 95, 114, 95, 119, 121, 119, 111, 108, 97, 106, 58, 0
 .p2align 3
 Ltekst2467:
-    .quad 3841
-    .byte 76, 114, 95, 107, 111, 110, 105, 101, 99, 95, 98, 108, 101, 100, 117, 0
+    .quad 4865
+    .byte 32, 32, 32, 32, 116, 98, 110, 122, 32, 120, 57, 44, 32, 35, 48, 44, 32, 57, 102, 0
 .p2align 3
 Ltekst2468:
-    .quad 513
-    .byte 41, 10, 0
+    .quad 3585
+    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 57, 44, 32, 35, 52, 0
 .p2align 3
 Ltekst2469:
     .quad 2817
-    .byte 76, 114, 95, 110, 105, 101, 122, 110, 97, 110, 101, 0
+    .byte 32, 32, 32, 32, 98, 46, 108, 115, 32, 57, 102, 0
 .p2align 3
 Ltekst2470:
-    .quad 257
-    .byte 63, 0
+    .quad 5633
+    .byte 32, 32, 32, 32, 97, 110, 100, 32, 120, 49, 48, 44, 32, 120, 49, 48, 44, 32, 35, 50, 53, 53, 0
 .p2align 3
 Ltekst2471:
-    .quad 3329
-    .byte 76, 114, 95, 110, 105, 101, 95, 108, 105, 99, 122, 98, 97, 0
+    .quad 3841
+    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 49, 48, 44, 32, 35, 54, 0
 .p2align 3
 Ltekst2472:
-    .quad 9473
-    .byte 84, 101, 103, 111, 32, 110, 105, 101, 32, 100, 97, 32, 115, 105, 196, 153, 32, 122, 97, 109, 105, 101, 110, 105, 196, 135, 32, 110, 97, 32, 108, 105, 99, 122, 98, 196, 153, 0
+    .quad 16641
+    .byte 32, 32, 32, 32, 47, 47, 32, 109, 101, 116, 111, 100, 97, 32, 122, 119, 105, 196, 133, 122, 97, 110, 97, 32, 122, 32, 111, 98, 105, 101, 107, 116, 101, 109, 58, 32, 111, 98, 105, 101, 107, 116, 32, 106, 97, 107, 111, 32, 112, 105, 101, 114, 119, 115, 122, 121, 32, 97, 114, 103, 117, 109, 101, 110, 116, 0
 .p2align 3
 Ltekst2473:
     .quad 3585
-    .byte 76, 114, 95, 110, 105, 101, 95, 116, 97, 98, 108, 105, 99, 97, 0
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 55, 44, 32, 120, 54, 0
 .p2align 3
 Ltekst2474:
-    .quad 11265
-    .byte 73, 76, 69, 32, 78, 65, 32, 87, 69, 82, 83, 65, 76, 67, 69, 58, 32, 97, 114, 103, 117, 109, 101, 110, 116, 32, 109, 117, 115, 105, 32, 98, 121, 196, 135, 32, 116, 97, 98, 108, 105, 99, 196, 133, 0
+    .quad 3585
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 54, 44, 32, 120, 53, 0
 .p2align 3
 Ltekst2475:
-    .quad 3841
-    .byte 76, 114, 95, 110, 105, 101, 95, 107, 111, 108, 101, 107, 99, 106, 97, 0
+    .quad 3585
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 53, 44, 32, 120, 52, 0
 .p2align 3
 Ltekst2476:
-    .quad 17409
-    .byte 75, 82, 196, 152, 67, 73, 32, 67, 69, 77, 69, 78, 84, 32, 66, 69, 84, 79, 78, 73, 65, 82, 65, 32, 46, 46, 46, 32, 90, 58, 32, 116, 111, 32, 110, 105, 101, 32, 106, 101, 115, 116, 32, 116, 97, 98, 108, 105, 99, 97, 44, 32, 115, 122, 97, 102, 107, 97, 32, 97, 110, 105, 32, 116, 101, 107, 115, 116, 0
+    .quad 3585
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 52, 44, 32, 120, 51, 0
 .p2align 3
 Ltekst2477:
-    .quad 5121
-    .byte 76, 114, 95, 110, 105, 101, 95, 116, 97, 98, 108, 105, 99, 97, 95, 116, 101, 107, 115, 116, 0
+    .quad 3585
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 51, 44, 32, 120, 50, 0
 .p2align 3
 Ltekst2478:
-    .quad 11521
-    .byte 84, 111, 32, 110, 105, 101, 32, 106, 101, 115, 116, 32, 116, 97, 98, 108, 105, 99, 97, 44, 32, 115, 122, 97, 102, 107, 97, 44, 32, 116, 101, 107, 115, 116, 32, 97, 110, 105, 32, 111, 98, 105, 101, 107, 116, 0
+    .quad 3585
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 50, 44, 32, 120, 49, 0
 .p2align 3
 Ltekst2479:
     .quad 5377
-    .byte 76, 114, 95, 110, 105, 101, 95, 116, 97, 98, 108, 105, 99, 97, 95, 115, 122, 97, 102, 107, 97, 0
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 48, 44, 32, 91, 120, 57, 44, 32, 35, 49, 54, 93, 0
 .p2align 3
 Ltekst2480:
-    .quad 9729
-    .byte 84, 111, 32, 110, 105, 101, 32, 106, 101, 115, 116, 32, 116, 97, 98, 108, 105, 99, 97, 44, 32, 115, 122, 97, 102, 107, 97, 32, 97, 110, 105, 32, 111, 98, 105, 101, 107, 116, 0
+    .quad 5377
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 49, 48, 44, 32, 91, 120, 57, 44, 32, 35, 56, 93, 0
 .p2align 3
 Ltekst2481:
-    .quad 3841
-    .byte 76, 114, 95, 112, 111, 122, 97, 95, 116, 97, 98, 108, 105, 99, 97, 0
+    .quad 2561
+    .byte 32, 32, 32, 32, 98, 114, 32, 120, 49, 48, 0
 .p2align 3
 Ltekst2482:
-    .quad 7169
-    .byte 73, 110, 100, 101, 107, 115, 32, 116, 97, 98, 108, 105, 99, 121, 32, 112, 111, 122, 97, 32, 122, 97, 107, 114, 101, 115, 101, 109, 0
+    .quad 3841
+    .byte 49, 58, 32, 32, 99, 109, 112, 32, 120, 49, 48, 44, 32, 35, 52, 0
 .p2align 3
 Ltekst2483:
-    .quad 3841
-    .byte 76, 114, 95, 112, 111, 122, 97, 95, 116, 101, 107, 115, 116, 101, 109, 0
+    .quad 8193
+    .byte 57, 58, 32, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 110, 105, 101, 95, 102, 117, 110, 107, 99, 106, 97, 64, 80, 65, 71, 69, 0
 .p2align 3
 Ltekst2484:
-    .quad 6913
-    .byte 73, 110, 100, 101, 107, 115, 32, 116, 101, 107, 115, 116, 117, 32, 112, 111, 122, 97, 32, 122, 97, 107, 114, 101, 115, 101, 109, 0
+    .quad 9729
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 110, 105, 101, 95, 102, 117, 110, 107, 99, 106, 97, 64, 80, 65, 71, 69, 79, 70, 70, 0
 .p2align 3
 Ltekst2485:
-    .quad 4097
-    .byte 76, 114, 95, 112, 111, 122, 97, 95, 122, 97, 107, 114, 101, 115, 101, 109, 0
+    .quad 28417
+    .byte 47, 47, 32, 112, 111, 108, 101, 32, 111, 98, 105, 101, 107, 116, 117, 32, 106, 97, 107, 111, 32, 102, 117, 110, 107, 99, 106, 97, 58, 32, 120, 48, 32, 111, 98, 105, 101, 107, 116, 44, 32, 120, 49, 46, 46, 32, 97, 114, 103, 117, 109, 101, 110, 116, 121, 44, 32, 120, 57, 32, 102, 117, 110, 107, 99, 106, 97, 59, 32, 109, 101, 116, 111, 100, 97, 32, 40, 54, 41, 32, 100, 111, 115, 116, 97, 106, 101, 32, 111, 98, 105, 101, 107, 116, 44, 32, 122, 119, 121, 107, 197, 130, 97, 32, 40, 52, 41, 32, 110, 105, 101, 0
 .p2align 3
 Ltekst2486:
-    .quad 5633
-    .byte 73, 110, 100, 101, 107, 115, 32, 112, 111, 122, 97, 32, 122, 97, 107, 114, 101, 115, 101, 109, 58, 32, 0
+    .quad 4097
+    .byte 95, 114, 95, 119, 121, 119, 111, 108, 97, 106, 95, 112, 111, 108, 101, 58, 0
 .p2align 3
 Ltekst2487:
-    .quad 3585
-    .byte 76, 114, 95, 116, 101, 107, 115, 116, 95, 115, 116, 97, 108, 121, 0
+    .quad 2049
+    .byte 32, 32, 32, 32, 98, 32, 49, 102, 0
 .p2align 3
 Ltekst2488:
-    .quad 17921
-    .byte 84, 101, 107, 115, 116, 117, 32, 110, 105, 101, 32, 100, 97, 32, 115, 105, 196, 153, 32, 122, 109, 105, 101, 110, 105, 196, 135, 32, 119, 32, 109, 105, 101, 106, 115, 99, 117, 32, 45, 32, 116, 101, 107, 115, 116, 91, 105, 93, 32, 106, 101, 115, 116, 32, 116, 121, 108, 107, 111, 32, 100, 111, 32, 111, 100, 99, 122, 121, 116, 117, 0
+    .quad 3841
+    .byte 50, 58, 32, 32, 99, 109, 112, 32, 120, 49, 48, 44, 32, 35, 52, 0
 .p2align 3
 Ltekst2489:
-    .quad 4097
-    .byte 76, 114, 95, 105, 110, 100, 101, 107, 115, 95, 108, 105, 99, 122, 98, 97, 0
+    .quad 3585
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 44, 32, 120, 50, 0
 .p2align 3
 Ltekst2490:
-    .quad 11265
-    .byte 73, 110, 100, 101, 107, 115, 32, 116, 97, 98, 108, 105, 99, 121, 32, 109, 117, 115, 105, 32, 98, 121, 196, 135, 32, 108, 105, 99, 122, 98, 196, 133, 32, 99, 97, 197, 130, 107, 111, 119, 105, 116, 196, 133, 0
+    .quad 3585
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 50, 44, 32, 120, 51, 0
 .p2align 3
 Ltekst2491:
-    .quad 2561
-    .byte 76, 114, 95, 108, 110, 97, 119, 105, 97, 115, 0
+    .quad 3585
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 51, 44, 32, 120, 52, 0
 .p2align 3
 Ltekst2492:
-    .quad 257
-    .byte 91, 0
+    .quad 3585
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 52, 44, 32, 120, 53, 0
 .p2align 3
 Ltekst2493:
-    .quad 2049
-    .byte 76, 114, 95, 107, 108, 97, 115, 97, 0
+    .quad 3585
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 53, 44, 32, 120, 54, 0
 .p2align 3
 Ltekst2494:
-    .quad 1793
-    .byte 60, 99, 108, 97, 115, 115, 62, 0
+    .quad 3585
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 54, 44, 32, 120, 55, 0
 .p2align 3
 Ltekst2495:
-    .quad 1537
-    .byte 76, 114, 95, 102, 109, 116, 0
+    .quad 5377
+    .byte 49, 58, 32, 32, 108, 100, 114, 32, 120, 49, 48, 44, 32, 91, 120, 57, 44, 32, 35, 56, 93, 0
 .p2align 3
 Ltekst2496:
-    .quad 1281
-    .byte 37, 46, 49, 53, 103, 0
+    .quad 15617
+    .byte 47, 47, 32, 68, 90, 73, 65, 68, 32, 90, 68, 90, 73, 65, 68, 90, 73, 65, 197, 129, 89, 32, 74, 69, 68, 69, 78, 32, 122, 109, 105, 101, 110, 110, 97, 40, 46, 46, 46, 41, 58, 32, 120, 57, 32, 107, 108, 97, 115, 97, 32, 40, 114, 111, 100, 122, 97, 106, 32, 55, 41, 0
 .p2align 3
 Ltekst2497:
-    .quad 3073
-    .byte 76, 114, 95, 102, 109, 116, 95, 112, 114, 105, 109, 111, 0
+    .quad 4097
+    .byte 95, 114, 95, 110, 111, 119, 121, 95, 122, 95, 107, 108, 97, 115, 121, 58, 0
 .p2align 3
 Ltekst2498:
-    .quad 1025
-    .byte 37, 46, 42, 102, 0
+    .quad 3841
+    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 49, 48, 44, 32, 35, 55, 0
 .p2align 3
 Ltekst2499:
-    .quad 3329
-    .byte 76, 114, 95, 100, 122, 105, 101, 108, 95, 122, 101, 114, 111, 0
+    .quad 5121
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 57, 44, 32, 91, 120, 57, 44, 32, 35, 56, 93, 0
 .p2align 3
 Ltekst2500:
-    .quad 3585
-    .byte 76, 114, 95, 114, 101, 115, 122, 116, 97, 95, 122, 101, 114, 111, 0
+    .quad 2305
+    .byte 32, 32, 32, 32, 98, 114, 32, 120, 57, 0
 .p2align 3
 Ltekst2501:
-    .quad 1793
-    .byte 76, 114, 95, 110, 105, 107, 116, 0
+    .quad 7681
+    .byte 57, 58, 32, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 110, 105, 101, 95, 107, 108, 97, 115, 97, 64, 80, 65, 71, 69, 0
 .p2align 3
 Ltekst2502:
-    .quad 7169
-    .byte 78, 105, 107, 116, 32, 110, 105, 101, 32, 122, 197, 130, 97, 112, 97, 197, 130, 32, 119, 121, 106, 196, 133, 116, 107, 117, 58, 32, 0
+    .quad 9217
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 110, 105, 101, 95, 107, 108, 97, 115, 97, 64, 80, 65, 71, 69, 79, 70, 70, 0
 .p2align 3
 Ltekst2503:
-    .quad 2561
-    .byte 76, 114, 95, 102, 117, 110, 107, 99, 106, 97, 0
+    .quad 28673
+    .byte 47, 47, 32, 114, 122, 117, 99, 101, 110, 105, 101, 32, 119, 97, 114, 116, 111, 197, 155, 99, 105, 32, 120, 48, 58, 32, 100, 111, 32, 110, 97, 106, 98, 108, 105, 197, 188, 115, 122, 101, 103, 111, 32, 197, 129, 65, 80, 65, 78, 73, 65, 32, 40, 114, 101, 107, 111, 114, 100, 58, 32, 112, 111, 112, 114, 122, 101, 100, 110, 105, 44, 32, 115, 112, 44, 32, 120, 50, 57, 44, 32, 97, 100, 114, 101, 115, 41, 44, 32, 105, 110, 97, 99, 122, 101, 106, 32, 107, 111, 110, 105, 101, 99, 32, 112, 114, 111, 103, 114, 97, 109, 117, 0
 .p2align 3
 Ltekst2504:
-    .quad 2561
-    .byte 60, 102, 117, 110, 99, 116, 105, 111, 110, 62, 0
+    .quad 2049
+    .byte 95, 114, 95, 114, 122, 117, 99, 58, 0
 .p2align 3
 Ltekst2505:
-    .quad 3585
-    .byte 76, 114, 95, 110, 105, 101, 95, 102, 117, 110, 107, 99, 106, 97, 0
+    .quad 3841
+    .byte 32, 32, 32, 32, 99, 98, 122, 32, 120, 49, 48, 44, 32, 49, 102, 0
 .p2align 3
 Ltekst2506:
-    .quad 4865
-    .byte 84, 111, 32, 110, 105, 101, 32, 106, 101, 115, 116, 32, 102, 117, 110, 107, 99, 106, 97, 0
+    .quad 5889
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 49, 49, 44, 32, 91, 120, 49, 48, 44, 32, 35, 49, 54, 93, 0
 .p2align 3
 Ltekst2507:
-    .quad 3073
-    .byte 76, 114, 95, 110, 105, 101, 95, 107, 108, 97, 115, 97, 0
+    .quad 3841
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 115, 112, 44, 32, 120, 49, 49, 0
 .p2align 3
 Ltekst2508:
-    .quad 4353
-    .byte 84, 111, 32, 110, 105, 101, 32, 106, 101, 115, 116, 32, 107, 108, 97, 115, 97, 0
+    .quad 5889
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 50, 57, 44, 32, 91, 120, 49, 48, 44, 32, 35, 50, 52, 93, 0
 .p2align 3
 Ltekst2509:
-    .quad 2561
-    .byte 76, 114, 95, 112, 110, 97, 119, 105, 97, 115, 0
+    .quad 5889
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 120, 49, 49, 44, 32, 91, 120, 49, 48, 44, 32, 35, 51, 50, 93, 0
 .p2align 3
 Ltekst2510:
-    .quad 3073
-    .byte 76, 114, 95, 112, 114, 122, 101, 99, 105, 110, 101, 107, 0
+    .quad 2561
+    .byte 32, 32, 32, 32, 98, 114, 32, 120, 49, 49, 0
 .p2align 3
 Ltekst2511:
-    .quad 3329
-    .byte 76, 114, 95, 112, 111, 114, 111, 119, 110, 97, 110, 105, 101, 0
+    .quad 3585
+    .byte 49, 58, 32, 32, 109, 111, 118, 32, 120, 49, 44, 32, 120, 48, 0
 .p2align 3
 Ltekst2512:
-    .quad 9729
-    .byte 78, 105, 101, 32, 109, 111, 197, 188, 110, 97, 32, 112, 111, 114, 195, 179, 119, 110, 97, 196, 135, 32, 116, 101, 107, 115, 116, 117, 32, 122, 32, 108, 105, 99, 122, 98, 196, 133, 0
+    .quad 6401
+    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 110, 105, 107, 116, 64, 80, 65, 71, 69, 0
 .p2align 3
 Ltekst2513:
-    .quad 9729
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 114, 117, 110, 116, 105, 109, 101, 95, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 0
+    .quad 7937
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 110, 105, 107, 116, 64, 80, 65, 71, 69, 79, 70, 70, 0
 .p2align 3
 Ltekst2514:
-    .quad 10241
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 114, 117, 110, 116, 105, 109, 101, 95, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 51, 50, 0
+    .quad 5121
+    .byte 32, 32, 32, 32, 98, 32, 95, 114, 95, 98, 108, 97, 100, 95, 100, 114, 117, 107, 117, 106, 0
 .p2align 3
 Ltekst2515:
-    .quad 2817
-    .byte 46, 112, 50, 97, 108, 105, 103, 110, 32, 51, 10, 0
+    .quad 13569
+    .byte 47, 47, 32, 61, 61, 61, 61, 61, 32, 117, 197, 130, 97, 109, 107, 105, 32, 40, 114, 111, 100, 122, 97, 106, 32, 56, 58, 32, 110, 97, 103, 197, 130, 195, 179, 119, 101, 107, 44, 32, 100, 111, 117, 98, 108, 101, 41, 32, 61, 61, 61, 61, 61, 0
 .p2align 3
 Ltekst2516:
-    .quad 10241
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 114, 117, 110, 116, 105, 109, 101, 95, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 51, 52, 0
+    .quad 3585
+    .byte 95, 114, 95, 99, 122, 121, 95, 117, 108, 97, 109, 101, 107, 58, 0
 .p2align 3
 Ltekst2517:
-    .quad 3073
-    .byte 58, 10, 32, 32, 32, 32, 46, 113, 117, 97, 100, 32, 0
+    .quad 3585
+    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 57, 44, 32, 35, 56, 0
 .p2align 3
 Ltekst2518:
-    .quad 2817
-    .byte 10, 32, 32, 32, 32, 46, 98, 121, 116, 101, 32, 0
+    .quad 19457
+    .byte 47, 47, 32, 119, 97, 114, 116, 111, 197, 155, 196, 135, 32, 45, 62, 32, 100, 48, 44, 32, 120, 49, 32, 61, 32, 49, 32, 103, 100, 121, 32, 108, 105, 99, 122, 98, 97, 32, 40, 108, 105, 99, 122, 98, 97, 44, 32, 117, 197, 130, 97, 109, 101, 107, 44, 32, 110, 117, 108, 108, 44, 32, 112, 114, 97, 119, 100, 97, 47, 102, 97, 197, 130, 115, 122, 41, 0
 .p2align 3
 Ltekst2519:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 0
+    .quad 3841
+    .byte 95, 114, 95, 106, 97, 107, 111, 95, 100, 111, 117, 98, 108, 101, 58, 0
 .p2align 3
 Ltekst2520:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 0
+    .quad 4097
+    .byte 32, 32, 32, 32, 115, 99, 118, 116, 102, 32, 100, 48, 44, 32, 120, 57, 0
 .p2align 3
 Ltekst2521:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 0
+    .quad 3585
+    .byte 49, 58, 32, 32, 99, 109, 112, 32, 120, 48, 44, 32, 35, 52, 0
 .p2align 3
 Ltekst2522:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 0
+    .quad 2817
+    .byte 32, 32, 32, 32, 98, 46, 104, 105, 32, 50, 102, 0
 .p2align 3
 Ltekst2523:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 55, 0
+    .quad 3841
+    .byte 32, 32, 32, 32, 99, 115, 101, 116, 32, 120, 57, 44, 32, 101, 113, 0
 .p2align 3
 Ltekst2524:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 57, 0
+    .quad 4097
+    .byte 50, 58, 32, 32, 108, 100, 114, 32, 120, 57, 44, 32, 91, 120, 48, 93, 0
 .p2align 3
 Ltekst2525:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 50, 48, 0
+    .quad 3585
+    .byte 51, 58, 32, 32, 109, 111, 118, 32, 120, 49, 44, 32, 35, 48, 0
 .p2align 3
 Ltekst2526:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 50, 50, 0
+    .quad 5121
+    .byte 47, 47, 32, 110, 111, 119, 121, 32, 117, 197, 130, 97, 109, 101, 107, 32, 122, 32, 100, 48, 0
 .p2align 3
 Ltekst2527:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 50, 51, 0
+    .quad 3841
+    .byte 95, 114, 95, 110, 111, 119, 121, 95, 117, 108, 97, 109, 101, 107, 58, 0
 .p2align 3
 Ltekst2528:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 50, 53, 0
+    .quad 5377
+    .byte 32, 32, 32, 32, 115, 116, 114, 32, 100, 48, 44, 32, 91, 115, 112, 44, 32, 35, 49, 54, 93, 0
 .p2align 3
 Ltekst2529:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 50, 54, 0
+    .quad 3841
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 35, 49, 54, 0
 .p2align 3
 Ltekst2530:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 50, 55, 0
+    .quad 4097
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 57, 44, 32, 35, 50, 54, 52, 0
 .p2align 3
 Ltekst2531:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 50, 56, 0
+    .quad 5377
+    .byte 32, 32, 32, 32, 108, 100, 114, 32, 100, 48, 44, 32, 91, 115, 112, 44, 32, 35, 49, 54, 93, 0
 .p2align 3
 Ltekst2532:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 51, 48, 0
+    .quad 5121
+    .byte 32, 32, 32, 32, 115, 116, 114, 32, 100, 48, 44, 32, 91, 120, 48, 44, 32, 35, 56, 93, 0
 .p2align 3
 Ltekst2533:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 51, 49, 0
+    .quad 29697
+    .byte 47, 47, 32, 100, 122, 105, 97, 197, 130, 97, 110, 105, 101, 32, 112, 111, 122, 97, 32, 100, 119, 105, 101, 109, 97, 32, 108, 105, 99, 122, 98, 97, 109, 105, 58, 32, 120, 48, 32, 111, 112, 32, 120, 49, 44, 32, 120, 50, 32, 61, 32, 48, 32, 43, 32, 49, 32, 45, 32, 50, 32, 42, 32, 51, 32, 47, 32, 52, 32, 37, 59, 32, 117, 197, 130, 97, 109, 101, 107, 32, 112, 111, 32, 107, 116, 195, 179, 114, 101, 106, 197, 155, 32, 115, 116, 114, 111, 110, 105, 101, 32, 61, 32, 119, 121, 110, 105, 107, 32, 117, 197, 130, 97, 109, 101, 107, 0
 .p2align 3
 Ltekst2534:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 51, 50, 0
+    .quad 3073
+    .byte 95, 114, 95, 108, 105, 99, 122, 98, 111, 119, 111, 58, 0
 .p2align 3
 Ltekst2535:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 51, 51, 0
+    .quad 3841
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 50, 49, 44, 32, 120, 50, 0
 .p2align 3
 Ltekst2536:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 51, 52, 0
+    .quad 3841
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 50, 50, 44, 32, 120, 48, 0
 .p2align 3
 Ltekst2537:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 51, 53, 0
+    .quad 5121
+    .byte 32, 32, 32, 32, 111, 114, 114, 32, 120, 50, 50, 44, 32, 120, 50, 50, 44, 32, 120, 48, 0
 .p2align 3
 Ltekst2538:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 51, 54, 0
+    .quad 4353
+    .byte 32, 32, 32, 32, 99, 98, 110, 122, 32, 120, 50, 50, 44, 32, 50, 48, 102, 0
 .p2align 3
 Ltekst2539:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 51, 55, 0
+    .quad 3841
+    .byte 32, 32, 32, 32, 99, 98, 122, 32, 120, 49, 44, 32, 57, 48, 102, 0
 .p2align 3
 Ltekst2540:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 51, 56, 0
+    .quad 3841
+    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 50, 49, 44, 32, 35, 49, 0
 .p2align 3
 Ltekst2541:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 51, 57, 0
+    .quad 3073
+    .byte 32, 32, 32, 32, 98, 46, 108, 116, 32, 49, 48, 102, 0
 .p2align 3
 Ltekst2542:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 52, 55, 0
+    .quad 3073
+    .byte 32, 32, 32, 32, 98, 46, 101, 113, 32, 49, 49, 102, 0
 .p2align 3
 Ltekst2543:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 52, 56, 0
+    .quad 3841
+    .byte 32, 32, 32, 32, 99, 109, 112, 32, 120, 50, 49, 44, 32, 35, 51, 0
 .p2align 3
 Ltekst2544:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 52, 57, 0
+    .quad 3073
+    .byte 32, 32, 32, 32, 98, 46, 108, 116, 32, 49, 50, 102, 0
 .p2align 3
 Ltekst2545:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 53, 48, 0
+    .quad 3073
+    .byte 32, 32, 32, 32, 98, 46, 101, 113, 32, 49, 51, 102, 0
 .p2align 3
 Ltekst2546:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 53, 49, 0
+    .quad 3841
+    .byte 32, 32, 32, 32, 99, 98, 122, 32, 120, 48, 44, 32, 57, 50, 102, 0
 .p2align 3
 Ltekst2547:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 53, 50, 0
+    .quad 5121
+    .byte 32, 32, 32, 32, 115, 100, 105, 118, 32, 120, 57, 44, 32, 120, 50, 50, 44, 32, 120, 48, 0
 .p2align 3
 Ltekst2548:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 53, 51, 0
+    .quad 6145
+    .byte 32, 32, 32, 32, 109, 115, 117, 98, 32, 120, 48, 44, 32, 120, 57, 44, 32, 120, 48, 44, 32, 120, 50, 50, 0
 .p2align 3
 Ltekst2549:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 53, 52, 0
+    .quad 2305
+    .byte 32, 32, 32, 32, 98, 32, 51, 48, 102, 0
 .p2align 3
 Ltekst2550:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 53, 54, 0
+    .quad 4865
+    .byte 49, 48, 58, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 50, 50, 44, 32, 120, 48, 0
 .p2align 3
 Ltekst2551:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 53, 55, 0
+    .quad 4865
+    .byte 49, 49, 58, 32, 115, 117, 98, 32, 120, 48, 44, 32, 120, 50, 50, 44, 32, 120, 48, 0
 .p2align 3
 Ltekst2552:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 53, 56, 0
+    .quad 4865
+    .byte 49, 50, 58, 32, 109, 117, 108, 32, 120, 48, 44, 32, 120, 50, 50, 44, 32, 120, 48, 0
 .p2align 3
 Ltekst2553:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 53, 57, 0
+    .quad 3841
+    .byte 49, 51, 58, 32, 99, 98, 122, 32, 120, 48, 44, 32, 57, 49, 102, 0
 .p2align 3
 Ltekst2554:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 54, 48, 0
+    .quad 5121
+    .byte 32, 32, 32, 32, 115, 100, 105, 118, 32, 120, 48, 44, 32, 120, 50, 50, 44, 32, 120, 48, 0
 .p2align 3
 Ltekst2555:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 54, 49, 0
+    .quad 4609
+    .byte 51, 48, 58, 32, 108, 115, 108, 32, 120, 48, 44, 32, 120, 48, 44, 32, 35, 49, 0
 .p2align 3
 Ltekst2556:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 54, 50, 0
+    .quad 3841
+    .byte 50, 48, 58, 32, 109, 111, 118, 32, 120, 48, 44, 32, 120, 49, 57, 0
 .p2align 3
 Ltekst2557:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 54, 51, 0
+    .quad 4097
+    .byte 32, 32, 32, 32, 102, 109, 111, 118, 32, 120, 50, 50, 44, 32, 100, 48, 0
 .p2align 3
 Ltekst2558:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 54, 52, 0
+    .quad 3841
+    .byte 32, 32, 32, 32, 102, 109, 111, 118, 32, 100, 49, 44, 32, 100, 48, 0
 .p2align 3
 Ltekst2559:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 54, 53, 0
+    .quad 4097
+    .byte 32, 32, 32, 32, 102, 109, 111, 118, 32, 100, 48, 44, 32, 120, 50, 50, 0
 .p2align 3
 Ltekst2560:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 54, 54, 0
+    .quad 3073
+    .byte 32, 32, 32, 32, 98, 46, 108, 116, 32, 50, 49, 102, 0
 .p2align 3
 Ltekst2561:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 55, 52, 0
+    .quad 3073
+    .byte 32, 32, 32, 32, 98, 46, 101, 113, 32, 50, 50, 102, 0
 .p2align 3
 Ltekst2562:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 55, 55, 0
+    .quad 3073
+    .byte 32, 32, 32, 32, 98, 46, 108, 116, 32, 50, 51, 102, 0
 .p2align 3
 Ltekst2563:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 56, 48, 0
+    .quad 3073
+    .byte 32, 32, 32, 32, 98, 46, 101, 113, 32, 50, 52, 102, 0
 .p2align 3
 Ltekst2564:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 56, 55, 0
+    .quad 4353
+    .byte 32, 32, 32, 32, 102, 99, 109, 112, 32, 100, 49, 44, 32, 35, 48, 46, 48, 0
 .p2align 3
 Ltekst2565:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 57, 48, 0
+    .quad 3073
+    .byte 32, 32, 32, 32, 98, 46, 101, 113, 32, 57, 50, 102, 0
 .p2align 3
 Ltekst2566:
-    .quad 7425
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 57, 56, 0
+    .quad 3073
+    .byte 32, 32, 32, 32, 98, 108, 32, 95, 102, 109, 111, 100, 0
 .p2align 3
 Ltekst2567:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 48, 56, 0
+    .quad 2305
+    .byte 32, 32, 32, 32, 98, 32, 50, 57, 102, 0
 .p2align 3
 Ltekst2568:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 49, 49, 0
+    .quad 4865
+    .byte 50, 49, 58, 32, 102, 97, 100, 100, 32, 100, 48, 44, 32, 100, 48, 44, 32, 100, 49, 0
 .p2align 3
 Ltekst2569:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 49, 52, 0
+    .quad 4865
+    .byte 50, 50, 58, 32, 102, 115, 117, 98, 32, 100, 48, 44, 32, 100, 48, 44, 32, 100, 49, 0
 .p2align 3
 Ltekst2570:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 49, 53, 0
+    .quad 4865
+    .byte 50, 51, 58, 32, 102, 109, 117, 108, 32, 100, 48, 44, 32, 100, 48, 44, 32, 100, 49, 0
 .p2align 3
 Ltekst2571:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 49, 55, 0
+    .quad 4353
+    .byte 50, 52, 58, 32, 102, 99, 109, 112, 32, 100, 49, 44, 32, 35, 48, 46, 48, 0
 .p2align 3
 Ltekst2572:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 48, 0
+    .quad 3073
+    .byte 32, 32, 32, 32, 98, 46, 101, 113, 32, 57, 49, 102, 0
 .p2align 3
 Ltekst2573:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 49, 0
+    .quad 4865
+    .byte 32, 32, 32, 32, 102, 100, 105, 118, 32, 100, 48, 44, 32, 100, 48, 44, 32, 100, 49, 0
 .p2align 3
 Ltekst2574:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 50, 0
+    .quad 5377
+    .byte 50, 57, 58, 32, 98, 108, 32, 95, 114, 95, 110, 111, 119, 121, 95, 117, 108, 97, 109, 101, 107, 0
 .p2align 3
 Ltekst2575:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 53, 0
+    .quad 21761
+    .byte 32, 32, 32, 32, 47, 47, 32, 116, 101, 107, 115, 116, 32, 122, 32, 108, 105, 99, 122, 98, 196, 133, 32, 40, 34, 53, 34, 32, 45, 32, 49, 41, 32, 97, 108, 98, 111, 32, 98, 197, 130, 196, 133, 100, 32, 106, 97, 107, 32, 116, 111, 95, 105, 110, 116, 32, 119, 32, 105, 110, 116, 101, 114, 112, 114, 101, 116, 101, 114, 122, 101, 32, 45, 32, 119, 32, 114, 116, 46, 102, 101, 114, 100, 101, 107, 0
 .p2align 3
 Ltekst2576:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 54, 0
+    .quad 3841
+    .byte 57, 48, 58, 32, 109, 111, 118, 32, 120, 48, 44, 32, 120, 49, 57, 0
 .p2align 3
 Ltekst2577:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 48, 0
+    .quad 4865
+    .byte 32, 32, 32, 32, 108, 115, 108, 32, 120, 50, 44, 32, 120, 50, 49, 44, 32, 35, 49, 0
 .p2align 3
 Ltekst2578:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 57, 0
+    .quad 6657
+    .byte 32, 32, 32, 32, 98, 32, 95, 102, 95, 114, 116, 95, 108, 105, 99, 122, 98, 111, 119, 111, 95, 119, 111, 108, 110, 111, 0
 .p2align 3
 Ltekst2579:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 49, 0
+    .quad 7937
+    .byte 57, 49, 58, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 100, 122, 105, 101, 108, 95, 122, 101, 114, 111, 64, 80, 65, 71, 69, 0
 .p2align 3
 Ltekst2580:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 50, 0
+    .quad 9473
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 100, 122, 105, 101, 108, 95, 122, 101, 114, 111, 64, 80, 65, 71, 69, 79, 70, 70, 0
 .p2align 3
 Ltekst2581:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 51, 0
+    .quad 8193
+    .byte 57, 50, 58, 32, 97, 100, 114, 112, 32, 120, 48, 44, 32, 76, 114, 95, 114, 101, 115, 122, 116, 97, 95, 122, 101, 114, 111, 64, 80, 65, 71, 69, 0
 .p2align 3
 Ltekst2582:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 52, 0
+    .quad 9729
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 48, 44, 32, 76, 114, 95, 114, 101, 115, 122, 116, 97, 95, 122, 101, 114, 111, 64, 80, 65, 71, 69, 79, 70, 70, 0
 .p2align 3
 Ltekst2583:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 53, 0
+    .quad 22017
+    .byte 47, 47, 32, 117, 197, 130, 97, 109, 101, 107, 32, 106, 97, 107, 111, 32, 116, 101, 107, 115, 116, 58, 32, 37, 46, 49, 53, 103, 44, 32, 97, 32, 103, 100, 121, 32, 119, 121, 103, 108, 196, 133, 100, 97, 32, 106, 97, 107, 32, 99, 97, 197, 130, 107, 111, 119, 105, 116, 97, 32, 45, 32, 122, 32, 34, 46, 48, 34, 32, 40, 106, 97, 107, 32, 105, 110, 116, 101, 114, 112, 114, 101, 116, 101, 114, 41, 0
 .p2align 3
 Ltekst2584:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 54, 0
+    .quad 4097
+    .byte 95, 114, 95, 117, 108, 97, 109, 101, 107, 95, 116, 101, 107, 115, 116, 58, 0
 .p2align 3
 Ltekst2585:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 56, 0
+    .quad 4865
+    .byte 32, 32, 32, 32, 115, 117, 98, 32, 115, 112, 44, 32, 115, 112, 44, 32, 35, 49, 54, 0
 .p2align 3
 Ltekst2586:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 57, 0
+    .quad 4097
+    .byte 32, 32, 32, 32, 115, 116, 114, 32, 100, 48, 44, 32, 91, 115, 112, 93, 0
 .p2align 3
 Ltekst2587:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 48, 0
+    .quad 5121
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 50, 57, 44, 32, 35, 49, 54, 0
 .p2align 3
 Ltekst2588:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 50, 0
+    .quad 3841
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 44, 32, 35, 52, 48, 0
 .p2align 3
 Ltekst2589:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 51, 0
+    .quad 6145
+    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 50, 44, 32, 76, 114, 95, 102, 109, 116, 64, 80, 65, 71, 69, 0
 .p2align 3
 Ltekst2590:
     .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 53, 0
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 50, 44, 32, 120, 50, 44, 32, 76, 114, 95, 102, 109, 116, 64, 80, 65, 71, 69, 79, 70, 70, 0
 .p2align 3
 Ltekst2591:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 54, 0
+    .quad 4097
+    .byte 32, 32, 32, 32, 98, 108, 32, 95, 115, 110, 112, 114, 105, 110, 116, 102, 0
 .p2align 3
 Ltekst2592:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 55, 0
+    .quad 4865
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 115, 112, 44, 32, 115, 112, 44, 32, 35, 49, 54, 0
 .p2align 3
 Ltekst2593:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 56, 0
+    .quad 5121
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 57, 44, 32, 120, 50, 57, 44, 32, 35, 49, 54, 0
 .p2align 3
 Ltekst2594:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 57, 0
+    .quad 3841
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 48, 44, 32, 35, 48, 0
 .p2align 3
 Ltekst2595:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 48, 0
+    .quad 3841
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 49, 44, 32, 35, 48, 0
 .p2align 3
 Ltekst2596:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 49, 0
+    .quad 5889
+    .byte 49, 58, 32, 32, 108, 100, 114, 98, 32, 119, 49, 50, 44, 32, 91, 120, 57, 44, 32, 120, 49, 48, 93, 0
 .p2align 3
 Ltekst2597:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 50, 0
+    .quad 3841
+    .byte 32, 32, 32, 32, 99, 98, 122, 32, 119, 49, 50, 44, 32, 50, 102, 0
 .p2align 3
 Ltekst2598:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 51, 0
+    .quad 4097
+    .byte 32, 32, 32, 32, 99, 109, 112, 32, 119, 49, 50, 44, 32, 35, 52, 54, 0
 .p2align 3
 Ltekst2599:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 55, 55, 0
+    .quad 4353
+    .byte 32, 32, 32, 32, 99, 109, 112, 32, 119, 49, 50, 44, 32, 35, 49, 48, 49, 0
 .p2align 3
 Ltekst2600:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 55, 56, 0
+    .quad 4353
+    .byte 32, 32, 32, 32, 99, 109, 112, 32, 119, 49, 50, 44, 32, 35, 49, 49, 48, 0
 .p2align 3
 Ltekst2601:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 56, 48, 0
+    .quad 3841
+    .byte 51, 58, 32, 32, 109, 111, 118, 32, 120, 49, 49, 44, 32, 35, 49, 0
 .p2align 3
 Ltekst2602:
-    .quad 1793
-    .byte 118, 97, 114, 97, 114, 103, 115, 0
+    .quad 5121
+    .byte 52, 58, 32, 32, 97, 100, 100, 32, 120, 49, 48, 44, 32, 120, 49, 48, 44, 32, 35, 49, 0
 .p2align 3
 Ltekst2603:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 56, 49, 0
+    .quad 4097
+    .byte 50, 58, 32, 32, 99, 98, 110, 122, 32, 120, 49, 49, 44, 32, 53, 102, 0
 .p2align 3
 Ltekst2604:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 56, 51, 0
+    .quad 4097
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 119, 49, 50, 44, 32, 35, 52, 54, 0
 .p2align 3
 Ltekst2605:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 56, 52, 0
+    .quad 5889
+    .byte 32, 32, 32, 32, 115, 116, 114, 98, 32, 119, 49, 50, 44, 32, 91, 120, 57, 44, 32, 120, 49, 48, 93, 0
 .p2align 3
 Ltekst2606:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 56, 53, 0
+    .quad 4097
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 119, 49, 50, 44, 32, 35, 52, 56, 0
 .p2align 3
 Ltekst2607:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 56, 54, 0
+    .quad 3585
+    .byte 53, 58, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 120, 57, 0
 .p2align 3
 Ltekst2608:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 57, 48, 0
+    .quad 3841
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 44, 32, 120, 49, 48, 0
 .p2align 3
 Ltekst2609:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 57, 49, 0
+    .quad 16385
+    .byte 47, 47, 32, 82, 95, 79, 66, 69, 84, 78, 73, 74, 40, 117, 197, 130, 97, 109, 101, 107, 41, 32, 45, 32, 99, 122, 196, 153, 197, 155, 196, 135, 32, 99, 97, 197, 130, 107, 111, 119, 105, 116, 97, 32, 40, 122, 97, 107, 114, 101, 115, 32, 115, 112, 114, 97, 119, 100, 122, 97, 32, 114, 116, 41, 0
 .p2align 3
 Ltekst2610:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 57, 57, 0
+    .quad 3329
+    .byte 95, 114, 95, 82, 95, 79, 66, 69, 84, 78, 73, 74, 58, 0
 .p2align 3
 Ltekst2611:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 50, 48, 48, 0
+    .quad 4353
+    .byte 32, 32, 32, 32, 102, 99, 118, 116, 122, 115, 32, 120, 48, 44, 32, 100, 48, 0
 .p2align 3
 Ltekst2612:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 50, 48, 49, 0
+    .quad 22017
+    .byte 47, 47, 32, 82, 95, 80, 82, 73, 77, 79, 40, 120, 44, 32, 110, 41, 32, 45, 32, 115, 110, 112, 114, 105, 110, 116, 102, 40, 34, 37, 46, 42, 102, 34, 44, 32, 110, 44, 32, 120, 41, 59, 32, 97, 114, 103, 117, 109, 101, 110, 116, 121, 32, 119, 97, 114, 105, 97, 100, 121, 99, 122, 110, 101, 32, 110, 97, 32, 115, 116, 111, 115, 105, 101, 32, 40, 65, 66, 73, 32, 65, 112, 112, 108, 101, 41, 0
 .p2align 3
 Ltekst2613:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 50, 48, 57, 0
+    .quad 2817
+    .byte 95, 114, 95, 82, 95, 80, 82, 73, 77, 79, 58, 0
 .p2align 3
 Ltekst2614:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 50, 49, 48, 0
+    .quad 7425
+    .byte 32, 32, 32, 32, 115, 116, 112, 32, 120, 50, 57, 44, 32, 120, 51, 48, 44, 32, 91, 115, 112, 44, 32, 35, 45, 57, 54, 93, 33, 0
 .p2align 3
 Ltekst2615:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 50, 49, 49, 0
+    .quad 5377
+    .byte 32, 32, 32, 32, 115, 116, 114, 32, 120, 49, 44, 32, 91, 115, 112, 44, 32, 35, 49, 54, 93, 0
 .p2align 3
 Ltekst2616:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 50, 49, 50, 0
+    .quad 4097
+    .byte 32, 32, 32, 32, 115, 116, 114, 32, 120, 49, 44, 32, 91, 115, 112, 93, 0
 .p2align 3
 Ltekst2617:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 50, 49, 51, 0
+    .quad 5121
+    .byte 32, 32, 32, 32, 115, 116, 114, 32, 100, 48, 44, 32, 91, 115, 112, 44, 32, 35, 56, 93, 0
 .p2align 3
 Ltekst2618:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 50, 49, 52, 0
+    .quad 5121
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 48, 44, 32, 120, 50, 57, 44, 32, 35, 50, 52, 0
 .p2align 3
 Ltekst2619:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 50, 49, 53, 0
+    .quad 3841
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 49, 44, 32, 35, 54, 52, 0
 .p2align 3
 Ltekst2620:
     .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 50, 49, 56, 0
+    .byte 32, 32, 32, 32, 97, 100, 114, 112, 32, 120, 50, 44, 32, 76, 114, 95, 102, 109, 116, 95, 112, 114, 105, 109, 111, 64, 80, 65, 71, 69, 0
 .p2align 3
 Ltekst2621:
-    .quad 7681
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 50, 50, 49, 0
+    .quad 9217
+    .byte 32, 32, 32, 32, 97, 100, 100, 32, 120, 50, 44, 32, 120, 50, 44, 32, 76, 114, 95, 102, 109, 116, 95, 112, 114, 105, 109, 111, 64, 80, 65, 71, 69, 79, 70, 70, 0
 .p2align 3
 Ltekst2622:
-    .quad 513
-    .byte 114, 98, 0
+    .quad 5121
+    .byte 50, 58, 32, 32, 98, 108, 32, 95, 114, 95, 110, 111, 119, 121, 95, 116, 101, 107, 115, 116, 0
 .p2align 3
 Ltekst2623:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 102, 101, 114, 100, 101, 107, 48, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 51, 52, 0
+    .quad 6913
+    .byte 32, 32, 32, 32, 108, 100, 112, 32, 120, 50, 57, 44, 32, 120, 51, 48, 44, 32, 91, 115, 112, 93, 44, 32, 35, 57, 54, 0
 .p2align 3
 Ltekst2624:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 102, 101, 114, 100, 101, 107, 48, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 51, 54, 0
+    .quad 18433
+    .byte 47, 47, 32, 109, 101, 116, 111, 100, 97, 32, 122, 119, 105, 196, 133, 122, 97, 110, 97, 32, 122, 32, 111, 98, 105, 101, 107, 116, 101, 109, 58, 32, 120, 48, 32, 111, 98, 105, 101, 107, 116, 44, 32, 120, 49, 32, 107, 111, 100, 32, 45, 62, 32, 119, 97, 114, 116, 111, 197, 155, 196, 135, 32, 114, 111, 100, 122, 97, 106, 117, 32, 54, 0
 .p2align 3
 Ltekst2625:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 102, 101, 114, 100, 101, 107, 48, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 51, 56, 0
+    .quad 2305
+    .byte 95, 114, 95, 122, 119, 105, 97, 122, 58, 0
 .p2align 3
 Ltekst2626:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 102, 101, 114, 100, 101, 107, 48, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 52, 53, 0
+    .quad 6401
+    .byte 32, 32, 32, 32, 115, 116, 112, 32, 120, 48, 44, 32, 120, 49, 44, 32, 91, 115, 112, 44, 32, 35, 49, 54, 93, 0
 .p2align 3
 Ltekst2627:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 102, 101, 114, 100, 101, 107, 48, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 52, 55, 0
+    .quad 3841
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 48, 44, 32, 35, 50, 52, 0
 .p2align 3
 Ltekst2628:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 102, 101, 114, 100, 101, 107, 48, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 52, 57, 0
+    .quad 4097
+    .byte 32, 32, 32, 32, 109, 111, 118, 32, 120, 57, 44, 32, 35, 53, 49, 56, 0
 .p2align 3
 Ltekst2629:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 102, 101, 114, 100, 101, 107, 48, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 53, 48, 0
+    .quad 6913
+    .byte 32, 32, 32, 32, 108, 100, 112, 32, 120, 49, 48, 44, 32, 120, 49, 49, 44, 32, 91, 115, 112, 44, 32, 35, 49, 54, 93, 0
 .p2align 3
 Ltekst2630:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 102, 101, 114, 100, 101, 107, 48, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 53, 50, 0
+    .quad 5377
+    .byte 32, 32, 32, 32, 115, 116, 114, 32, 120, 49, 49, 44, 32, 91, 120, 48, 44, 32, 35, 56, 93, 0
 .p2align 3
 Ltekst2631:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 102, 101, 114, 100, 101, 107, 48, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 53, 53, 0
+    .quad 5633
+    .byte 32, 32, 32, 32, 115, 116, 114, 32, 120, 49, 48, 44, 32, 91, 120, 48, 44, 32, 35, 49, 54, 93, 0
 .p2align 3
 Ltekst2632:
-    .quad 2049
-    .byte 75, 76, 65, 77, 79, 84, 89, 47, 0
+    .quad 4353
+    .byte 95, 114, 95, 119, 111, 108, 110, 101, 58, 32, 46, 113, 117, 97, 100, 32, 48, 0
 .p2align 3
 Ltekst2633:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 102, 101, 114, 100, 101, 107, 48, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 54, 49, 0
+    .quad 5377
+    .byte 95, 114, 95, 115, 116, 101, 114, 116, 97, 95, 111, 100, 58, 32, 46, 113, 117, 97, 100, 32, 48, 0
 .p2align 3
 Ltekst2634:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 102, 101, 114, 100, 101, 107, 48, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 54, 51, 0
+    .quad 4097
+    .byte 95, 114, 95, 109, 97, 112, 97, 58, 32, 46, 113, 117, 97, 100, 32, 48, 0
 .p2align 3
 Ltekst2635:
-    .quad 1793
-    .byte 46, 102, 101, 114, 100, 101, 107, 0
+    .quad 4865
+    .byte 95, 114, 95, 115, 116, 111, 115, 95, 103, 99, 58, 32, 46, 113, 117, 97, 100, 32, 48, 0
 .p2align 3
 Ltekst2636:
-    .quad 3841
-    .byte 115, 116, 100, 108, 105, 98, 47, 75, 76, 65, 77, 79, 84, 89, 47, 0
+    .quad 5121
+    .byte 95, 114, 95, 115, 116, 111, 115, 95, 100, 110, 111, 58, 32, 46, 113, 117, 97, 100, 32, 48, 0
 .p2align 3
 Ltekst2637:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 102, 101, 114, 100, 101, 107, 48, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 54, 52, 0
+    .quad 5633
+    .byte 95, 114, 95, 103, 99, 95, 108, 105, 99, 122, 110, 105, 107, 58, 32, 46, 113, 117, 97, 100, 32, 48, 0
 .p2align 3
 Ltekst2638:
-    .quad 6145
-    .byte 78, 105, 101, 32, 109, 97, 32, 116, 97, 107, 105, 101, 103, 111, 32, 109, 111, 100, 117, 197, 130, 117, 58, 32, 0
+    .quad 6657
+    .byte 95, 114, 95, 103, 99, 95, 112, 114, 111, 103, 58, 32, 46, 113, 117, 97, 100, 32, 54, 55, 49, 48, 56, 56, 54, 52, 0
 .p2align 3
 Ltekst2639:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 102, 101, 114, 100, 101, 107, 48, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 54, 56, 0
+    .quad 6401
+    .byte 95, 114, 95, 103, 99, 95, 109, 105, 110, 58, 32, 46, 113, 117, 97, 100, 32, 54, 55, 49, 48, 56, 56, 54, 52, 0
 .p2align 3
 Ltekst2640:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 102, 101, 114, 100, 101, 107, 48, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 55, 52, 0
+    .quad 4097
+    .byte 95, 114, 95, 100, 117, 122, 101, 58, 32, 46, 113, 117, 97, 100, 32, 48, 0
 .p2align 3
 Ltekst2641:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 102, 101, 114, 100, 101, 107, 48, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 55, 53, 0
+    .quad 9729
+    .byte 46, 122, 101, 114, 111, 102, 105, 108, 108, 32, 95, 95, 68, 65, 84, 65, 44, 95, 95, 98, 115, 115, 44, 95, 114, 95, 108, 105, 115, 116, 121, 44, 52, 49, 48, 52, 44, 51, 0
 .p2align 3
 Ltekst2642:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 102, 101, 114, 100, 101, 107, 48, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 55, 54, 0
+    .quad 7425
+    .byte 95, 114, 95, 109, 105, 101, 106, 115, 99, 101, 58, 32, 46, 113, 117, 97, 100, 32, 76, 114, 95, 110, 105, 101, 122, 110, 97, 110, 101, 0
 .p2align 3
 Ltekst2643:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 102, 101, 114, 100, 101, 107, 48, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 55, 56, 0
+    .quad 18433
+    .byte 47, 47, 32, 95, 114, 95, 97, 114, 103, 99, 32, 105, 32, 95, 114, 95, 97, 114, 103, 118, 32, 122, 97, 112, 105, 115, 121, 119, 97, 110, 101, 32, 114, 97, 122, 101, 109, 32, 40, 115, 116, 112, 41, 32, 45, 32, 109, 117, 115, 122, 196, 133, 32, 108, 101, 197, 188, 101, 196, 135, 32, 111, 98, 111, 107, 32, 115, 105, 101, 98, 105, 101, 0
 .p2align 3
 Ltekst2644:
-    .quad 8193
-    .byte 102, 101, 114, 100, 101, 107, 48, 47, 102, 101, 114, 100, 101, 107, 48, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 55, 57, 0
+    .quad 4097
+    .byte 95, 114, 95, 97, 114, 103, 99, 58, 32, 46, 113, 117, 97, 100, 32, 48, 0
 .p2align 3
 Ltekst2645:
-    .quad 9729
-    .byte 58, 32, 112, 105, 101, 114, 119, 115, 122, 121, 32, 97, 114, 103, 117, 109, 101, 110, 116, 32, 109, 117, 115, 105, 32, 98, 121, 196, 135, 32, 116, 97, 98, 108, 105, 99, 196, 133, 0
+    .quad 4097
+    .byte 95, 114, 95, 97, 114, 103, 118, 58, 32, 46, 113, 117, 97, 100, 32, 48, 0
 .p2align 3
 Ltekst2646:
-    .quad 12033
-    .byte 90, 68, 69, 74, 77, 73, 74, 32, 90, 32, 87, 69, 82, 83, 65, 76, 75, 73, 58, 32, 97, 114, 103, 117, 109, 101, 110, 116, 32, 109, 117, 115, 105, 32, 98, 121, 196, 135, 32, 116, 97, 98, 108, 105, 99, 196, 133, 0
+    .quad 4865
+    .byte 95, 114, 95, 111, 98, 115, 108, 117, 103, 97, 58, 32, 46, 113, 117, 97, 100, 32, 48, 0
 .p2align 3
 Ltekst2647:
-    .quad 9217
-    .byte 90, 68, 69, 74, 77, 73, 74, 32, 90, 32, 87, 69, 82, 83, 65, 76, 75, 73, 58, 32, 108, 105, 115, 116, 97, 32, 106, 101, 115, 116, 32, 112, 117, 115, 116, 97, 0
+    .quad 1793
+    .byte 76, 114, 95, 110, 117, 108, 108, 0
 .p2align 3
 Ltekst2648:
-    .quad 7937
-    .byte 87, 89, 84, 78, 73, 74, 32, 90, 32, 87, 69, 82, 83, 65, 76, 75, 73, 58, 32, 122, 197, 130, 121, 32, 122, 97, 107, 114, 101, 115, 32, 0
+    .quad 1025
+    .byte 110, 117, 108, 108, 0
 .p2align 3
 Ltekst2649:
-    .quad 513
-    .byte 46, 46, 0
+    .quad 2049
+    .byte 76, 114, 95, 102, 97, 108, 115, 122, 0
 .p2align 3
 Ltekst2650:
-    .quad 3329
-    .byte 32, 40, 116, 97, 98, 108, 105, 99, 97, 32, 109, 97, 32, 0
+    .quad 1281
+    .byte 102, 97, 108, 115, 101, 0
 .p2align 3
 Ltekst2651:
-    .quad 13313
-    .byte 90, 69, 83, 84, 65, 87, 32, 87, 69, 82, 83, 65, 76, 75, 73, 58, 32, 111, 98, 97, 32, 97, 114, 103, 117, 109, 101, 110, 116, 121, 32, 109, 117, 115, 122, 196, 133, 32, 98, 121, 196, 135, 32, 116, 97, 98, 108, 105, 99, 97, 109, 105, 0
+    .quad 2305
+    .byte 76, 114, 95, 112, 114, 97, 119, 100, 97, 0
 .p2align 3
 Ltekst2652:
-    .quad 11521
-    .byte 58, 32, 112, 105, 101, 114, 119, 115, 122, 121, 32, 97, 114, 103, 117, 109, 101, 110, 116, 32, 109, 117, 115, 105, 32, 98, 121, 196, 135, 32, 115, 122, 97, 102, 107, 196, 133, 32, 40, 109, 97, 112, 196, 133, 41, 0
+    .quad 1025
+    .byte 116, 114, 117, 101, 0
 .p2align 3
 Ltekst2653:
-    .quad 19969
-    .byte 87, 83, 90, 89, 83, 84, 75, 73, 69, 32, 83, 90, 85, 70, 76, 65, 68, 75, 73, 58, 32, 97, 114, 103, 117, 109, 101, 110, 116, 32, 109, 117, 115, 105, 32, 98, 121, 196, 135, 32, 115, 122, 97, 102, 107, 196, 133, 32, 40, 109, 97, 112, 196, 133, 41, 44, 32, 116, 97, 98, 108, 105, 99, 196, 133, 32, 97, 108, 98, 111, 32, 116, 101, 107, 115, 116, 101, 109, 0
+    .quad 2305
+    .byte 76, 114, 95, 111, 98, 105, 101, 107, 116, 0
 .p2align 3
 Ltekst2654:
-    .quad 13313
-    .byte 87, 83, 90, 89, 83, 84, 75, 73, 69, 32, 82, 90, 69, 67, 90, 89, 58, 32, 97, 114, 103, 117, 109, 101, 110, 116, 32, 109, 117, 115, 105, 32, 98, 121, 196, 135, 32, 115, 122, 97, 102, 107, 196, 133, 32, 40, 109, 97, 112, 196, 133, 41, 0
+    .quad 769
+    .byte 60, 63, 62, 0
 .p2align 3
 Ltekst2655:
-    .quad 12289
-    .byte 73, 76, 69, 32, 87, 32, 83, 90, 65, 70, 67, 69, 58, 32, 97, 114, 103, 117, 109, 101, 110, 116, 32, 109, 117, 115, 105, 32, 98, 121, 196, 135, 32, 115, 122, 97, 102, 107, 196, 133, 32, 40, 109, 97, 112, 196, 133, 41, 0
+    .quad 1281
+    .byte 76, 114, 95, 110, 108, 0
 .p2align 3
 Ltekst2656:
-    .quad 513
-    .byte 58, 32, 0
+    .quad 1793
+    .byte 76, 114, 95, 98, 108, 97, 100, 0
 .p2align 3
 Ltekst2657:
-    .quad 257
-    .byte 125, 0
+    .quad 13825
+    .byte 66, 197, 130, 196, 133, 100, 32, 87, 121, 107, 111, 110, 97, 110, 105, 97, 58, 32, 39, 87, 32, 109, 111, 114, 100, 196, 153, 32, 106, 101, 197, 188, 97, 33, 39, 46, 32, 78, 105, 101, 32, 100, 122, 105, 97, 197, 130, 97, 44, 32, 98, 111, 58, 32, 0
 .p2align 3
 Ltekst2658:
-    .quad 11521
-    .byte 75, 65, 78, 65, 80, 65, 32, 90, 32, 66, 65, 74, 84, 195, 147, 87, 58, 32, 97, 114, 103, 117, 109, 101, 110, 116, 32, 109, 117, 115, 105, 32, 98, 121, 196, 135, 32, 116, 97, 98, 108, 105, 99, 196, 133, 0
+    .quad 2305
+    .byte 76, 114, 95, 110, 97, 119, 105, 97, 115, 0
 .p2align 3
 Ltekst2659:
-    .quad 11265
-    .byte 75, 65, 78, 65, 80, 65, 32, 90, 32, 66, 65, 74, 84, 195, 147, 87, 58, 32, 98, 97, 106, 116, 32, 109, 117, 115, 105, 32, 98, 121, 196, 135, 32, 111, 100, 32, 48, 32, 100, 111, 32, 50, 53, 53, 0
+    .quad 3841
+    .byte 76, 114, 95, 107, 111, 110, 105, 101, 99, 95, 98, 108, 101, 100, 117, 0
 .p2align 3
 Ltekst2660:
-    .quad 14337
-    .byte 80, 79, 83, 75, 197, 129, 65, 68, 65, 74, 32, 75, 65, 78, 65, 80, 196, 152, 58, 32, 112, 105, 101, 114, 119, 115, 122, 121, 32, 97, 114, 103, 117, 109, 101, 110, 116, 32, 109, 117, 115, 105, 32, 98, 121, 196, 135, 32, 116, 97, 98, 108, 105, 99, 196, 133, 0
+    .quad 513
+    .byte 41, 10, 0
 .p2align 3
 Ltekst2661:
-    .quad 10241
-    .byte 84, 65, 66, 76, 73, 67, 65, 32, 50, 68, 58, 32, 119, 121, 109, 105, 97, 114, 121, 32, 109, 117, 115, 122, 196, 133, 32, 98, 121, 196, 135, 32, 100, 111, 100, 97, 116, 110, 105, 101, 0
+    .quad 2817
+    .byte 76, 114, 95, 110, 105, 101, 122, 110, 97, 110, 101, 0
 .p2align 3
 Ltekst2662:
     .quad 257
-    .byte 114, 0
+    .byte 63, 0
 .p2align 3
 Ltekst2663:
-    .quad 257
-    .byte 119, 0
+    .quad 3329
+    .byte 76, 114, 95, 110, 105, 101, 95, 108, 105, 99, 122, 98, 97, 0
 .p2align 3
 Ltekst2664:
-    .quad 257
-    .byte 97, 0
+    .quad 9473
+    .byte 84, 101, 103, 111, 32, 110, 105, 101, 32, 100, 97, 32, 115, 105, 196, 153, 32, 122, 97, 109, 105, 101, 110, 105, 196, 135, 32, 110, 97, 32, 108, 105, 99, 122, 98, 196, 153, 0
 .p2align 3
 Ltekst2665:
-    .quad 513
-    .byte 97, 98, 0
+    .quad 3585
+    .byte 76, 114, 95, 110, 105, 101, 95, 116, 97, 98, 108, 105, 99, 97, 0
 .p2align 3
 Ltekst2666:
-    .quad 6913
-    .byte 78, 105, 101, 112, 114, 97, 119, 105, 100, 197, 130, 111, 119, 121, 32, 116, 114, 121, 98, 32, 112, 108, 105, 107, 117, 58, 32, 0
+    .quad 11265
+    .byte 73, 76, 69, 32, 78, 65, 32, 87, 69, 82, 83, 65, 76, 67, 69, 58, 32, 97, 114, 103, 117, 109, 101, 110, 116, 32, 109, 117, 115, 105, 32, 98, 121, 196, 135, 32, 116, 97, 98, 108, 105, 99, 196, 133, 0
 .p2align 3
 Ltekst2667:
-    .quad 6913
-    .byte 32, 40, 100, 111, 122, 119, 111, 108, 111, 110, 101, 58, 32, 39, 114, 39, 44, 32, 39, 119, 39, 44, 32, 39, 97, 39, 41, 0
+    .quad 3841
+    .byte 76, 114, 95, 110, 105, 101, 95, 107, 111, 108, 101, 107, 99, 106, 97, 0
 .p2align 3
 Ltekst2668:
-    .quad 7169
-    .byte 78, 105, 101, 32, 109, 111, 197, 188, 110, 97, 32, 111, 116, 119, 111, 114, 122, 121, 196, 135, 32, 112, 108, 105, 107, 117, 32, 39, 0
+    .quad 17409
+    .byte 75, 82, 196, 152, 67, 73, 32, 67, 69, 77, 69, 78, 84, 32, 66, 69, 84, 79, 78, 73, 65, 82, 65, 32, 46, 46, 46, 32, 90, 58, 32, 116, 111, 32, 110, 105, 101, 32, 106, 101, 115, 116, 32, 116, 97, 98, 108, 105, 99, 97, 44, 32, 115, 122, 97, 102, 107, 97, 32, 97, 110, 105, 32, 116, 101, 107, 115, 116, 0
 .p2align 3
 Ltekst2669:
-    .quad 769
-    .byte 39, 58, 32, 0
+    .quad 5121
+    .byte 76, 114, 95, 110, 105, 101, 95, 116, 97, 98, 108, 105, 99, 97, 95, 116, 101, 107, 115, 116, 0
 .p2align 3
 Ltekst2670:
-    .quad 6913
-    .byte 58, 32, 78, 111, 32, 115, 117, 99, 104, 32, 102, 105, 108, 101, 32, 111, 114, 32, 100, 105, 114, 101, 99, 116, 111, 114, 121, 0
+    .quad 11521
+    .byte 84, 111, 32, 110, 105, 101, 32, 106, 101, 115, 116, 32, 116, 97, 98, 108, 105, 99, 97, 44, 32, 115, 122, 97, 102, 107, 97, 44, 32, 116, 101, 107, 115, 116, 32, 97, 110, 105, 32, 111, 98, 105, 101, 107, 116, 0
 .p2align 3
 Ltekst2671:
-    .quad 13057
-    .byte 90, 65, 77, 89, 75, 65, 77, 32, 73, 78, 84, 69, 82, 69, 83, 58, 32, 107, 111, 100, 32, 119, 121, 106, 197, 155, 99, 105, 97, 32, 109, 117, 115, 105, 32, 98, 121, 196, 135, 32, 111, 100, 32, 48, 32, 100, 111, 32, 50, 53, 53, 0
+    .quad 5377
+    .byte 76, 114, 95, 110, 105, 101, 95, 116, 97, 98, 108, 105, 99, 97, 95, 115, 122, 97, 102, 107, 97, 0
 .p2align 3
 Ltekst2672:
-    .quad 11777
-    .byte 78, 97, 122, 119, 97, 32, 112, 111, 108, 97, 32, 111, 98, 105, 101, 107, 116, 117, 32, 109, 117, 115, 105, 32, 98, 121, 196, 135, 32, 116, 101, 107, 115, 116, 101, 109, 44, 32, 97, 32, 106, 101, 115, 116, 58, 32, 0
+    .quad 9729
+    .byte 84, 111, 32, 110, 105, 101, 32, 106, 101, 115, 116, 32, 116, 97, 98, 108, 105, 99, 97, 44, 32, 115, 122, 97, 102, 107, 97, 32, 97, 110, 105, 32, 111, 98, 105, 101, 107, 116, 0
 .p2align 3
 Ltekst2673:
-    .quad 5121
-    .byte 79, 98, 105, 101, 107, 116, 32, 110, 105, 101, 32, 109, 97, 32, 112, 111, 108, 97, 58, 32, 0
+    .quad 3841
+    .byte 76, 114, 95, 112, 111, 122, 97, 95, 116, 97, 98, 108, 105, 99, 97, 0
 .p2align 3
 Ltekst2674:
-    .quad 2049
-    .byte 60, 111, 98, 106, 101, 99, 116, 62, 0
+    .quad 7169
+    .byte 73, 110, 100, 101, 107, 115, 32, 116, 97, 98, 108, 105, 99, 121, 32, 112, 111, 122, 97, 32, 122, 97, 107, 114, 101, 115, 101, 109, 0
 .p2align 3
 Ltekst2675:
-    .quad 2049
-    .byte 60, 111, 98, 106, 101, 99, 116, 32, 0
+    .quad 3841
+    .byte 76, 114, 95, 112, 111, 122, 97, 95, 116, 101, 107, 115, 116, 101, 109, 0
 .p2align 3
 Ltekst2676:
-    .quad 1537
-    .byte 111, 98, 106, 101, 99, 116, 0
+    .quad 6913
+    .byte 73, 110, 100, 101, 107, 115, 32, 116, 101, 107, 115, 116, 117, 32, 112, 111, 122, 97, 32, 122, 97, 107, 114, 101, 115, 101, 109, 0
 .p2align 3
 Ltekst2677:
-    .quad 1281
-    .byte 99, 108, 97, 115, 115, 0
+    .quad 4097
+    .byte 76, 114, 95, 112, 111, 122, 97, 95, 122, 97, 107, 114, 101, 115, 101, 109, 0
 .p2align 3
 Ltekst2678:
-    .quad 4353
-    .byte 108, 105, 99, 122, 98, 97, 32, 99, 97, 197, 130, 107, 111, 119, 105, 116, 97, 0
+    .quad 5633
+    .byte 73, 110, 100, 101, 107, 115, 32, 112, 111, 122, 97, 32, 122, 97, 107, 114, 101, 115, 101, 109, 58, 32, 0
 .p2align 3
 Ltekst2679:
-    .quad 5121
-    .byte 108, 105, 99, 122, 98, 97, 32, 122, 32, 112, 114, 122, 101, 99, 105, 110, 107, 105, 101, 109, 0
+    .quad 3585
+    .byte 76, 114, 95, 116, 101, 107, 115, 116, 95, 115, 116, 97, 108, 121, 0
 .p2align 3
 Ltekst2680:
-    .quad 1281
-    .byte 116, 101, 107, 115, 116, 0
+    .quad 17921
+    .byte 84, 101, 107, 115, 116, 117, 32, 110, 105, 101, 32, 100, 97, 32, 115, 105, 196, 153, 32, 122, 109, 105, 101, 110, 105, 196, 135, 32, 119, 32, 109, 105, 101, 106, 115, 99, 117, 32, 45, 32, 116, 101, 107, 115, 116, 91, 105, 93, 32, 106, 101, 115, 116, 32, 116, 121, 108, 107, 111, 32, 100, 111, 32, 111, 100, 99, 122, 121, 116, 117, 0
 .p2align 3
 Ltekst2681:
-    .quad 3329
-    .byte 112, 114, 97, 119, 100, 97, 47, 102, 97, 197, 130, 115, 122, 0
+    .quad 4097
+    .byte 76, 114, 95, 105, 110, 100, 101, 107, 115, 95, 108, 105, 99, 122, 98, 97, 0
 .p2align 3
 Ltekst2682:
-    .quad 769
-    .byte 110, 105, 99, 0
+    .quad 11265
+    .byte 73, 110, 100, 101, 107, 115, 32, 116, 97, 98, 108, 105, 99, 121, 32, 109, 117, 115, 105, 32, 98, 121, 196, 135, 32, 108, 105, 99, 122, 98, 196, 133, 32, 99, 97, 197, 130, 107, 111, 119, 105, 116, 196, 133, 0
 .p2align 3
 Ltekst2683:
-    .quad 1793
-    .byte 116, 97, 98, 108, 105, 99, 97, 0
+    .quad 2561
+    .byte 76, 114, 95, 108, 110, 97, 119, 105, 97, 115, 0
 .p2align 3
 Ltekst2684:
-    .quad 1537
-    .byte 115, 122, 97, 102, 107, 97, 0
+    .quad 257
+    .byte 91, 0
 .p2align 3
 Ltekst2685:
-    .quad 1793
-    .byte 102, 117, 110, 107, 99, 106, 97, 0
+    .quad 2049
+    .byte 76, 114, 95, 107, 108, 97, 115, 97, 0
 .p2align 3
 Ltekst2686:
-    .quad 1537
-    .byte 111, 98, 105, 101, 107, 116, 0
+    .quad 1793
+    .byte 60, 99, 108, 97, 115, 115, 62, 0
 .p2align 3
 Ltekst2687:
-    .quad 3585
-    .byte 100, 101, 102, 105, 110, 105, 99, 106, 97, 32, 116, 121, 112, 117, 0
+    .quad 2049
+    .byte 76, 114, 95, 115, 116, 114, 101, 115, 0
 .p2align 3
 Ltekst2688:
-    .quad 2305
-    .byte 44, 32, 97, 32, 106, 101, 115, 116, 32, 0
+    .quad 4097
+    .byte 70, 69, 82, 68, 69, 75, 95, 71, 67, 95, 83, 84, 82, 69, 83, 83, 0
 .p2align 3
 Ltekst2689:
     .quad 1537
-    .byte 68, 197, 129, 85, 71, 73, 0
+    .byte 76, 114, 95, 102, 109, 116, 0
 .p2align 3
 Ltekst2690:
+    .quad 1281
+    .byte 37, 46, 49, 53, 103, 0
+.p2align 3
+Ltekst2691:
+    .quad 3073
+    .byte 76, 114, 95, 102, 109, 116, 95, 112, 114, 105, 109, 111, 0
+.p2align 3
+Ltekst2692:
+    .quad 1025
+    .byte 37, 46, 42, 102, 0
+.p2align 3
+Ltekst2693:
+    .quad 3329
+    .byte 76, 114, 95, 100, 122, 105, 101, 108, 95, 122, 101, 114, 111, 0
+.p2align 3
+Ltekst2694:
+    .quad 3585
+    .byte 76, 114, 95, 114, 101, 115, 122, 116, 97, 95, 122, 101, 114, 111, 0
+.p2align 3
+Ltekst2695:
+    .quad 1793
+    .byte 76, 114, 95, 110, 105, 107, 116, 0
+.p2align 3
+Ltekst2696:
+    .quad 7169
+    .byte 78, 105, 107, 116, 32, 110, 105, 101, 32, 122, 197, 130, 97, 112, 97, 197, 130, 32, 119, 121, 106, 196, 133, 116, 107, 117, 58, 32, 0
+.p2align 3
+Ltekst2697:
+    .quad 2561
+    .byte 76, 114, 95, 102, 117, 110, 107, 99, 106, 97, 0
+.p2align 3
+Ltekst2698:
+    .quad 2561
+    .byte 60, 102, 117, 110, 99, 116, 105, 111, 110, 62, 0
+.p2align 3
+Ltekst2699:
+    .quad 3585
+    .byte 76, 114, 95, 110, 105, 101, 95, 102, 117, 110, 107, 99, 106, 97, 0
+.p2align 3
+Ltekst2700:
+    .quad 4865
+    .byte 84, 111, 32, 110, 105, 101, 32, 106, 101, 115, 116, 32, 102, 117, 110, 107, 99, 106, 97, 0
+.p2align 3
+Ltekst2701:
+    .quad 3073
+    .byte 76, 114, 95, 110, 105, 101, 95, 107, 108, 97, 115, 97, 0
+.p2align 3
+Ltekst2702:
+    .quad 4353
+    .byte 84, 111, 32, 110, 105, 101, 32, 106, 101, 115, 116, 32, 107, 108, 97, 115, 97, 0
+.p2align 3
+Ltekst2703:
+    .quad 2561
+    .byte 76, 114, 95, 112, 110, 97, 119, 105, 97, 115, 0
+.p2align 3
+Ltekst2704:
+    .quad 3073
+    .byte 76, 114, 95, 112, 114, 122, 101, 99, 105, 110, 101, 107, 0
+.p2align 3
+Ltekst2705:
+    .quad 3329
+    .byte 76, 114, 95, 112, 111, 114, 111, 119, 110, 97, 110, 105, 101, 0
+.p2align 3
+Ltekst2706:
+    .quad 9729
+    .byte 78, 105, 101, 32, 109, 111, 197, 188, 110, 97, 32, 112, 111, 114, 195, 179, 119, 110, 97, 196, 135, 32, 116, 101, 107, 115, 116, 117, 32, 122, 32, 108, 105, 99, 122, 98, 196, 133, 0
+.p2align 3
+Ltekst2707:
+    .quad 9729
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 114, 117, 110, 116, 105, 109, 101, 95, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 0
+.p2align 3
+Ltekst2708:
+    .quad 10241
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 114, 117, 110, 116, 105, 109, 101, 95, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 57, 57, 0
+.p2align 3
+Ltekst2709:
+    .quad 2817
+    .byte 46, 112, 50, 97, 108, 105, 103, 110, 32, 51, 10, 0
+.p2align 3
+Ltekst2710:
+    .quad 10241
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 114, 117, 110, 116, 105, 109, 101, 95, 97, 114, 109, 54, 52, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 48, 49, 0
+.p2align 3
+Ltekst2711:
+    .quad 3073
+    .byte 58, 10, 32, 32, 32, 32, 46, 113, 117, 97, 100, 32, 0
+.p2align 3
+Ltekst2712:
+    .quad 2817
+    .byte 10, 32, 32, 32, 32, 46, 98, 121, 116, 101, 32, 0
+.p2align 3
+Ltekst2713:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 0
+.p2align 3
+Ltekst2714:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 0
+.p2align 3
+Ltekst2715:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 0
+.p2align 3
+Ltekst2716:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 0
+.p2align 3
+Ltekst2717:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 55, 0
+.p2align 3
+Ltekst2718:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 57, 0
+.p2align 3
+Ltekst2719:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 50, 48, 0
+.p2align 3
+Ltekst2720:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 50, 50, 0
+.p2align 3
+Ltekst2721:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 50, 51, 0
+.p2align 3
+Ltekst2722:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 50, 53, 0
+.p2align 3
+Ltekst2723:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 50, 54, 0
+.p2align 3
+Ltekst2724:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 50, 55, 0
+.p2align 3
+Ltekst2725:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 50, 56, 0
+.p2align 3
+Ltekst2726:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 51, 48, 0
+.p2align 3
+Ltekst2727:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 51, 49, 0
+.p2align 3
+Ltekst2728:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 51, 50, 0
+.p2align 3
+Ltekst2729:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 51, 51, 0
+.p2align 3
+Ltekst2730:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 51, 52, 0
+.p2align 3
+Ltekst2731:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 51, 53, 0
+.p2align 3
+Ltekst2732:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 51, 54, 0
+.p2align 3
+Ltekst2733:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 51, 55, 0
+.p2align 3
+Ltekst2734:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 51, 56, 0
+.p2align 3
+Ltekst2735:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 51, 57, 0
+.p2align 3
+Ltekst2736:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 52, 55, 0
+.p2align 3
+Ltekst2737:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 52, 56, 0
+.p2align 3
+Ltekst2738:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 52, 57, 0
+.p2align 3
+Ltekst2739:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 53, 48, 0
+.p2align 3
+Ltekst2740:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 53, 49, 0
+.p2align 3
+Ltekst2741:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 53, 50, 0
+.p2align 3
+Ltekst2742:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 53, 51, 0
+.p2align 3
+Ltekst2743:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 53, 52, 0
+.p2align 3
+Ltekst2744:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 53, 54, 0
+.p2align 3
+Ltekst2745:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 53, 55, 0
+.p2align 3
+Ltekst2746:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 53, 56, 0
+.p2align 3
+Ltekst2747:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 53, 57, 0
+.p2align 3
+Ltekst2748:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 54, 48, 0
+.p2align 3
+Ltekst2749:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 54, 49, 0
+.p2align 3
+Ltekst2750:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 54, 50, 0
+.p2align 3
+Ltekst2751:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 54, 51, 0
+.p2align 3
+Ltekst2752:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 54, 52, 0
+.p2align 3
+Ltekst2753:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 54, 53, 0
+.p2align 3
+Ltekst2754:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 54, 54, 0
+.p2align 3
+Ltekst2755:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 55, 52, 0
+.p2align 3
+Ltekst2756:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 55, 55, 0
+.p2align 3
+Ltekst2757:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 56, 48, 0
+.p2align 3
+Ltekst2758:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 56, 55, 0
+.p2align 3
+Ltekst2759:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 57, 48, 0
+.p2align 3
+Ltekst2760:
+    .quad 7425
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 57, 56, 0
+.p2align 3
+Ltekst2761:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 48, 56, 0
+.p2align 3
+Ltekst2762:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 49, 49, 0
+.p2align 3
+Ltekst2763:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 49, 52, 0
+.p2align 3
+Ltekst2764:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 49, 53, 0
+.p2align 3
+Ltekst2765:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 49, 55, 0
+.p2align 3
+Ltekst2766:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 48, 0
+.p2align 3
+Ltekst2767:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 49, 0
+.p2align 3
+Ltekst2768:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 50, 0
+.p2align 3
+Ltekst2769:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 53, 0
+.p2align 3
+Ltekst2770:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 50, 54, 0
+.p2align 3
+Ltekst2771:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 48, 0
+.p2align 3
+Ltekst2772:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 51, 57, 0
+.p2align 3
+Ltekst2773:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 49, 0
+.p2align 3
+Ltekst2774:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 50, 0
+.p2align 3
+Ltekst2775:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 51, 0
+.p2align 3
+Ltekst2776:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 52, 0
+.p2align 3
+Ltekst2777:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 53, 0
+.p2align 3
+Ltekst2778:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 54, 0
+.p2align 3
+Ltekst2779:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 56, 0
+.p2align 3
+Ltekst2780:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 52, 57, 0
+.p2align 3
+Ltekst2781:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 48, 0
+.p2align 3
+Ltekst2782:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 50, 0
+.p2align 3
+Ltekst2783:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 51, 0
+.p2align 3
+Ltekst2784:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 53, 0
+.p2align 3
+Ltekst2785:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 54, 0
+.p2align 3
+Ltekst2786:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 55, 0
+.p2align 3
+Ltekst2787:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 56, 0
+.p2align 3
+Ltekst2788:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 53, 57, 0
+.p2align 3
+Ltekst2789:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 48, 0
+.p2align 3
+Ltekst2790:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 49, 0
+.p2align 3
+Ltekst2791:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 50, 0
+.p2align 3
+Ltekst2792:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 54, 51, 0
+.p2align 3
+Ltekst2793:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 55, 55, 0
+.p2align 3
+Ltekst2794:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 55, 56, 0
+.p2align 3
+Ltekst2795:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 56, 48, 0
+.p2align 3
+Ltekst2796:
+    .quad 1793
+    .byte 118, 97, 114, 97, 114, 103, 115, 0
+.p2align 3
+Ltekst2797:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 56, 49, 0
+.p2align 3
+Ltekst2798:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 56, 51, 0
+.p2align 3
+Ltekst2799:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 56, 52, 0
+.p2align 3
+Ltekst2800:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 56, 53, 0
+.p2align 3
+Ltekst2801:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 56, 54, 0
+.p2align 3
+Ltekst2802:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 57, 48, 0
+.p2align 3
+Ltekst2803:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 57, 49, 0
+.p2align 3
+Ltekst2804:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 49, 57, 57, 0
+.p2align 3
+Ltekst2805:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 50, 48, 48, 0
+.p2align 3
+Ltekst2806:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 50, 48, 49, 0
+.p2align 3
+Ltekst2807:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 50, 48, 57, 0
+.p2align 3
+Ltekst2808:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 50, 49, 48, 0
+.p2align 3
+Ltekst2809:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 50, 49, 49, 0
+.p2align 3
+Ltekst2810:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 50, 49, 50, 0
+.p2align 3
+Ltekst2811:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 50, 49, 51, 0
+.p2align 3
+Ltekst2812:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 50, 49, 52, 0
+.p2align 3
+Ltekst2813:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 50, 49, 53, 0
+.p2align 3
+Ltekst2814:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 50, 49, 56, 0
+.p2align 3
+Ltekst2815:
+    .quad 7681
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 116, 121, 112, 121, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 50, 50, 49, 0
+.p2align 3
+Ltekst2816:
+    .quad 513
+    .byte 114, 98, 0
+.p2align 3
+Ltekst2817:
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 102, 101, 114, 100, 101, 107, 48, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 51, 52, 0
+.p2align 3
+Ltekst2818:
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 102, 101, 114, 100, 101, 107, 48, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 51, 54, 0
+.p2align 3
+Ltekst2819:
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 102, 101, 114, 100, 101, 107, 48, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 51, 56, 0
+.p2align 3
+Ltekst2820:
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 102, 101, 114, 100, 101, 107, 48, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 52, 53, 0
+.p2align 3
+Ltekst2821:
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 102, 101, 114, 100, 101, 107, 48, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 52, 55, 0
+.p2align 3
+Ltekst2822:
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 102, 101, 114, 100, 101, 107, 48, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 52, 57, 0
+.p2align 3
+Ltekst2823:
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 102, 101, 114, 100, 101, 107, 48, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 53, 48, 0
+.p2align 3
+Ltekst2824:
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 102, 101, 114, 100, 101, 107, 48, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 53, 50, 0
+.p2align 3
+Ltekst2825:
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 102, 101, 114, 100, 101, 107, 48, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 53, 53, 0
+.p2align 3
+Ltekst2826:
+    .quad 2049
+    .byte 75, 76, 65, 77, 79, 84, 89, 47, 0
+.p2align 3
+Ltekst2827:
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 102, 101, 114, 100, 101, 107, 48, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 54, 49, 0
+.p2align 3
+Ltekst2828:
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 102, 101, 114, 100, 101, 107, 48, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 54, 51, 0
+.p2align 3
+Ltekst2829:
+    .quad 1793
+    .byte 46, 102, 101, 114, 100, 101, 107, 0
+.p2align 3
+Ltekst2830:
+    .quad 3841
+    .byte 115, 116, 100, 108, 105, 98, 47, 75, 76, 65, 77, 79, 84, 89, 47, 0
+.p2align 3
+Ltekst2831:
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 102, 101, 114, 100, 101, 107, 48, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 54, 52, 0
+.p2align 3
+Ltekst2832:
+    .quad 6145
+    .byte 78, 105, 101, 32, 109, 97, 32, 116, 97, 107, 105, 101, 103, 111, 32, 109, 111, 100, 117, 197, 130, 117, 58, 32, 0
+.p2align 3
+Ltekst2833:
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 102, 101, 114, 100, 101, 107, 48, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 54, 56, 0
+.p2align 3
+Ltekst2834:
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 102, 101, 114, 100, 101, 107, 48, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 55, 52, 0
+.p2align 3
+Ltekst2835:
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 102, 101, 114, 100, 101, 107, 48, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 55, 53, 0
+.p2align 3
+Ltekst2836:
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 102, 101, 114, 100, 101, 107, 48, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 55, 54, 0
+.p2align 3
+Ltekst2837:
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 102, 101, 114, 100, 101, 107, 48, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 55, 56, 0
+.p2align 3
+Ltekst2838:
+    .quad 8193
+    .byte 102, 101, 114, 100, 101, 107, 48, 47, 102, 101, 114, 100, 101, 107, 48, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 55, 57, 0
+.p2align 3
+Ltekst2839:
+    .quad 9729
+    .byte 58, 32, 112, 105, 101, 114, 119, 115, 122, 121, 32, 97, 114, 103, 117, 109, 101, 110, 116, 32, 109, 117, 115, 105, 32, 98, 121, 196, 135, 32, 116, 97, 98, 108, 105, 99, 196, 133, 0
+.p2align 3
+Ltekst2840:
+    .quad 12033
+    .byte 90, 68, 69, 74, 77, 73, 74, 32, 90, 32, 87, 69, 82, 83, 65, 76, 75, 73, 58, 32, 97, 114, 103, 117, 109, 101, 110, 116, 32, 109, 117, 115, 105, 32, 98, 121, 196, 135, 32, 116, 97, 98, 108, 105, 99, 196, 133, 0
+.p2align 3
+Ltekst2841:
+    .quad 9217
+    .byte 90, 68, 69, 74, 77, 73, 74, 32, 90, 32, 87, 69, 82, 83, 65, 76, 75, 73, 58, 32, 108, 105, 115, 116, 97, 32, 106, 101, 115, 116, 32, 112, 117, 115, 116, 97, 0
+.p2align 3
+Ltekst2842:
+    .quad 7937
+    .byte 87, 89, 84, 78, 73, 74, 32, 90, 32, 87, 69, 82, 83, 65, 76, 75, 73, 58, 32, 122, 197, 130, 121, 32, 122, 97, 107, 114, 101, 115, 32, 0
+.p2align 3
+Ltekst2843:
+    .quad 513
+    .byte 46, 46, 0
+.p2align 3
+Ltekst2844:
+    .quad 3329
+    .byte 32, 40, 116, 97, 98, 108, 105, 99, 97, 32, 109, 97, 32, 0
+.p2align 3
+Ltekst2845:
+    .quad 13313
+    .byte 90, 69, 83, 84, 65, 87, 32, 87, 69, 82, 83, 65, 76, 75, 73, 58, 32, 111, 98, 97, 32, 97, 114, 103, 117, 109, 101, 110, 116, 121, 32, 109, 117, 115, 122, 196, 133, 32, 98, 121, 196, 135, 32, 116, 97, 98, 108, 105, 99, 97, 109, 105, 0
+.p2align 3
+Ltekst2846:
+    .quad 11521
+    .byte 58, 32, 112, 105, 101, 114, 119, 115, 122, 121, 32, 97, 114, 103, 117, 109, 101, 110, 116, 32, 109, 117, 115, 105, 32, 98, 121, 196, 135, 32, 115, 122, 97, 102, 107, 196, 133, 32, 40, 109, 97, 112, 196, 133, 41, 0
+.p2align 3
+Ltekst2847:
+    .quad 19969
+    .byte 87, 83, 90, 89, 83, 84, 75, 73, 69, 32, 83, 90, 85, 70, 76, 65, 68, 75, 73, 58, 32, 97, 114, 103, 117, 109, 101, 110, 116, 32, 109, 117, 115, 105, 32, 98, 121, 196, 135, 32, 115, 122, 97, 102, 107, 196, 133, 32, 40, 109, 97, 112, 196, 133, 41, 44, 32, 116, 97, 98, 108, 105, 99, 196, 133, 32, 97, 108, 98, 111, 32, 116, 101, 107, 115, 116, 101, 109, 0
+.p2align 3
+Ltekst2848:
+    .quad 13313
+    .byte 87, 83, 90, 89, 83, 84, 75, 73, 69, 32, 82, 90, 69, 67, 90, 89, 58, 32, 97, 114, 103, 117, 109, 101, 110, 116, 32, 109, 117, 115, 105, 32, 98, 121, 196, 135, 32, 115, 122, 97, 102, 107, 196, 133, 32, 40, 109, 97, 112, 196, 133, 41, 0
+.p2align 3
+Ltekst2849:
+    .quad 12289
+    .byte 73, 76, 69, 32, 87, 32, 83, 90, 65, 70, 67, 69, 58, 32, 97, 114, 103, 117, 109, 101, 110, 116, 32, 109, 117, 115, 105, 32, 98, 121, 196, 135, 32, 115, 122, 97, 102, 107, 196, 133, 32, 40, 109, 97, 112, 196, 133, 41, 0
+.p2align 3
+Ltekst2850:
+    .quad 513
+    .byte 58, 32, 0
+.p2align 3
+Ltekst2851:
+    .quad 257
+    .byte 125, 0
+.p2align 3
+Ltekst2852:
+    .quad 11521
+    .byte 75, 65, 78, 65, 80, 65, 32, 90, 32, 66, 65, 74, 84, 195, 147, 87, 58, 32, 97, 114, 103, 117, 109, 101, 110, 116, 32, 109, 117, 115, 105, 32, 98, 121, 196, 135, 32, 116, 97, 98, 108, 105, 99, 196, 133, 0
+.p2align 3
+Ltekst2853:
+    .quad 11265
+    .byte 75, 65, 78, 65, 80, 65, 32, 90, 32, 66, 65, 74, 84, 195, 147, 87, 58, 32, 98, 97, 106, 116, 32, 109, 117, 115, 105, 32, 98, 121, 196, 135, 32, 111, 100, 32, 48, 32, 100, 111, 32, 50, 53, 53, 0
+.p2align 3
+Ltekst2854:
+    .quad 14337
+    .byte 80, 79, 83, 75, 197, 129, 65, 68, 65, 74, 32, 75, 65, 78, 65, 80, 196, 152, 58, 32, 112, 105, 101, 114, 119, 115, 122, 121, 32, 97, 114, 103, 117, 109, 101, 110, 116, 32, 109, 117, 115, 105, 32, 98, 121, 196, 135, 32, 116, 97, 98, 108, 105, 99, 196, 133, 0
+.p2align 3
+Ltekst2855:
+    .quad 10241
+    .byte 84, 65, 66, 76, 73, 67, 65, 32, 50, 68, 58, 32, 119, 121, 109, 105, 97, 114, 121, 32, 109, 117, 115, 122, 196, 133, 32, 98, 121, 196, 135, 32, 100, 111, 100, 97, 116, 110, 105, 101, 0
+.p2align 3
+Ltekst2856:
+    .quad 257
+    .byte 114, 0
+.p2align 3
+Ltekst2857:
+    .quad 257
+    .byte 119, 0
+.p2align 3
+Ltekst2858:
+    .quad 257
+    .byte 97, 0
+.p2align 3
+Ltekst2859:
+    .quad 513
+    .byte 97, 98, 0
+.p2align 3
+Ltekst2860:
+    .quad 6913
+    .byte 78, 105, 101, 112, 114, 97, 119, 105, 100, 197, 130, 111, 119, 121, 32, 116, 114, 121, 98, 32, 112, 108, 105, 107, 117, 58, 32, 0
+.p2align 3
+Ltekst2861:
+    .quad 6913
+    .byte 32, 40, 100, 111, 122, 119, 111, 108, 111, 110, 101, 58, 32, 39, 114, 39, 44, 32, 39, 119, 39, 44, 32, 39, 97, 39, 41, 0
+.p2align 3
+Ltekst2862:
+    .quad 7169
+    .byte 78, 105, 101, 32, 109, 111, 197, 188, 110, 97, 32, 111, 116, 119, 111, 114, 122, 121, 196, 135, 32, 112, 108, 105, 107, 117, 32, 39, 0
+.p2align 3
+Ltekst2863:
+    .quad 769
+    .byte 39, 58, 32, 0
+.p2align 3
+Ltekst2864:
+    .quad 6913
+    .byte 58, 32, 78, 111, 32, 115, 117, 99, 104, 32, 102, 105, 108, 101, 32, 111, 114, 32, 100, 105, 114, 101, 99, 116, 111, 114, 121, 0
+.p2align 3
+Ltekst2865:
+    .quad 13057
+    .byte 90, 65, 77, 89, 75, 65, 77, 32, 73, 78, 84, 69, 82, 69, 83, 58, 32, 107, 111, 100, 32, 119, 121, 106, 197, 155, 99, 105, 97, 32, 109, 117, 115, 105, 32, 98, 121, 196, 135, 32, 111, 100, 32, 48, 32, 100, 111, 32, 50, 53, 53, 0
+.p2align 3
+Ltekst2866:
+    .quad 11777
+    .byte 78, 97, 122, 119, 97, 32, 112, 111, 108, 97, 32, 111, 98, 105, 101, 107, 116, 117, 32, 109, 117, 115, 105, 32, 98, 121, 196, 135, 32, 116, 101, 107, 115, 116, 101, 109, 44, 32, 97, 32, 106, 101, 115, 116, 58, 32, 0
+.p2align 3
+Ltekst2867:
+    .quad 5121
+    .byte 79, 98, 105, 101, 107, 116, 32, 110, 105, 101, 32, 109, 97, 32, 112, 111, 108, 97, 58, 32, 0
+.p2align 3
+Ltekst2868:
+    .quad 2049
+    .byte 60, 111, 98, 106, 101, 99, 116, 62, 0
+.p2align 3
+Ltekst2869:
+    .quad 2049
+    .byte 60, 111, 98, 106, 101, 99, 116, 32, 0
+.p2align 3
+Ltekst2870:
+    .quad 1537
+    .byte 111, 98, 106, 101, 99, 116, 0
+.p2align 3
+Ltekst2871:
+    .quad 1281
+    .byte 99, 108, 97, 115, 115, 0
+.p2align 3
+Ltekst2872:
+    .quad 4353
+    .byte 108, 105, 99, 122, 98, 97, 32, 99, 97, 197, 130, 107, 111, 119, 105, 116, 97, 0
+.p2align 3
+Ltekst2873:
+    .quad 5121
+    .byte 108, 105, 99, 122, 98, 97, 32, 122, 32, 112, 114, 122, 101, 99, 105, 110, 107, 105, 101, 109, 0
+.p2align 3
+Ltekst2874:
+    .quad 1281
+    .byte 116, 101, 107, 115, 116, 0
+.p2align 3
+Ltekst2875:
+    .quad 3329
+    .byte 112, 114, 97, 119, 100, 97, 47, 102, 97, 197, 130, 115, 122, 0
+.p2align 3
+Ltekst2876:
+    .quad 769
+    .byte 110, 105, 99, 0
+.p2align 3
+Ltekst2877:
+    .quad 1793
+    .byte 116, 97, 98, 108, 105, 99, 97, 0
+.p2align 3
+Ltekst2878:
+    .quad 1537
+    .byte 115, 122, 97, 102, 107, 97, 0
+.p2align 3
+Ltekst2879:
+    .quad 1793
+    .byte 102, 117, 110, 107, 99, 106, 97, 0
+.p2align 3
+Ltekst2880:
+    .quad 1537
+    .byte 111, 98, 105, 101, 107, 116, 0
+.p2align 3
+Ltekst2881:
+    .quad 3585
+    .byte 100, 101, 102, 105, 110, 105, 99, 106, 97, 32, 116, 121, 112, 117, 0
+.p2align 3
+Ltekst2882:
+    .quad 2305
+    .byte 44, 32, 97, 32, 106, 101, 115, 116, 32, 0
+.p2align 3
+Ltekst2883:
+    .quad 1537
+    .byte 68, 197, 129, 85, 71, 73, 0
+.p2align 3
+Ltekst2884:
     .quad 2305
     .byte 80, 82, 90, 69, 67, 73, 78, 69, 75, 0
 .p2align 3
-Ltekst2691:
+Ltekst2885:
     .quad 3329
     .byte 80, 82, 65, 87, 68, 65, 47, 70, 65, 197, 129, 83, 90, 0
 .p2align 3
-Ltekst2692:
+Ltekst2886:
     .quad 769
     .byte 78, 73, 67, 0
 .p2align 3
-Ltekst2693:
+Ltekst2887:
     .quad 1537
     .byte 83, 90, 65, 70, 75, 65, 0
 .p2align 3
-Ltekst2694:
+Ltekst2888:
     .quad 1793
     .byte 70, 85, 78, 75, 67, 74, 65, 0
 .p2align 3
-Ltekst2695:
+Ltekst2889:
     .quad 1281
     .byte 75, 76, 65, 83, 65, 0
 .p2align 3
-Ltekst2696:
+Ltekst2890:
     .quad 1537
     .byte 79, 66, 73, 69, 75, 84, 0
 .p2align 3
-Ltekst2697:
+Ltekst2891:
     .quad 18177
     .byte 76, 105, 99, 122, 98, 97, 32, 122, 32, 112, 114, 122, 101, 99, 105, 110, 107, 105, 101, 109, 32, 116, 97, 109, 44, 32, 103, 100, 122, 105, 101, 32, 116, 114, 122, 101, 98, 97, 32, 99, 97, 197, 130, 107, 111, 119, 105, 116, 101, 106, 32, 40, 117, 197, 188, 121, 106, 32, 90, 82, 195, 147, 66, 32, 68, 197, 129, 85, 71, 73, 41, 0
 .p2align 3
-Ltekst2698:
+Ltekst2892:
     .quad 1793
     .byte 84, 101, 107, 115, 116, 32, 34, 0
 .p2align 3
-Ltekst2699:
+Ltekst2893:
     .quad 3841
     .byte 34, 32, 116, 111, 32, 110, 105, 101, 32, 108, 105, 99, 122, 98, 97, 0
 .p2align 3
@@ -102597,170 +105039,172 @@ LulamekL3990:
     .quad 264
     .double -4611686018427387904.0
 .p2align 3
-Ltekst2700:
+Ltekst2894:
     .quad 13057
     .byte 58, 32, 108, 105, 99, 122, 98, 97, 32, 122, 97, 32, 100, 117, 197, 188, 97, 44, 32, 197, 188, 101, 98, 121, 32, 122, 114, 111, 98, 105, 196, 135, 32, 122, 32, 110, 105, 101, 106, 32, 99, 97, 197, 130, 107, 111, 119, 105, 116, 196, 133, 0
 .p2align 3
-Ltekst2701:
+Ltekst2895:
     .quad 13569
     .byte 80, 73, 69, 82, 87, 73, 65, 83, 84, 69, 75, 32, 90, 69, 32, 83, 75, 82, 90, 89, 78, 75, 73, 58, 32, 112, 105, 101, 114, 119, 105, 97, 115, 116, 101, 107, 32, 122, 32, 108, 105, 99, 122, 98, 121, 32, 117, 106, 101, 109, 110, 101, 106, 0
 .p2align 3
-Ltekst2702:
+Ltekst2896:
     .quad 14081
     .byte 76, 79, 71, 65, 82, 89, 84, 77, 32, 90, 69, 32, 83, 75, 82, 90, 89, 78, 75, 73, 58, 32, 108, 105, 99, 122, 98, 97, 32, 109, 117, 115, 105, 32, 98, 121, 196, 135, 32, 119, 105, 196, 153, 107, 115, 122, 97, 32, 111, 100, 32, 122, 101, 114, 97, 0
 .p2align 3
-Ltekst2703:
+Ltekst2897:
     .quad 13569
     .byte 80, 79, 32, 80, 73, 69, 82, 87, 83, 90, 69, 32, 80, 82, 73, 77, 79, 58, 32, 108, 105, 99, 122, 98, 97, 32, 109, 105, 101, 106, 115, 99, 32, 109, 117, 115, 105, 32, 98, 121, 196, 135, 32, 111, 100, 32, 48, 32, 100, 111, 32, 51, 48, 0
 .p2align 3
-Ltekst2704:
+Ltekst2898:
     .quad 9473
     .byte 75, 65, 82, 84, 65, 32, 76, 85, 66, 73, 32, 68, 89, 77, 58, 32, 109, 105, 110, 32, 119, 105, 196, 153, 107, 115, 122, 101, 32, 110, 105, 197, 188, 32, 109, 97, 120, 0
 .p2align 3
-Ltekst2705:
+Ltekst2899:
     .quad 9985
     .byte 80, 79, 84, 78, 73, 74, 32, 75, 65, 78, 65, 80, 196, 152, 58, 32, 112, 111, 99, 122, 196, 133, 116, 101, 107, 32, 112, 111, 122, 97, 32, 122, 97, 107, 114, 101, 115, 101, 109, 0
 .p2align 3
-Ltekst2706:
+Ltekst2900:
     .quad 9217
     .byte 80, 79, 84, 78, 73, 74, 32, 75, 65, 78, 65, 80, 196, 152, 58, 32, 107, 111, 110, 105, 101, 99, 32, 112, 111, 122, 97, 32, 122, 97, 107, 114, 101, 115, 101, 109, 0
 .p2align 3
-Ltekst2707:
+Ltekst2901:
     .quad 8961
     .byte 90, 78, 65, 75, 32, 90, 32, 75, 65, 78, 65, 80, 89, 58, 32, 105, 110, 100, 101, 107, 115, 32, 112, 111, 122, 97, 32, 122, 97, 107, 114, 101, 115, 101, 109, 0
 .p2align 3
-Ltekst2708:
+Ltekst2902:
     .quad 513
     .byte 196, 133, 0
 .p2align 3
-Ltekst2709:
+Ltekst2903:
     .quad 513
     .byte 196, 135, 0
 .p2align 3
-Ltekst2710:
+Ltekst2904:
     .quad 513
     .byte 196, 153, 0
 .p2align 3
-Ltekst2711:
+Ltekst2905:
     .quad 513
     .byte 197, 130, 0
 .p2align 3
-Ltekst2712:
+Ltekst2906:
     .quad 513
     .byte 197, 132, 0
 .p2align 3
-Ltekst2713:
+Ltekst2907:
     .quad 513
     .byte 195, 179, 0
 .p2align 3
-Ltekst2714:
+Ltekst2908:
     .quad 513
     .byte 197, 155, 0
 .p2align 3
-Ltekst2715:
+Ltekst2909:
     .quad 513
     .byte 197, 186, 0
 .p2align 3
-Ltekst2716:
+Ltekst2910:
     .quad 513
     .byte 197, 188, 0
 .p2align 3
-Ltekst2717:
+Ltekst2911:
     .quad 513
     .byte 196, 132, 0
 .p2align 3
-Ltekst2718:
+Ltekst2912:
     .quad 513
     .byte 196, 134, 0
 .p2align 3
-Ltekst2719:
+Ltekst2913:
     .quad 513
     .byte 196, 152, 0
 .p2align 3
-Ltekst2720:
+Ltekst2914:
     .quad 513
     .byte 197, 129, 0
 .p2align 3
-Ltekst2721:
+Ltekst2915:
     .quad 513
     .byte 197, 131, 0
 .p2align 3
-Ltekst2722:
+Ltekst2916:
     .quad 513
     .byte 195, 147, 0
 .p2align 3
-Ltekst2723:
+Ltekst2917:
     .quad 513
     .byte 197, 154, 0
 .p2align 3
-Ltekst2724:
+Ltekst2918:
     .quad 513
     .byte 197, 185, 0
 .p2align 3
-Ltekst2725:
+Ltekst2919:
     .quad 513
     .byte 197, 187, 0
 .p2align 3
-Ltekst2726:
+Ltekst2920:
     .quad 11777
     .byte 80, 79, 87, 84, 195, 147, 82, 90, 32, 78, 65, 32, 75, 65, 78, 65, 80, 73, 69, 58, 32, 117, 106, 101, 109, 110, 97, 32, 108, 105, 99, 122, 98, 97, 32, 112, 111, 119, 116, 195, 179, 114, 122, 101, 197, 132, 0
 .p2align 3
-Ltekst2727:
+Ltekst2921:
     .quad 9217
     .byte 80, 79, 87, 84, 195, 147, 82, 90, 32, 78, 65, 32, 75, 65, 78, 65, 80, 73, 69, 58, 32, 122, 97, 32, 100, 197, 130, 117, 103, 105, 32, 116, 101, 107, 115, 116, 0
 .p2align 3
-Ltekst2728:
+Ltekst2922:
     .quad 8961
     .byte 58, 32, 100, 114, 117, 103, 105, 32, 97, 114, 103, 117, 109, 101, 110, 116, 32, 109, 117, 115, 105, 32, 98, 121, 196, 135, 32, 102, 117, 110, 107, 99, 106, 196, 133, 0
 .p2align 3
-Ltekst2729:
+Ltekst2923:
     .quad 12033
     .byte 79, 68, 87, 82, 195, 147, 196, 134, 32, 87, 69, 82, 83, 65, 76, 75, 196, 152, 58, 32, 97, 114, 103, 117, 109, 101, 110, 116, 32, 109, 117, 115, 105, 32, 98, 121, 196, 135, 32, 116, 97, 98, 108, 105, 99, 196, 133, 0
 .p2align 3
-Ltekst2730:
+Ltekst2924:
     .quad 13057
     .byte 90, 87, 73, 197, 131, 32, 87, 69, 82, 83, 65, 76, 75, 196, 152, 58, 32, 116, 114, 122, 101, 99, 105, 32, 97, 114, 103, 117, 109, 101, 110, 116, 32, 109, 117, 115, 105, 32, 98, 121, 196, 135, 32, 102, 117, 110, 107, 99, 106, 196, 133, 0
 .p2align 3
-Ltekst2731:
+Ltekst2925:
     .quad 10753
     .byte 66, 69, 90, 32, 80, 79, 87, 84, 195, 147, 82, 69, 75, 58, 32, 97, 114, 103, 117, 109, 101, 110, 116, 32, 109, 117, 115, 105, 32, 98, 121, 196, 135, 32, 116, 97, 98, 108, 105, 99, 196, 133, 0
 .p2align 3
-Ltekst2732:
+Ltekst2926:
     .quad 11521
     .byte 90, 83, 85, 77, 85, 74, 32, 87, 69, 82, 83, 65, 76, 75, 196, 152, 58, 32, 97, 114, 103, 117, 109, 101, 110, 116, 32, 109, 117, 115, 105, 32, 98, 121, 196, 135, 32, 116, 97, 98, 108, 105, 99, 196, 133, 0
 .p2align 3
-Ltekst2733:
+Ltekst2927:
     .quad 7425
     .byte 58, 32, 97, 114, 103, 117, 109, 101, 110, 116, 32, 109, 117, 115, 105, 32, 98, 121, 196, 135, 32, 116, 97, 98, 108, 105, 99, 196, 133, 0
 .p2align 3
-Ltekst2734:
+Ltekst2928:
     .quad 3841
     .byte 58, 32, 112, 117, 115, 116, 97, 32, 116, 97, 98, 108, 105, 99, 97, 0
 .p2align 3
-Ltekst2735:
+Ltekst2929:
     .quad 13313
     .byte 90, 82, 195, 147, 66, 32, 75, 79, 76, 69, 74, 75, 196, 152, 58, 32, 122, 97, 32, 100, 197, 130, 117, 103, 97, 32, 40, 110, 97, 106, 119, 121, 197, 188, 101, 106, 32, 49, 48, 48, 48, 48, 48, 48, 48, 32, 108, 105, 99, 122, 98, 41, 0
 .p2align 3
-Ltekst2736:
+Ltekst2930:
     .quad 12033
     .byte 87, 89, 76, 79, 83, 85, 74, 32, 90, 32, 87, 69, 82, 83, 65, 76, 75, 73, 58, 32, 97, 114, 103, 117, 109, 101, 110, 116, 32, 109, 117, 115, 105, 32, 98, 121, 196, 135, 32, 116, 97, 98, 108, 105, 99, 196, 133, 0
 .p2align 3
-Ltekst2737:
+Ltekst2931:
     .quad 8449
     .byte 87, 89, 76, 79, 83, 85, 74, 32, 90, 32, 87, 69, 82, 83, 65, 76, 75, 73, 58, 32, 112, 117, 115, 116, 97, 32, 116, 97, 98, 108, 105, 99, 97, 0
 .p2align 3
-Ltekst2738:
+Ltekst2932:
     .quad 10241
     .byte 84, 65, 66, 76, 73, 67, 65, 32, 51, 68, 58, 32, 119, 121, 109, 105, 97, 114, 121, 32, 109, 117, 115, 122, 196, 133, 32, 98, 121, 196, 135, 32, 100, 111, 100, 97, 116, 110, 105, 101, 0
 .p2align 3
-Ltekst2739:
+Ltekst2933:
     .quad 13313
     .byte 68, 79, 197, 129, 195, 147, 197, 187, 32, 83, 90, 65, 70, 75, 196, 152, 58, 32, 111, 98, 97, 32, 97, 114, 103, 117, 109, 101, 110, 116, 121, 32, 109, 117, 115, 122, 196, 133, 32, 98, 121, 196, 135, 32, 115, 122, 97, 102, 107, 97, 109, 105, 0
 .p2align 3
-Ltekst2740:
+Ltekst2934:
     .quad 12545
     .byte 70, 117, 110, 107, 99, 106, 97, 32, 97, 110, 111, 110, 105, 109, 111, 119, 97, 32, 111, 99, 122, 101, 107, 117, 106, 101, 32, 50, 32, 97, 114, 103, 117, 109, 101, 110, 116, 195, 179, 119, 44, 32, 112, 111, 100, 97, 110, 111, 32, 0
 .p2align 3
-Ltekst2741:
+Ltekst2935:
     .quad 6913
     .byte 102, 101, 114, 100, 101, 107, 48, 47, 114, 116, 46, 102, 101, 114, 100, 101, 107, 44, 32, 108, 105, 110, 105, 97, 32, 50, 56, 0
+.p2align 3
+_r_dane_do: .quad 0
