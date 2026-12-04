@@ -51,10 +51,12 @@ COMPILED_TESTS = $(addprefix examples/,advanced_features arrays2d bitwise bubble
 	$(addprefix tests/integration/stdlib/,test_bez_ogonkow test_dodaj_inline test_kanapa test_kanapa_brzegi test_kanapa_litery test_kanapa_utf8 test_kibel test_klatka_bezpieczna test_losowanie test_piwnica test_piwnica_latki test_simple_skrzynka test_skrzynka test_skrzynka_matma test_stdlib test_szafka test_szafka_pelna test_wersalka test_wersalka_funkcje) \
 	stdlib/KLAMOTY/BABKA/przyklad_testow
 
-# Oczekiwane wyjście: tests/expected/<ścieżka>.out (brak pliku = sprawdzamy tylko kod wyjścia)
+# Oczekiwane wyjście: tests/expected/<ścieżka>.out (brak pliku = sprawdzamy tylko kod wyjścia);
+# <ścieżka>.<uname -s>.out (np. .Linux.out) ma pierwszeństwo - dla programów, które wypisują system
+oczekiwane = exp=tests/expected/$$t.out; [ -f tests/expected/$$t.$$(uname -s).out ] && exp=tests/expected/$$t.$$(uname -s).out;
 # Uruchamia pliki .ferdek, zlicza porażki, kończy się błędem jeśli któryś padł
 run_ferdek = @fail=0; for t in $(1); do \
-	  printf -- "--- %s: " $$t; exp=tests/expected/$$t.out; \
+	  printf -- "--- %s: " $$t; $(oczekiwane) \
 	  if ! $(FERDEK) $$t.ferdek > _build/ferdek_test.log 2>&1 < /dev/null; then \
 	    echo FAIL; tail -3 _build/ferdek_test.log; fail=$$((fail+1)); \
 	  elif [ -f $$exp ] && ! diff -u $$exp _build/ferdek_test.log > _build/ferdek_test.diff; then \
@@ -65,12 +67,12 @@ run_ferdek = @fail=0; for t in $(1); do \
 # Kompiluje przez C, uruchamia i porównuje z tym samym .out co interpreter
 # (bez linii "Piwo dla Pana" - drukuje ją tylko interpreter)
 run_compiled = @fail=0; for t in $(1); do \
-	  printf -- "--- [C] %s: " $$t; \
+	  printf -- "--- [C] %s: " $$t; $(oczekiwane) \
 	  if ! $(FERDEK) -c $$t.ferdek -o _build/ferdek_ct > _build/ferdek_ct.log 2>&1; then \
 	    echo "FAIL (kompilacja)"; tail -3 _build/ferdek_ct.log; fail=$$((fail+1)); \
 	  elif ! _build/ferdek_ct > _build/ferdek_ct.out 2>&1 < /dev/null; then \
 	    echo FAIL; tail -3 _build/ferdek_ct.out; fail=$$((fail+1)); \
-	  elif ! grep -v "Piwo dla Pana" tests/expected/$$t.out | diff -u - _build/ferdek_ct.out > _build/ferdek_ct.diff; then \
+	  elif ! grep -v "Piwo dla Pana" $$exp | diff -u - _build/ferdek_ct.out > _build/ferdek_ct.diff; then \
 	    echo "FAIL (inne wyjście)"; head -20 _build/ferdek_ct.diff; fail=$$((fail+1)); \
 	  else echo OK; fi; \
 	done; [ $$fail -eq 0 ] || { echo "Padło testów kompilatora: $$fail"; exit 1; }
