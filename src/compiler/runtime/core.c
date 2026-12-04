@@ -23,8 +23,19 @@
    bez niego zwykły malloc i nic nie jest zwalniane - wystarcza krótkim programom */
 #ifdef FERDEK_GC
 #include <gc.h>
+#ifdef FERDEK_GC_STRESS
+/* make test-gc: pełne sprzątanie co kilka alokacji - żywa wartość, której odśmiecacz nie widzi,
+   zostaje wtedy zwolniona od razu, a nie raz na tysiąc uruchomień */
+static void* fx_stress_malloc(size_t n) {
+    static unsigned licznik = 0;
+    if (++licznik % 16 == 0) GC_gcollect();
+    return GC_MALLOC(n);
+}
+#define fx_malloc(n) fx_stress_malloc(n)
+#else
 #define fx_malloc(n) GC_MALLOC(n)
-#define fx_calloc(n, s) GC_MALLOC((n) * (s))   /* GC_MALLOC zeruje pamięć */
+#endif
+#define fx_calloc(n, s) fx_malloc((n) * (s))   /* GC_MALLOC zeruje pamięć */
 #define fx_realloc(p, n) GC_REALLOC(p, n)
 #define fx_free(p) GC_FREE(p)
 #define fx_strdup(s) GC_STRDUP(s)

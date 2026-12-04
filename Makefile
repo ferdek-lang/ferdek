@@ -48,7 +48,7 @@ ALL_TESTS = $(STDLIB_TESTS) $(FEATURE_TESTS) $(EXAMPLE_TESTS)
 # Testy, które kompilator do C musi przejść z identycznym wyjściem
 COMPILED_TESTS = $(addprefix examples/,advanced_features arrays2d bitwise bubble_sort classes enums fizzbuzz framebuffer function_pointers hello io lodowka macros_demo makra_ferdek memory operations pointers selection_sort simple_compile structs types unions variadic variadic_simple) \
 	$(FEATURE_TESTS) \
-	$(addprefix tests/integration/stdlib/,test_bez_ogonkow test_dodaj_inline test_kanapa test_kanapa_brzegi test_kanapa_litery test_kanapa_utf8 test_kibel test_klatka_bezpieczna test_losowanie test_piwnica test_simple_skrzynka test_skrzynka test_skrzynka_matma test_stdlib test_szafka test_szafka_pelna test_wersalka test_wersalka_funkcje) \
+	$(addprefix tests/integration/stdlib/,test_bez_ogonkow test_dodaj_inline test_kanapa test_kanapa_brzegi test_kanapa_litery test_kanapa_utf8 test_kibel test_klatka_bezpieczna test_losowanie test_piwnica test_piwnica_latki test_simple_skrzynka test_skrzynka test_skrzynka_matma test_stdlib test_szafka test_szafka_pelna test_wersalka test_wersalka_funkcje) \
 	stdlib/KLAMOTY/BABKA/przyklad_testow
 
 # Oczekiwane wyjście: tests/expected/<ścieżka>.out (brak pliku = sprawdzamy tylko kod wyjścia)
@@ -160,6 +160,12 @@ test-repl: build
 test-runtime:
 	@dune build src/compiler/runtime.c && { cat _build/default/src/compiler/runtime.c; echo 'static const char* source_line(const char* f, int l) { (void)f; (void)l; return 0; }'; } > _build/runtime_check.c
 	@cc -std=c99 -fsyntax-only -Wall -Wextra -Wno-unused-parameter -Werror _build/runtime_check.c && echo "--- runtime.c: bez ostrzeżeń"
+
+# Skompilowane testy z odśmiecaczem sprzątającym co kilka alokacji (wymaga bdw-gc):
+# łapie wartości, których odśmiecacz nie widzi, choć program ich jeszcze używa
+test-gc: export FERDEK_CC = cc -DFERDEK_GC_STRESS
+test-gc: build
+	$(call run_compiled,$(COMPILED_TESTS))
 
 # Debugger dla edytorów (DAP): punkt zatrzymania, stos, zmienne, krok, wyjście programu
 # Okno X11 bez serwera X: atrapy Xlib, sprawdzany obraz wysyłany na ekran i pozycja myszy
