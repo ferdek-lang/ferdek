@@ -157,6 +157,10 @@
   program crashed with a stack overflow.
 
 ### Compiler to C
+- Fix: with the garbage collector, a compiled program could lose a live array or map and stop with
+  "to nie liczba" or read someone else's data (seen on large WAD files). clang -O2 copied a value from
+  byte 4 on, so its pointer sat on the stack at an address the collector does not look at; the type
+  field now takes 8 bytes. `examples/graphics_doom.ferdek` compiled gives the same frames as the interpreter.
 - Handles the whole language, including classes, structs, unions, pointers, exceptions, files,
   memory, maps, UDP and X11 graphics. Compiled programs print exactly what the interpreter prints,
   error messages included (checked by tests and a fuzzer).

@@ -69,7 +69,10 @@ typedef struct { FerdekValue* data; int length; } FerdekArray;
 typedef struct { char** keys; FerdekValue* vals; int len, cap; int* index; int icap; } FerdekMap;
 
 struct FerdekValue {
-    ValueType type;
+    /* ValueType na 8 bajtach, a nie 4: przy 4 bajtach clang -O2 trzyma typ w rejestrze, a resztę
+       wartości kopiuje blokiem od przesunięcia 4 - wskaźnik ląduje wtedy na stosie pod adresem
+       niepodzielnym przez 8, odśmiecacz Boehma go nie widzi i zwalnia żywą tablicę */
+    long long type;
     union {
         long long int_val;
         double float_val;
