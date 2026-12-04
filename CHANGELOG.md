@@ -41,12 +41,15 @@
   (`PODŁOGA_Z_PIWNICY`); checked against an independent decoder on Freedoom. `examples/graphics_doom.ferdek`
   walks through a level: BSP front to back, textured walls, floors, ceilings and sky, COLORMAP lighting,
   collisions and steps; Tab shows the map from above, 320x200 with the DOOM status bar. Monsters wake up
-  when they see you or hear a shot, chase, attack, flinch and die (frames and all 8 sides); you shoot
-  with the pistol, shotgun and chaingun (Ctrl, F or mouse; 2-4 pick), pick up health, armour, ammo,
-  weapons and keys, and die. Space opens doors (they close after 4 s; coloured ones need the key) and
-  uses switches; walk-over lines, lifts, floors and the exit work (about 60 line types), and the exit
-  loads the next level. Torches and items are animated, grates on passages are see-through. With a
-  third argument it writes both views to PPM files instead of opening a window (`... zrzut x y angle`).
+  when they see you or hear a shot, chase, attack, flinch and die (frames and all 8 sides); imps,
+  cacodemons and barons throw fireballs that fly and can be dodged; barrels explode and hurt everything
+  around. You shoot with the pistol, shotgun and chaingun (Ctrl, F or mouse; 2-4 pick), strafe (Q/E),
+  pick up health, armour, ammo, weapons and keys, and die. Every line type and sector special of DOOM 1
+  works: doors (coloured ones need the key), switches, lifts, floors, stairs, crushers, teleports, gun-
+  triggered lines, lights, scrolling walls, damaging floors, secrets; the exit loads the next level.
+  The original DOOM.WAD works too. With a third argument it writes both views to PPM files instead of
+  opening a window (`... zrzut x y angle`).
+- `POTNIJ KANAPĘ("abc", 3, 3)` gives `""` (an empty piece from the end), like `WYTNIJ Z WERSALKI`.
 - `ferdek --fmt-check` no longer reports a changed program when the formatter folds a double blank line
   above a multiple assignment, a pair loop or `CO TO JE` (their helper variables are named after the line).
 - New stdlib module `KLAMOTY/PIWNICA` reads WAD files (DOOM): directory, lumps as bytes, the palette and

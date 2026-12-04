@@ -57,7 +57,7 @@ Some examples:
   `ODWRÓĆ KANAPĘ`...), maps, dates (`JAKI DZIŚ DZIEŃ`, `DODAJ DNI`, `DZIEŃ TYGODNIA`) and JSON (`ZAPAKUJ DO SŁOIKA`, `WYJMIJ ZE SŁOIKA`) - see `docs/JEZYK.md`
 - Binary files as bytes (`OTWORZ`, `CZYTAJ(plik, n)`, `SKOCZ`, `KANAPA Z BAJTÓW`) and a WAD reader for DOOM files
   (`O KOGO MOJE PIĘKNE OCZY WIDZĄ KLAMOTY/PIWNICA`: directory, palette, pictures, levels, wall textures, flats);
-  `examples/graphics_doom.ferdek freedoom1.wad` is a small DOOM in Ferdek: shoot (Ctrl), doors and switches (Space), keys, next level; Tab shows the map
+  `examples/graphics_doom.ferdek freedoom1.wad` is DOOM in Ferdek, with Freedoom or the original DOOM.WAD: shoot (Ctrl), strafe (Q/E), doors and switches (Space); Tab shows the map
 - `ZNAK Z KANAPY(s, i)`, `KANAPA DO GÓRY(s)`, `KANAPA W DÓŁ(s)` - character at position, upper/lower case (Polish letters too)
 
 Start a project: `ferdek nowy moj_projekt` (program, module, test and README).

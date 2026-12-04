@@ -497,12 +497,12 @@ RYM CYM CYM Sprite'y: typ rzeczy -> [przedrostek obrazków, klatki animacji]. Po
 RYM CYM CYM (klatki A-D chodu), pochodnie migoczą, przedmioty błyszczą. Obrazek "POSSA1" to klatka A
 RYM CYM CYM widziana od przodu, "POSSA2A8" - obrót 2, a odbity w lustrze także obrót 8; "A0" - ze wszystkich stron.
 CYCU PRZYNIEŚ NO SPRITEY
-TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWÓRZ SZAFKĘ("3004", ["POSS", "ABCD"], "9", ["SPOS", "ABCD"], "3001", ["TROO", "ABCD"], "3002", ["SARG", "ABCD"], "58", ["SARG", "ABCD"], "3005", ["HEAD", "ABCD"], "3003", ["BOSS", "ABCD"], "69", ["BOS2", "ABCD"], "3006", ["SKUL", "ABCD"], "16", ["CYBR", "ABCD"], "7", ["SPID", "ABCD"], "65", ["CPOS", "ABCD"], "66", ["SKEL", "ABCD"], "67", ["FATT", "ABCD"], "68", ["BSPI", "ABCD"], "71", ["PAIN", "ABCD"], "64", ["VILE", "ABCD"], "84", ["SSWV", "ABCD"], "2035", ["BAR1", "AB"], "2001", ["SHOT", "A"], "82", ["SGN2", "A"], "2002", ["MGUN", "A"], "2003", ["LAUN", "A"], "2004", ["PLAS", "A"], "2005", ["CSAW", "A"], "2006", ["BFUG", "A"], "2007", ["CLIP", "A"], "2008", ["SHEL", "A"], "2010", ["ROCK", "A"], "2011", ["STIM", "A"], "2012", ["MEDI", "A"], "2014", ["BON1", "ABCDCB"], "2015", ["BON2", "ABCDCB"], "2018", ["ARM1", "AB"], "2019", ["ARM2", "AB"], "2013", ["SOUL", "ABCDCB"], "83", ["MEGA", "ABCD"], "2048", ["AMMO", "A"], "2049", ["SBOX", "A"], "2046", ["BROK", "A"], "2047", ["CELL", "A"], "17", ["CELP", "A"], "8", ["BPAK", "A"], "5", ["BKEY", "AB"], "6", ["YKEY", "AB"], "13", ["RKEY", "AB"], "38", ["RSKU", "AB"], "39", ["YSKU", "AB"], "40", ["BSKU", "AB"], "2022", ["PINV", "ABCD"], "2023", ["PSTR", "A"], "2024", ["PINS", "ABCD"], "2025", ["SUIT", "A"], "2026", ["PMAP", "ABCDCB"], "2045", ["PVIS", "AB"], "2028", ["COLU", "A"], "48", ["ELEC", "A"], "34", ["CAND", "A"], "35", ["CBRA", "A"], "44", ["TBLU", "ABCD"], "45", ["TGRN", "ABCD"], "46", ["TRED", "ABCD"], "55", ["SMBT", "ABCD"], "56", ["SMGT", "ABCD"], "57", ["SMRT", "ABCD"], "30", ["COL1", "A"], "31", ["COL2", "A"], "32", ["COL3", "A"], "33", ["COL4", "A"], "36", ["COL5", "AB"], "37", ["COL6", "A"], "41", ["CEYE", "ABCB"], "42", ["FSKU", "ABC"], "43", ["TRE1", "A"], "47", ["SMIT", "A"], "54", ["TRE2", "A"], "70", ["FCAN", "ABC"], "85", ["TLMP", "ABCD"], "86", ["TLP2", "ABCD"], "10", ["PLAY", "W"], "12", ["PLAY", "W"], "15", ["PLAY", "N"], "18", ["POSS", "L"], "19", ["SPOS", "L"], "20", ["TROO", "M"], "21", ["SARG", "N"], "22", ["HEAD", "L"], "23", ["SKUL", "K"], "24", ["POL5", "A"], "25", ["POL1", "A"], "26", ["POL6", "AB"], "27", ["POL4", "A"], "28", ["POL2", "A"], "29", ["POL3", "AB"], "49", ["GOR1", "ABCB"], "50", ["GOR2", "A"], "51", ["GOR3", "A"], "52", ["GOR4", "A"], "53", ["GOR5", "A"], "59", ["GOR2", "A"], "60", ["GOR4", "A"], "61", ["GOR3", "A"], "62", ["GOR5", "A"], "63", ["GOR1", "ABCB"], "73", ["HDB1", "A"], "74", ["HDB2", "A"], "75", ["HDB3", "A"], "76", ["HDB4", "A"], "77", ["HDB5", "A"], "78", ["HDB6", "A"], "79", ["POB1", "A"], "80", ["POB2", "A"], "81", ["BRS1", "A"])
+TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWÓRZ SZAFKĘ("-1", ["BAL1", "AB"], "-11", ["BAL1", "CDE"], "-2", ["BAL2", "AB"], "-12", ["BAL2", "CDE"], "-3", ["BAL7", "AB"], "-13", ["BAL7", "CDE"], "-20", ["BEXP", "ABCDE"], "3004", ["POSS", "ABCD"], "9", ["SPOS", "ABCD"], "3001", ["TROO", "ABCD"], "3002", ["SARG", "ABCD"], "58", ["SARG", "ABCD"], "3005", ["HEAD", "ABCD"], "3003", ["BOSS", "ABCD"], "69", ["BOS2", "ABCD"], "3006", ["SKUL", "ABCD"], "16", ["CYBR", "ABCD"], "7", ["SPID", "ABCD"], "65", ["CPOS", "ABCD"], "66", ["SKEL", "ABCD"], "67", ["FATT", "ABCD"], "68", ["BSPI", "ABCD"], "71", ["PAIN", "ABCD"], "64", ["VILE", "ABCD"], "84", ["SSWV", "ABCD"], "2035", ["BAR1", "AB"], "2001", ["SHOT", "A"], "82", ["SGN2", "A"], "2002", ["MGUN", "A"], "2003", ["LAUN", "A"], "2004", ["PLAS", "A"], "2005", ["CSAW", "A"], "2006", ["BFUG", "A"], "2007", ["CLIP", "A"], "2008", ["SHEL", "A"], "2010", ["ROCK", "A"], "2011", ["STIM", "A"], "2012", ["MEDI", "A"], "2014", ["BON1", "ABCDCB"], "2015", ["BON2", "ABCDCB"], "2018", ["ARM1", "AB"], "2019", ["ARM2", "AB"], "2013", ["SOUL", "ABCDCB"], "83", ["MEGA", "ABCD"], "2048", ["AMMO", "A"], "2049", ["SBOX", "A"], "2046", ["BROK", "A"], "2047", ["CELL", "A"], "17", ["CELP", "A"], "8", ["BPAK", "A"], "5", ["BKEY", "AB"], "6", ["YKEY", "AB"], "13", ["RKEY", "AB"], "38", ["RSKU", "AB"], "39", ["YSKU", "AB"], "40", ["BSKU", "AB"], "2022", ["PINV", "ABCD"], "2023", ["PSTR", "A"], "2024", ["PINS", "ABCD"], "2025", ["SUIT", "A"], "2026", ["PMAP", "ABCDCB"], "2045", ["PVIS", "AB"], "2028", ["COLU", "A"], "48", ["ELEC", "A"], "34", ["CAND", "A"], "35", ["CBRA", "A"], "44", ["TBLU", "ABCD"], "45", ["TGRN", "ABCD"], "46", ["TRED", "ABCD"], "55", ["SMBT", "ABCD"], "56", ["SMGT", "ABCD"], "57", ["SMRT", "ABCD"], "30", ["COL1", "A"], "31", ["COL2", "A"], "32", ["COL3", "A"], "33", ["COL4", "A"], "36", ["COL5", "AB"], "37", ["COL6", "A"], "41", ["CEYE", "ABCB"], "42", ["FSKU", "ABC"], "43", ["TRE1", "A"], "47", ["SMIT", "A"], "54", ["TRE2", "A"], "70", ["FCAN", "ABC"], "85", ["TLMP", "ABCD"], "86", ["TLP2", "ABCD"], "10", ["PLAY", "W"], "12", ["PLAY", "W"], "15", ["PLAY", "N"], "18", ["POSS", "L"], "19", ["SPOS", "L"], "20", ["TROO", "M"], "21", ["SARG", "N"], "22", ["HEAD", "L"], "23", ["SKUL", "K"], "24", ["POL5", "A"], "25", ["POL1", "A"], "26", ["POL6", "AB"], "27", ["POL4", "A"], "28", ["POL2", "A"], "29", ["POL3", "AB"], "49", ["GOR1", "ABCB"], "50", ["GOR2", "A"], "51", ["GOR3", "A"], "52", ["GOR4", "A"], "53", ["GOR5", "A"], "59", ["GOR2", "A"], "60", ["GOR4", "A"], "61", ["GOR3", "A"], "62", ["GOR5", "A"], "63", ["GOR1", "ABCB"], "73", ["HDB1", "A"], "74", ["HDB2", "A"], "75", ["HDB3", "A"], "76", ["HDB4", "A"], "77", ["HDB5", "A"], "78", ["HDB6", "A"], "79", ["POB1", "A"], "80", ["POB2", "A"], "81", ["BRS1", "A"])
 
 RYM CYM CYM Potwory: typ -> [życie, szybkość (jednostek na sekundę), atak, obrażenia od, do, klatki chodu, ataku, bólu, śmierci].
 RYM CYM CYM atak: strzal - od razu (może chybić), kula - pocisk, tu też od razu, gryz - tylko z bliska
 CYCU PRZYNIEŚ NO POTWORY
-TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWÓRZ SZAFKĘ("3004", [20, 70, "strzal", 3, 15, "ABCD", "EF", "G", "HIJKL"], "9", [30, 70, "strzal", 9, 30, "ABCD", "EF", "G", "HIJKL"], "65", [70, 70, "strzal", 3, 15, "ABCD", "EF", "G", "HIJKLMN"], "3001", [60, 93, "kula", 3, 24, "ABCD", "EFG", "H", "IJKLM"], "3002", [150, 175, "gryz", 4, 40, "ABCD", "EFG", "H", "IJKLMN"], "58", [150, 175, "gryz", 4, 40, "ABCD", "EFG", "H", "IJKLMN"], "3005", [400, 56, "kula", 5, 40, "A", "BCD", "E", "GHIJKL"], "3006", [100, 120, "gryz", 3, 24, "AB", "CD", "E", "FGHIJK"], "3003", [1000, 70, "kula", 8, 64, "ABCD", "EFG", "H", "IJKLMNO"])
+TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWÓRZ SZAFKĘ("2035", [20, 0, "beczka", 0, 0, "AB", "A", "A", "A"], "3004", [20, 70, "strzal", 3, 15, "ABCD", "EF", "G", "HIJKL"], "9", [30, 70, "strzal", 9, 30, "ABCD", "EF", "G", "HIJKL"], "65", [70, 70, "strzal", 3, 15, "ABCD", "EF", "G", "HIJKLMN"], "3001", [60, 93, "kula", 3, 24, "ABCD", "EFG", "H", "IJKLM"], "3002", [150, 175, "gryz", 4, 40, "ABCD", "EFG", "H", "IJKLMN"], "58", [150, 175, "gryz", 4, 40, "ABCD", "EFG", "H", "IJKLMN"], "3005", [400, 56, "kula", 5, 40, "A", "BCD", "E", "GHIJKL"], "3006", [100, 120, "gryz", 3, 24, "AB", "CD", "E", "FGHIJK"], "3003", [1000, 70, "kula", 8, 64, "ABCD", "EFG", "H", "IJKLMNO"])
 
 RYM CYM CYM Obrazki sprite'ów z pliku (między S_START i S_END) pogrupowane po przedrostku
 CYCU PRZYNIEŚ NO nazwy_spriteow
@@ -596,6 +596,17 @@ NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
 NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO rz
     CYCU PRZYNIEŚ NO w
     TO NIE SĄ TANIE RZECZY rz[2]
+    RYM CYM CYM rozbita beczka: wybuch (BEXP A-E) i znika
+    NO JAK NIE JAK TAK rz[7] TO PANU SIĘ CHCE WTEDY KIEDY MNIE 2035 PIWO I TELEWIZOR rz[8] PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        NO JAK NIE JAK TAK rz[8]["stan"] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "martwy"
+            CYCU PRZYNIEŚ NO wybuch, faza
+            TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA wyglad_typu(-20), W MORDĘ JEŻA ZRÓB DŁUGI((czas PASZOŁ WON rz[8]["od"]) MUSZĘ DO SRACZA 150)]
+            NO JAK NIE JAK TAK wybuch TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM ALBO JUTRO U ADWOKATA faza GRUBA ŚWINIA 4
+                I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+            DO CHAŁUPY ALE JUŻ
+            I JA INFORMUJĘ ŻE WYCHODZĘ wybuch.obrazy[wybuch.klatki[faza] BABKA DAWAJ RENTĘ "1"]
+        DO CHAŁUPY ALE JUŻ
+    DO CHAŁUPY ALE JUŻ
     CYCU PRZYNIEŚ NO k
     TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK rz[8] PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM A PROSZĘ BARDZO W MORDĘ JEŻA klatka_potwora(rz) A DUPA TAM w.klatki[(W MORDĘ JEŻA ZRÓB DŁUGI(czas MUSZĘ DO SRACZA 180) BABKA DAWAJ RENTĘ rz[6]) PROSZĘ MNIE NATYCHMIAST OPUŚCIĆ W MORDĘ JEŻA ILE MIEJSCA NA KANAPIE(w.klatki)]
     RYM CYM CYM kierunek od rzeczy do gracza w układzie rzeczy (x - przód, y - jej lewa strona)
@@ -626,12 +637,18 @@ ALE WIE PAN JA ZASADNICZO rysuj_rzecz
 NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO z, r, rz
     CYCU PRZYNIEŚ NO obraz
     TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA obraz_rzeczy(rz)
+    NO JAK NIE JAK TAK obraz TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+    DO CHAŁUPY ALE JUŻ
     CYCU PRZYNIEŚ NO o, odbity, sektor
     TO NIE SĄ TANIE RZECZY [obraz[0], obraz[1], mapa.sektory[rz[3]]]
+    RYM CYM CYM stopy na podłodze sektora, a pocisk na swojej wysokości (rz[9])
+    CYCU PRZYNIEŚ NO stopy
+    TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(rz) GRUBA ŚWINIA 9 A PROSZĘ BARDZO rz[9] A DUPA TAM sektor.podloga
     CYCU PRZYNIEŚ NO skala
     TO NIE SĄ TANIE RZECZY F MUSZĘ DO SRACZA z
     CYCU PRZYNIEŚ NO x0, y0
-    TO NIE SĄ TANIE RZECZY [SZER MUSZĘ DO SRACZA 2 BABKA DAWAJ RENTĘ (r PASZOŁ WON o.lewo) ROZDUPCĘ BANK skala, WYS MUSZĘ DO SRACZA 2 PASZOŁ WON (sektor.podloga BABKA DAWAJ RENTĘ o.gora PASZOŁ WON oko) ROZDUPCĘ BANK skala]
+    TO NIE SĄ TANIE RZECZY [SZER MUSZĘ DO SRACZA 2 BABKA DAWAJ RENTĘ (r PASZOŁ WON o.lewo) ROZDUPCĘ BANK skala, WYS MUSZĘ DO SRACZA 2 PASZOŁ WON (stopy BABKA DAWAJ RENTĘ o.gora PASZOŁ WON oko) ROZDUPCĘ BANK skala]
     CYCU PRZYNIEŚ NO c1, c2, w1, w2
     TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA WIĘKSZA ZE SKRZYNEK(0, W MORDĘ JEŻA wgore(x0 PASZOŁ WON 0.5)), W MORDĘ JEŻA MNIEJSZA ZE SKRZYNEK(SZER, W MORDĘ JEŻA wgore(x0 BABKA DAWAJ RENTĘ o.szerokosc ROZDUPCĘ BANK skala PASZOŁ WON 0.5)) PASZOŁ WON 1, W MORDĘ JEŻA WIĘKSZA ZE SKRZYNEK(0, W MORDĘ JEŻA wgore(y0 PASZOŁ WON 0.5)), W MORDĘ JEŻA MNIEJSZA ZE SKRZYNEK(WYS, W MORDĘ JEŻA wgore(y0 BABKA DAWAJ RENTĘ o.wysokosc ROZDUPCĘ BANK skala PASZOŁ WON 0.5)) PASZOŁ WON 1]
     CYCU PRZYNIEŚ NO mapa_kolorow
@@ -702,7 +719,7 @@ ALE WIE PAN JA ZASADNICZO widok_3d
     RYM CYM CYM Rzeczy i kraty od najdalszej: bliższa zamaluje dalszą
     CYCU PRZYNIEŚ NO kolejka
     TO NIE SĄ TANIE RZECZY kraty_klatki
-    KRĘCI CEMENT BETONIARA rz Z rzeczy
+    KRĘCI CEMENT BETONIARA rz Z W MORDĘ JEŻA ZESTAW WERSALKI(rzeczy, W MORDĘ JEŻA pociski_do_rysowania())
         NO JAK NIE JAK TAK rz[2] TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
             AKUKARACZA
         DO CHAŁUPY ALE JUŻ
@@ -1952,13 +1969,17 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO rz, ile
     DO CHAŁUPY ALE JUŻ
 DO WIDZENIA PANU
 
-RYM CYM CYM Atak potwora na gracza (z odległości odl); kula leci wolno, łatwiej jej uniknąć - rzadziej trafia
+RYM CYM CYM Atak potwora na gracza (z odległości odl): strzał trafia albo nie od razu, kula leci (pocisk), gryz z bliska
 ALE WIE PAN JA ZASADNICZO atakuj
 NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO rz, odl
     CYCU PRZYNIEŚ NO info
     TO NIE SĄ TANIE RZECZY rz[8]["info"]
+    NO JAK NIE JAK TAK info[2] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "kula"
+        W MORDĘ JEŻA wystrzel(rz)
+        I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+    DO CHAŁUPY ALE JUŻ
     CYCU PRZYNIEŚ NO trafia
-    TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK info[2] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "gryz" A PROSZĘ BARDZO odl ŁYSA PAŁA 90 A DUPA TAM W MORDĘ JEŻA los() ŁYSA PAŁA W MORDĘ JEŻA WIĘKSZA ZE SKRZYNEK(0.2, (NO JAK NIE JAK TAK info[2] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "kula" A PROSZĘ BARDZO 0.6 A DUPA TAM 0.8) PASZOŁ WON odl MUSZĘ DO SRACZA 2000.0)
+    TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK info[2] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "gryz" A PROSZĘ BARDZO odl ŁYSA PAŁA 90 A DUPA TAM W MORDĘ JEŻA los() ŁYSA PAŁA W MORDĘ JEŻA WIĘKSZA ZE SKRZYNEK(0.2, 0.8 PASZOŁ WON odl MUSZĘ DO SRACZA 2000.0)
     NO JAK NIE JAK TAK trafia
         W MORDĘ JEŻA zran_gracza(W MORDĘ JEŻA KARTA LUBI DYM(info[3], info[4]))
     DO CHAŁUPY ALE JUŻ
@@ -1984,6 +2005,14 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO dt
     KRĘCI CEMENT BETONIARA rz Z rzeczy
         CYCU PRZYNIEŚ NO st
         TO NIE SĄ TANIE RZECZY rz[8]
+        NO JAK NIE JAK TAK st PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM PIWO I TELEWIZOR rz[7] TO PANU SIĘ CHCE WTEDY KIEDY MNIE 2035
+            RYM CYM CYM beczka nie myśli; rozbita wybucha po chwili
+            NO JAK NIE JAK TAK st.stan TO PANU SIĘ CHCE WTEDY KIEDY MNIE "martwy" PIWO I TELEWIZOR TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA CZY W SZAFCE(st, "wybuchla") PIWO I TELEWIZOR czas PASZOŁ WON st.od JA JESTEM PONAD TO 200
+                O KURDE MAM POMYSŁA st["wybuchla"] A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+                W MORDĘ JEŻA wybuch(rz[0], rz[1], 128)
+            DO CHAŁUPY ALE JUŻ
+            AKUKARACZA
+        DO CHAŁUPY ALE JUŻ
         NO JAK NIE JAK TAK st PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
             CYCU PRZYNIEŚ NO info
             TO NIE SĄ TANIE RZECZY st.info
@@ -2107,6 +2136,135 @@ ALE WIE PAN JA ZASADNICZO strzel
             DO CHAŁUPY ALE JUŻ
         DO CHAŁUPY ALE JUŻ
     A ROBIĆ NI MA KOMU
+DO WIDZENIA PANU
+
+RYM CYM CYM ---- Pociski i wybuchy ----
+
+RYM CYM CYM Kule w locie: {x, y, z, dx, dy, dz, szybkosc, typ, min, max, kto, wybuch_od, numer}; dz - wznoszenie na
+RYM CYM CYM jednostkę drogi, żeby kula doleciała do wysokości gracza (jak w DOOM-ie)
+CYCU PRZYNIEŚ NO pociski
+TO NIE SĄ TANIE RZECZY []
+RYM CYM CYM Potwór -> [typ kuli (ujemny, z tablicy SPRITEY), szybkość w jednostkach na sekundę]
+CYCU PRZYNIEŚ NO KULE
+TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWÓRZ SZAFKĘ("3001", [-1, 350], "3005", [-2, 350], "3003", [-3, 525])
+
+RYM CYM CYM Wygląd typu raz wczytany (pociski, wybuch beczki)
+ALE WIE PAN JA ZASADNICZO wyglad_typu
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO typ
+    CYCU PRZYNIEŚ NO klucz
+    TO NIE SĄ TANIE RZECZY POWIEM PANU TAK "{typ}"
+    NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA CZY W SZAFCE(wyglady, klucz)
+        O KURDE MAM POMYSŁA wyglady[klucz] A PROSZĘ BARDZO W MORDĘ JEŻA wyglad(typ) NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ wyglady[klucz]
+DO WIDZENIA PANU
+
+RYM CYM CYM Potwór rz rzuca kulą w gracza
+ALE WIE PAN JA ZASADNICZO wystrzel
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO rz
+    CYCU PRZYNIEŚ NO kula
+    TO NIE SĄ TANIE RZECZY KULE[POWIEM PANU TAK "{rz[7]}"]
+    CYCU PRZYNIEŚ NO dx, dy
+    TO NIE SĄ TANIE RZECZY [px PASZOŁ WON rz[0], py PASZOŁ WON rz[1]]
+    CYCU PRZYNIEŚ NO d
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA PIERWIASTEK ZE SKRZYNKI(dx ROZDUPCĘ BANK dx BABKA DAWAJ RENTĘ dy ROZDUPCĘ BANK dy) BABKA DAWAJ RENTĘ 0.001
+    CYCU PRZYNIEŚ NO info
+    TO NIE SĄ TANIE RZECZY rz[8]["info"]
+    RYM CYM CYM start przed potworem, żeby nie trafić samego siebie
+    O KURDE MAM POMYSŁA pociski A PROSZĘ BARDZO W MORDĘ JEŻA POŁÓŻ NA WERSALCE(pociski, W MORDĘ JEŻA OTWÓRZ SZAFKĘ("x", rz[0] BABKA DAWAJ RENTĘ dx MUSZĘ DO SRACZA d ROZDUPCĘ BANK 24, "y", rz[1] BABKA DAWAJ RENTĘ dy MUSZĘ DO SRACZA d ROZDUPCĘ BANK 24, "z", mapa.sektory[rz[3]]["podloga"] BABKA DAWAJ RENTĘ 32, "dx", dx MUSZĘ DO SRACZA d, "dy", dy MUSZĘ DO SRACZA d, "dz", (oko PASZOŁ WON 9 PASZOŁ WON (mapa.sektory[rz[3]]["podloga"] BABKA DAWAJ RENTĘ 32)) MUSZĘ DO SRACZA d, "szybkosc", kula[1], "typ", kula[0], "min", info[3], "max", info[4], "kto", rz[6], "wybuch_od", 0, "numer", W MORDĘ JEŻA KARTA LUBI DYM(0, 99))) NO I GITARA
+DO WIDZENIA PANU
+
+RYM CYM CYM Wybuch w (x, y): rani gracza i potwory w promieniu (tym mocniej, im bliżej), jeśli go widać
+ALE WIE PAN JA ZASADNICZO wybuch
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO x, y, promien
+    CYCU PRZYNIEŚ NO d
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA PIERWIASTEK ZE SKRZYNKI((px PASZOŁ WON x) ROZDUPCĘ BANK (px PASZOŁ WON x) BABKA DAWAJ RENTĘ (py PASZOŁ WON y) ROZDUPCĘ BANK (py PASZOŁ WON y))
+    NO JAK NIE JAK TAK d ŁYSA PAŁA promien PIWO I TELEWIZOR W MORDĘ JEŻA widac(x, y, px, py)
+        W MORDĘ JEŻA zran_gracza(W MORDĘ JEŻA ZRÓB DŁUGI(promien PASZOŁ WON d))
+    DO CHAŁUPY ALE JUŻ
+    KRĘCI CEMENT BETONIARA rz Z rzeczy
+        NO JAK NIE JAK TAK rz[8] PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+            NO JAK NIE JAK TAK rz[8]["stan"] PAN TU NIE MIESZKASZ "martwy"
+                CYCU PRZYNIEŚ NO dm
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA PIERWIASTEK ZE SKRZYNKI((rz[0] PASZOŁ WON x) ROZDUPCĘ BANK (rz[0] PASZOŁ WON x) BABKA DAWAJ RENTĘ (rz[1] PASZOŁ WON y) ROZDUPCĘ BANK (rz[1] PASZOŁ WON y))
+                NO JAK NIE JAK TAK dm ŁYSA PAŁA promien PIWO I TELEWIZOR W MORDĘ JEŻA widac(x, y, rz[0], rz[1])
+                    W MORDĘ JEŻA zran_potwora(rz, W MORDĘ JEŻA ZRÓB DŁUGI(promien PASZOŁ WON dm))
+                DO CHAŁUPY ALE JUŻ
+            DO CHAŁUPY ALE JUŻ
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    W MORDĘ JEŻA blysk(10, 80)
+DO WIDZENIA PANU
+
+RYM CYM CYM Kule przez dt ms: lecą prosto, wybuchają na ścianie, podłodze, suficie, graczu albo potworze
+ALE WIE PAN JA ZASADNICZO pociski_krok
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO dt
+    CYCU PRZYNIEŚ NO zostaja
+    TO NIE SĄ TANIE RZECZY []
+    KRĘCI CEMENT BETONIARA p Z pociski
+        NO JAK NIE JAK TAK p.wybuch_od GRUBA ŚWINIA 0
+            RYM CYM CYM wybuch trwa 3 klatki animacji
+            NO JAK NIE JAK TAK czas PASZOŁ WON p.wybuch_od ŁYSA PAŁA 540
+                O KURDE MAM POMYSŁA zostaja A PROSZĘ BARDZO W MORDĘ JEŻA POŁÓŻ NA WERSALCE(zostaja, p) NO I GITARA
+            DO CHAŁUPY ALE JUŻ
+        A DUPA TAM
+            CYCU PRZYNIEŚ NO krok
+            TO NIE SĄ TANIE RZECZY p.szybkosc ROZDUPCĘ BANK dt MUSZĘ DO SRACZA 1000.0
+            CYCU PRZYNIEŚ NO nx, ny
+            TO NIE SĄ TANIE RZECZY [p.x BABKA DAWAJ RENTĘ p.dx ROZDUPCĘ BANK krok, p.y BABKA DAWAJ RENTĘ p.dy ROZDUPCĘ BANK krok]
+            O KURDE MAM POMYSŁA p.z A PROSZĘ BARDZO p.z BABKA DAWAJ RENTĘ p.dz ROZDUPCĘ BANK krok NO I GITARA
+            CYCU PRZYNIEŚ NO trafia
+            TO NIE SĄ TANIE RZECZY GÓWNO PRAWDA
+            CYCU PRZYNIEŚ NO sektor
+            TO NIE SĄ TANIE RZECZY mapa.sektory[W MORDĘ JEŻA sektor_pod(nx, ny)]
+            NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA widac(p.x, p.y, nx, ny) ALBO JUTRO U ADWOKATA p.z ŁYSA PAŁA sektor.podloga ALBO JUTRO U ADWOKATA p.z BABKA DAWAJ RENTĘ 8 GRUBA ŚWINIA sektor.sufit
+                O KURDE MAM POMYSŁA trafia A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+            AAA TO ZMIENIA POSTAĆ RZECZY W MORDĘ JEŻA MODUŁ ZE SKRZYNKI(nx PASZOŁ WON px) ŁYSA PAŁA 24 PIWO I TELEWIZOR W MORDĘ JEŻA MODUŁ ZE SKRZYNKI(ny PASZOŁ WON py) ŁYSA PAŁA 24
+                W MORDĘ JEŻA zran_gracza(W MORDĘ JEŻA KARTA LUBI DYM(p.min, p.max))
+                O KURDE MAM POMYSŁA trafia A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+            A DUPA TAM
+                KRĘCI CEMENT BETONIARA rz Z rzeczy
+                    NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE trafia PIWO I TELEWIZOR rz[8] PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM PIWO I TELEWIZOR rz[6] PAN TU NIE MIESZKASZ p.kto
+                        NO JAK NIE JAK TAK rz[8]["stan"] PAN TU NIE MIESZKASZ "martwy" PIWO I TELEWIZOR W MORDĘ JEŻA MODUŁ ZE SKRZYNKI(nx PASZOŁ WON rz[0]) ŁYSA PAŁA 24 PIWO I TELEWIZOR W MORDĘ JEŻA MODUŁ ZE SKRZYNKI(ny PASZOŁ WON rz[1]) ŁYSA PAŁA 24
+                            W MORDĘ JEŻA zran_potwora(rz, W MORDĘ JEŻA KARTA LUBI DYM(p.min, p.max))
+                            O KURDE MAM POMYSŁA trafia A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+                        DO CHAŁUPY ALE JUŻ
+                    DO CHAŁUPY ALE JUŻ
+                A ROBIĆ NI MA KOMU
+            DO CHAŁUPY ALE JUŻ
+            NO JAK NIE JAK TAK trafia
+                O KURDE MAM POMYSŁA p.wybuch_od A PROSZĘ BARDZO czas NO I GITARA
+            A DUPA TAM
+                O KURDE MAM POMYSŁA p.x A PROSZĘ BARDZO nx NO I GITARA
+                O KURDE MAM POMYSŁA p.y A PROSZĘ BARDZO ny NO I GITARA
+            DO CHAŁUPY ALE JUŻ
+            O KURDE MAM POMYSŁA zostaja A PROSZĘ BARDZO W MORDĘ JEŻA POŁÓŻ NA WERSALCE(zostaja, p) NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    O KURDE MAM POMYSŁA pociski A PROSZĘ BARDZO zostaja NO I GITARA
+DO WIDZENIA PANU
+
+RYM CYM CYM Kule jako rzeczy do narysowania: [x, y, wygląd, sektor, 1, 0, numer, typ, null, wysokość];
+RYM CYM CYM wybuch zaczyna animację od pierwszej klatki (numer przesuwa fazę)
+ALE WIE PAN JA ZASADNICZO pociski_do_rysowania
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    CYCU PRZYNIEŚ NO wynik
+    TO NIE SĄ TANIE RZECZY []
+    KRĘCI CEMENT BETONIARA p Z pociski
+        CYCU PRZYNIEŚ NO typ, numer
+        TO NIE SĄ TANIE RZECZY [p.typ, p.numer]
+        NO JAK NIE JAK TAK p.wybuch_od GRUBA ŚWINIA 0
+            O KURDE MAM POMYSŁA typ A PROSZĘ BARDZO p.typ PASZOŁ WON 10 NO I GITARA
+            O KURDE MAM POMYSŁA numer A PROSZĘ BARDZO 300000 PASZOŁ WON W MORDĘ JEŻA ZRÓB DŁUGI(p.wybuch_od MUSZĘ DO SRACZA 180) NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+        CYCU PRZYNIEŚ NO w
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA wyglad_typu(typ)
+        NO JAK NIE JAK TAK w PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+            O KURDE MAM POMYSŁA wynik A PROSZĘ BARDZO W MORDĘ JEŻA POŁÓŻ NA WERSALCE(wynik, [p.x, p.y, w, W MORDĘ JEŻA sektor_pod(p.x, p.y), 1.0, 0.0, numer, typ, W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM, p.z]) NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ wynik
 DO WIDZENIA PANU
 
 RYM CYM CYM Następny poziom: E1M3 -> E1M4, MAP07 -> MAP08; po E?M8 nie ma następnego ("")
@@ -2250,6 +2408,7 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO nazwa
     O KURDE MAM POMYSŁA ruchy A PROSZĘ BARDZO W MORDĘ JEŻA OTWÓRZ SZAFKĘ() NO I GITARA
     O KURDE MAM POMYSŁA koniec_poziomu A PROSZĘ BARDZO GÓWNO PRAWDA NO I GITARA
     O KURDE MAM POMYSŁA klucze A PROSZĘ BARDZO W MORDĘ JEŻA OTWÓRZ SZAFKĘ() NO I GITARA
+    O KURDE MAM POMYSŁA pociski A PROSZĘ BARDZO [] NO I GITARA
 
     RYM CYM CYM linie każdego sektora
     O KURDE MAM POMYSŁA linie_sektora A PROSZĘ BARDZO [] NO I GITARA
@@ -2401,6 +2560,7 @@ A DUPA TAM
         W MORDĘ JEŻA ruchy_krok(teraz, dt)
         W MORDĘ JEŻA sektory_krok(teraz, dt)
         W MORDĘ JEŻA potwory_krok(dt)
+        W MORDĘ JEŻA pociski_krok(dt)
         NO JAK NIE JAK TAK ogien
             W MORDĘ JEŻA strzel()
         DO CHAŁUPY ALE JUŻ
