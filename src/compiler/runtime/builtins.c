@@ -58,7 +58,7 @@ static FerdekValue b_kanapa_potnij(int argc, FerdekValue* argv) {
     char* s = to_str(argv[0]);
     long long* off;
     long long len = utf8_index(s, &off), start = to_int(argv[1]), end = to_int(argv[2]);
-    if (start < 0 || start >= len) ferdek_die("POTNIJ KANAPĘ: początek poza zakresem");
+    if (start < 0 || start > len) ferdek_die("POTNIJ KANAPĘ: początek poza zakresem");   /* start = len: pusty kawałek z końca */
     if (end < start || end > len) ferdek_die("POTNIJ KANAPĘ: koniec poza zakresem");
     s[off[end]] = '\0';
     return make_string(s + off[start]);

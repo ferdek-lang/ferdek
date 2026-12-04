@@ -37,7 +37,8 @@ let kanapa_rozciagnij s target_len =
 let kanapa_potnij s start end_pos =
   let chars = utf8_chars s in
   let len = Array.length chars in
-  if start < 0 || start >= len then
+  (* start = len to pusty kawałek z końca, jak WYTNIJ Z WERSALKI *)
+  if start < 0 || start > len then
     raise (Failure "POTNIJ KANAPĘ: początek poza zakresem")
   else if end_pos < start || end_pos > len then
     raise (Failure "POTNIJ KANAPĘ: koniec poza zakresem")
