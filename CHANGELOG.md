@@ -47,7 +47,8 @@
   pick up health, armour, ammo, weapons and keys, and die. Every line type and sector special of DOOM 1
   works: doors (coloured ones need the key), switches, lifts, floors, stairs, crushers, teleports, gun-
   triggered lines, lights, scrolling walls, damaging floors, secrets; the exit loads the next level.
-  The original DOOM.WAD works too. With a third argument it writes both views to PPM files instead of
+  Sounds from the WAD (shots, monsters, doors, lifts, items) are written as WAV files and played in
+  the background with afplay or aplay, quieter with distance. The original DOOM.WAD works too. With a third argument it writes both views to PPM files instead of
   opening a window (`... zrzut x y angle`).
 - `POTNIJ KANAPĘ("abc", 3, 3)` gives `""` (an empty piece from the end), like `WYTNIJ Z WERSALKI`.
 - `ferdek --fmt-check` no longer reports a changed program when the formatter folds a double blank line

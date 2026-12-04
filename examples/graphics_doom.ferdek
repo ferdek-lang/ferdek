@@ -1008,6 +1008,31 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO n, pole
     I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA CZY W SZAFCE(ruchy, POWIEM PANU TAK "{n}{pole}")
 DO WIDZENIA PANU
 
+RYM CYM CYM Dźwięk ruszającego sektora: drzwi w górę i w dół (szybkie inaczej), winda, reszta - szuranie kamienia.
+RYM CYM CYM Słychać go z pierwszego wierzchołka sektora
+ALE WIE PAN JA ZASADNICZO dzwiek_ruchu
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO n, pole, cel, szybkosc
+    CYCU PRZYNIEŚ NO sektor
+    TO NIE SĄ TANIE RZECZY mapa.sektory[n]
+    CYCU PRZYNIEŚ NO nazwa
+    TO NIE SĄ TANIE RZECZY "DSSTNMOV"
+    NO JAK NIE JAK TAK pole TO PANU SIĘ CHCE WTEDY KIEDY MNIE "sufit"
+        O KURDE MAM POMYSŁA nazwa A PROSZĘ BARDZO NO JAK NIE JAK TAK cel GRUBA ŚWINIA sektor.sufit A PROSZĘ BARDZO (NO JAK NIE JAK TAK szybkosc GRUBA ŚWINIA 100 A PROSZĘ BARDZO "DSBDOPN" A DUPA TAM "DSDOROPN") A DUPA TAM (NO JAK NIE JAK TAK szybkosc GRUBA ŚWINIA 100 A PROSZĘ BARDZO "DSBDCLS" A DUPA TAM "DSDORCLS") NO I GITARA
+    AAA TO ZMIENIA POSTAĆ RZECZY szybkosc JA JESTEM PONAD TO 140
+        O KURDE MAM POMYSŁA nazwa A PROSZĘ BARDZO "DSPSTART" NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO gdzie
+    TO NIE SĄ TANIE RZECZY [px, py]
+    NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(linie_sektora) GRUBA ŚWINIA n
+        NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(linie_sektora[n]) GRUBA ŚWINIA 0
+            CYCU PRZYNIEŚ NO w
+            TO NIE SĄ TANIE RZECZY mapa.wierzcholki[mapa.linie[linie_sektora[n][0]]["od"]]
+            O KURDE MAM POMYSŁA gdzie A PROSZĘ BARDZO [w.x, w.y] NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+    DO CHAŁUPY ALE JUŻ
+    W MORDĘ JEŻA dzwiek_z(nazwa, gdzie[0], gdzie[1])
+DO WIDZENIA PANU
+
 RYM CYM CYM Nowy ruch; prawda, gdy ruszył (sektor, który już jedzie tym polem, nie rusza drugi raz - jak w DOOM-ie)
 ALE WIE PAN JA ZASADNICZO rusz
 NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
@@ -1015,6 +1040,7 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO n, pole, cel, szybkosc, powrot, czekaj
     NO JAK NIE JAK TAK W MORDĘ JEŻA zajety(n, pole)
         I JA INFORMUJĘ ŻE WYCHODZĘ GÓWNO PRAWDA
     DO CHAŁUPY ALE JUŻ
+    W MORDĘ JEŻA dzwiek_ruchu(n, pole, cel, szybkosc)
     O KURDE MAM POMYSŁA ruchy[POWIEM PANU TAK "{n}{pole}"] A PROSZĘ BARDZO W MORDĘ JEŻA OTWÓRZ SZAFKĘ("n", n, "pole", pole, "cel", cel, "szybkosc", szybkosc, "powrot", powrot, "czekaj", czekaj, "od_kiedy", 0, "otwarte", cel, "petla", W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM, "zgniata", GÓWNO PRAWDA, "tekstura", W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM, "rana_od", 0) NO I GITARA
     I JA INFORMUJĘ ŻE WYCHODZĘ A ŻEBYŚ PAN WIEDZIAŁ
 DO WIDZENIA PANU
@@ -1111,6 +1137,7 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO n
                 O KURDE MAM POMYSŁA kat A PROSZĘ BARDZO r.kat ROZDUPCĘ BANK W MORDĘ JEŻA ILE W SKRZYNCE() MUSZĘ DO SRACZA 180.0 NO I GITARA
                 O KURDE MAM POMYSŁA teleportowano A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
                 W MORDĘ JEŻA blysk(12, 200)
+                W MORDĘ JEŻA dzwiek("DSTELEPT", 0.8)
                 I JA INFORMUJĘ ŻE WYCHODZĘ A ŻEBYŚ PAN WIEDZIAŁ
             DO CHAŁUPY ALE JUŻ
         DO CHAŁUPY ALE JUŻ
@@ -1303,6 +1330,7 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO l, jak
         NO JAK NIE JAK TAK W MORDĘ JEŻA CZY W SZAFCE(DRZWI_NA_KLUCZ, klucz)
             NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA CZY W SZAFCE(klucze, DRZWI_NA_KLUCZ[klucz])
                 W MORDĘ JEŻA powiedz(POWIEM PANU TAK "POTRZEBNY {NAZWY_KLUCZY[DRZWI_NA_KLUCZ[klucz]]} KLUCZ")
+                W MORDĘ JEŻA dzwiek("DSOOF", 0.8)
                 I JA INFORMUJĘ ŻE WYCHODZĘ GÓWNO PRAWDA
             DO CHAŁUPY ALE JUŻ
         DO CHAŁUPY ALE JUŻ
@@ -1353,6 +1381,7 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO l
             O KURDE MAM POMYSŁA inna A PROSZĘ BARDZO inna BABKA DAWAJ RENTĘ W MORDĘ JEŻA POTNIJ KANAPĘ(t, 3, W MORDĘ JEŻA ILE MIEJSCA NA KANAPIE(t)) NO I GITARA
             NO JAK NIE JAK TAK W MORDĘ JEŻA CZY W SZAFCE(spis, inna)
                 O KURDE MAM POMYSŁA strona[pole] A PROSZĘ BARDZO inna NO I GITARA
+                W MORDĘ JEŻA dzwiek("DSSWTCHN", 0.7)
             DO CHAŁUPY ALE JUŻ
         DO CHAŁUPY ALE JUŻ
     A ROBIĆ NI MA KOMU
@@ -1373,6 +1402,7 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO teraz, dt
                 NO JAK NIE JAK TAK r.petla PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
                     O KURDE MAM POMYSŁA r.cel A PROSZĘ BARDZO NO JAK NIE JAK TAK r.cel TO PANU SIĘ CHCE WTEDY KIEDY MNIE r.petla[0] A PROSZĘ BARDZO r.petla[1] A DUPA TAM r.petla[0] NO I GITARA
                 A DUPA TAM
+                    W MORDĘ JEŻA dzwiek_ruchu(r.n, r.pole, r.powrot, r.szybkosc)
                     O KURDE MAM POMYSŁA r.cel A PROSZĘ BARDZO r.powrot NO I GITARA
                     O KURDE MAM POMYSŁA r.powrot A PROSZĘ BARDZO W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM NO I GITARA
                 DO CHAŁUPY ALE JUŻ
@@ -1876,6 +1906,7 @@ ALE WIE PAN JA ZASADNICZO zbieraj
                     NO JAK NIE JAK TAK W MORDĘ JEŻA wez(opis[0], opis[1])
                         O KURDE MAM POMYSŁA rz[2] A PROSZĘ BARDZO W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM NO I GITARA
                         W MORDĘ JEŻA powiedz(opis[2])
+                        W MORDĘ JEŻA dzwiek(NO JAK NIE JAK TAK W MORDĘ JEŻA ZACZYNA SIĘ OD(opis[0], "bron") A PROSZĘ BARDZO "DSWPNUP" A DUPA TAM "DSITEMUP", 0.7)
                         W MORDĘ JEŻA blysk(10, 150)
                     DO CHAŁUPY ALE JUŻ
                 DO CHAŁUPY ALE JUŻ
@@ -1889,6 +1920,101 @@ CYCU PRZYNIEŚ NO DRZWI_NA_KLUCZ
 TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWÓRZ SZAFKĘ("26", "niebieski", "32", "niebieski", "27", "zolty", "34", "zolty", "28", "czerwony", "33", "czerwony")
 CYCU PRZYNIEŚ NO NAZWY_KLUCZY
 TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWÓRZ SZAFKĘ("niebieski", "NIEBIESKI", "zolty", "ZOLTY", "czerwony", "CZERWONY")
+
+RYM CYM CYM ---- Dźwięk ----
+RYM CYM CYM Dźwięki z WAD-a (DS...) są w formacie DMX: nagłówek, 8-bitowe próbki. Przy pierwszym użyciu każdy
+RYM CYM CYM zapisujemy jako plik WAV i puszczamy w tle systemowym odtwarzaczem (afplay na macOS, aplay na Linuksie).
+CYCU PRZYNIEŚ NO dzwiek_wlaczony, dzwieki_gotowe, dzwieki_katalog, dzwiek_bolu_od
+TO NIE SĄ TANIE RZECZY [GÓWNO PRAWDA, W MORDĘ JEŻA OTWÓRZ SZAFKĘ(), "", 0]
+
+RYM CYM CYM Liczba jako 2 albo 4 bajty (najmłodszy pierwszy) - do nagłówka WAV
+ALE WIE PAN JA ZASADNICZO bajty_liczby
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO n, ile
+    CYCU PRZYNIEŚ NO wynik
+    TO NIE SĄ TANIE RZECZY []
+    KRĘCI CEMENT BETONIARA i OD 1 DO ile
+        O KURDE MAM POMYSŁA wynik A PROSZĘ BARDZO W MORDĘ JEŻA POŁÓŻ NA WERSALCE(wynik, n PROSZĘ MNIE NATYCHMIAST OPUŚCIĆ 256) NO I GITARA
+        O KURDE MAM POMYSŁA n A PROSZĘ BARDZO n MUSZĘ DO SRACZA 256 NO I GITARA
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ wynik
+DO WIDZENIA PANU
+
+RYM CYM CYM Ścieżka pliku WAV z dźwiękiem nazwa (zapisany przy pierwszym użyciu); "" - nie ma takiego dźwięku
+ALE WIE PAN JA ZASADNICZO plik_dzwieku
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO nazwa
+    NO JAK NIE JAK TAK W MORDĘ JEŻA CZY W SZAFCE(dzwieki_gotowe, nazwa)
+        I JA INFORMUJĘ ŻE WYCHODZĘ dzwieki_gotowe[nazwa]
+    DO CHAŁUPY ALE JUŻ
+    O KURDE MAM POMYSŁA dzwieki_gotowe[nazwa] A PROSZĘ BARDZO "" NO I GITARA
+    NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA CZY_W_PIWNICY(wad, nazwa)
+        I JA INFORMUJĘ ŻE WYCHODZĘ ""
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO b
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA WYNIEŚ_Z_PIWNICY(wad, nazwa)
+    NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(b) ŁYSA PAŁA 40 ALBO JUTRO U ADWOKATA W MORDĘ JEŻA LICZBA_Z_BAJTÓW(b, 0, 2) PAN TU NIE MIESZKASZ 3
+        I JA INFORMUJĘ ŻE WYCHODZĘ ""
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO czestotliwosc, ile
+    TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA LICZBA_Z_BAJTÓW(b, 2, 2), W MORDĘ JEŻA LICZBA_Z_BAJTÓW(b, 4, 4)]
+    RYM CYM CYM próbki bez 16 bajtów zapasu z przodu i z tyłu
+    CYCU PRZYNIEŚ NO probki
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA WYTNIJ Z WERSALKI(b, 24, W MORDĘ JEŻA MNIEJSZA ZE SKRZYNEK(W MORDĘ JEŻA ILE NA WERSALCE(b), 8 BABKA DAWAJ RENTĘ ile PASZOŁ WON 16))
+    CYCU PRZYNIEŚ NO n
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ILE NA WERSALCE(probki)
+    CYCU PRZYNIEŚ NO sciezka
+    TO NIE SĄ TANIE RZECZY dzwieki_katalog BABKA DAWAJ RENTĘ "/" BABKA DAWAJ RENTĘ nazwa BABKA DAWAJ RENTĘ ".wav"
+    CYCU PRZYNIEŚ NO plik
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWORZ(sciezka, "wb")
+    W MORDĘ JEŻA PISZ(plik, "RIFF")
+    W MORDĘ JEŻA PISZ(plik, W MORDĘ JEŻA bajty_liczby(36 BABKA DAWAJ RENTĘ n, 4))
+    W MORDĘ JEŻA PISZ(plik, "WAVEfmt ")
+    RYM CYM CYM PCM, 1 kanał, częstotliwość, bajtów na sekundę, 1 bajt na próbkę, 8 bitów
+    W MORDĘ JEŻA PISZ(plik, W MORDĘ JEŻA ZESTAW WERSALKI(W MORDĘ JEŻA bajty_liczby(16, 4), W MORDĘ JEŻA ZESTAW WERSALKI([1, 0, 1, 0], W MORDĘ JEŻA ZESTAW WERSALKI(W MORDĘ JEŻA bajty_liczby(czestotliwosc, 4), W MORDĘ JEŻA ZESTAW WERSALKI(W MORDĘ JEŻA bajty_liczby(czestotliwosc, 4), [1, 0, 8, 0])))))
+    W MORDĘ JEŻA PISZ(plik, "data")
+    W MORDĘ JEŻA PISZ(plik, W MORDĘ JEŻA bajty_liczby(n, 4))
+    W MORDĘ JEŻA PISZ(plik, probki)
+    W MORDĘ JEŻA ZAMKNIJ(plik)
+    O KURDE MAM POMYSŁA dzwieki_gotowe[nazwa] A PROSZĘ BARDZO sciezka NO I GITARA
+    I JA INFORMUJĘ ŻE WYCHODZĘ sciezka
+DO WIDZENIA PANU
+
+RYM CYM CYM Puszcza dźwięk nazwa (np. "DSPISTOL") z głośnością 0-1, w tle - gra się nie zatrzymuje
+ALE WIE PAN JA ZASADNICZO dzwiek
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO nazwa, glosnosc
+    NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE dzwiek_wlaczony ALBO JUTRO U ADWOKATA nazwa TO PANU SIĘ CHCE WTEDY KIEDY MNIE "" ALBO JUTRO U ADWOKATA glosnosc ŁYSA PAŁA 0.03
+        I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO sciezka
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA plik_dzwieku(nazwa)
+    NO JAK NIE JAK TAK sciezka PAN TU NIE MIESZKASZ ""
+        CYCU PRZYNIEŚ NO p
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OPAKUJ W GAZETĘ(sciezka)
+        W MORDĘ JEŻA SYSTEM(POWIEM PANU TAK "(afplay -v {W MORDĘ JEŻA PO PIERWSZE PRIMO(glosnosc, 2)} {p} || aplay -q {p}) >/dev/null 2>&1 &")
+    DO CHAŁUPY ALE JUŻ
+DO WIDZENIA PANU
+
+RYM CYM CYM Dźwięk z miejsca (x, y): ciszej, im dalej od gracza (milknie po 1500 jednostkach)
+ALE WIE PAN JA ZASADNICZO dzwiek_z
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO nazwa, x, y
+    CYCU PRZYNIEŚ NO d
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA PIERWIASTEK ZE SKRZYNKI((x PASZOŁ WON px) ROZDUPCĘ BANK (x PASZOŁ WON px) BABKA DAWAJ RENTĘ (y PASZOŁ WON py) ROZDUPCĘ BANK (y PASZOŁ WON py))
+    W MORDĘ JEŻA dzwiek(nazwa, 1.0 PASZOŁ WON d MUSZĘ DO SRACZA 1500.0)
+DO WIDZENIA PANU
+
+RYM CYM CYM Dźwięki potworów: typ -> [zobaczył gracza, atak, ból, śmierć]
+CYCU PRZYNIEŚ NO DZWIEKI_POTWOROW
+TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWÓRZ SZAFKĘ("3004", ["DSPOSIT1", "DSPISTOL", "DSPOPAIN", "DSPODTH1"], "9", ["DSPOSIT2", "DSSHOTGN", "DSPOPAIN", "DSPODTH2"], "65", ["DSPOSIT3", "DSSHOTGN", "DSPOPAIN", "DSPODTH3"], "3001", ["DSBGSIT1", "DSFIRSHT", "DSDMPAIN", "DSBGDTH1"], "3002", ["DSSGTSIT", "DSSGTATK", "DSDMPAIN", "DSSGTDTH"], "58", ["DSSGTSIT", "DSSGTATK", "DSDMPAIN", "DSSGTDTH"], "3005", ["DSCACSIT", "DSFIRSHT", "DSDMPAIN", "DSCACDTH"], "3006", ["", "DSSKLATK", "DSDMPAIN", "DSFIRXPL"], "3003", ["DSBRSSIT", "DSFIRSHT", "DSDMPAIN", "DSBRSDTH"], "2035", ["", "", "", "DSBAREXP"])
+
+ALE WIE PAN JA ZASADNICZO dzwiek_potwora
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO rz, ktory
+    CYCU PRZYNIEŚ NO klucz
+    TO NIE SĄ TANIE RZECZY POWIEM PANU TAK "{rz[7]}"
+    NO JAK NIE JAK TAK W MORDĘ JEŻA CZY W SZAFCE(DZWIEKI_POTWOROW, klucz)
+        W MORDĘ JEŻA dzwiek_z(DZWIEKI_POTWOROW[klucz][ktory], rz[0], rz[1])
+    DO CHAŁUPY ALE JUŻ
+DO WIDZENIA PANU
 
 RYM CYM CYM ---- Potwory ----
 
@@ -1946,7 +2072,12 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO ile
     O KURDE MAM POMYSŁA pancerz A PROSZĘ BARDZO pancerz PASZOŁ WON oslona NO I GITARA
     O KURDE MAM POMYSŁA zdrowie A PROSZĘ BARDZO zdrowie PASZOŁ WON (ile PASZOŁ WON oslona) NO I GITARA
     W MORDĘ JEŻA blysk(W MORDĘ JEŻA MNIEJSZA ZE SKRZYNEK(8, 1 BABKA DAWAJ RENTĘ ile MUSZĘ DO SRACZA 8), 400)
+    NO JAK NIE JAK TAK zdrowie GRUBA ŚWINIA 0 PIWO I TELEWIZOR czas PASZOŁ WON dzwiek_bolu_od GRUBA ŚWINIA 400
+        O KURDE MAM POMYSŁA dzwiek_bolu_od A PROSZĘ BARDZO czas NO I GITARA
+        W MORDĘ JEŻA dzwiek("DSPLPAIN", 0.8)
+    DO CHAŁUPY ALE JUŻ
     NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE (zdrowie GRUBA ŚWINIA 0)
+        W MORDĘ JEŻA dzwiek("DSPLDETH", 0.9)
         O KURDE MAM POMYSŁA zdrowie A PROSZĘ BARDZO 0 NO I GITARA
         O KURDE MAM POMYSŁA martwy A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
         W MORDĘ JEŻA powiedz("NIE ZYJESZ - SPACJA ZACZYNA POZIOM OD NOWA")
@@ -1959,11 +2090,16 @@ ALE WIE PAN JA ZASADNICZO zran_potwora
 NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO rz, ile
     CYCU PRZYNIEŚ NO st
     TO NIE SĄ TANIE RZECZY rz[8]
+    NO JAK NIE JAK TAK st.stan TO PANU SIĘ CHCE WTEDY KIEDY MNIE "martwy"
+        I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+    DO CHAŁUPY ALE JUŻ
     O KURDE MAM POMYSŁA st.zycie A PROSZĘ BARDZO st.zycie PASZOŁ WON ile NO I GITARA
     NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE (st.zycie GRUBA ŚWINIA 0)
         W MORDĘ JEŻA zmien_stan(st, "martwy")
-    AAA TO ZMIENIA POSTAĆ RZECZY W MORDĘ JEŻA los() ŁYSA PAŁA 0.5
+        W MORDĘ JEŻA dzwiek_potwora(rz, 3)
+    AAA TO ZMIENIA POSTAĆ RZECZY W MORDĘ JEŻA los() ŁYSA PAŁA 0.5 PIWO I TELEWIZOR rz[7] PAN TU NIE MIESZKASZ 2035
         W MORDĘ JEŻA zmien_stan(st, "bol")
+        W MORDĘ JEŻA dzwiek_potwora(rz, 2)
     AAA TO ZMIENIA POSTAĆ RZECZY st.stan TO PANU SIĘ CHCE WTEDY KIEDY MNIE "czeka"
         W MORDĘ JEŻA zmien_stan(st, "goni")
     DO CHAŁUPY ALE JUŻ
@@ -2027,6 +2163,7 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO dt
                         O KURDE MAM POMYSŁA st.nast_wzrok A PROSZĘ BARDZO czas BABKA DAWAJ RENTĘ 300 BABKA DAWAJ RENTĘ W MORDĘ JEŻA KARTA LUBI DYM(0, 200) NO I GITARA
                         NO JAK NIE JAK TAK odl ŁYSA PAŁA 2000 PIWO I TELEWIZOR (dx ROZDUPCĘ BANK rz[4] BABKA DAWAJ RENTĘ dy ROZDUPCĘ BANK rz[5] GRUBA ŚWINIA 0 ALBO JUTRO U ADWOKATA odl ŁYSA PAŁA 200) PIWO I TELEWIZOR W MORDĘ JEŻA widac(rz[0], rz[1], px, py)
                             W MORDĘ JEŻA zmien_stan(st, "goni")
+                            W MORDĘ JEŻA dzwiek_potwora(rz, 0)
                             O KURDE MAM POMYSŁA st.widzi A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
                             O KURDE MAM POMYSŁA st.nast_atak A PROSZĘ BARDZO czas BABKA DAWAJ RENTĘ W MORDĘ JEŻA KARTA LUBI DYM(500, 1500) NO I GITARA
                         DO CHAŁUPY ALE JUŻ
@@ -2040,6 +2177,7 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO dt
                     DO CHAŁUPY ALE JUŻ
                     NO JAK NIE JAK TAK czas JA JESTEM PONAD TO st.nast_atak PIWO I TELEWIZOR st.widzi PIWO I TELEWIZOR TAK BYĆ NIE BĘDZIE martwy PIWO I TELEWIZOR (info[2] PAN TU NIE MIESZKASZ "gryz" ALBO JUTRO U ADWOKATA odl ŁYSA PAŁA 90)
                         W MORDĘ JEŻA zmien_stan(st, "atak")
+                        W MORDĘ JEŻA dzwiek_potwora(rz, 1)
                         W MORDĘ JEŻA atakuj(rz, odl)
                         O KURDE MAM POMYSŁA st.nast_atak A PROSZĘ BARDZO czas BABKA DAWAJ RENTĘ (NO JAK NIE JAK TAK info[2] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "gryz" A PROSZĘ BARDZO 900 A DUPA TAM W MORDĘ JEŻA KARTA LUBI DYM(1200, 3000)) NO I GITARA
                     AAA TO ZMIENIA POSTAĆ RZECZY odl GRUBA ŚWINIA 64
@@ -2122,6 +2260,7 @@ ALE WIE PAN JA ZASADNICZO strzel
         DOLEJ -1 DO naboje
     DO CHAŁUPY ALE JUŻ
     O KURDE MAM POMYSŁA strzal_od A PROSZĘ BARDZO czas NO I GITARA
+    W MORDĘ JEŻA dzwiek(NO JAK NIE JAK TAK bron TO PANU SIĘ CHCE WTEDY KIEDY MNIE "3" A PROSZĘ BARDZO "DSSHOTGN" A DUPA TAM "DSPISTOL", 0.8)
     W MORDĘ JEŻA strzal_w_linie(kat)
     RYM CYM CYM strzelba: 7 śrucin w wachlarzu, reszta: jeden pocisk, lekko niecelny
     CYCU PRZYNIEŚ NO ile, rozrzut
@@ -2235,6 +2374,7 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO dt
             DO CHAŁUPY ALE JUŻ
             NO JAK NIE JAK TAK trafia
                 O KURDE MAM POMYSŁA p.wybuch_od A PROSZĘ BARDZO czas NO I GITARA
+                W MORDĘ JEŻA dzwiek_z("DSFIRXPL", p.x, p.y)
             A DUPA TAM
                 O KURDE MAM POMYSŁA p.x A PROSZĘ BARDZO nx NO I GITARA
                 O KURDE MAM POMYSŁA p.y A PROSZĘ BARDZO ny NO I GITARA
@@ -2485,6 +2625,12 @@ NO JAK NIE JAK TAK zrzut
     W MORDĘ JEŻA do_pliku(argumenty[2] BABKA DAWAJ RENTĘ "_mapa.ppm")
 A DUPA TAM
     W MORDĘ JEŻA OKNO_OTWORZ(SZER, EKRAN_WYS, "Piwnica 3D")
+    RYM CYM CYM dźwięki tego WAD-a w osobnym katalogu (różne WAD-y mają różne dźwięki o tych samych nazwach)
+    O KURDE MAM POMYSŁA dzwieki_katalog A PROSZĘ BARDZO POWIEM PANU TAK "/tmp/piwnica_dzwieki_{W MORDĘ JEŻA ILE NA WERSALCE(wad.wpisy)}" NO I GITARA
+    NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA CZY KIBEL ZAJĘTY(dzwieki_katalog)
+        W MORDĘ JEŻA ZRÓB KIBEL(dzwieki_katalog)
+    DO CHAŁUPY ALE JUŻ
+    O KURDE MAM POMYSŁA dzwiek_wlaczony A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
     W MORDĘ JEŻA PALETA_USTAW(paleta)
     CYCU PRZYNIEŚ NO krok, obrot, ogien, bokiem
     TO NIE SĄ TANIE RZECZY [0, 0, GÓWNO PRAWDA, 0]
