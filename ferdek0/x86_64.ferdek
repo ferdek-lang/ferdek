@@ -1,0 +1,694 @@
+CO JEST KURDE
+
+RYM CYM CYM ferdek0: tłumacz asemblera ARM64 (to, co daje arm64.ferdek z runtime'em) na x86-64 Linux (składnia Intel, GAS).
+RYM CYM CYM Jedno źródło prawdy: generator i runtime piszą ARM64, tu każda instrukcja dostaje odpowiednik.
+RYM CYM CYM
+RYM CYM CYM Rejestry: x0 rax, x1 rbx, x2 r12, x3 r13, x4 r14, x5 r15, x9 r8, x10 r9, x11 r10, x12 r11, x29 rbp, sp rsp;
+RYM CYM CYM reszta (x6-x8, x13-x28, x30) w pamięci (Rx6 ...). d0-d7 to xmm0-xmm7. Pomocnicze: rsi (wynik), rcx (drugi
+RYM CYM CYM argument, licznik przesunięcia), rdx (baza adresu), rdi (indeks), xmm15. x30 (adres powrotu) jest emulowany:
+RYM CYM CYM bl zapisuje adres powrotu do Rx30 i skacze, ret skacze pod Rx30 - stos wygląda dokładnie jak na ARM64.
+RYM CYM CYM Funkcje z libc (symbole spoza _r_/_f_/_k_/_m_) wołane przez call z argumentami w rdi, rsi, rdx, rcx, r8, r9.
+RYM CYM CYM ponytail: tłumaczenie instrukcja po instrukcji; własny generator x86-64 byłby szybszy.
+
+O KOGO MOJE PIĘKNE OCZY WIDZĄ lista
+
+CYCU PRZYNIEŚ NO x86_wyjscie, x86_licznik, x86_float, x86_funkcja, x86_pamiec
+TO NIE SĄ TANIE RZECZY [W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM, 0, GÓWNO PRAWDA, "", W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM]
+
+ALE WIE PAN JA ZASADNICZO xe
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO l
+    W MORDĘ JEŻA DODAJ(x86_wyjscie, "    " BABKA DAWAJ RENTĘ l)
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO x_etykieta
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    DOLEJ 1 DO x86_licznik
+    I JA INFORMUJĘ ŻE WYCHODZĘ ".Lx" BABKA DAWAJ RENTĘ x86_licznik
+DO WIDZENIA PANU
+
+RYM CYM CYM Rejestr ARM -> rejestr x86 (64 bity) albo komórka pamięci; "" dla xzr
+ALE WIE PAN JA ZASADNICZO x_rej
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO r
+    NO JAK NIE JAK TAK r TO PANU SIĘ CHCE WTEDY KIEDY MNIE "sp"
+        I JA INFORMUJĘ ŻE WYCHODZĘ "rsp"
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK r TO PANU SIĘ CHCE WTEDY KIEDY MNIE "xzr" ALBO JUTRO U ADWOKATA r TO PANU SIĘ CHCE WTEDY KIEDY MNIE "wzr"
+        I JA INFORMUJĘ ŻE WYCHODZĘ ""
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO n
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ZRÓB DŁUGI(W MORDĘ JEŻA POTNIJ KANAPĘ(r, 1, W MORDĘ JEŻA ILE MIEJSCA NA KANAPIE(r)))
+    CYCU PRZYNIEŚ NO prawdziwe
+    TO NIE SĄ TANIE RZECZY ["rax", "rbx", "r12", "r13", "r14", "r15", "", "", "", "r8", "r9", "r10", "r11"]
+    NO JAK NIE JAK TAK n ŁYSA PAŁA 13 PIWO I TELEWIZOR prawdziwe[n] PAN TU NIE MIESZKASZ ""
+        I JA INFORMUJĘ ŻE WYCHODZĘ prawdziwe[n]
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK n TO PANU SIĘ CHCE WTEDY KIEDY MNIE 29
+        I JA INFORMUJĘ ŻE WYCHODZĘ "rbp"
+    DO CHAŁUPY ALE JUŻ
+    O KURDE MAM POMYSŁA x86_pamiec[n] A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+    I JA INFORMUJĘ ŻE WYCHODZĘ "qword ptr [rip+Rx" BABKA DAWAJ RENTĘ n BABKA DAWAJ RENTĘ "]"
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO x_w_pamieci
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO x
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA ZACZYNA SIĘ OD(x, "qword")
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO x_bajt
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO r
+    NO JAK NIE JAK TAK W MORDĘ JEŻA ZACZYNA SIĘ OD(r, "r") PIWO I TELEWIZOR W MORDĘ JEŻA CZY LEŻY NA WERSALCE(["0", "1", "2", "3", "4", "5", "6", "7", "8", "9"], W MORDĘ JEŻA POTNIJ KANAPĘ(r, 1, 2))
+        I JA INFORMUJĘ ŻE WYCHODZĘ r BABKA DAWAJ RENTĘ "b"
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ CO TO JE r JAK JE "rax" A PROSZĘ BARDZO "al" JAK JE "rbx" A PROSZĘ BARDZO "bl" JAK JE "rcx" A PROSZĘ BARDZO "cl" JAK JE "rdx" A PROSZĘ BARDZO "dl" JAK JE "rsi" A PROSZĘ BARDZO "sil" A JAK NIC Z TEGO "dil" KONIEC GADANIA
+DO WIDZENIA PANU
+
+RYM CYM CYM Natychmiastowa (#k) bez # ; czy mieści się w 32 bitach ze znakiem (zgrubnie: długość zapisu)
+ALE WIE PAN JA ZASADNICZO x_imm
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO op
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA POTNIJ KANAPĘ(op, 1, W MORDĘ JEŻA ILE MIEJSCA NA KANAPIE(op))
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO x_maly
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO k
+    CYCU PRZYNIEŚ NO bez
+    TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK W MORDĘ JEŻA ZACZYNA SIĘ OD(k, "-") A PROSZĘ BARDZO W MORDĘ JEŻA POTNIJ KANAPĘ(k, 1, W MORDĘ JEŻA ILE MIEJSCA NA KANAPIE(k)) A DUPA TAM k
+    NO JAK NIE JAK TAK W MORDĘ JEŻA ZACZYNA SIĘ OD(bez, "0x")
+        I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA ILE MIEJSCA NA KANAPIE(bez) ŁYSA PAŁA 10
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA ILE MIEJSCA NA KANAPIE(bez) ŁYSA PAŁA 10
+DO WIDZENIA PANU
+
+RYM CYM CYM Wartość operandu (rejestr albo #k) w rejestrze x86: prawdziwy rejestr albo pomocniczy
+ALE WIE PAN JA ZASADNICZO x_wez
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO op, pomoc
+    NO JAK NIE JAK TAK W MORDĘ JEŻA ZACZYNA SIĘ OD(op, "#")
+        W MORDĘ JEŻA xe("mov " BABKA DAWAJ RENTĘ pomoc BABKA DAWAJ RENTĘ ", " BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_imm(op))
+        I JA INFORMUJĘ ŻE WYCHODZĘ pomoc
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO r
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA x_rej(op)
+    NO JAK NIE JAK TAK r TO PANU SIĘ CHCE WTEDY KIEDY MNIE ""
+        RYM CYM CYM mov, nie xor - flagi muszą przetrwać (csel x0, xzr, ...)
+        W MORDĘ JEŻA xe("mov " BABKA DAWAJ RENTĘ pomoc BABKA DAWAJ RENTĘ ", 0")
+        I JA INFORMUJĘ ŻE WYCHODZĘ pomoc
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK W MORDĘ JEŻA x_w_pamieci(r)
+        W MORDĘ JEŻA xe("mov " BABKA DAWAJ RENTĘ pomoc BABKA DAWAJ RENTĘ ", " BABKA DAWAJ RENTĘ r)
+        I JA INFORMUJĘ ŻE WYCHODZĘ pomoc
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ r
+DO WIDZENIA PANU
+
+RYM CYM CYM Zapis rejestru x86 do rejestru ARM
+ALE WIE PAN JA ZASADNICZO x_daj
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO cel, zrodlo
+    CYCU PRZYNIEŚ NO r
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA x_rej(cel)
+    NO JAK NIE JAK TAK r PAN TU NIE MIESZKASZ "" PIWO I TELEWIZOR r PAN TU NIE MIESZKASZ zrodlo
+        W MORDĘ JEŻA xe("mov " BABKA DAWAJ RENTĘ r BABKA DAWAJ RENTĘ ", " BABKA DAWAJ RENTĘ zrodlo)
+    DO CHAŁUPY ALE JUŻ
+DO WIDZENIA PANU
+
+RYM CYM CYM Operandy rozdzielone przecinkami (bez dzielenia wewnątrz [...])
+ALE WIE PAN JA ZASADNICZO x_operandy
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO s
+    CYCU PRZYNIEŚ NO wynik, gleb, od
+    TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA NOWA_LISTA(), 0, 0]
+    CYCU PRZYNIEŚ NO b
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA BAJTY Z KANAPY(s)
+    KRĘCI CEMENT BETONIARA i OD 0 DO W MORDĘ JEŻA ILE NA WERSALCE(b)
+        NO JAK NIE JAK TAK i TO PANU SIĘ CHCE WTEDY KIEDY MNIE W MORDĘ JEŻA ILE NA WERSALCE(b) ALBO JUTRO U ADWOKATA (b[i] TO PANU SIĘ CHCE WTEDY KIEDY MNIE 44 PIWO I TELEWIZOR gleb TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0)
+            W MORDĘ JEŻA DODAJ(wynik, W MORDĘ JEŻA WYTRZEP KANAPĘ(W MORDĘ JEŻA KANAPA Z BAJTÓW(W MORDĘ JEŻA WYTNIJ Z WERSALKI(b, od, i))))
+            O KURDE MAM POMYSŁA od A PROSZĘ BARDZO i BABKA DAWAJ RENTĘ 1 NO I GITARA
+        AAA TO ZMIENIA POSTAĆ RZECZY b[i] TO PANU SIĘ CHCE WTEDY KIEDY MNIE 91
+            DOLEJ 1 DO gleb
+        AAA TO ZMIENIA POSTAĆ RZECZY b[i] TO PANU SIĘ CHCE WTEDY KIEDY MNIE 93
+            ULEJ 1 Z gleb
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA JAKO_TABLICA(wynik)
+DO WIDZENIA PANU
+
+RYM CYM CYM Adres z operandów pamięci: ops od pozycji i (np. "[x0, #8]" "#16" albo "[sp, #-16]!").
+RYM CYM CYM Wynik: [adres x86, baza, przesunięcie przed (pre), przesunięcie po (post)]; baza w pamięci trafia do rdx
+ALE WIE PAN JA ZASADNICZO x_adres
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO ops, i
+    CYCU PRZYNIEŚ NO m
+    TO NIE SĄ TANIE RZECZY ops[i]
+    CYCU PRZYNIEŚ NO pre
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA KOŃCZY SIĘ NA(m, "!")
+    NO JAK NIE JAK TAK pre
+        O KURDE MAM POMYSŁA m A PROSZĘ BARDZO W MORDĘ JEŻA POTNIJ KANAPĘ(m, 0, W MORDĘ JEŻA ILE MIEJSCA NA KANAPIE(m) PASZOŁ WON 1) NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO wnetrze
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA x_operandy(W MORDĘ JEŻA POTNIJ KANAPĘ(m, 1, W MORDĘ JEŻA ILE MIEJSCA NA KANAPIE(m) PASZOŁ WON 1))
+    CYCU PRZYNIEŚ NO baza
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA x_rej(wnetrze[0])
+    NO JAK NIE JAK TAK W MORDĘ JEŻA x_w_pamieci(baza)
+        W MORDĘ JEŻA xe("mov rdx, " BABKA DAWAJ RENTĘ baza)
+        O KURDE MAM POMYSŁA baza A PROSZĘ BARDZO "rdx" NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO przes
+    TO NIE SĄ TANIE RZECZY "0"
+    CYCU PRZYNIEŚ NO indeks
+    TO NIE SĄ TANIE RZECZY ""
+    NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(wnetrze) GRUBA ŚWINIA 1
+        NO JAK NIE JAK TAK W MORDĘ JEŻA ZACZYNA SIĘ OD(wnetrze[1], "#")
+            O KURDE MAM POMYSŁA przes A PROSZĘ BARDZO W MORDĘ JEŻA x_imm(wnetrze[1]) NO I GITARA
+        A DUPA TAM
+            CYCU PRZYNIEŚ NO ir
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA x_wez(wnetrze[1], "rdi")
+            O KURDE MAM POMYSŁA indeks A PROSZĘ BARDZO "+" BABKA DAWAJ RENTĘ ir NO I GITARA
+            NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(wnetrze) GRUBA ŚWINIA 2
+                O KURDE MAM POMYSŁA indeks A PROSZĘ BARDZO indeks BABKA DAWAJ RENTĘ "*8" NO I GITARA
+            DO CHAŁUPY ALE JUŻ
+        DO CHAŁUPY ALE JUŻ
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO post
+    TO NIE SĄ TANIE RZECZY "0"
+    NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(ops) GRUBA ŚWINIA i BABKA DAWAJ RENTĘ 1
+        O KURDE MAM POMYSŁA post A PROSZĘ BARDZO W MORDĘ JEŻA x_imm(ops[i BABKA DAWAJ RENTĘ 1]) NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK pre
+        RYM CYM CYM przed dostępem: baza += przes, potem adres bez przesunięcia
+        W MORDĘ JEŻA xe("add " BABKA DAWAJ RENTĘ baza BABKA DAWAJ RENTĘ ", " BABKA DAWAJ RENTĘ przes)
+        W MORDĘ JEŻA x_odloz_baze(wnetrze[0], baza)
+        I JA INFORMUJĘ ŻE WYCHODZĘ ["[" BABKA DAWAJ RENTĘ baza BABKA DAWAJ RENTĘ indeks BABKA DAWAJ RENTĘ "]", baza, wnetrze[0], post]
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ ["[" BABKA DAWAJ RENTĘ baza BABKA DAWAJ RENTĘ indeks BABKA DAWAJ RENTĘ "+" BABKA DAWAJ RENTĘ przes BABKA DAWAJ RENTĘ "]", baza, wnetrze[0], post]
+DO WIDZENIA PANU
+
+RYM CYM CYM Baza w pamięci zmieniona w rdx - z powrotem do komórki
+ALE WIE PAN JA ZASADNICZO x_odloz_baze
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO armowa, baza
+    NO JAK NIE JAK TAK baza TO PANU SIĘ CHCE WTEDY KIEDY MNIE "rdx"
+        W MORDĘ JEŻA xe("mov " BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_rej(armowa) BABKA DAWAJ RENTĘ ", rdx")
+    DO CHAŁUPY ALE JUŻ
+DO WIDZENIA PANU
+
+RYM CYM CYM Po dostępie: post-indeks
+ALE WIE PAN JA ZASADNICZO x_po
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO a
+    NO JAK NIE JAK TAK a[3] PAN TU NIE MIESZKASZ "0"
+        W MORDĘ JEŻA xe("add " BABKA DAWAJ RENTĘ a[1] BABKA DAWAJ RENTĘ ", " BABKA DAWAJ RENTĘ a[3])
+        W MORDĘ JEŻA x_odloz_baze(a[2], a[1])
+    DO CHAŁUPY ALE JUŻ
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO x_warunek
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO c
+    NO JAK NIE JAK TAK x86_float
+        I JA INFORMUJĘ ŻE WYCHODZĘ CO TO JE c JAK JE "eq" A PROSZĘ BARDZO "e" JAK JE "ne" A PROSZĘ BARDZO "ne" JAK JE "gt" A PROSZĘ BARDZO "a" JAK JE "ge" A PROSZĘ BARDZO "ae" JAK JE "lt" A PROSZĘ BARDZO "b" A JAK NIC Z TEGO "be" KONIEC GADANIA
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ CO TO JE c JAK JE "eq" A PROSZĘ BARDZO "e" JAK JE "ne" A PROSZĘ BARDZO "ne" JAK JE "lt" A PROSZĘ BARDZO "l" JAK JE "gt" A PROSZĘ BARDZO "g" JAK JE "ge" A PROSZĘ BARDZO "ge" JAK JE "le" A PROSZĘ BARDZO "le" JAK JE "hs" A PROSZĘ BARDZO "ae" JAK JE "lo" A PROSZĘ BARDZO "b" JAK JE "hi" A PROSZĘ BARDZO "a" A JAK NIC Z TEGO "be" KONIEC GADANIA
+DO WIDZENIA PANU
+
+RYM CYM CYM Symbol: _main -> main, funkcje libc bez podkreślnika, nasze zostają
+ALE WIE PAN JA ZASADNICZO x_symbol
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO s
+    NO JAK NIE JAK TAK s TO PANU SIĘ CHCE WTEDY KIEDY MNIE "_main"
+        I JA INFORMUJĘ ŻE WYCHODZĘ "main"
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK W MORDĘ JEŻA x_zewnetrzna(s)
+        I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA POTNIJ KANAPĘ(s, 1, W MORDĘ JEŻA ILE MIEJSCA NA KANAPIE(s))
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ s
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO x_zewnetrzna
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO s
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA ZACZYNA SIĘ OD(s, "_") PIWO I TELEWIZOR TAK BYĆ NIE BĘDZIE (W MORDĘ JEŻA ZACZYNA SIĘ OD(s, "_r_") ALBO JUTRO U ADWOKATA W MORDĘ JEŻA ZACZYNA SIĘ OD(s, "_f_") ALBO JUTRO U ADWOKATA W MORDĘ JEŻA ZACZYNA SIĘ OD(s, "_k_") ALBO JUTRO U ADWOKATA W MORDĘ JEŻA ZACZYNA SIĘ OD(s, "_m_") ALBO JUTRO U ADWOKATA W MORDĘ JEŻA ZACZYNA SIĘ OD(s, "_g_") ALBO JUTRO U ADWOKATA s TO PANU SIĘ CHCE WTEDY KIEDY MNIE "_main")
+DO WIDZENIA PANU
+
+RYM CYM CYM Wywołanie wewnętrzne: adres powrotu do Rx30, skok
+ALE WIE PAN JA ZASADNICZO x_bl
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO cel
+    CYCU PRZYNIEŚ NO powrot
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA x_etykieta()
+    W MORDĘ JEŻA xe("lea rcx, [rip+" BABKA DAWAJ RENTĘ powrot BABKA DAWAJ RENTĘ "]")
+    O KURDE MAM POMYSŁA x86_pamiec[30] A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+    W MORDĘ JEŻA xe("mov qword ptr [rip+Rx30], rcx")
+    W MORDĘ JEŻA xe("jmp " BABKA DAWAJ RENTĘ cel)
+    W MORDĘ JEŻA DODAJ(x86_wyjscie, powrot BABKA DAWAJ RENTĘ ":")
+DO WIDZENIA PANU
+
+RYM CYM CYM Funkcja libc: argumenty x0-x5 do rdi, rsi, rdx, rcx, r8, r9, wynik z rax (x0 to rax)
+ALE WIE PAN JA ZASADNICZO x_libc
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO nazwa
+    W MORDĘ JEŻA xe("mov rdi, rax")
+    W MORDĘ JEŻA xe("mov rsi, rbx")
+    W MORDĘ JEŻA xe("mov rdx, r12")
+    W MORDĘ JEŻA xe("mov rcx, r13")
+    W MORDĘ JEŻA xe("mov r8, r14")
+    W MORDĘ JEŻA xe("mov r9, r15")
+    NO JAK NIE JAK TAK nazwa TO PANU SIĘ CHCE WTEDY KIEDY MNIE "mmap"
+        RYM CYM CYM flagi z macOS (MAP_PRIVATE|MAP_ANON = 0x1002) -> Linux: MAP_PRIVATE|MAP_ANONYMOUS|MAP_NORESERVE
+        W MORDĘ JEŻA xe("mov rcx, 0x4022")
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK nazwa TO PANU SIĘ CHCE WTEDY KIEDY MNIE "snprintf"
+        RYM CYM CYM ARM64 (Apple) kładzie argumenty wariadyczne na stos; System V chce je w rejestrach
+        NO JAK NIE JAK TAK x86_funkcja TO PANU SIĘ CHCE WTEDY KIEDY MNIE "_r_R_PRIMO"
+            W MORDĘ JEŻA xe("mov rcx, qword ptr [rsp]")
+            W MORDĘ JEŻA xe("movsd xmm0, qword ptr [rsp+8]")
+        A DUPA TAM
+            W MORDĘ JEŻA xe("movsd xmm0, qword ptr [rsp]")
+        DO CHAŁUPY ALE JUŻ
+        W MORDĘ JEŻA xe("mov eax, 1")
+    DO CHAŁUPY ALE JUŻ
+    W MORDĘ JEŻA xe("call " BABKA DAWAJ RENTĘ nazwa)
+DO WIDZENIA PANU
+
+RYM CYM CYM d0..d7 -> xmm
+ALE WIE PAN JA ZASADNICZO x_xmm
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO d
+    I JA INFORMUJĘ ŻE WYCHODZĘ "xmm" BABKA DAWAJ RENTĘ W MORDĘ JEŻA POTNIJ KANAPĘ(d, 1, W MORDĘ JEŻA ILE MIEJSCA NA KANAPIE(d))
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO x_czy_d
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO r
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA ZACZYNA SIĘ OD(r, "d")
+DO WIDZENIA PANU
+
+RYM CYM CYM d = a op b dla add/sub/and/orr/eor (b: rejestr, #k albo rejestr z "lsl #n")
+ALE WIE PAN JA ZASADNICZO x_dzialanie
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO op, ops
+    NO JAK NIE JAK TAK W MORDĘ JEŻA KOŃCZY SIĘ NA(ops[2], "@PAGEOFF")
+        RYM CYM CYM adrp już dał pełny adres
+        I JA INFORMUJĘ ŻE WYCHODZĘ
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO a
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA x_wez(ops[1], "rsi")
+    NO JAK NIE JAK TAK a PAN TU NIE MIESZKASZ "rsi"
+        W MORDĘ JEŻA xe("mov rsi, " BABKA DAWAJ RENTĘ a)
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO b
+    TO NIE SĄ TANIE RZECZY ""
+    NO JAK NIE JAK TAK W MORDĘ JEŻA ZACZYNA SIĘ OD(ops[2], "#") PIWO I TELEWIZOR W MORDĘ JEŻA x_maly(W MORDĘ JEŻA x_imm(ops[2]))
+        O KURDE MAM POMYSŁA b A PROSZĘ BARDZO W MORDĘ JEŻA x_imm(ops[2]) NO I GITARA
+    A DUPA TAM
+        O KURDE MAM POMYSŁA b A PROSZĘ BARDZO W MORDĘ JEŻA x_wez(ops[2], "rcx") NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(ops) GRUBA ŚWINIA 3
+        NO JAK NIE JAK TAK b PAN TU NIE MIESZKASZ "rcx"
+            W MORDĘ JEŻA xe("mov rcx, " BABKA DAWAJ RENTĘ b)
+        DO CHAŁUPY ALE JUŻ
+        W MORDĘ JEŻA xe("shl rcx, " BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_imm(W MORDĘ JEŻA POTNIJ KANAPĘ(ops[3], 4, W MORDĘ JEŻA ILE MIEJSCA NA KANAPIE(ops[3]))))
+        O KURDE MAM POMYSŁA b A PROSZĘ BARDZO "rcx" NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO x
+    TO NIE SĄ TANIE RZECZY CO TO JE op JAK JE "add" A PROSZĘ BARDZO "add" JAK JE "sub", "subs" A PROSZĘ BARDZO "sub" JAK JE "and" A PROSZĘ BARDZO "and" JAK JE "orr" A PROSZĘ BARDZO "or" A JAK NIC Z TEGO "xor" KONIEC GADANIA
+    W MORDĘ JEŻA xe(x BABKA DAWAJ RENTĘ " rsi, " BABKA DAWAJ RENTĘ b)
+    W MORDĘ JEŻA x_daj(ops[0], "rsi")
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO x_przesuniecie
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO op, ops
+    CYCU PRZYNIEŚ NO a
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA x_wez(ops[1], "rsi")
+    NO JAK NIE JAK TAK a PAN TU NIE MIESZKASZ "rsi"
+        W MORDĘ JEŻA xe("mov rsi, " BABKA DAWAJ RENTĘ a)
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO x
+    TO NIE SĄ TANIE RZECZY CO TO JE op JAK JE "lsl" A PROSZĘ BARDZO "shl" JAK JE "lsr" A PROSZĘ BARDZO "shr" A JAK NIC Z TEGO "sar" KONIEC GADANIA
+    NO JAK NIE JAK TAK W MORDĘ JEŻA ZACZYNA SIĘ OD(ops[2], "#")
+        W MORDĘ JEŻA xe(x BABKA DAWAJ RENTĘ " rsi, " BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_imm(ops[2]))
+    A DUPA TAM
+        CYCU PRZYNIEŚ NO b
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA x_wez(ops[2], "rcx")
+        NO JAK NIE JAK TAK b PAN TU NIE MIESZKASZ "rcx"
+            W MORDĘ JEŻA xe("mov rcx, " BABKA DAWAJ RENTĘ b)
+        DO CHAŁUPY ALE JUŻ
+        W MORDĘ JEŻA xe(x BABKA DAWAJ RENTĘ " rsi, cl")
+    DO CHAŁUPY ALE JUŻ
+    W MORDĘ JEŻA x_daj(ops[0], "rsi")
+DO WIDZENIA PANU
+
+RYM CYM CYM sdiv/udiv: rax i rdx zajęte przez dzielenie - x0 (rax) przechowany w r11 nie wchodzi w grę (x12),
+RYM CYM CYM więc w komórce Rtmp
+ALE WIE PAN JA ZASADNICZO x_dzielenie
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO znak, ops
+    W MORDĘ JEŻA xe("mov qword ptr [rip+Rtmp], rax")
+    CYCU PRZYNIEŚ NO b
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA x_wez(ops[2], "rsi")
+    NO JAK NIE JAK TAK b PAN TU NIE MIESZKASZ "rsi"
+        W MORDĘ JEŻA xe("mov rsi, " BABKA DAWAJ RENTĘ b)
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK ops[1] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "x0"
+        W MORDĘ JEŻA xe("mov rax, qword ptr [rip+Rtmp]")
+    A DUPA TAM
+        CYCU PRZYNIEŚ NO a
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA x_wez(ops[1], "rcx")
+        W MORDĘ JEŻA xe("mov rax, " BABKA DAWAJ RENTĘ a)
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK znak
+        W MORDĘ JEŻA xe("cqo")
+        W MORDĘ JEŻA xe("idiv rsi")
+    A DUPA TAM
+        W MORDĘ JEŻA xe("xor edx, edx")
+        W MORDĘ JEŻA xe("div rsi")
+    DO CHAŁUPY ALE JUŻ
+    W MORDĘ JEŻA xe("mov rsi, rax")
+    W MORDĘ JEŻA xe("mov rax, qword ptr [rip+Rtmp]")
+    W MORDĘ JEŻA x_daj(ops[0], "rsi")
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO x_porownaj
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO rozkaz, ops
+    O KURDE MAM POMYSŁA x86_float A PROSZĘ BARDZO GÓWNO PRAWDA NO I GITARA
+    CYCU PRZYNIEŚ NO a
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA x_wez(ops[0], "rsi")
+    CYCU PRZYNIEŚ NO b
+    TO NIE SĄ TANIE RZECZY ""
+    NO JAK NIE JAK TAK W MORDĘ JEŻA ZACZYNA SIĘ OD(ops[1], "#") PIWO I TELEWIZOR W MORDĘ JEŻA x_maly(W MORDĘ JEŻA x_imm(ops[1]))
+        O KURDE MAM POMYSŁA b A PROSZĘ BARDZO W MORDĘ JEŻA x_imm(ops[1]) NO I GITARA
+    A DUPA TAM
+        O KURDE MAM POMYSŁA b A PROSZĘ BARDZO W MORDĘ JEŻA x_wez(ops[1], "rcx") NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    W MORDĘ JEŻA xe(rozkaz BABKA DAWAJ RENTĘ " " BABKA DAWAJ RENTĘ a BABKA DAWAJ RENTĘ ", " BABKA DAWAJ RENTĘ b)
+DO WIDZENIA PANU
+
+RYM CYM CYM Ładowanie / zapis pamięci
+ALE WIE PAN JA ZASADNICZO x_pamiec
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO rozkaz, ops
+    CYCU PRZYNIEŚ NO para
+    TO NIE SĄ TANIE RZECZY rozkaz TO PANU SIĘ CHCE WTEDY KIEDY MNIE "ldp" ALBO JUTRO U ADWOKATA rozkaz TO PANU SIĘ CHCE WTEDY KIEDY MNIE "stp"
+    CYCU PRZYNIEŚ NO a
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA x_adres(ops, NO JAK NIE JAK TAK para A PROSZĘ BARDZO 2 A DUPA TAM 1)
+    CYCU PRZYNIEŚ NO adr
+    TO NIE SĄ TANIE RZECZY a[0]
+    CYCU PRZYNIEŚ NO zapis
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ZACZYNA SIĘ OD(rozkaz, "st")
+    CYCU PRZYNIEŚ NO ile
+    TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK para A PROSZĘ BARDZO 2 A DUPA TAM 1
+    KRĘCI CEMENT BETONIARA k OD 0 DO ile PASZOŁ WON 1
+        CYCU PRZYNIEŚ NO r
+        TO NIE SĄ TANIE RZECZY ops[k]
+        CYCU PRZYNIEŚ NO gdzie
+        TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK k TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0 A PROSZĘ BARDZO adr A DUPA TAM W MORDĘ JEŻA x_plus8(adr)
+        NO JAK NIE JAK TAK W MORDĘ JEŻA x_czy_d(r)
+            NO JAK NIE JAK TAK zapis
+                W MORDĘ JEŻA xe("movsd qword ptr " BABKA DAWAJ RENTĘ gdzie BABKA DAWAJ RENTĘ ", " BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_xmm(r))
+            A DUPA TAM
+                W MORDĘ JEŻA xe("movsd " BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_xmm(r) BABKA DAWAJ RENTĘ ", qword ptr " BABKA DAWAJ RENTĘ gdzie)
+            DO CHAŁUPY ALE JUŻ
+        AAA TO ZMIENIA POSTAĆ RZECZY rozkaz TO PANU SIĘ CHCE WTEDY KIEDY MNIE "ldrb"
+            W MORDĘ JEŻA xe("movzx esi, byte ptr " BABKA DAWAJ RENTĘ gdzie)
+            W MORDĘ JEŻA x_daj(r, "rsi")
+        AAA TO ZMIENIA POSTAĆ RZECZY rozkaz TO PANU SIĘ CHCE WTEDY KIEDY MNIE "strb"
+            CYCU PRZYNIEŚ NO v
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA x_wez(r, "rcx")
+            W MORDĘ JEŻA xe("mov byte ptr " BABKA DAWAJ RENTĘ gdzie BABKA DAWAJ RENTĘ ", " BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_bajt(v))
+        AAA TO ZMIENIA POSTAĆ RZECZY zapis
+            CYCU PRZYNIEŚ NO v
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA x_wez(r, "rcx")
+            W MORDĘ JEŻA xe("mov qword ptr " BABKA DAWAJ RENTĘ gdzie BABKA DAWAJ RENTĘ ", " BABKA DAWAJ RENTĘ v)
+        A DUPA TAM
+            W MORDĘ JEŻA xe("mov rsi, qword ptr " BABKA DAWAJ RENTĘ gdzie)
+            W MORDĘ JEŻA x_daj(r, "rsi")
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    W MORDĘ JEŻA x_po(a)
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO x_plus8
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO adr
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA POTNIJ KANAPĘ(adr, 0, W MORDĘ JEŻA ILE MIEJSCA NA KANAPIE(adr) PASZOŁ WON 1) BABKA DAWAJ RENTĘ "+8]"
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO x_instrukcja
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO rozkaz, ops
+    CO TO JE rozkaz
+        JAK JE "mov", "movz"
+            NO JAK NIE JAK TAK ops[1] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "sp"
+                W MORDĘ JEŻA x_daj(ops[0], "rsp")
+            A DUPA TAM
+                CYCU PRZYNIEŚ NO v
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA x_wez(ops[1], "rsi")
+                NO JAK NIE JAK TAK ops[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "sp"
+                    W MORDĘ JEŻA xe("mov rsp, " BABKA DAWAJ RENTĘ v)
+                A DUPA TAM
+                    NO JAK NIE JAK TAK W MORDĘ JEŻA x_w_pamieci(W MORDĘ JEŻA x_rej(ops[0])) PIWO I TELEWIZOR W MORDĘ JEŻA x_w_pamieci(v)
+                        W MORDĘ JEŻA xe("mov rsi, " BABKA DAWAJ RENTĘ v)
+                        O KURDE MAM POMYSŁA v A PROSZĘ BARDZO "rsi" NO I GITARA
+                    DO CHAŁUPY ALE JUŻ
+                    W MORDĘ JEŻA x_daj(ops[0], v)
+                DO CHAŁUPY ALE JUŻ
+            DO CHAŁUPY ALE JUŻ
+        JAK JE "movk"
+            CYCU PRZYNIEŚ NO s
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ZRÓB DŁUGI(W MORDĘ JEŻA POTNIJ KANAPĘ(ops[2], 5, W MORDĘ JEŻA ILE MIEJSCA NA KANAPIE(ops[2])))
+            CYCU PRZYNIEŚ NO a
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA x_wez(ops[0], "rsi")
+            NO JAK NIE JAK TAK a PAN TU NIE MIESZKASZ "rsi"
+                W MORDĘ JEŻA xe("mov rsi, " BABKA DAWAJ RENTĘ a)
+            DO CHAŁUPY ALE JUŻ
+            W MORDĘ JEŻA xe("mov rcx, " BABKA DAWAJ RENTĘ (W MORDĘ JEŻA ZRÓB DŁUGI(W MORDĘ JEŻA x_imm(ops[1])) RUSZ SIĘ W LEWO s))
+            W MORDĘ JEŻA xe("mov rdi, " BABKA DAWAJ RENTĘ (65535 RUSZ SIĘ W LEWO s))
+            W MORDĘ JEŻA xe("not rdi")
+            W MORDĘ JEŻA xe("and rsi, rdi")
+            W MORDĘ JEŻA xe("or rsi, rcx")
+            W MORDĘ JEŻA x_daj(ops[0], "rsi")
+        JAK JE "add", "sub", "subs", "and", "orr", "eor"
+            NO JAK NIE JAK TAK (ops[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "sp" PIWO I TELEWIZOR ops[1] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "sp")
+                W MORDĘ JEŻA xe(rozkaz BABKA DAWAJ RENTĘ " rsp, " BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_imm(ops[2]))
+            AAA TO ZMIENIA POSTAĆ RZECZY ops[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "sp"
+                W MORDĘ JEŻA x_dzialanie(rozkaz, ["x16", ops[1], ops[2]])
+                W MORDĘ JEŻA xe("mov rsp, rsi")
+            A DUPA TAM
+                NO JAK NIE JAK TAK rozkaz TO PANU SIĘ CHCE WTEDY KIEDY MNIE "subs"
+                    O KURDE MAM POMYSŁA x86_float A PROSZĘ BARDZO GÓWNO PRAWDA NO I GITARA
+                DO CHAŁUPY ALE JUŻ
+                W MORDĘ JEŻA x_dzialanie(rozkaz, ops)
+            DO CHAŁUPY ALE JUŻ
+        JAK JE "bic"
+            CYCU PRZYNIEŚ NO b
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA x_wez(ops[2], "rcx")
+            W MORDĘ JEŻA xe("mov rdi, " BABKA DAWAJ RENTĘ b)
+            W MORDĘ JEŻA xe("not rdi")
+            CYCU PRZYNIEŚ NO a
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA x_wez(ops[1], "rsi")
+            W MORDĘ JEŻA xe("mov rsi, " BABKA DAWAJ RENTĘ a)
+            W MORDĘ JEŻA xe("and rsi, rdi")
+            W MORDĘ JEŻA x_daj(ops[0], "rsi")
+        JAK JE "lsl", "lsr", "asr"
+            W MORDĘ JEŻA x_przesuniecie(rozkaz, ops)
+        JAK JE "neg"
+            W MORDĘ JEŻA xe("mov rsi, " BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_wez(ops[1], "rsi"))
+            W MORDĘ JEŻA xe("neg rsi")
+            W MORDĘ JEŻA x_daj(ops[0], "rsi")
+        JAK JE "mul"
+            W MORDĘ JEŻA xe("mov rsi, " BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_wez(ops[1], "rsi"))
+            W MORDĘ JEŻA xe("imul rsi, " BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_wez(ops[2], "rcx"))
+            W MORDĘ JEŻA x_daj(ops[0], "rsi")
+        JAK JE "msub"
+            RYM CYM CYM d = c - a*b
+            W MORDĘ JEŻA xe("mov rsi, " BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_wez(ops[1], "rsi"))
+            W MORDĘ JEŻA xe("imul rsi, " BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_wez(ops[2], "rcx"))
+            W MORDĘ JEŻA xe("mov rdi, " BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_wez(ops[3], "rdi"))
+            W MORDĘ JEŻA xe("sub rdi, rsi")
+            W MORDĘ JEŻA x_daj(ops[0], "rdi")
+        JAK JE "sdiv"
+            W MORDĘ JEŻA x_dzielenie(A ŻEBYŚ PAN WIEDZIAŁ, ops)
+        JAK JE "udiv"
+            W MORDĘ JEŻA x_dzielenie(GÓWNO PRAWDA, ops)
+        JAK JE "sxtw"
+            W MORDĘ JEŻA xe("mov rsi, " BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_wez("x" BABKA DAWAJ RENTĘ W MORDĘ JEŻA POTNIJ KANAPĘ(ops[1], 1, W MORDĘ JEŻA ILE MIEJSCA NA KANAPIE(ops[1])), "rsi"))
+            W MORDĘ JEŻA xe("movsxd rsi, esi")
+            W MORDĘ JEŻA x_daj(ops[0], "rsi")
+        JAK JE "cmp"
+            W MORDĘ JEŻA x_porownaj("cmp", ops)
+        JAK JE "tst"
+            W MORDĘ JEŻA x_porownaj("test", ops)
+        JAK JE "cset"
+            W MORDĘ JEŻA xe("set" BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_warunek(ops[1]) BABKA DAWAJ RENTĘ " cl")
+            W MORDĘ JEŻA xe("movzx esi, cl")
+            W MORDĘ JEŻA x_daj(ops[0], "rsi")
+        JAK JE "csel"
+            W MORDĘ JEŻA xe("mov rsi, " BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_wez(ops[2], "rsi"))
+            W MORDĘ JEŻA xe("cmov" BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_warunek(ops[3]) BABKA DAWAJ RENTĘ " rsi, " BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_wez(ops[1], "rcx"))
+            W MORDĘ JEŻA x_daj(ops[0], "rsi")
+        JAK JE "cinc"
+            W MORDĘ JEŻA xe("mov rsi, " BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_wez(ops[1], "rsi"))
+            W MORDĘ JEŻA xe("lea rcx, [rsi+1]")
+            W MORDĘ JEŻA xe("cmov" BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_warunek(ops[2]) BABKA DAWAJ RENTĘ " rsi, rcx")
+            W MORDĘ JEŻA x_daj(ops[0], "rsi")
+        JAK JE "csinv"
+            RYM CYM CYM d = warunek ? a : ~b
+            W MORDĘ JEŻA xe("mov rsi, " BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_wez(ops[2], "rsi"))
+            W MORDĘ JEŻA xe("not rsi")
+            W MORDĘ JEŻA xe("cmov" BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_warunek(ops[3]) BABKA DAWAJ RENTĘ " rsi, " BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_wez(ops[1], "rcx"))
+            W MORDĘ JEŻA x_daj(ops[0], "rsi")
+        JAK JE "b"
+            W MORDĘ JEŻA xe("jmp " BABKA DAWAJ RENTĘ ops[0])
+        JAK JE "bl"
+            NO JAK NIE JAK TAK W MORDĘ JEŻA x_zewnetrzna(ops[0])
+                W MORDĘ JEŻA x_libc(W MORDĘ JEŻA x_symbol(ops[0]))
+            A DUPA TAM
+                W MORDĘ JEŻA x_bl(ops[0])
+            DO CHAŁUPY ALE JUŻ
+        JAK JE "blr"
+            W MORDĘ JEŻA x_bl(W MORDĘ JEŻA x_wez(ops[0], "rdi"))
+        JAK JE "br"
+            W MORDĘ JEŻA xe("jmp " BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_wez(ops[0], "rdi"))
+        JAK JE "ret"
+            NO JAK NIE JAK TAK x86_funkcja TO PANU SIĘ CHCE WTEDY KIEDY MNIE "_main"
+                RYM CYM CYM koniec programu przez exit - libc po powrocie z main liczyłaby na rbx, r12-r15
+                W MORDĘ JEŻA xe("mov edi, eax")
+                W MORDĘ JEŻA xe("call exit")
+            A DUPA TAM
+                O KURDE MAM POMYSŁA x86_pamiec[30] A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+                W MORDĘ JEŻA xe("jmp qword ptr [rip+Rx30]")
+            DO CHAŁUPY ALE JUŻ
+        JAK JE "cbz", "cbnz"
+            O KURDE MAM POMYSŁA x86_float A PROSZĘ BARDZO GÓWNO PRAWDA NO I GITARA
+            W MORDĘ JEŻA xe("cmp " BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_wez(ops[0], "rsi") BABKA DAWAJ RENTĘ ", 0")
+            W MORDĘ JEŻA xe((NO JAK NIE JAK TAK rozkaz TO PANU SIĘ CHCE WTEDY KIEDY MNIE "cbz" A PROSZĘ BARDZO "je " A DUPA TAM "jne ") BABKA DAWAJ RENTĘ ops[1])
+        JAK JE "tbz", "tbnz"
+            W MORDĘ JEŻA xe("bt " BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_wez(ops[0], "rsi") BABKA DAWAJ RENTĘ ", " BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_imm(ops[1]))
+            W MORDĘ JEŻA xe((NO JAK NIE JAK TAK rozkaz TO PANU SIĘ CHCE WTEDY KIEDY MNIE "tbz" A PROSZĘ BARDZO "jnc " A DUPA TAM "jc ") BABKA DAWAJ RENTĘ ops[2])
+        JAK JE "adrp", "adr"
+            CYCU PRZYNIEŚ NO sym
+            TO NIE SĄ TANIE RZECZY ops[1]
+            NO JAK NIE JAK TAK W MORDĘ JEŻA KOŃCZY SIĘ NA(sym, "@PAGE")
+                O KURDE MAM POMYSŁA sym A PROSZĘ BARDZO W MORDĘ JEŻA POTNIJ KANAPĘ(sym, 0, W MORDĘ JEŻA ILE MIEJSCA NA KANAPIE(sym) PASZOŁ WON 5) NO I GITARA
+            DO CHAŁUPY ALE JUŻ
+            W MORDĘ JEŻA xe("lea rsi, [rip+" BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_symbol(sym) BABKA DAWAJ RENTĘ "]")
+            W MORDĘ JEŻA x_daj(ops[0], "rsi")
+        JAK JE "ldr", "str", "ldur", "stur", "ldrb", "strb", "ldp", "stp"
+            W MORDĘ JEŻA x_pamiec(CO TO JE rozkaz JAK JE "ldur" A PROSZĘ BARDZO "ldr" JAK JE "stur" A PROSZĘ BARDZO "str" A JAK NIC Z TEGO rozkaz KONIEC GADANIA, ops)
+        JAK JE "fmov"
+            NO JAK NIE JAK TAK W MORDĘ JEŻA x_czy_d(ops[0]) PIWO I TELEWIZOR W MORDĘ JEŻA x_czy_d(ops[1])
+                W MORDĘ JEŻA xe("movapd " BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_xmm(ops[0]) BABKA DAWAJ RENTĘ ", " BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_xmm(ops[1]))
+            AAA TO ZMIENIA POSTAĆ RZECZY W MORDĘ JEŻA x_czy_d(ops[0])
+                W MORDĘ JEŻA xe("mov rsi, " BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_wez(ops[1], "rsi"))
+                W MORDĘ JEŻA xe("movq " BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_xmm(ops[0]) BABKA DAWAJ RENTĘ ", rsi")
+            A DUPA TAM
+                W MORDĘ JEŻA xe("movq rsi, " BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_xmm(ops[1]))
+                W MORDĘ JEŻA x_daj(ops[0], "rsi")
+            DO CHAŁUPY ALE JUŻ
+        JAK JE "scvtf"
+            W MORDĘ JEŻA xe("cvtsi2sd " BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_xmm(ops[0]) BABKA DAWAJ RENTĘ ", " BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_wez(ops[1], "rsi"))
+        JAK JE "fcvtzs"
+            W MORDĘ JEŻA xe("cvttsd2si rsi, " BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_xmm(ops[1]))
+            W MORDĘ JEŻA x_daj(ops[0], "rsi")
+        JAK JE "fadd", "fsub", "fmul", "fdiv"
+            CYCU PRZYNIEŚ NO x
+            TO NIE SĄ TANIE RZECZY CO TO JE rozkaz JAK JE "fadd" A PROSZĘ BARDZO "addsd" JAK JE "fsub" A PROSZĘ BARDZO "subsd" JAK JE "fmul" A PROSZĘ BARDZO "mulsd" A JAK NIC Z TEGO "divsd" KONIEC GADANIA
+            W MORDĘ JEŻA xe("movapd xmm15, " BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_xmm(ops[1]))
+            W MORDĘ JEŻA xe(x BABKA DAWAJ RENTĘ " xmm15, " BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_xmm(ops[2]))
+            W MORDĘ JEŻA xe("movapd " BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_xmm(ops[0]) BABKA DAWAJ RENTĘ ", xmm15")
+        JAK JE "fcmp"
+            NO JAK NIE JAK TAK W MORDĘ JEŻA ZACZYNA SIĘ OD(ops[1], "#")
+                W MORDĘ JEŻA xe("xorpd xmm15, xmm15")
+                W MORDĘ JEŻA xe("ucomisd " BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_xmm(ops[0]) BABKA DAWAJ RENTĘ ", xmm15")
+            A DUPA TAM
+                W MORDĘ JEŻA xe("ucomisd " BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_xmm(ops[0]) BABKA DAWAJ RENTĘ ", " BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_xmm(ops[1]))
+            DO CHAŁUPY ALE JUŻ
+            O KURDE MAM POMYSŁA x86_float A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+        A JAK NIC Z TEGO
+            NO JAK NIE JAK TAK W MORDĘ JEŻA ZACZYNA SIĘ OD(rozkaz, "b.")
+                W MORDĘ JEŻA xe("j" BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_warunek(W MORDĘ JEŻA POTNIJ KANAPĘ(rozkaz, 2, W MORDĘ JEŻA ILE MIEJSCA NA KANAPIE(rozkaz))) BABKA DAWAJ RENTĘ " " BABKA DAWAJ RENTĘ ops[0])
+            A DUPA TAM
+                O KARWASZ TWARZ "x86-64: nieznana instrukcja ARM64: " BABKA DAWAJ RENTĘ rozkaz
+            DO CHAŁUPY ALE JUŻ
+    KONIEC GADANIA
+DO WIDZENIA PANU
+
+RYM CYM CYM Dyrektywy: sekcje, globl, zerofill; reszta (.quad, .byte, .double, .p2align) bez zmian
+ALE WIE PAN JA ZASADNICZO x_dyrektywa
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO l
+    NO JAK NIE JAK TAK W MORDĘ JEŻA ZACZYNA SIĘ OD(l, ".section __TEXT")
+        W MORDĘ JEŻA DODAJ(x86_wyjscie, ".text")
+    AAA TO ZMIENIA POSTAĆ RZECZY W MORDĘ JEŻA ZACZYNA SIĘ OD(l, ".section __DATA")
+        W MORDĘ JEŻA DODAJ(x86_wyjscie, ".data")
+    AAA TO ZMIENIA POSTAĆ RZECZY W MORDĘ JEŻA ZACZYNA SIĘ OD(l, ".globl")
+        W MORDĘ JEŻA DODAJ(x86_wyjscie, ".globl main")
+    AAA TO ZMIENIA POSTAĆ RZECZY W MORDĘ JEŻA ZACZYNA SIĘ OD(l, ".zerofill")
+        CYCU PRZYNIEŚ NO c
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA PRZESUŃ NA KANAPIE(l, ",")
+        W MORDĘ JEŻA DODAJ(x86_wyjscie, ".lcomm " BABKA DAWAJ RENTĘ c[2] BABKA DAWAJ RENTĘ ", " BABKA DAWAJ RENTĘ c[3])
+    AAA TO ZMIENIA POSTAĆ RZECZY W MORDĘ JEŻA ZACZYNA SIĘ OD(l, ".quad _")
+        W MORDĘ JEŻA DODAJ(x86_wyjscie, ".quad " BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_symbol(W MORDĘ JEŻA POTNIJ KANAPĘ(l, 6, W MORDĘ JEŻA ILE MIEJSCA NA KANAPIE(l))))
+    A DUPA TAM
+        W MORDĘ JEŻA DODAJ(x86_wyjscie, l)
+    DO CHAŁUPY ALE JUŻ
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO x_linia
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO surowa
+    CYCU PRZYNIEŚ NO l
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA WYTRZEP KANAPĘ(surowa)
+    NO JAK NIE JAK TAK l TO PANU SIĘ CHCE WTEDY KIEDY MNIE "" ALBO JUTRO U ADWOKATA W MORDĘ JEŻA ZACZYNA SIĘ OD(l, "//")
+        I JA INFORMUJĘ ŻE WYCHODZĘ
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK W MORDĘ JEŻA ZACZYNA SIĘ OD(l, ".")
+        W MORDĘ JEŻA x_dyrektywa(l)
+        I JA INFORMUJĘ ŻE WYCHODZĘ
+    DO CHAŁUPY ALE JUŻ
+    RYM CYM CYM etykieta (może z instrukcją lub dyrektywą za nią: "1:  ldrb ...", "_r_wolne: .quad 0")
+    CYCU PRZYNIEŚ NO p
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA GDZIE SIEDZI NA KANAPIE(l, ":")
+    CYCU PRZYNIEŚ NO sp
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA GDZIE SIEDZI NA KANAPIE(l, " ")
+    NO JAK NIE JAK TAK p GRUBA ŚWINIA 0 PIWO I TELEWIZOR (sp ŁYSA PAŁA 0 ALBO JUTRO U ADWOKATA p ŁYSA PAŁA sp)
+        CYCU PRZYNIEŚ NO nazwa
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA POTNIJ KANAPĘ(l, 0, p)
+        W MORDĘ JEŻA DODAJ(x86_wyjscie, W MORDĘ JEŻA x_symbol(nazwa) BABKA DAWAJ RENTĘ ":")
+        NO JAK NIE JAK TAK W MORDĘ JEŻA ZACZYNA SIĘ OD(nazwa, "_")
+            O KURDE MAM POMYSŁA x86_funkcja A PROSZĘ BARDZO nazwa NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+        NO JAK NIE JAK TAK nazwa TO PANU SIĘ CHCE WTEDY KIEDY MNIE "_main"
+            RYM CYM CYM wejście z libc: adres powrotu ze stosu do Rx30, argc/argv do x0/x1
+            O KURDE MAM POMYSŁA x86_pamiec[30] A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+            W MORDĘ JEŻA xe("pop rcx")
+            W MORDĘ JEŻA xe("mov qword ptr [rip+Rx30], rcx")
+            W MORDĘ JEŻA xe("mov rax, rdi")
+            W MORDĘ JEŻA xe("mov rbx, rsi")
+        DO CHAŁUPY ALE JUŻ
+        W MORDĘ JEŻA x_linia(W MORDĘ JEŻA POTNIJ KANAPĘ(l, p BABKA DAWAJ RENTĘ 1, W MORDĘ JEŻA ILE MIEJSCA NA KANAPIE(l)))
+        I JA INFORMUJĘ ŻE WYCHODZĘ
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO rozkaz, reszta
+    TO NIE SĄ TANIE RZECZY [l, ""]
+    NO JAK NIE JAK TAK sp GRUBA ŚWINIA 0
+        O KURDE MAM POMYSŁA rozkaz A PROSZĘ BARDZO W MORDĘ JEŻA POTNIJ KANAPĘ(l, 0, sp) NO I GITARA
+        O KURDE MAM POMYSŁA reszta A PROSZĘ BARDZO W MORDĘ JEŻA POTNIJ KANAPĘ(l, sp BABKA DAWAJ RENTĘ 1, W MORDĘ JEŻA ILE MIEJSCA NA KANAPIE(l)) NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    W MORDĘ JEŻA x_instrukcja(rozkaz, W MORDĘ JEŻA x_operandy(reszta))
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO TLUMACZ_X86
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO asm
+    O KURDE MAM POMYSŁA x86_wyjscie A PROSZĘ BARDZO W MORDĘ JEŻA NOWA_LISTA() NO I GITARA
+    O KURDE MAM POMYSŁA x86_pamiec A PROSZĘ BARDZO W MORDĘ JEŻA OTWÓRZ SZAFKĘ() NO I GITARA
+    W MORDĘ JEŻA DODAJ(x86_wyjscie, ".intel_syntax noprefix")
+    KRĘCI CEMENT BETONIARA l Z W MORDĘ JEŻA PRZESUŃ NA KANAPIE(asm, "\n")
+        W MORDĘ JEŻA x_linia(l)
+    A ROBIĆ NI MA KOMU
+    RYM CYM CYM komórki rejestrów ARM bez odpowiednika w x86
+    W MORDĘ JEŻA DODAJ(x86_wyjscie, ".data")
+    W MORDĘ JEŻA DODAJ(x86_wyjscie, ".p2align 3")
+    W MORDĘ JEŻA DODAJ(x86_wyjscie, "Rtmp: .quad 0")
+    KRĘCI CEMENT BETONIARA n Z W MORDĘ JEŻA WSZYSTKIE SZUFLADKI(x86_pamiec)
+        W MORDĘ JEŻA DODAJ(x86_wyjscie, "Rx" BABKA DAWAJ RENTĘ n BABKA DAWAJ RENTĘ ": .quad 0")
+    A ROBIĆ NI MA KOMU
+    W MORDĘ JEŻA DODAJ(x86_wyjscie, ".section .note.GNU-stack,\"\",@progbits")
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA POSKŁADAJ KANAPĘ(W MORDĘ JEŻA JAKO_TABLICA(x86_wyjscie), "\n") BABKA DAWAJ RENTĘ "\n"
+DO WIDZENIA PANU
+
+MOJA NOGA JUŻ TUTAJ NIE POSTANIE

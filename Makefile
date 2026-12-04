@@ -100,24 +100,30 @@ FERDEK0_TESTS = \
 	tests/integration/stdlib/test_losowanie tests/integration/stdlib/test_simple_skrzynka tests/integration/stdlib/test_skrzynka tests/integration/stdlib/test_skrzynka_matma \
 	tests/integration/stdlib/test_stdlib tests/integration/stdlib/test_szafka tests/integration/stdlib/test_szafka_pelna tests/integration/stdlib/test_wersalka
 F0 = _build/ferdek0
-F0_LD = ld -arch arm64 -lSystem -syslibroot "$$(xcrun --show-sdk-path)" -e _main
-F0_ARM = [ "$$(uname -s)-$$(uname -m)" = "Darwin-arm64" ] || { echo "--- ferdek0: tylko macOS ARM64, pomijam"; exit 0; }
-# Kompilator z ziarna (ferdek0/ziarno/ferdek0.s - ferdek0 skompilowany sobą): tylko as i ld, bez OCamla.
+F0_SYS = $$(uname -s)-$$(uname -m)
+F0_OK = case "$(F0_SYS)" in Darwin-arm64|Linux-x86_64) ;; *) echo "--- ferdek0: tylko macOS ARM64 i Linux x86-64, pomijam"; exit 0;; esac
+# Kompilator z ziarna (ferdek0 skompilowany sobą): macOS ARM64 - ferdek0/ziarno/ferdek0.s przez as i ld,
+# Linux x86-64 - ferdek0/ziarno/ferdek0_x86_64.s (to samo przetłumaczone na x86-64) przez cc. Bez OCamla.
 # Bootstrap: ziarno kompiluje ferdek0 do f1, f1 do f2; f1.s = f2.s (punkt stały) i f2.s = ziarno (ziarno aktualne).
 ferdek0-bootstrap:
-	@$(F0_ARM); mkdir -p $(F0) && \
-	as -arch arm64 -o $(F0)/z0.o ferdek0/ziarno/ferdek0.s && $(F0_LD) -o $(F0)/z0 $(F0)/z0.o && \
+	@$(F0_OK); mkdir -p $(F0) && \
+	if [ "$(F0_SYS)" = Darwin-arm64 ]; then z=ferdek0/ziarno/ferdek0.s; \
+	  as -arch arm64 -o $(F0)/z0.o $$z && ld -arch arm64 -lSystem -syslibroot "$$(xcrun --show-sdk-path)" -e _main -o $(F0)/z0 $(F0)/z0.o; \
+	else z=ferdek0/ziarno/ferdek0_x86_64.s; cc -no-pie -o $(F0)/z0 $$z -lm; fi && \
 	$(F0)/z0 ferdek0/ferdek0.ferdek $(F0)/f1 && $(F0)/f1 ferdek0/ferdek0.ferdek $(F0)/f2 && \
 	cmp $(F0)/f1.s $(F0)/f2.s && echo "--- ferdek0: bootstrap z ziarna OK (f1 = f2)" && \
-	{ cmp -s $(F0)/f2.s ferdek0/ziarno/ferdek0.s || { echo "--- ferdek0: ziarno nieaktualne - make ferdek0-ziarno"; exit 1; }; }
-# Nowe ziarno po zmianach w ferdek0. Przez interpreter, bo stare ziarno może nie znać tego, czego używa nowy kod.
+	{ cmp -s $(F0)/f2.s $$z || { echo "--- ferdek0: ziarno nieaktualne - make ferdek0-ziarno"; exit 1; }; }
+# Nowe ziarna po zmianach w ferdek0 (na macOS ARM64). Przez interpreter, bo stare ziarno może nie znać tego,
+# czego używa nowy kod; ziarno x86-64 to ferdek0 przetłumaczony przez siebie (--x86-64-linux).
 ferdek0-ziarno: build
-	@$(F0_ARM); mkdir -p $(F0) && \
+	@[ "$(F0_SYS)" = Darwin-arm64 ] || { echo "--- ferdek0-ziarno: tylko na macOS ARM64"; exit 1; }; mkdir -p $(F0) && \
 	$(FERDEK) ferdek0/ferdek0.ferdek ferdek0/ferdek0.ferdek $(F0)/f0 && \
 	$(F0)/f0 ferdek0/ferdek0.ferdek $(F0)/f1 && $(F0)/f1 ferdek0/ferdek0.ferdek $(F0)/f2 && \
-	cmp $(F0)/f1.s $(F0)/f2.s && cp $(F0)/f2.s ferdek0/ziarno/ferdek0.s && echo "--- ferdek0: nowe ziarno"
+	cmp $(F0)/f1.s $(F0)/f2.s && cp $(F0)/f2.s ferdek0/ziarno/ferdek0.s && \
+	$(F0)/f2 --x86-64-linux ferdek0/ferdek0.ferdek $(F0)/x86 && cp $(F0)/x86.s ferdek0/ziarno/ferdek0_x86_64.s && \
+	echo "--- ferdek0: nowe ziarna"
 test-ferdek0: ferdek0-bootstrap
-	@if [ "$$(uname -s)-$$(uname -m)" != "Darwin-arm64" ]; then exit 0; fi; \
+	@$(F0_OK); \
 	fail=0; for t in $(FERDEK0_TESTS); do \
 	  printf -- "--- [ferdek0] %s: " $$t; $(oczekiwane) \
 	  if ! $(F0)/f2 $$t.ferdek $(F0)/t > $(F0)/t.log 2>&1; then \
@@ -129,7 +135,7 @@ test-ferdek0: ferdek0-bootstrap
 
 # Odśmiecacz ferdek0 pod stresem (FERDEK_GC_STRESS: odśmiecanie co 4 KB): te same programy, to samo wyjście
 test-ferdek0-gc: ferdek0-bootstrap
-	@if [ "$$(uname -s)-$$(uname -m)" != "Darwin-arm64" ]; then exit 0; fi; \
+	@$(F0_OK); \
 	fail=0; for t in $(FERDEK0_TESTS); do \
 	  $(oczekiwane) $(F0)/f2 $$t.ferdek $(F0)/t > /dev/null 2>&1 && \
 	  FERDEK_GC_STRESS=1 $(F0)/t > $(F0)/t.out 2>&1 < /dev/null; \

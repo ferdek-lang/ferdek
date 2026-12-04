@@ -11,9 +11,19 @@ O KOGO MOJE PIĘKNE OCZY WIDZĄ parser
 O KOGO MOJE PIĘKNE OCZY WIDZĄ arm64
 O KOGO MOJE PIĘKNE OCZY WIDZĄ runtime_arm64
 O KOGO MOJE PIĘKNE OCZY WIDZĄ typy
+O KOGO MOJE PIĘKNE OCZY WIDZĄ x86_64
 
+RYM CYM CYM Cel: macOS ARM64 (as + ld) albo Linux x86-64 (tłumaczenie asemblera, cc). --x86-64-linux: sam asembler
+RYM CYM CYM x86-64 (np. do złożenia na Linuksie), bez budowania.
 CYCU PRZYNIEŚ NO argumenty
 TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA CO PAN PRZYNIÓSŁ()
+CYCU PRZYNIEŚ NO tylko_x86
+TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ILE NA WERSALCE(argumenty) GRUBA ŚWINIA 0 PIWO I TELEWIZOR argumenty[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "--x86-64-linux"
+NO JAK NIE JAK TAK tylko_x86
+    O KURDE MAM POMYSŁA argumenty A PROSZĘ BARDZO W MORDĘ JEŻA WYTNIJ Z WERSALKI(argumenty, 1, W MORDĘ JEŻA ILE NA WERSALCE(argumenty)) NO I GITARA
+DO CHAŁUPY ALE JUŻ
+CYCU PRZYNIEŚ NO linux
+TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ZACZYNA SIĘ OD(W MORDĘ JEŻA SYSTEM("uname -s"), "Linux")
 NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(argumenty) ŁYSA PAŁA 1
     O KARWASZ TWARZ "Użycie: ferdek ferdek0/ferdek0.ferdek program.ferdek [binarka]"
 DO CHAŁUPY ALE JUŻ
@@ -97,6 +107,9 @@ TO NIE SĄ TANIE RZECZY "ferdek0/rt.ferdek"
 
 CYCU PRZYNIEŚ NO asm
 TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA GENERUJ_ARM64(W MORDĘ JEŻA TYPY(["Program", W MORDĘ JEŻA JAKO_TABLICA(deklaracje)]), wejscie, W MORDĘ JEŻA RUNTIME_ARM64(), W MORDĘ JEŻA wczytaj(sciezka_rt), sciezka_rt)
+NO JAK NIE JAK TAK linux ALBO JUTRO U ADWOKATA tylko_x86
+    O KURDE MAM POMYSŁA asm A PROSZĘ BARDZO W MORDĘ JEŻA TLUMACZ_X86(asm) NO I GITARA
+DO CHAŁUPY ALE JUŻ
 CYCU PRZYNIEŚ NO plik_s
 TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWORZ(wyjscie BABKA DAWAJ RENTĘ ".s", "wb")
 W MORDĘ JEŻA PISZ(plik_s, asm)
@@ -105,8 +118,11 @@ W MORDĘ JEŻA ZAMKNIJ(plik_s)
 RYM CYM CYM as i ld z systemu; wynik "OK" albo komunikaty narzędzi
 CYCU PRZYNIEŚ NO s, o
 TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA OPAKUJ W GAZETĘ(wyjscie BABKA DAWAJ RENTĘ ".s"), W MORDĘ JEŻA OPAKUJ W GAZETĘ(wyjscie BABKA DAWAJ RENTĘ ".o")]
+NO JAK NIE JAK TAK tylko_x86
+    W MORDĘ JEŻA ZAMYKAM INTERES(0)
+DO CHAŁUPY ALE JUŻ
 CYCU PRZYNIEŚ NO wynik
-TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA SYSTEM(POWIEM PANU TAK "as -arch arm64 -o {o} {s} 2>&1 && ld -arch arm64 -o {W MORDĘ JEŻA OPAKUJ W GAZETĘ(wyjscie)} {o} -lSystem -syslibroot \"$(xcrun --show-sdk-path)\" -e _main 2>&1 && rm -f {o} && echo OK")
+TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK linux A PROSZĘ BARDZO W MORDĘ JEŻA SYSTEM(POWIEM PANU TAK "cc -no-pie -o {W MORDĘ JEŻA OPAKUJ W GAZETĘ(wyjscie)} {s} -lm 2>&1 && echo OK") A DUPA TAM W MORDĘ JEŻA SYSTEM(POWIEM PANU TAK "as -arch arm64 -o {o} {s} 2>&1 && ld -arch arm64 -o {W MORDĘ JEŻA OPAKUJ W GAZETĘ(wyjscie)} {o} -lSystem -syslibroot \"$(xcrun --show-sdk-path)\" -e _main 2>&1 && rm -f {o} && echo OK")
 NO JAK NIE JAK TAK W MORDĘ JEŻA ZACZYNA SIĘ OD(wynik, "OK")
     W MORDĘ JEŻA ZAMYKAM INTERES(0)
 DO CHAŁUPY ALE JUŻ

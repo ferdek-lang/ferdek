@@ -1041,16 +1041,25 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO s, sep
     NO JAK NIE JAK TAK sep TO PANU SIĘ CHCE WTEDY KIEDY MNIE ""
         I JA INFORMUJĘ ŻE WYCHODZĘ [s]
     DO CHAŁUPY ALE JUŻ
-    CYCU PRZYNIEŚ NO w, od, k
-    TO NIE SĄ TANIE RZECZY [[], 0, W MORDĘ JEŻA R_DLUGOSC_BAJTOW(sep)]
+    RYM CYM CYM kawałki w buforze podwajanym w miarę potrzeby (dokładanie po jednym byłoby kwadratowe)
+    CYCU PRZYNIEŚ NO w, ile, od, k
+    TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA R_NOWY(2, 8), 0, 0, W MORDĘ JEŻA R_DLUGOSC_BAJTOW(sep)]
     CYCU PRZYNIEŚ NO p
     TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA rt_szukaj_bajty(s, sep, 0)
-    CHLUŚNIEM BO UŚNIEM p JA JESTEM PONAD TO 0
-        O KURDE MAM POMYSŁA w A PROSZĘ BARDZO W MORDĘ JEŻA rt_poloz(w, W MORDĘ JEŻA rt_kawalek(s, od, p PASZOŁ WON od)) NO I GITARA
+    CHLUŚNIEM BO UŚNIEM A ŻEBYŚ PAN WIEDZIAŁ
+        CYCU PRZYNIEŚ NO koniec
+        TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK p JA JESTEM PONAD TO 0 A PROSZĘ BARDZO p A DUPA TAM W MORDĘ JEŻA R_DLUGOSC_BAJTOW(s)
+        NO JAK NIE JAK TAK ile TO PANU SIĘ CHCE WTEDY KIEDY MNIE W MORDĘ JEŻA ILE NA WERSALCE(w)
+            O KURDE MAM POMYSŁA w A PROSZĘ BARDZO W MORDĘ JEŻA rt_kopia(w, 0, ile, 2 ROZDUPCĘ BANK ile) NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+        O KURDE MAM POMYSŁA w[ile] A PROSZĘ BARDZO W MORDĘ JEŻA rt_kawalek(s, od, koniec PASZOŁ WON od) NO I GITARA
+        DOLEJ 1 DO ile
+        NO JAK NIE JAK TAK p ŁYSA PAŁA 0
+            I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA rt_kopia(w, 0, ile, ile)
+        DO CHAŁUPY ALE JUŻ
         O KURDE MAM POMYSŁA od A PROSZĘ BARDZO p BABKA DAWAJ RENTĘ k NO I GITARA
         O KURDE MAM POMYSŁA p A PROSZĘ BARDZO W MORDĘ JEŻA rt_szukaj_bajty(s, sep, od) NO I GITARA
     A ROBIĆ NI MA KOMU
-    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA rt_poloz(w, W MORDĘ JEŻA rt_kawalek(s, od, W MORDĘ JEŻA R_DLUGOSC_BAJTOW(s) PASZOŁ WON od))
 DO WIDZENIA PANU
 
 ALE WIE PAN JA ZASADNICZO rt_zamien
