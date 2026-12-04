@@ -77,21 +77,31 @@ run_compiled = @fail=0; for t in $(1); do \
 	  else echo OK; fi; \
 	done; [ $$fail -eq 0 ] || { echo "Padło testów kompilatora: $$fail"; exit 1; }
 
-# ferdek0 (kompilator Ferdka w Ferdku, ARM64 macOS): te programy kompiluje do natywnej binarki i daje
-# wyjście z tests/expected (bez linii "Piwo dla Pana"). Lista rośnie razem z ferdek0.
+# ferdek0 (kompilator Ferdka w Ferdku, ARM64 macOS). Bootstrap: interpreter kompiluje ferdek0 do f0, f0 kompiluje
+# ferdek0 do f1, f1 do f2 - asembler f1 i f2 musi być identyczny (punkt stały). Testy kompiluje natywny f2;
+# programy muszą dać wyjście z tests/expected (bez linii "Piwo dla Pana"). Lista rośnie razem z ferdek0.
 FERDEK0_TESTS = $(addprefix examples/,hello fizzbuzz operations simple_compile bubble_sort selection_sort) \
 	$(addprefix tests/integration/features/,else_if logic polskie_nazwy scopes test_interpreter variables \
-	  arrays co_to_je functions logika_leniwa print array_literals szafka_duza szafka_literal) \
-	$(addprefix tests/integration/stdlib/,test_dodaj_inline test_szafka)
-test-ferdek0: build
+	  arrays co_to_je functions logika_leniwa print array_literals szafka_duza szafka_literal conditional \
+	  petla_lokalna puste_linie) \
+	$(addprefix tests/integration/stdlib/,test_dodaj_inline test_szafka test_wersalka)
+F0 = _build/ferdek0
+ferdek0-bootstrap: build
 	@if [ "$$(uname -s)-$$(uname -m)" != "Darwin-arm64" ]; then echo "--- ferdek0: tylko macOS ARM64, pomijam"; exit 0; fi; \
+	mkdir -p $(F0) && \
+	$(FERDEK) ferdek0/ferdek0.ferdek ferdek0/ferdek0.ferdek $(F0)/f0 && \
+	$(F0)/f0 ferdek0/ferdek0.ferdek $(F0)/f1 && \
+	$(F0)/f1 ferdek0/ferdek0.ferdek $(F0)/f2 && \
+	cmp $(F0)/f1.s $(F0)/f2.s && echo "--- ferdek0: bootstrap OK (f1 = f2)"
+test-ferdek0: ferdek0-bootstrap
+	@if [ "$$(uname -s)-$$(uname -m)" != "Darwin-arm64" ]; then exit 0; fi; \
 	fail=0; for t in $(FERDEK0_TESTS); do \
 	  printf -- "--- [ferdek0] %s: " $$t; $(oczekiwane) \
-	  if ! $(FERDEK) ferdek0/ferdek0.ferdek $$t.ferdek _build/ferdek0_t > _build/ferdek0_t.log 2>&1; then \
-	    echo "FAIL (kompilacja)"; tail -3 _build/ferdek0_t.log; fail=$$((fail+1)); \
-	  else _build/ferdek0_t > _build/ferdek0_t.out 2>&1 < /dev/null; \
-	    if ! grep -v "Piwo dla Pana" $$exp | diff -u - _build/ferdek0_t.out > _build/ferdek0_t.diff; then \
-	      echo "FAIL (inne wyjście)"; head -20 _build/ferdek0_t.diff; fail=$$((fail+1)); else echo OK; fi; fi; \
+	  if ! $(F0)/f2 $$t.ferdek $(F0)/t > $(F0)/t.log 2>&1; then \
+	    echo "FAIL (kompilacja)"; tail -3 $(F0)/t.log; fail=$$((fail+1)); \
+	  else $(F0)/t > $(F0)/t.out 2>&1 < /dev/null; \
+	    if ! grep -v "Piwo dla Pana" $$exp | diff -u - $(F0)/t.out > $(F0)/t.diff; then \
+	      echo "FAIL (inne wyjście)"; head -20 $(F0)/t.diff; fail=$$((fail+1)); else echo OK; fi; fi; \
 	done; [ $$fail -eq 0 ] || { echo "Padło testów ferdek0: $$fail"; exit 1; }
 
 # Testy jednostkowe
