@@ -271,7 +271,7 @@ Przykładowe programy: katalog [`examples/`](../examples).
 | `OTWÓRZ KIBEL DO ZAPISU(ścieżka)` | Otwórz plik do zapisu |
 | `ZAMKNIJ KIBEL(uchwyt)` | Zamknij plik |
 | `SPUŚĆ WODĘ(uchwyt, dane)` | Zapisz do pliku |
-| `WYPOMPUJ(uchwyt)` | Przeczytaj cały plik |
+| `WYPOMPUJ(uchwyt)` | Przeczytaj cały plik jako tablicę linii (sklejasz POSKŁADAJ KANAPĘ(linie, "\n")) |
 | `CZY KIBEL ZAJĘTY(ścieżka)` | Czy plik istnieje |
 | `ZRÓB KIBEL(ścieżka)` | Utwórz katalog |
 | `WYWAL KIBEL(ścieżka)` | Usuń katalog |

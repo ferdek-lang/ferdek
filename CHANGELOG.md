@@ -38,6 +38,10 @@
   are padded in binary files) and `BAJTY Z KANAPY(tekst)` gives the UTF-8 bytes of a text.
 - New stdlib module `KLAMOTY/PIWNICA_3D` holds the whole DOOM engine and game (`GRAJ_W_PIWNICY`,
   `ZRZUT_PIWNICY`); `examples/graphics_doom.ferdek` only reads its arguments and calls it.
+- PIWNICA_3D has the DOOM menu: title screen, new game with episode and skill (things and damage follow
+  the skill), load and save in 6 slots (JSON in `~/.piwnica`, per WAD) and quit; Esc opens it and pauses
+  the game. Started with a level name, the game skips the title as before.
+- `docs/JEZYK.md`: `WYPOMPUJ` reads a file as an array of lines (the description said "the whole file").
 - PIWNICA reads levels (`MAPA_Z_PIWNICY`: vertices, lines, sides, sectors, things, segs, subsectors,
   BSP nodes), wall textures built from patches (`TEKSTURA_Z_PIWNICY`, `SPIS_TEKSTUR`) and flats
   (`PODŁOGA_Z_PIWNICY`); checked against an independent decoder on Freedoom. `examples/graphics_doom.ferdek`

@@ -2,11 +2,11 @@ CO JEST KURDE
 
 RYM CYM CYM Piwnica 3D: DOOM w Ferdku. Cały silnik i gra są w module KLAMOTY/PIWNICA_3D.
 RYM CYM CYM
-RYM CYM CYM   ferdek examples/graphics_doom.ferdek freedoom1.wad [E1M1]
+RYM CYM CYM   ferdek examples/graphics_doom.ferdek freedoom1.wad [E1M1]   (bez poziomu: ekran tytułowy i menu)
 RYM CYM CYM   ferdek examples/graphics_doom.ferdek DOOM.WAD E1M1 zrzut [x y kąt]
 RYM CYM CYM
 RYM CYM CYM Strzałki albo W/S/A/D: chodzenie i obracanie, Q/E: krok w bok, Ctrl, F albo mysz: strzał, 2-4: broń,
-RYM CYM CYM Spacja: drzwi i przełączniki, Tab: mapa z góry, Esc: koniec.
+RYM CYM CYM Spacja: drzwi i przełączniki, Tab: mapa z góry, Esc: menu (nowa gra, trudność, wczytaj, zapisz, wyjście).
 RYM CYM CYM Z trzecim argumentem program nie otwiera okna, tylko zapisuje obie klatki do zrzut_3d.ppm i zrzut_mapa.ppm
 RYM CYM CYM (z x y kąt - widok z innego miejsca niż start gracza). Poziom "" - pierwszy w pliku.
 

@@ -8,7 +8,7 @@ RYM CYM CYM   W MORDĘ JEŻA doom.GRAJ_W_PIWNICY("freedoom1.wad", "")
 RYM CYM CYM   W MORDĘ JEŻA doom.ZRZUT_PIWNICY("freedoom1.wad", "E1M1", "zrzut", W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM, 0, 0)
 RYM CYM CYM
 RYM CYM CYM Strzałki albo W/S/A/D: chodzenie i obracanie, Q/E albo przecinek/kropka: krok w bok, Ctrl, F albo mysz: strzał, 2-4: broń,
-RYM CYM CYM Spacja: drzwi i przełączniki, Tab: mapa z góry, Esc: koniec.
+RYM CYM CYM Spacja: drzwi i przełączniki, Tab: mapa z góry, Esc: menu (nowa gra, wczytaj, zapisz, wyjście).
 RYM CYM CYM
 RYM CYM CYM Jak to rysuje: drzewo BSP z pliku podaje odcinki ścian od najbliższego do najdalszego. Każdy odcinek
 RYM CYM CYM rysujemy kolumnami: kawałek sufitu, ściana z tekstury, kawałek podłogi. Kolumna zakryta pełną
@@ -546,7 +546,7 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO typ
     I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA OTWÓRZ SZAFKĘ("klatki", klatki, "obrazy", obrazy)
 DO WIDZENIA PANU
 
-RYM CYM CYM Rzeczy z poziomu "Hurt me plenty" (flaga 2), bez tych tylko dla wielu graczy (flaga 16):
+RYM CYM CYM Rzeczy z wybranego poziomu trudności (maska_trudnosci), bez tych tylko dla wielu graczy (flaga 16):
 RYM CYM CYM [x, y, wygląd (null - zebrany), sektor, cos i sin kierunku, w który patrzy, numer, typ, stan potwora albo null];
 RYM CYM CYM wygląd wczytany raz na typ
 CYCU PRZYNIEŚ NO wyglady
@@ -2038,6 +2038,10 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO ile
     NO JAK NIE JAK TAK martwy
         I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
     DO CHAŁUPY ALE JUŻ
+    RYM CYM CYM na najłatwiejszym poziomie (1) połowa obrażeń
+    NO JAK NIE JAK TAK trudnosc TO PANU SIĘ CHCE WTEDY KIEDY MNIE 1
+        O KURDE MAM POMYSŁA ile A PROSZĘ BARDZO ile MUSZĘ DO SRACZA 2 NO I GITARA
+    DO CHAŁUPY ALE JUŻ
     CYCU PRZYNIEŚ NO oslona
     TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA MNIEJSZA ZE SKRZYNEK(pancerz, ile MUSZĘ DO SRACZA 3)
     O KURDE MAM POMYSŁA pancerz A PROSZĘ BARDZO pancerz PASZOŁ WON oslona NO I GITARA
@@ -2378,6 +2382,329 @@ NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
     I JA INFORMUJĘ ŻE WYCHODZĘ wynik
 DO WIDZENIA PANU
 
+RYM CYM CYM ============================================
+RYM CYM CYM Menu, poziom trudności, zapis i odczyt gry
+RYM CYM CYM ============================================
+
+RYM CYM CYM Trudność 1-5 jak w DOOM-ie (I'm too young to die ... Nightmare!). Na 1 obrażenia gracza są o połowę mniejsze
+CYCU PRZYNIEŚ NO trudnosc
+TO NIE SĄ TANIE RZECZY 3
+
+RYM CYM CYM Flaga rzeczy dla tej trudności: 1 - łatwe (1-2), 2 - średnie (3), 4 - trudne (4-5)
+ALE WIE PAN JA ZASADNICZO maska_trudnosci
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    I JA INFORMUJĘ ŻE WYCHODZĘ NO JAK NIE JAK TAK trudnosc ŁYSA PAŁA 3 A PROSZĘ BARDZO 1 A DUPA TAM NO JAK NIE JAK TAK trudnosc TO PANU SIĘ CHCE WTEDY KIEDY MNIE 3 A PROSZĘ BARDZO 2 A DUPA TAM 4
+DO WIDZENIA PANU
+
+RYM CYM CYM ---- Zapis gry: plik JSON w ~/.piwnica, osobno dla każdego WAD-a ----
+
+ALE WIE PAN JA ZASADNICZO plik_zapisu
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO slot
+    CYCU PRZYNIEŚ NO dom
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA CO MÓWI SĄSIAD("HOME")
+    CYCU PRZYNIEŚ NO katalog
+    TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK dom TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM A PROSZĘ BARDZO ".piwnica" A DUPA TAM dom BABKA DAWAJ RENTĘ "/.piwnica"
+    NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA CZY KIBEL ZAJĘTY(katalog)
+        W MORDĘ JEŻA ZRÓB KIBEL(katalog)
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ POWIEM PANU TAK "{katalog}/zapis{slot}_{W MORDĘ JEŻA ILE NA WERSALCE(wad.wpisy)}.json"
+DO WIDZENIA PANU
+
+RYM CYM CYM Cały stan gry jako szafka (liczby, teksty, tablice - do JSON-a)
+ALE WIE PAN JA ZASADNICZO stan_gry
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    CYCU PRZYNIEŚ NO sektory, strony, linie, stany_rzeczy
+    TO NIE SĄ TANIE RZECZY [[], [], [], []]
+    KRĘCI CEMENT BETONIARA s Z mapa.sektory
+        O KURDE MAM POMYSŁA sektory A PROSZĘ BARDZO W MORDĘ JEŻA POŁÓŻ NA WERSALCE(sektory, [s.podloga, s.sufit, s.podloga_tekstura, s.swiatlo, s.specjalny]) NO I GITARA
+    A ROBIĆ NI MA KOMU
+    KRĘCI CEMENT BETONIARA s Z mapa.strony
+        O KURDE MAM POMYSŁA strony A PROSZĘ BARDZO W MORDĘ JEŻA POŁÓŻ NA WERSALCE(strony, [s.gora, s.dol, s.srodek]) NO I GITARA
+    A ROBIĆ NI MA KOMU
+    KRĘCI CEMENT BETONIARA l Z mapa.linie
+        O KURDE MAM POMYSŁA linie A PROSZĘ BARDZO W MORDĘ JEŻA POŁÓŻ NA WERSALCE(linie, l.specjalna) NO I GITARA
+    A ROBIĆ NI MA KOMU
+    KRĘCI CEMENT BETONIARA rz Z rzeczy
+        CYCU PRZYNIEŚ NO st
+        TO NIE SĄ TANIE RZECZY rz[8]
+        O KURDE MAM POMYSŁA stany_rzeczy A PROSZĘ BARDZO W MORDĘ JEŻA POŁÓŻ NA WERSALCE(stany_rzeczy, [rz[0], rz[1], rz[3], rz[4], rz[5], rz[2] TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM, NO JAK NIE JAK TAK st TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM A PROSZĘ BARDZO 0 A DUPA TAM st.zycie, NO JAK NIE JAK TAK st TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM A PROSZĘ BARDZO "" A DUPA TAM st.stan]) NO I GITARA
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA OTWÓRZ SZAFKĘ("mapa", nazwa_mapy, "trudnosc", trudnosc, "gracz", [px, py, kat, zdrowie, pancerz, naboje, loski, bron], "bronie", bronie, "klucze", klucze, "sektory", sektory, "swiatlo_bazowe", swiatlo_bazowe, "strony", strony, "linie", linie, "rzeczy", stany_rzeczy, "ruchy", ruchy, "sekrety", [sekretow, znalezionych])
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO zapisz_gre
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO slot
+    CYCU PRZYNIEŚ NO plik
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWORZ(W MORDĘ JEŻA plik_zapisu(slot), "wb")
+    W MORDĘ JEŻA PISZ(plik, W MORDĘ JEŻA ZAPAKUJ DO SŁOIKA(W MORDĘ JEŻA stan_gry()))
+    W MORDĘ JEŻA ZAMKNIJ(plik)
+    W MORDĘ JEŻA powiedz("GRA ZAPISANA")
+DO WIDZENIA PANU
+
+RYM CYM CYM Zapis ze slotu jako szafka albo null, gdy go nie ma (albo jest uszkodzony)
+ALE WIE PAN JA ZASADNICZO odczytaj_zapis
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO slot
+    CYCU PRZYNIEŚ NO sciezka
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA plik_zapisu(slot)
+    NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA CZY KIBEL ZAJĘTY(sciezka)
+        I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+    DO CHAŁUPY ALE JUŻ
+    HELENA MUSZĘ CI COŚ POWIEDZIEĆ
+        CYCU PRZYNIEŚ NO plik
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWÓRZ KIBEL(sciezka)
+        RYM CYM CYM WYPOMPUJ daje tablicę linii
+        CYCU PRZYNIEŚ NO tekst
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA POSKŁADAJ KANAPĘ(W MORDĘ JEŻA WYPOMPUJ(plik), "\n")
+        W MORDĘ JEŻA ZAMKNIJ KIBEL(plik)
+        I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA WYJMIJ ZE SŁOIKA(tekst)
+    HELENA MAM ZAWAŁ blad
+        I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+    DO CHAŁUPY ALE JUŻ
+DO WIDZENIA PANU
+
+RYM CYM CYM Wczytanie stanu: poziom od nowa, potem wszystko, co się zmieniło
+ALE WIE PAN JA ZASADNICZO wczytaj_gre
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO z
+    O KURDE MAM POMYSŁA trudnosc A PROSZĘ BARDZO z.trudnosc NO I GITARA
+    W MORDĘ JEŻA wczytaj_poziom(z.mapa)
+    CYCU PRZYNIEŚ NO g
+    TO NIE SĄ TANIE RZECZY z.gracz
+    O KURDE MAM POMYSŁA px A PROSZĘ BARDZO g[0] NO I GITARA
+    O KURDE MAM POMYSŁA py A PROSZĘ BARDZO g[1] NO I GITARA
+    O KURDE MAM POMYSŁA kat A PROSZĘ BARDZO g[2] NO I GITARA
+    O KURDE MAM POMYSŁA zdrowie A PROSZĘ BARDZO g[3] NO I GITARA
+    O KURDE MAM POMYSŁA pancerz A PROSZĘ BARDZO g[4] NO I GITARA
+    O KURDE MAM POMYSŁA naboje A PROSZĘ BARDZO g[5] NO I GITARA
+    O KURDE MAM POMYSŁA loski A PROSZĘ BARDZO g[6] NO I GITARA
+    O KURDE MAM POMYSŁA bron A PROSZĘ BARDZO g[7] NO I GITARA
+    O KURDE MAM POMYSŁA bronie A PROSZĘ BARDZO z.bronie NO I GITARA
+    O KURDE MAM POMYSŁA klucze A PROSZĘ BARDZO z.klucze NO I GITARA
+    O KURDE MAM POMYSŁA martwy A PROSZĘ BARDZO GÓWNO PRAWDA NO I GITARA
+    KRĘCI CEMENT BETONIARA i, s Z z.sektory
+        CYCU PRZYNIEŚ NO sektor
+        TO NIE SĄ TANIE RZECZY mapa.sektory[i]
+        O KURDE MAM POMYSŁA sektor.podloga A PROSZĘ BARDZO s[0] NO I GITARA
+        O KURDE MAM POMYSŁA sektor.sufit A PROSZĘ BARDZO s[1] NO I GITARA
+        O KURDE MAM POMYSŁA sektor.podloga_tekstura A PROSZĘ BARDZO s[2] NO I GITARA
+        O KURDE MAM POMYSŁA sektor.swiatlo A PROSZĘ BARDZO s[3] NO I GITARA
+        O KURDE MAM POMYSŁA sektor.specjalny A PROSZĘ BARDZO s[4] NO I GITARA
+    A ROBIĆ NI MA KOMU
+    O KURDE MAM POMYSŁA swiatlo_bazowe A PROSZĘ BARDZO z.swiatlo_bazowe NO I GITARA
+    KRĘCI CEMENT BETONIARA i, s Z z.strony
+        CYCU PRZYNIEŚ NO strona
+        TO NIE SĄ TANIE RZECZY mapa.strony[i]
+        O KURDE MAM POMYSŁA strona.gora A PROSZĘ BARDZO s[0] NO I GITARA
+        O KURDE MAM POMYSŁA strona.dol A PROSZĘ BARDZO s[1] NO I GITARA
+        O KURDE MAM POMYSŁA strona.srodek A PROSZĘ BARDZO s[2] NO I GITARA
+    A ROBIĆ NI MA KOMU
+    KRĘCI CEMENT BETONIARA i, sp Z z.linie
+        O KURDE MAM POMYSŁA mapa.linie[i]["specjalna"] A PROSZĘ BARDZO sp NO I GITARA
+    A ROBIĆ NI MA KOMU
+    RYM CYM CYM rzeczy: miejsce, kierunek, zebrane, życie i stan potwora (martwy leży od razu na ostatniej klatce)
+    KRĘCI CEMENT BETONIARA i, r Z z.rzeczy
+        NO JAK NIE JAK TAK i ŁYSA PAŁA W MORDĘ JEŻA ILE NA WERSALCE(rzeczy)
+            CYCU PRZYNIEŚ NO rz
+            TO NIE SĄ TANIE RZECZY rzeczy[i]
+            O KURDE MAM POMYSŁA rz[0] A PROSZĘ BARDZO r[0] NO I GITARA
+            O KURDE MAM POMYSŁA rz[1] A PROSZĘ BARDZO r[1] NO I GITARA
+            O KURDE MAM POMYSŁA rz[3] A PROSZĘ BARDZO r[2] NO I GITARA
+            O KURDE MAM POMYSŁA rz[4] A PROSZĘ BARDZO r[3] NO I GITARA
+            O KURDE MAM POMYSŁA rz[5] A PROSZĘ BARDZO r[4] NO I GITARA
+            NO JAK NIE JAK TAK r[5]
+                O KURDE MAM POMYSŁA rz[2] A PROSZĘ BARDZO W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM NO I GITARA
+            DO CHAŁUPY ALE JUŻ
+            NO JAK NIE JAK TAK rz[8] PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+                CYCU PRZYNIEŚ NO st
+                TO NIE SĄ TANIE RZECZY rz[8]
+                O KURDE MAM POMYSŁA st.zycie A PROSZĘ BARDZO r[6] NO I GITARA
+                O KURDE MAM POMYSŁA st.stan A PROSZĘ BARDZO r[7] NO I GITARA
+                O KURDE MAM POMYSŁA st.od A PROSZĘ BARDZO czas PASZOŁ WON 100000 NO I GITARA
+                NO JAK NIE JAK TAK r[7] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "martwy"
+                    O KURDE MAM POMYSŁA st["wybuchla"] A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+                DO CHAŁUPY ALE JUŻ
+            DO CHAŁUPY ALE JUŻ
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    RYM CYM CYM ruchy sektorów; czekające zaczynają czekać od nowa (czas zapisu nic tu nie znaczy)
+    O KURDE MAM POMYSŁA ruchy A PROSZĘ BARDZO z.ruchy NO I GITARA
+    KRĘCI CEMENT BETONIARA k, r Z ruchy
+        NO JAK NIE JAK TAK r.od_kiedy GRUBA ŚWINIA 0
+            O KURDE MAM POMYSŁA r.od_kiedy A PROSZĘ BARDZO W MORDĘ JEŻA WIĘKSZA ZE SKRZYNEK(1, czas) NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    O KURDE MAM POMYSŁA sekretow A PROSZĘ BARDZO z.sekrety[0] NO I GITARA
+    O KURDE MAM POMYSŁA znalezionych A PROSZĘ BARDZO z.sekrety[1] NO I GITARA
+    W MORDĘ JEŻA powiedz("GRA WCZYTANA")
+DO WIDZENIA PANU
+
+RYM CYM CYM ---- Menu jak w DOOM-ie: obrazki z WAD-a, czaszka jako kursor ----
+CYCU PRZYNIEŚ NO menu_otwarte, menu_ekran, menu_kursor, gra_trwa, epizod, koniec_gry
+TO NIE SĄ TANIE RZECZY [GÓWNO PRAWDA, "glowne", 0, GÓWNO PRAWDA, 1, GÓWNO PRAWDA]
+
+RYM CYM CYM Epizody w pliku (E1..E4); DOOM II nie ma epizodów - pusta lista
+ALE WIE PAN JA ZASADNICZO epizody
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    CYCU PRZYNIEŚ NO wynik
+    TO NIE SĄ TANIE RZECZY []
+    KRĘCI CEMENT BETONIARA e OD 1 DO 4
+        NO JAK NIE JAK TAK W MORDĘ JEŻA CZY_W_PIWNICY(wad, POWIEM PANU TAK "E{e}M1") PIWO I TELEWIZOR W MORDĘ JEŻA CZY_W_PIWNICY(wad, POWIEM PANU TAK "M_EPI{e}")
+            O KURDE MAM POMYSŁA wynik A PROSZĘ BARDZO W MORDĘ JEŻA POŁÓŻ NA WERSALCE(wynik, e) NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ wynik
+DO WIDZENIA PANU
+
+RYM CYM CYM Pozycje menu bieżącego ekranu: obrazki (albo napisy slotów)
+ALE WIE PAN JA ZASADNICZO pozycje_menu
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    CO TO JE menu_ekran
+        JAK JE "glowne"
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["M_NGAME", "M_LOADG", "M_SAVEG", "M_QUITG"]
+        JAK JE "epizod"
+            CYCU PRZYNIEŚ NO wynik
+            TO NIE SĄ TANIE RZECZY []
+            KRĘCI CEMENT BETONIARA e Z W MORDĘ JEŻA epizody()
+                O KURDE MAM POMYSŁA wynik A PROSZĘ BARDZO W MORDĘ JEŻA POŁÓŻ NA WERSALCE(wynik, POWIEM PANU TAK "M_EPI{e}") NO I GITARA
+            A ROBIĆ NI MA KOMU
+            I JA INFORMUJĘ ŻE WYCHODZĘ wynik
+        JAK JE "trudnosc"
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["M_JKILL", "M_ROUGH", "M_HURT", "M_ULTRA", "M_NMARE"]
+    KONIEC GADANIA
+    RYM CYM CYM wczytaj / zapisz: 6 slotów
+    I JA INFORMUJĘ ŻE WYCHODZĘ [0, 1, 2, 3, 4, 5]
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO otworz_menu
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO ekran, kursor
+    O KURDE MAM POMYSŁA menu_otwarte A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+    O KURDE MAM POMYSŁA menu_ekran A PROSZĘ BARDZO ekran NO I GITARA
+    O KURDE MAM POMYSŁA menu_kursor A PROSZĘ BARDZO kursor NO I GITARA
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO nowa_gra
+    W MORDĘ JEŻA nowy_gracz()
+    W MORDĘ JEŻA wczytaj_poziom(NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(W MORDĘ JEŻA epizody()) GRUBA ŚWINIA 0 A PROSZĘ BARDZO POWIEM PANU TAK "E{epizod}M1" A DUPA TAM "MAP01")
+    O KURDE MAM POMYSŁA gra_trwa A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+    O KURDE MAM POMYSŁA menu_otwarte A PROSZĘ BARDZO GÓWNO PRAWDA NO I GITARA
+    W MORDĘ JEŻA powiedz(nazwa_mapy)
+DO WIDZENIA PANU
+
+RYM CYM CYM Klawisz w menu: strzałki - wybór, Enter - dalej, Esc - wstecz (albo powrót do gry)
+ALE WIE PAN JA ZASADNICZO menu_klawisz
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO kod
+    CYCU PRZYNIEŚ NO ile
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ILE NA WERSALCE(W MORDĘ JEŻA pozycje_menu())
+    CO TO JE kod
+        JAK JE 65362, 119
+            O KURDE MAM POMYSŁA menu_kursor A PROSZĘ BARDZO (menu_kursor BABKA DAWAJ RENTĘ ile PASZOŁ WON 1) PROSZĘ MNIE NATYCHMIAST OPUŚCIĆ ile NO I GITARA
+            W MORDĘ JEŻA dzwiek("DSPSTOP", 0.5)
+        JAK JE 65364, 115
+            O KURDE MAM POMYSŁA menu_kursor A PROSZĘ BARDZO (menu_kursor BABKA DAWAJ RENTĘ 1) PROSZĘ MNIE NATYCHMIAST OPUŚCIĆ ile NO I GITARA
+            W MORDĘ JEŻA dzwiek("DSPSTOP", 0.5)
+        JAK JE 65307
+            NO JAK NIE JAK TAK menu_ekran PAN TU NIE MIESZKASZ "glowne"
+                W MORDĘ JEŻA otworz_menu("glowne", 0)
+            AAA TO ZMIENIA POSTAĆ RZECZY gra_trwa
+                O KURDE MAM POMYSŁA menu_otwarte A PROSZĘ BARDZO GÓWNO PRAWDA NO I GITARA
+            DO CHAŁUPY ALE JUŻ
+            W MORDĘ JEŻA dzwiek("DSSWTCHX", 0.5)
+        JAK JE 65293, 32
+            W MORDĘ JEŻA dzwiek("DSPISTOL", 0.5)
+            CO TO JE menu_ekran
+                JAK JE "glowne"
+                    CO TO JE menu_kursor
+                        JAK JE 0
+                            NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(W MORDĘ JEŻA epizody()) GRUBA ŚWINIA 1
+                                W MORDĘ JEŻA otworz_menu("epizod", 0)
+                            A DUPA TAM
+                                O KURDE MAM POMYSŁA epizod A PROSZĘ BARDZO 1 NO I GITARA
+                                W MORDĘ JEŻA otworz_menu("trudnosc", 2)
+                            DO CHAŁUPY ALE JUŻ
+                        JAK JE 1
+                            W MORDĘ JEŻA otworz_menu("wczytaj", 0)
+                        JAK JE 2
+                            NO JAK NIE JAK TAK gra_trwa PIWO I TELEWIZOR TAK BYĆ NIE BĘDZIE martwy
+                                W MORDĘ JEŻA otworz_menu("zapisz", 0)
+                            DO CHAŁUPY ALE JUŻ
+                        JAK JE 3
+                            O KURDE MAM POMYSŁA koniec_gry A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+                    KONIEC GADANIA
+                JAK JE "epizod"
+                    CYCU PRZYNIEŚ NO lista
+                    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA epizody()
+                    O KURDE MAM POMYSŁA epizod A PROSZĘ BARDZO lista[menu_kursor] NO I GITARA
+                    W MORDĘ JEŻA otworz_menu("trudnosc", 2)
+                JAK JE "trudnosc"
+                    O KURDE MAM POMYSŁA trudnosc A PROSZĘ BARDZO menu_kursor BABKA DAWAJ RENTĘ 1 NO I GITARA
+                    W MORDĘ JEŻA nowa_gra()
+                JAK JE "wczytaj"
+                    CYCU PRZYNIEŚ NO z
+                    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA odczytaj_zapis(menu_kursor)
+                    NO JAK NIE JAK TAK z PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+                        W MORDĘ JEŻA wczytaj_gre(z)
+                        O KURDE MAM POMYSŁA gra_trwa A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+                        O KURDE MAM POMYSŁA menu_otwarte A PROSZĘ BARDZO GÓWNO PRAWDA NO I GITARA
+                    DO CHAŁUPY ALE JUŻ
+                JAK JE "zapisz"
+                    W MORDĘ JEŻA zapisz_gre(menu_kursor)
+                    O KURDE MAM POMYSŁA menu_otwarte A PROSZĘ BARDZO GÓWNO PRAWDA NO I GITARA
+            KONIEC GADANIA
+    KONIEC GADANIA
+DO WIDZENIA PANU
+
+RYM CYM CYM Opis slotu: "E1M3  75%" albo "PUSTY"
+ALE WIE PAN JA ZASADNICZO opis_slotu
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO slot
+    CYCU PRZYNIEŚ NO z
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA odczytaj_zapis(slot)
+    I JA INFORMUJĘ ŻE WYCHODZĘ NO JAK NIE JAK TAK z TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM A PROSZĘ BARDZO "PUSTY" A DUPA TAM POWIEM PANU TAK "{z.mapa}   ZDROWIE {z.gracz[3]}%"
+DO WIDZENIA PANU
+
+RYM CYM CYM Menu na ekranie (na grze albo na obrazku tytułowym); pozycje jak w DOOM-ie
+ALE WIE PAN JA ZASADNICZO rysuj_menu
+    CYCU PRZYNIEŚ NO brak
+    TO NIE SĄ TANIE RZECZY W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+    CYCU PRZYNIEŚ NO x, y
+    TO NIE SĄ TANIE RZECZY [97, 64]
+    CO TO JE menu_ekran
+        JAK JE "glowne"
+            W MORDĘ JEŻA naklej(W MORDĘ JEŻA obr("M_DOOM"), 94, 2, EKRAN_WYS, brak)
+        JAK JE "epizod"
+            W MORDĘ JEŻA naklej(W MORDĘ JEŻA obr("M_EPISOD"), 54, 38, EKRAN_WYS, brak)
+            O KURDE MAM POMYSŁA x A PROSZĘ BARDZO 48 NO I GITARA
+            O KURDE MAM POMYSŁA y A PROSZĘ BARDZO 63 NO I GITARA
+        JAK JE "trudnosc"
+            W MORDĘ JEŻA naklej(W MORDĘ JEŻA obr("M_NEWG"), 96, 14, EKRAN_WYS, brak)
+            W MORDĘ JEŻA naklej(W MORDĘ JEŻA obr("M_SKILL"), 54, 38, EKRAN_WYS, brak)
+            O KURDE MAM POMYSŁA x A PROSZĘ BARDZO 48 NO I GITARA
+            O KURDE MAM POMYSŁA y A PROSZĘ BARDZO 63 NO I GITARA
+        JAK JE "wczytaj", "zapisz"
+            W MORDĘ JEŻA naklej(W MORDĘ JEŻA obr(NO JAK NIE JAK TAK menu_ekran TO PANU SIĘ CHCE WTEDY KIEDY MNIE "wczytaj" A PROSZĘ BARDZO "M_LOADG" A DUPA TAM "M_SAVEG"), 72, 28, EKRAN_WYS, brak)
+            O KURDE MAM POMYSŁA x A PROSZĘ BARDZO 80 NO I GITARA
+            O KURDE MAM POMYSŁA y A PROSZĘ BARDZO 54 NO I GITARA
+    KONIEC GADANIA
+    KRĘCI CEMENT BETONIARA i, p Z W MORDĘ JEŻA pozycje_menu()
+        CYCU PRZYNIEŚ NO yy
+        TO NIE SĄ TANIE RZECZY y BABKA DAWAJ RENTĘ i ROZDUPCĘ BANK 16
+        NO JAK NIE JAK TAK menu_ekran TO PANU SIĘ CHCE WTEDY KIEDY MNIE "wczytaj" ALBO JUTRO U ADWOKATA menu_ekran TO PANU SIĘ CHCE WTEDY KIEDY MNIE "zapisz"
+            RYM CYM CYM ramka slotu: lewy brzeg, 24 kawałki środka, prawy brzeg
+            W MORDĘ JEŻA naklej(W MORDĘ JEŻA obr("M_LSLEFT"), x PASZOŁ WON 8, yy BABKA DAWAJ RENTĘ 7, EKRAN_WYS, brak)
+            KRĘCI CEMENT BETONIARA k OD 0 DO 23
+                W MORDĘ JEŻA naklej(W MORDĘ JEŻA obr("M_LSCNTR"), x BABKA DAWAJ RENTĘ k ROZDUPCĘ BANK 8, yy BABKA DAWAJ RENTĘ 7, EKRAN_WYS, brak)
+            A ROBIĆ NI MA KOMU
+            W MORDĘ JEŻA naklej(W MORDĘ JEŻA obr("M_LSRGHT"), x BABKA DAWAJ RENTĘ 192, yy BABKA DAWAJ RENTĘ 7, EKRAN_WYS, brak)
+            W MORDĘ JEŻA napis(W MORDĘ JEŻA opis_slotu(p), x, yy)
+        A DUPA TAM
+            W MORDĘ JEŻA naklej(W MORDĘ JEŻA obr(p), x, yy, EKRAN_WYS, brak)
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    RYM CYM CYM czaszka mruga co 0,23 s
+    W MORDĘ JEŻA naklej(W MORDĘ JEŻA obr(NO JAK NIE JAK TAK (W MORDĘ JEŻA ZRÓB DŁUGI(czas MUSZĘ DO SRACZA 230) PROSZĘ MNIE NATYCHMIAST OPUŚCIĆ 2) TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0 A PROSZĘ BARDZO "M_SKULL1" A DUPA TAM "M_SKULL2"), x PASZOŁ WON 32, y PASZOŁ WON 5 BABKA DAWAJ RENTĘ menu_kursor ROZDUPCĘ BANK 16, EKRAN_WYS, brak)
+DO WIDZENIA PANU
+
 RYM CYM CYM Następny poziom: E1M3 -> E1M4, MAP07 -> MAP08; po E?M8 nie ma następnego ("")
 ALE WIE PAN JA ZASADNICZO nastepna_mapa
 NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
@@ -2502,7 +2829,7 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO nazwa
 
     O KURDE MAM POMYSŁA rzeczy A PROSZĘ BARDZO [] NO I GITARA
     KRĘCI CEMENT BETONIARA numer, r Z mapa.rzeczy
-        NO JAK NIE JAK TAK (r.flagi WSZYSTKO MUSI BYĆ 2) GRUBA ŚWINIA 0 PIWO I TELEWIZOR (r.flagi WSZYSTKO MUSI BYĆ 16) TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0
+        NO JAK NIE JAK TAK (r.flagi WSZYSTKO MUSI BYĆ W MORDĘ JEŻA maska_trudnosci()) GRUBA ŚWINIA 0 PIWO I TELEWIZOR (r.flagi WSZYSTKO MUSI BYĆ 16) TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0
             CYCU PRZYNIEŚ NO klucz
             TO NIE SĄ TANIE RZECZY POWIEM PANU TAK "{r.typ}"
             NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA CZY W SZAFCE(wyglady, klucz)
@@ -2652,7 +2979,16 @@ RYM CYM CYM GRAJ_W_PIWNICY(ścieżka, mapa): gra w oknie; mapa "" - pierwsza w p
 ALE WIE PAN JA ZASADNICZO GRAJ_W_PIWNICY
 NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO sciezka, nazwa
     W MORDĘ JEŻA przygotuj(sciezka)
-    W MORDĘ JEŻA wczytaj_poziom(NO JAK NIE JAK TAK nazwa TO PANU SIĘ CHCE WTEDY KIEDY MNIE "" A PROSZĘ BARDZO W MORDĘ JEŻA pierwsza_mapa() A DUPA TAM nazwa)
+    O KURDE MAM POMYSŁA koniec_gry A PROSZĘ BARDZO GÓWNO PRAWDA NO I GITARA
+    RYM CYM CYM z poziomem - od razu gra; bez - obrazek tytułowy i menu
+    NO JAK NIE JAK TAK nazwa PAN TU NIE MIESZKASZ ""
+        W MORDĘ JEŻA wczytaj_poziom(nazwa)
+        O KURDE MAM POMYSŁA gra_trwa A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+        O KURDE MAM POMYSŁA menu_otwarte A PROSZĘ BARDZO GÓWNO PRAWDA NO I GITARA
+    A DUPA TAM
+        O KURDE MAM POMYSŁA gra_trwa A PROSZĘ BARDZO GÓWNO PRAWDA NO I GITARA
+        W MORDĘ JEŻA otworz_menu("glowne", 0)
+    DO CHAŁUPY ALE JUŻ
     W MORDĘ JEŻA OKNO_OTWORZ(SZER, EKRAN_WYS, "Piwnica 3D")
     RYM CYM CYM dźwięki tego WAD-a w osobnym katalogu (różne WAD-y mają różne dźwięki o tych samych nazwach)
     O KURDE MAM POMYSŁA dzwieki_katalog A PROSZĘ BARDZO POWIEM PANU TAK "/tmp/piwnica_dzwieki_{W MORDĘ JEŻA ILE NA WERSALCE(wad.wpisy)}" NO I GITARA
@@ -2668,7 +3004,9 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO sciezka, nazwa
     CYCU PRZYNIEŚ NO ostatnio, ustawiona_paleta
     TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA JEST TRZECIA W NOCY(), 0]
     O KURDE MAM POMYSŁA czas A PROSZĘ BARDZO ostatnio NO I GITARA
-    W MORDĘ JEŻA powiedz(nazwa_mapy)
+    NO JAK NIE JAK TAK gra_trwa
+        W MORDĘ JEŻA powiedz(nazwa_mapy)
+    DO CHAŁUPY ALE JUŻ
 
     RYM CYM CYM Najwyżej milion obiegów, żeby program sam się kiedyś skończył
     KRĘCI CEMENT BETONIARA obieg OD 1 DO 1000000
@@ -2677,7 +3015,12 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO sciezka, nazwa
         CHLUŚNIEM BO UŚNIEM z[0] GRUBA ŚWINIA 0
             CYCU PRZYNIEŚ NO ile
             TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK z[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE 1 A PROSZĘ BARDZO 1 A DUPA TAM 0
-            NO JAK NIE JAK TAK z[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE 3
+            NO JAK NIE JAK TAK menu_otwarte
+                RYM CYM CYM w menu gra stoi; klawisze idą do menu
+                NO JAK NIE JAK TAK z[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE 1
+                    W MORDĘ JEŻA menu_klawisz(z[1])
+                DO CHAŁUPY ALE JUŻ
+            AAA TO ZMIENIA POSTAĆ RZECZY z[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE 3
                 W MORDĘ JEŻA strzel()
             AAA TO ZMIENIA POSTAĆ RZECZY z[0] ŁYSA PAŁA 3
                 CO TO JE z[1]
@@ -2716,12 +3059,18 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO sciezka, nazwa
                             DO CHAŁUPY ALE JUŻ
                         DO CHAŁUPY ALE JUŻ
                     JAK JE 65307
-                        O KURDE MAM POMYSŁA gramy A PROSZĘ BARDZO GÓWNO PRAWDA NO I GITARA
+                        NO JAK NIE JAK TAK ile TO PANU SIĘ CHCE WTEDY KIEDY MNIE 1
+                            W MORDĘ JEŻA otworz_menu("glowne", 0)
+                            O KURDE MAM POMYSŁA krok A PROSZĘ BARDZO 0 NO I GITARA
+                            O KURDE MAM POMYSŁA obrot A PROSZĘ BARDZO 0 NO I GITARA
+                            O KURDE MAM POMYSŁA bokiem A PROSZĘ BARDZO 0 NO I GITARA
+                            O KURDE MAM POMYSŁA ogien A PROSZĘ BARDZO GÓWNO PRAWDA NO I GITARA
+                        DO CHAŁUPY ALE JUŻ
                 KONIEC GADANIA
             DO CHAŁUPY ALE JUŻ
             O KURDE MAM POMYSŁA z A PROSZĘ BARDZO W MORDĘ JEŻA ZDARZENIE_CZEKAJ() NO I GITARA
         A ROBIĆ NI MA KOMU
-        NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE gramy
+        NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE gramy ALBO JUTRO U ADWOKATA koniec_gry
             A POCAŁUJCIE MNIE WSZYSCY W DUPĘ
         DO CHAŁUPY ALE JUŻ
 
@@ -2732,6 +3081,24 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO sciezka, nazwa
         TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA MNIEJSZA ZE SKRZYNEK(100, teraz PASZOŁ WON ostatnio)
         O KURDE MAM POMYSŁA ostatnio A PROSZĘ BARDZO teraz NO I GITARA
         O KURDE MAM POMYSŁA czas A PROSZĘ BARDZO teraz NO I GITARA
+        RYM CYM CYM menu albo ekran tytułowy - gra stoi, tylko rysujemy
+        NO JAK NIE JAK TAK menu_otwarte ALBO JUTRO U ADWOKATA TAK BYĆ NIE BĘDZIE gra_trwa
+            NO JAK NIE JAK TAK gra_trwa
+                W MORDĘ JEŻA klatka(z_gory)
+            A DUPA TAM
+                W MORDĘ JEŻA naklej(W MORDĘ JEŻA obr("TITLEPIC"), 0, 0, EKRAN_WYS, W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM)
+            DO CHAŁUPY ALE JUŻ
+            NO JAK NIE JAK TAK menu_otwarte
+                W MORDĘ JEŻA rysuj_menu()
+            DO CHAŁUPY ALE JUŻ
+            NO JAK NIE JAK TAK ustawiona_paleta PAN TU NIE MIESZKASZ 0
+                W MORDĘ JEŻA PALETA_USTAW(palety[0])
+                O KURDE MAM POMYSŁA ustawiona_paleta A PROSZĘ BARDZO 0 NO I GITARA
+            DO CHAŁUPY ALE JUŻ
+            W MORDĘ JEŻA pokaz()
+            W MORDĘ JEŻA TRZEBA SPAĆ(20)
+            AKUKARACZA
+        DO CHAŁUPY ALE JUŻ
         W MORDĘ JEŻA ruchy_krok(teraz, dt)
         W MORDĘ JEŻA sektory_krok(teraz, dt)
         W MORDĘ JEŻA potwory_krok(dt)
@@ -2776,7 +3143,9 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO sciezka, nazwa
                 W MORDĘ JEŻA powiedz(nast)
             A DUPA TAM
                 PANIE SENSACJA REWELACJA POWIEM PANU TAK "Koniec poziomu {nazwa_mapy} - to był ostatni!"
-                A POCAŁUJCIE MNIE WSZYSCY W DUPĘ
+                O KURDE MAM POMYSŁA gra_trwa A PROSZĘ BARDZO GÓWNO PRAWDA NO I GITARA
+                O KURDE MAM POMYSŁA koniec_poziomu A PROSZĘ BARDZO GÓWNO PRAWDA NO I GITARA
+                W MORDĘ JEŻA otworz_menu("glowne", 0)
             DO CHAŁUPY ALE JUŻ
         DO CHAŁUPY ALE JUŻ
 
