@@ -4,7 +4,7 @@ RYM CYM CYM Piwnica 3D: poziom z pliku WAD (DOOM, Freedoom) oglądany z oczu gra
 RYM CYM CYM
 RYM CYM CYM   ferdek examples/graphics_doom.ferdek freedoom1.wad [E1M1] [zrzut]
 RYM CYM CYM
-RYM CYM CYM Strzałki albo W/S/A/D: chodzenie i obracanie, Ctrl, F albo mysz: strzał, 2-4: broń,
+RYM CYM CYM Strzałki albo W/S/A/D: chodzenie i obracanie, Q/E albo przecinek/kropka: krok w bok, Ctrl, F albo mysz: strzał, 2-4: broń,
 RYM CYM CYM Spacja: drzwi i przełączniki, Tab: mapa z góry, Esc: koniec.
 RYM CYM CYM Z trzecim argumentem program nie otwiera okna, tylko zapisuje obie klatki do zrzut_3d.ppm i zrzut_mapa.ppm
 RYM CYM CYM (... zrzut x y kąt - widok z innego miejsca niż start gracza).
@@ -850,23 +850,56 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO x0, y0, x1, y1
     I JA INFORMUJĘ ŻE WYCHODZĘ wynik
 DO WIDZENIA PANU
 
-RYM CYM CYM Czy można przejść z (x0, y0) do (x1, y1), stojąc na wysokości podloga: nie przez pełną ścianę,
-RYM CYM CYM nie na stopień wyższy niż 24, nie pod sufit niższy niż 56 nad podłogą
+RYM CYM CYM Czy linia zatrzymuje kogoś stojącego na wysokości podloga: pełna ściana, linia nieprzechodnia,
+RYM CYM CYM stopień wyżej niż 24, sufit niżej niż 56 nad podłogą; potwora też linia dla potworów i uskok w dół o ponad 24
+ALE WIE PAN JA ZASADNICZO blokuje
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO l, podloga, potwor
+    NO JAK NIE JAK TAK l.lewa ŁYSA PAŁA 0 ALBO JUTRO U ADWOKATA (l.flagi WSZYSTKO MUSI BYĆ 1) GRUBA ŚWINIA 0 ALBO JUTRO U ADWOKATA (potwor PIWO I TELEWIZOR (l.flagi WSZYSTKO MUSI BYĆ 2) GRUBA ŚWINIA 0)
+        I JA INFORMUJĘ ŻE WYCHODZĘ A ŻEBYŚ PAN WIEDZIAŁ
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO s1, s2
+    TO NIE SĄ TANIE RZECZY [mapa.sektory[mapa.strony[l.prawa]["sektor"]], mapa.sektory[mapa.strony[l.lewa]["sektor"]]]
+    CYCU PRZYNIEŚ NO podl, suf
+    TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA WIĘKSZA ZE SKRZYNEK(s1.podloga, s2.podloga), W MORDĘ JEŻA MNIEJSZA ZE SKRZYNEK(s1.sufit, s2.sufit)]
+    NO JAK NIE JAK TAK podl PASZOŁ WON podloga GRUBA ŚWINIA 24 ALBO JUTRO U ADWOKATA suf PASZOŁ WON podl ŁYSA PAŁA 56
+        I JA INFORMUJĘ ŻE WYCHODZĘ A ŻEBYŚ PAN WIEDZIAŁ
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ potwor PIWO I TELEWIZOR podloga PASZOŁ WON W MORDĘ JEŻA MNIEJSZA ZE SKRZYNEK(s1.podloga, s2.podloga) GRUBA ŚWINIA 24
+DO WIDZENIA PANU
+
+RYM CYM CYM Odległość punktu (x, y) od odcinka linii l
+ALE WIE PAN JA ZASADNICZO od_linii
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO l, x, y
+    CYCU PRZYNIEŚ NO a, b
+    TO NIE SĄ TANIE RZECZY [mapa.wierzcholki[l.od], mapa.wierzcholki[l.do]]
+    CYCU PRZYNIEŚ NO ex, ey
+    TO NIE SĄ TANIE RZECZY [1.0 ROZDUPCĘ BANK (b.x PASZOŁ WON a.x), 1.0 ROZDUPCĘ BANK (b.y PASZOŁ WON a.y)]
+    CYCU PRZYNIEŚ NO t
+    TO NIE SĄ TANIE RZECZY ((x PASZOŁ WON a.x) ROZDUPCĘ BANK ex BABKA DAWAJ RENTĘ (y PASZOŁ WON a.y) ROZDUPCĘ BANK ey) MUSZĘ DO SRACZA (ex ROZDUPCĘ BANK ex BABKA DAWAJ RENTĘ ey ROZDUPCĘ BANK ey BABKA DAWAJ RENTĘ 0.0001)
+    O KURDE MAM POMYSŁA t A PROSZĘ BARDZO W MORDĘ JEŻA WIĘKSZA ZE SKRZYNEK(0.0, W MORDĘ JEŻA MNIEJSZA ZE SKRZYNEK(1.0, t)) NO I GITARA
+    CYCU PRZYNIEŚ NO dx, dy
+    TO NIE SĄ TANIE RZECZY [x PASZOŁ WON (a.x BABKA DAWAJ RENTĘ t ROZDUPCĘ BANK ex), y PASZOŁ WON (a.y BABKA DAWAJ RENTĘ t ROZDUPCĘ BANK ey)]
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA PIERWIASTEK ZE SKRZYNKI(dx ROZDUPCĘ BANK dx BABKA DAWAJ RENTĘ dy ROZDUPCĘ BANK dy)
+DO WIDZENIA PANU
+
+RYM CYM CYM Czy można przejść z (x0, y0) do (x1, y1), stojąc na wysokości podloga: nie przez linię, która
+RYM CYM CYM zatrzymuje, i nie bliżej niż 16 jednostek do niej (gracz i potwór mają swoją grubość)
 ALE WIE PAN JA ZASADNICZO przejscie
 NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
-NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO x0, y0, x1, y1, podloga
-    KRĘCI CEMENT BETONIARA i Z W MORDĘ JEŻA linie_w(x0, y0, x1, y1)
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO x0, y0, x1, y1, podloga, potwor
+    KRĘCI CEMENT BETONIARA i Z W MORDĘ JEŻA linie_w(W MORDĘ JEŻA MNIEJSZA ZE SKRZYNEK(x0, x1) PASZOŁ WON 16, W MORDĘ JEŻA MNIEJSZA ZE SKRZYNEK(y0, y1) PASZOŁ WON 16, W MORDĘ JEŻA WIĘKSZA ZE SKRZYNEK(x0, x1) BABKA DAWAJ RENTĘ 16, W MORDĘ JEŻA WIĘKSZA ZE SKRZYNEK(y0, y1) BABKA DAWAJ RENTĘ 16)
         CYCU PRZYNIEŚ NO l
         TO NIE SĄ TANIE RZECZY mapa.linie[i]
-        NO JAK NIE JAK TAK W MORDĘ JEŻA przeciecie(l, x0, y0, x1, y1) JA JESTEM PONAD TO 0
-            NO JAK NIE JAK TAK l.lewa ŁYSA PAŁA 0 ALBO JUTRO U ADWOKATA (l.flagi WSZYSTKO MUSI BYĆ 1) GRUBA ŚWINIA 0
+        NO JAK NIE JAK TAK W MORDĘ JEŻA blokuje(l, podloga, potwor)
+            NO JAK NIE JAK TAK W MORDĘ JEŻA przeciecie(l, x0, y0, x1, y1) JA JESTEM PONAD TO 0
                 I JA INFORMUJĘ ŻE WYCHODZĘ GÓWNO PRAWDA
             DO CHAŁUPY ALE JUŻ
-            CYCU PRZYNIEŚ NO s1, s2
-            TO NIE SĄ TANIE RZECZY [mapa.sektory[mapa.strony[l.prawa]["sektor"]], mapa.sektory[mapa.strony[l.lewa]["sektor"]]]
-            CYCU PRZYNIEŚ NO podl, suf
-            TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA WIĘKSZA ZE SKRZYNEK(s1.podloga, s2.podloga), W MORDĘ JEŻA MNIEJSZA ZE SKRZYNEK(s1.sufit, s2.sufit)]
-            NO JAK NIE JAK TAK podl PASZOŁ WON podloga GRUBA ŚWINIA 24 ALBO JUTRO U ADWOKATA suf PASZOŁ WON podl ŁYSA PAŁA 56
+            RYM CYM CYM za blisko - ale wolno się odsunąć, gdy ktoś już przy niej stoi
+            CYCU PRZYNIEŚ NO d1
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA od_linii(l, x1, y1)
+            NO JAK NIE JAK TAK d1 ŁYSA PAŁA 16 PIWO I TELEWIZOR d1 ŁYSA PAŁA W MORDĘ JEŻA od_linii(l, x0, y0)
                 I JA INFORMUJĘ ŻE WYCHODZĘ GÓWNO PRAWDA
             DO CHAŁUPY ALE JUŻ
         DO CHAŁUPY ALE JUŻ
@@ -896,13 +929,11 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO x0, y0, x1, y1
 DO WIDZENIA PANU
 
 RYM CYM CYM Linie, które coś robią: typ -> [jak, raz, co, szybkość w jednostkach na sekundę].
-RYM CYM CYM jak: R - Spacja przy drzwiach (rusza sektor za linią), S - przełącznik Spacją, W - przejście przez linię
-RYM CYM CYM (S i W ruszają sektory z tym samym znacznikiem co linia). raz - po pierwszym użyciu linia już nic nie robi.
-RYM CYM CYM Drzwi w kolorze otwiera karta albo czaszka tego koloru.
+RYM CYM CYM jak: R - Spacja przy drzwiach (rusza sektor za linią), S - przełącznik Spacją, W - przejście przez linię,
+RYM CYM CYM G - strzał w linię (S, W i G ruszają sektory z tym samym znacznikiem co linia).
+RYM CYM CYM raz - po pierwszym użyciu linia już nic nie robi. Drzwi w kolorze otwiera karta albo czaszka tego koloru.
 CYCU PRZYNIEŚ NO AKCJE
-TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWÓRZ SZAFKĘ("1", ["R", GÓWNO PRAWDA, "otworz_zamknij", 70], "26", ["R", GÓWNO PRAWDA, "otworz_zamknij", 70], "27", ["R", GÓWNO PRAWDA, "otworz_zamknij", 70], "28", ["R", GÓWNO PRAWDA, "otworz_zamknij", 70], "117", ["R", GÓWNO PRAWDA, "otworz_zamknij", 280], "31", ["R", A ŻEBYŚ PAN WIEDZIAŁ, "otworz", 70], "32", ["R", A ŻEBYŚ PAN WIEDZIAŁ, "otworz", 70], "33", ["R", A ŻEBYŚ PAN WIEDZIAŁ, "otworz", 70], "34", ["R", A ŻEBYŚ PAN WIEDZIAŁ, "otworz", 70], "118", ["R", A ŻEBYŚ PAN WIEDZIAŁ, "otworz", 280], "103", ["S", A ŻEBYŚ PAN WIEDZIAŁ, "otworz", 70], "29", ["S", A ŻEBYŚ PAN WIEDZIAŁ, "otworz_zamknij", 70], "61", ["S", GÓWNO PRAWDA, "otworz", 70], "63", ["S", GÓWNO PRAWDA, "otworz_zamknij", 70], "50", ["S", A ŻEBYŚ PAN WIEDZIAŁ, "zamknij", 70], "42", ["S", GÓWNO PRAWDA, "zamknij", 70], "111", ["S", A ŻEBYŚ PAN WIEDZIAŁ, "otworz_zamknij", 280], "112", ["S", A ŻEBYŚ PAN WIEDZIAŁ, "otworz", 280], "114", ["S", GÓWNO PRAWDA, "otworz_zamknij", 280], "115", ["S", GÓWNO PRAWDA, "otworz", 280], "21", ["S", A ŻEBYŚ PAN WIEDZIAŁ, "winda", 140], "62", ["S", GÓWNO PRAWDA, "winda", 140], "23", ["S", A ŻEBYŚ PAN WIEDZIAŁ, "podloga_najnizej", 35], "102", ["S", A ŻEBYŚ PAN WIEDZIAŁ, "podloga_najwyzej", 35], "70", ["S", GÓWNO PRAWDA, "podloga_najwyzej8", 140], "71", ["S", A ŻEBYŚ PAN WIEDZIAŁ, "podloga_najwyzej8", 140], "18", ["S", A ŻEBYŚ PAN WIEDZIAŁ, "podloga_wyzej", 35], "69", ["S", GÓWNO PRAWDA, "podloga_wyzej", 35], "101", ["S", A ŻEBYŚ PAN WIEDZIAŁ, "podloga_do_sufitu", 35], "11", ["S", A ŻEBYŚ PAN WIEDZIAŁ, "koniec", 0], "51", ["S", A ŻEBYŚ PAN WIEDZIAŁ, "koniec", 0], "2", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "otworz", 70], "3", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "zamknij", 70], "4", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "otworz_zamknij", 70], "86", ["W", GÓWNO PRAWDA, "otworz", 70], "75", ["W", GÓWNO PRAWDA, "zamknij", 70], "90", ["W", GÓWNO PRAWDA, "otworz_zamknij", 70], "108", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "otworz_zamknij", 280], "109", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "otworz", 280], "105", ["W", GÓWNO PRAWDA, "otworz_zamknij", 280], "106", ["W", GÓWNO PRAWDA, "otworz", 280], "10", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "winda", 140], "88", ["W", GÓWNO PRAWDA, "winda", 140], "36", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "podloga_najwyzej8", 140], "98", ["W", GÓWNO PRAWDA, "podloga_najwyzej8", 140], "38", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "podloga_najnizej", 35], "82", ["W", GÓWNO PRAWDA, "podloga_najnizej", 35], "19", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "podloga_najwyzej", 35], "5", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "podloga_do_sufitu", 35], "91", ["W", GÓWNO PRAWDA, "podloga_do_sufitu", 35], "119", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "podloga_wyzej", 35], "128", ["W", GÓWNO PRAWDA, "podloga_wyzej", 35], "52", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "koniec", 0], "124", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "koniec", 0])
-
-RYM CYM CYM Sąsiedzi każdego sektora (przez linie dwustronne)
+TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWÓRZ SZAFKĘ("1", ["R", GÓWNO PRAWDA, "otworz_zamknij", 70], "26", ["R", GÓWNO PRAWDA, "otworz_zamknij", 70], "27", ["R", GÓWNO PRAWDA, "otworz_zamknij", 70], "28", ["R", GÓWNO PRAWDA, "otworz_zamknij", 70], "117", ["R", GÓWNO PRAWDA, "otworz_zamknij", 280], "31", ["R", A ŻEBYŚ PAN WIEDZIAŁ, "otworz", 70], "32", ["R", A ŻEBYŚ PAN WIEDZIAŁ, "otworz", 70], "33", ["R", A ŻEBYŚ PAN WIEDZIAŁ, "otworz", 70], "34", ["R", A ŻEBYŚ PAN WIEDZIAŁ, "otworz", 70], "118", ["R", A ŻEBYŚ PAN WIEDZIAŁ, "otworz", 280], "103", ["S", A ŻEBYŚ PAN WIEDZIAŁ, "otworz", 70], "29", ["S", A ŻEBYŚ PAN WIEDZIAŁ, "otworz_zamknij", 70], "61", ["S", GÓWNO PRAWDA, "otworz", 70], "63", ["S", GÓWNO PRAWDA, "otworz_zamknij", 70], "50", ["S", A ŻEBYŚ PAN WIEDZIAŁ, "zamknij", 70], "42", ["S", GÓWNO PRAWDA, "zamknij", 70], "111", ["S", A ŻEBYŚ PAN WIEDZIAŁ, "otworz_zamknij", 280], "112", ["S", A ŻEBYŚ PAN WIEDZIAŁ, "otworz", 280], "113", ["S", A ŻEBYŚ PAN WIEDZIAŁ, "zamknij", 280], "114", ["S", GÓWNO PRAWDA, "otworz_zamknij", 280], "115", ["S", GÓWNO PRAWDA, "otworz", 280], "116", ["S", GÓWNO PRAWDA, "zamknij", 280], "21", ["S", A ŻEBYŚ PAN WIEDZIAŁ, "winda", 140], "62", ["S", GÓWNO PRAWDA, "winda", 140], "122", ["S", A ŻEBYŚ PAN WIEDZIAŁ, "winda", 280], "123", ["S", GÓWNO PRAWDA, "winda", 280], "23", ["S", A ŻEBYŚ PAN WIEDZIAŁ, "podloga_najnizej", 35], "60", ["S", GÓWNO PRAWDA, "podloga_najnizej", 35], "102", ["S", A ŻEBYŚ PAN WIEDZIAŁ, "podloga_najwyzej", 35], "45", ["S", GÓWNO PRAWDA, "podloga_najwyzej", 35], "70", ["S", GÓWNO PRAWDA, "podloga_najwyzej8", 140], "71", ["S", A ŻEBYŚ PAN WIEDZIAŁ, "podloga_najwyzej8", 140], "18", ["S", A ŻEBYŚ PAN WIEDZIAŁ, "podloga_wyzej", 35], "69", ["S", GÓWNO PRAWDA, "podloga_wyzej", 35], "131", ["S", A ŻEBYŚ PAN WIEDZIAŁ, "podloga_wyzej", 140], "132", ["S", GÓWNO PRAWDA, "podloga_wyzej", 140], "101", ["S", A ŻEBYŚ PAN WIEDZIAŁ, "podloga_do_sufitu", 35], "64", ["S", GÓWNO PRAWDA, "podloga_do_sufitu", 35], "55", ["S", A ŻEBYŚ PAN WIEDZIAŁ, "podloga_zgniot", 35], "65", ["S", GÓWNO PRAWDA, "podloga_zgniot", 35], "20", ["S", A ŻEBYŚ PAN WIEDZIAŁ, "podloga_wyzej_tekstura", 17], "68", ["S", GÓWNO PRAWDA, "podloga_wyzej_tekstura", 17], "14", ["S", A ŻEBYŚ PAN WIEDZIAŁ, "podloga_32_tekstura", 17], "66", ["S", GÓWNO PRAWDA, "podloga_32_tekstura", 17], "15", ["S", A ŻEBYŚ PAN WIEDZIAŁ, "podloga_24_tekstura", 17], "67", ["S", GÓWNO PRAWDA, "podloga_24_tekstura", 17], "7", ["S", A ŻEBYŚ PAN WIEDZIAŁ, "schody8", 9], "127", ["S", A ŻEBYŚ PAN WIEDZIAŁ, "schody16", 140], "9", ["S", A ŻEBYŚ PAN WIEDZIAŁ, "donut", 17], "41", ["S", A ŻEBYŚ PAN WIEDZIAŁ, "sufit_zgniot", 35], "43", ["S", GÓWNO PRAWDA, "sufit_zgniot", 35], "11", ["S", A ŻEBYŚ PAN WIEDZIAŁ, "koniec", 0], "51", ["S", A ŻEBYŚ PAN WIEDZIAŁ, "koniec", 0], "2", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "otworz", 70], "3", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "zamknij", 70], "4", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "otworz_zamknij", 70], "16", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "zamknij_30", 70], "86", ["W", GÓWNO PRAWDA, "otworz", 70], "75", ["W", GÓWNO PRAWDA, "zamknij", 70], "90", ["W", GÓWNO PRAWDA, "otworz_zamknij", 70], "76", ["W", GÓWNO PRAWDA, "zamknij_30", 70], "108", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "otworz_zamknij", 280], "109", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "otworz", 280], "110", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "zamknij", 280], "105", ["W", GÓWNO PRAWDA, "otworz_zamknij", 280], "106", ["W", GÓWNO PRAWDA, "otworz", 280], "107", ["W", GÓWNO PRAWDA, "zamknij", 280], "10", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "winda", 140], "88", ["W", GÓWNO PRAWDA, "winda", 140], "121", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "winda", 280], "120", ["W", GÓWNO PRAWDA, "winda", 280], "53", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "winda_ciagla", 140], "87", ["W", GÓWNO PRAWDA, "winda_ciagla", 140], "54", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "winda_stop", 0], "89", ["W", GÓWNO PRAWDA, "winda_stop", 0], "36", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "podloga_najwyzej8", 140], "98", ["W", GÓWNO PRAWDA, "podloga_najwyzej8", 140], "38", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "podloga_najnizej", 35], "82", ["W", GÓWNO PRAWDA, "podloga_najnizej", 35], "19", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "podloga_najwyzej", 35], "83", ["W", GÓWNO PRAWDA, "podloga_najwyzej", 35], "5", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "podloga_do_sufitu", 35], "91", ["W", GÓWNO PRAWDA, "podloga_do_sufitu", 35], "119", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "podloga_wyzej", 35], "128", ["W", GÓWNO PRAWDA, "podloga_wyzej", 35], "130", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "podloga_wyzej", 140], "129", ["W", GÓWNO PRAWDA, "podloga_wyzej", 140], "22", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "podloga_wyzej_tekstura", 17], "95", ["W", GÓWNO PRAWDA, "podloga_wyzej_tekstura", 17], "58", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "podloga_24", 35], "92", ["W", GÓWNO PRAWDA, "podloga_24", 35], "59", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "podloga_24_tekstura", 35], "93", ["W", GÓWNO PRAWDA, "podloga_24_tekstura", 35], "37", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "podloga_najnizej_tekstura", 35], "84", ["W", GÓWNO PRAWDA, "podloga_najnizej_tekstura", 35], "30", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "podloga_tekstura_dolna", 35], "96", ["W", GÓWNO PRAWDA, "podloga_tekstura_dolna", 35], "56", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "podloga_zgniot", 35], "94", ["W", GÓWNO PRAWDA, "podloga_zgniot", 35], "40", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "sufit_najwyzej", 35], "44", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "sufit_zgniot", 35], "72", ["W", GÓWNO PRAWDA, "sufit_zgniot", 35], "6", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "zgniatacz", 70], "25", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "zgniatacz", 35], "73", ["W", GÓWNO PRAWDA, "zgniatacz", 35], "77", ["W", GÓWNO PRAWDA, "zgniatacz", 70], "141", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "zgniatacz", 35], "57", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "zgniatacz_stop", 0], "74", ["W", GÓWNO PRAWDA, "zgniatacz_stop", 0], "8", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "schody8", 9], "100", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "schody16", 140], "39", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "teleport", 0], "97", ["W", GÓWNO PRAWDA, "teleport", 0], "12", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "swiatlo_max", 0], "80", ["W", GÓWNO PRAWDA, "swiatlo_max", 0], "13", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "swiatlo_255", 0], "81", ["W", GÓWNO PRAWDA, "swiatlo_255", 0], "35", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "swiatlo_35", 0], "79", ["W", GÓWNO PRAWDA, "swiatlo_35", 0], "104", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "swiatlo_min", 0], "17", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "migaj", 0], "52", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "koniec", 0], "124", ["W", A ŻEBYŚ PAN WIEDZIAŁ, "koniec", 0], "46", ["G", GÓWNO PRAWDA, "otworz", 70], "24", ["G", A ŻEBYŚ PAN WIEDZIAŁ, "podloga_do_sufitu", 35], "47", ["G", A ŻEBYŚ PAN WIEDZIAŁ, "podloga_wyzej_tekstura", 17])
 
 RYM CYM CYM Wysokości (pole "podloga" albo "sufit") sąsiadów sektora n
 ALE WIE PAN JA ZASADNICZO u_sasiadow
@@ -916,6 +947,7 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO n, pole
     I JA INFORMUJĘ ŻE WYCHODZĘ wynik
 DO WIDZENIA PANU
 
+RYM CYM CYM (najmniej, najwiecej: domyslnie tylko dla pustej listy)
 ALE WIE PAN JA ZASADNICZO najmniej
 NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
 NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO t, domyslnie
@@ -944,34 +976,178 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO t, domyslnie
     I JA INFORMUJĘ ŻE WYCHODZĘ wynik
 DO WIDZENIA PANU
 
-RYM CYM CYM (najmniej, najwiecej: domyslnie tylko dla pustej listy)
-RYM CYM CYM Ruchy sektorów: numer sektora -> {pole, cel, szybkosc, powrot, czekaj, od_kiedy, otwarte}.
-RYM CYM CYM Po dojechaniu do celu ruch z powrotem czeka i jedzie do powrot (drzwi się zamykają, winda wraca).
+RYM CYM CYM Ruchy sektorów: "<numer><pole>" -> {n, pole, cel, szybkosc, powrot, czekaj, od_kiedy, otwarte, petla, zgniata,
+RYM CYM CYM tekstura, rana_od}. Podłoga i sufit sektora mogą jechać naraz. Po dojechaniu do celu ruch z powrotem czeka
+RYM CYM CYM i jedzie do powrot (drzwi się zamykają, winda wraca); ruch z pętlą [dół, góra] jeździ bez końca
+RYM CYM CYM (zgniatacze, windy bez przerwy); tekstura - nowa podłoga po dojechaniu
 CYCU PRZYNIEŚ NO ruchy
 TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWÓRZ SZAFKĘ()
-CYCU PRZYNIEŚ NO koniec_poziomu
-TO NIE SĄ TANIE RZECZY GÓWNO PRAWDA
+CYCU PRZYNIEŚ NO koniec_poziomu, teleportowano
+TO NIE SĄ TANIE RZECZY [GÓWNO PRAWDA, GÓWNO PRAWDA]
 
-ALE WIE PAN JA ZASADNICZO rusz
-NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO n, pole, cel, szybkosc, powrot, czekaj
-    CYCU PRZYNIEŚ NO klucz
-    TO NIE SĄ TANIE RZECZY POWIEM PANU TAK "{n}"
-    RYM CYM CYM sektor już w ruchu - jak w DOOM-ie, drugi ruch nie rusza
-    NO JAK NIE JAK TAK W MORDĘ JEŻA CZY W SZAFCE(ruchy, klucz)
-        I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
-    DO CHAŁUPY ALE JUŻ
-    O KURDE MAM POMYSŁA ruchy[klucz] A PROSZĘ BARDZO W MORDĘ JEŻA OTWÓRZ SZAFKĘ("n", n, "pole", pole, "cel", cel, "szybkosc", szybkosc, "powrot", powrot, "czekaj", czekaj, "od_kiedy", 0, "otwarte", cel) NO I GITARA
+ALE WIE PAN JA ZASADNICZO zajety
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO n, pole
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA CZY W SZAFCE(ruchy, POWIEM PANU TAK "{n}{pole}")
 DO WIDZENIA PANU
 
-RYM CYM CYM Jedna akcja na sektorze n
+RYM CYM CYM Nowy ruch; prawda, gdy ruszył (sektor, który już jedzie tym polem, nie rusza drugi raz - jak w DOOM-ie)
+ALE WIE PAN JA ZASADNICZO rusz
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO n, pole, cel, szybkosc, powrot, czekaj
+    NO JAK NIE JAK TAK W MORDĘ JEŻA zajety(n, pole)
+        I JA INFORMUJĘ ŻE WYCHODZĘ GÓWNO PRAWDA
+    DO CHAŁUPY ALE JUŻ
+    O KURDE MAM POMYSŁA ruchy[POWIEM PANU TAK "{n}{pole}"] A PROSZĘ BARDZO W MORDĘ JEŻA OTWÓRZ SZAFKĘ("n", n, "pole", pole, "cel", cel, "szybkosc", szybkosc, "powrot", powrot, "czekaj", czekaj, "od_kiedy", 0, "otwarte", cel, "petla", W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM, "zgniata", GÓWNO PRAWDA, "tekstura", W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM, "rana_od", 0) NO I GITARA
+    I JA INFORMUJĘ ŻE WYCHODZĘ A ŻEBYŚ PAN WIEDZIAŁ
+DO WIDZENIA PANU
+
+RYM CYM CYM Ruch, który właśnie ruszył (do dopisania pętli, zgniatania, tekstury)
+ALE WIE PAN JA ZASADNICZO ruch
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO n, pole
+    I JA INFORMUJĘ ŻE WYCHODZĘ ruchy[POWIEM PANU TAK "{n}{pole}"]
+DO WIDZENIA PANU
+
+RYM CYM CYM Linie każdego sektora (numery), do schodów i do donuta
+CYCU PRZYNIEŚ NO linie_sektora
+TO NIE SĄ TANIE RZECZY []
+
+RYM CYM CYM Sektor po drugiej stronie linii l niż sektor n (-1, gdy linia jest jednostronna)
+ALE WIE PAN JA ZASADNICZO po_drugiej
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO l, n
+    NO JAK NIE JAK TAK l.lewa ŁYSA PAŁA 0
+        I JA INFORMUJĘ ŻE WYCHODZĘ -1
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO a, b
+    TO NIE SĄ TANIE RZECZY [mapa.strony[l.prawa]["sektor"], mapa.strony[l.lewa]["sektor"]]
+    I JA INFORMUJĘ ŻE WYCHODZĘ NO JAK NIE JAK TAK a TO PANU SIĘ CHCE WTEDY KIEDY MNIE n A PROSZĘ BARDZO b A DUPA TAM a
+DO WIDZENIA PANU
+
+RYM CYM CYM Schody: sektor n i dalej każdy kolejny za linią z przodu (z tą samą podłogą) o stopień wyżej
+ALE WIE PAN JA ZASADNICZO schody
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO n, stopien, szybkosc
+    CYCU PRZYNIEŚ NO sektor
+    TO NIE SĄ TANIE RZECZY mapa.sektory[n]
+    CYCU PRZYNIEŚ NO wys, tekstura, teraz_n
+    TO NIE SĄ TANIE RZECZY [sektor.podloga BABKA DAWAJ RENTĘ stopien, sektor.podloga_tekstura, n]
+    NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA rusz(n, "podloga", wys, szybkosc, W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM, 0)
+        I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO dalej
+    TO NIE SĄ TANIE RZECZY A ŻEBYŚ PAN WIEDZIAŁ
+    CHLUŚNIEM BO UŚNIEM dalej
+        O KURDE MAM POMYSŁA dalej A PROSZĘ BARDZO GÓWNO PRAWDA NO I GITARA
+        KRĘCI CEMENT BETONIARA i Z linie_sektora[teraz_n]
+            CYCU PRZYNIEŚ NO l
+            TO NIE SĄ TANIE RZECZY mapa.linie[i]
+            NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE dalej PIWO I TELEWIZOR l.lewa JA JESTEM PONAD TO 0 PIWO I TELEWIZOR mapa.strony[l.prawa]["sektor"] TO PANU SIĘ CHCE WTEDY KIEDY MNIE teraz_n
+                CYCU PRZYNIEŚ NO t
+                TO NIE SĄ TANIE RZECZY mapa.strony[l.lewa]["sektor"]
+                NO JAK NIE JAK TAK mapa.sektory[t]["podloga_tekstura"] TO PANU SIĘ CHCE WTEDY KIEDY MNIE tekstura PIWO I TELEWIZOR TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA zajety(t, "podloga")
+                    DOLEJ stopien DO wys
+                    W MORDĘ JEŻA rusz(t, "podloga", wys, szybkosc, W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM, 0)
+                    O KURDE MAM POMYSŁA teraz_n A PROSZĘ BARDZO t NO I GITARA
+                    O KURDE MAM POMYSŁA dalej A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+                DO CHAŁUPY ALE JUŻ
+            DO CHAŁUPY ALE JUŻ
+        A ROBIĆ NI MA KOMU
+    A ROBIĆ NI MA KOMU
+DO WIDZENIA PANU
+
+RYM CYM CYM Donut: sektor n (środek) opada, pierścień wokół niego wznosi się - oba do podłogi sektora za pierścieniem
+ALE WIE PAN JA ZASADNICZO donut
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO n, szybkosc
+    KRĘCI CEMENT BETONIARA i Z linie_sektora[n]
+        CYCU PRZYNIEŚ NO pierscien
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA po_drugiej(mapa.linie[i], n)
+        NO JAK NIE JAK TAK pierscien JA JESTEM PONAD TO 0
+            KRĘCI CEMENT BETONIARA j Z linie_sektora[pierscien]
+                CYCU PRZYNIEŚ NO za
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA po_drugiej(mapa.linie[j], pierscien)
+                NO JAK NIE JAK TAK za JA JESTEM PONAD TO 0 PIWO I TELEWIZOR za PAN TU NIE MIESZKASZ n
+                    CYCU PRZYNIEŚ NO cel
+                    TO NIE SĄ TANIE RZECZY mapa.sektory[za]["podloga"]
+                    NO JAK NIE JAK TAK W MORDĘ JEŻA rusz(pierscien, "podloga", cel, szybkosc, W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM, 0)
+                        CYCU PRZYNIEŚ NO nowy_ruch
+                        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ruch(pierscien, "podloga")
+                        O KURDE MAM POMYSŁA nowy_ruch.tekstura A PROSZĘ BARDZO mapa.sektory[za]["podloga_tekstura"] NO I GITARA
+                    DO CHAŁUPY ALE JUŻ
+                    W MORDĘ JEŻA rusz(n, "podloga", cel, szybkosc, W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM, 0)
+                    I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+                DO CHAŁUPY ALE JUŻ
+            A ROBIĆ NI MA KOMU
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+DO WIDZENIA PANU
+
+RYM CYM CYM Teleport: do celu (rzecz typu 14) w sektorze n
+ALE WIE PAN JA ZASADNICZO teleport
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO n
+    KRĘCI CEMENT BETONIARA r Z mapa.rzeczy
+        NO JAK NIE JAK TAK r.typ TO PANU SIĘ CHCE WTEDY KIEDY MNIE 14
+            NO JAK NIE JAK TAK W MORDĘ JEŻA sektor_pod(r.x, r.y) TO PANU SIĘ CHCE WTEDY KIEDY MNIE n
+                O KURDE MAM POMYSŁA px A PROSZĘ BARDZO 1.0 ROZDUPCĘ BANK r.x NO I GITARA
+                O KURDE MAM POMYSŁA py A PROSZĘ BARDZO 1.0 ROZDUPCĘ BANK r.y NO I GITARA
+                O KURDE MAM POMYSŁA kat A PROSZĘ BARDZO r.kat ROZDUPCĘ BANK W MORDĘ JEŻA ILE W SKRZYNCE() MUSZĘ DO SRACZA 180.0 NO I GITARA
+                O KURDE MAM POMYSŁA teleportowano A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+                W MORDĘ JEŻA blysk(12, 200)
+                I JA INFORMUJĘ ŻE WYCHODZĘ A ŻEBYŚ PAN WIEDZIAŁ
+            DO CHAŁUPY ALE JUŻ
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ GÓWNO PRAWDA
+DO WIDZENIA PANU
+
+RYM CYM CYM Najniższa wysokość tekstury dolnej na liniach sektora n (podnoszenie podłogi "o teksturę")
+ALE WIE PAN JA ZASADNICZO najnizsza_dolna
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO n
+    CYCU PRZYNIEŚ NO wynik, spis
+    TO NIE SĄ TANIE RZECZY [100000, W MORDĘ JEŻA SPIS_TEKSTUR(wad)]
+    KRĘCI CEMENT BETONIARA i Z linie_sektora[n]
+        CYCU PRZYNIEŚ NO l
+        TO NIE SĄ TANIE RZECZY mapa.linie[i]
+        NO JAK NIE JAK TAK l.lewa JA JESTEM PONAD TO 0
+            KRĘCI CEMENT BETONIARA s Z [l.prawa, l.lewa]
+                CYCU PRZYNIEŚ NO t
+                TO NIE SĄ TANIE RZECZY mapa.strony[s]["dol"]
+                NO JAK NIE JAK TAK W MORDĘ JEŻA CZY W SZAFCE(spis, t)
+                    O KURDE MAM POMYSŁA wynik A PROSZĘ BARDZO W MORDĘ JEŻA MNIEJSZA ZE SKRZYNEK(wynik, spis[t]["wysokosc"]) NO I GITARA
+                DO CHAŁUPY ALE JUŻ
+            A ROBIĆ NI MA KOMU
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ NO JAK NIE JAK TAK wynik TO PANU SIĘ CHCE WTEDY KIEDY MNIE 100000 A PROSZĘ BARDZO 0 A DUPA TAM wynik
+DO WIDZENIA PANU
+
+RYM CYM CYM Zatrzymanie ruchów w pętli (zgniatacze, windy bez przerwy) w sektorze n
+ALE WIE PAN JA ZASADNICZO zatrzymaj
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO n
+    KRĘCI CEMENT BETONIARA pole Z ["podloga", "sufit"]
+        NO JAK NIE JAK TAK W MORDĘ JEŻA zajety(n, pole)
+            NO JAK NIE JAK TAK W MORDĘ JEŻA ruch(n, pole)["petla"] PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+                W MORDĘ JEŻA WYRZUĆ ZE SZAFKI(ruchy, POWIEM PANU TAK "{n}{pole}")
+            DO CHAŁUPY ALE JUŻ
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+DO WIDZENIA PANU
+
+RYM CYM CYM Jedna akcja na sektorze n (l - linia, która ją wywołała: z jej przodu bierze się nowa tekstura podłogi)
 ALE WIE PAN JA ZASADNICZO zrob
-NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO n, co, szybkosc
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO n, co, szybkosc, l
     CYCU PRZYNIEŚ NO sektor
     TO NIE SĄ TANIE RZECZY mapa.sektory[n]
     CYCU PRZYNIEŚ NO brak
     TO NIE SĄ TANIE RZECZY W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+    CYCU PRZYNIEŚ NO podlogi_obok, sufity_obok
+    TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA u_sasiadow(n, "podloga"), W MORDĘ JEŻA u_sasiadow(n, "sufit")]
     CYCU PRZYNIEŚ NO sufit_drzwi
-    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA najmniej(W MORDĘ JEŻA u_sasiadow(n, "sufit"), sektor.sufit) PASZOŁ WON 4
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA najmniej(sufity_obok, sektor.sufit) PASZOŁ WON 4
+    CYCU PRZYNIEŚ NO tekstura_linii
+    TO NIE SĄ TANIE RZECZY mapa.sektory[mapa.strony[l.prawa]["sektor"]]["podloga_tekstura"]
     CO TO JE co
         JAK JE "otworz"
             W MORDĘ JEŻA rusz(n, "sufit", sufit_drzwi, szybkosc, brak, 0)
@@ -979,29 +1155,112 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO n, co, szybkosc
             W MORDĘ JEŻA rusz(n, "sufit", sufit_drzwi, szybkosc, sektor.podloga, 4000)
         JAK JE "zamknij"
             W MORDĘ JEŻA rusz(n, "sufit", sektor.podloga, szybkosc, brak, 0)
+        JAK JE "zamknij_30"
+            W MORDĘ JEŻA rusz(n, "sufit", sektor.podloga, szybkosc, sektor.sufit, 30000)
         JAK JE "winda"
-            W MORDĘ JEŻA rusz(n, "podloga", W MORDĘ JEŻA najmniej(W MORDĘ JEŻA POŁÓŻ NA WERSALCE(W MORDĘ JEŻA u_sasiadow(n, "podloga"), sektor.podloga), 0), szybkosc, sektor.podloga, 3000)
+            W MORDĘ JEŻA rusz(n, "podloga", W MORDĘ JEŻA najmniej(podlogi_obok, sektor.podloga), szybkosc, sektor.podloga, 3000)
+        JAK JE "winda_ciagla"
+            CYCU PRZYNIEŚ NO dol, gora
+            TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA MNIEJSZA ZE SKRZYNEK(sektor.podloga, W MORDĘ JEŻA najmniej(podlogi_obok, sektor.podloga)), W MORDĘ JEŻA WIĘKSZA ZE SKRZYNEK(sektor.podloga, W MORDĘ JEŻA najwiecej(podlogi_obok, sektor.podloga))]
+            NO JAK NIE JAK TAK W MORDĘ JEŻA rusz(n, "podloga", dol, szybkosc, brak, 3000)
+                CYCU PRZYNIEŚ NO nowy_ruch
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ruch(n, "podloga")
+                O KURDE MAM POMYSŁA nowy_ruch.petla A PROSZĘ BARDZO [dol, gora] NO I GITARA
+            DO CHAŁUPY ALE JUŻ
+        JAK JE "winda_stop", "zgniatacz_stop"
+            W MORDĘ JEŻA zatrzymaj(n)
+        JAK JE "zgniatacz"
+            NO JAK NIE JAK TAK W MORDĘ JEŻA rusz(n, "sufit", sektor.podloga BABKA DAWAJ RENTĘ 8, szybkosc, brak, 0)
+                CYCU PRZYNIEŚ NO nowy_ruch
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ruch(n, "sufit")
+                O KURDE MAM POMYSŁA nowy_ruch.petla A PROSZĘ BARDZO [sektor.podloga BABKA DAWAJ RENTĘ 8, sektor.sufit] NO I GITARA
+                CYCU PRZYNIEŚ NO nowy_ruch
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ruch(n, "sufit")
+                O KURDE MAM POMYSŁA nowy_ruch.zgniata A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+            DO CHAŁUPY ALE JUŻ
+        JAK JE "sufit_zgniot"
+            NO JAK NIE JAK TAK W MORDĘ JEŻA rusz(n, "sufit", sektor.podloga BABKA DAWAJ RENTĘ 8, szybkosc, brak, 0)
+                CYCU PRZYNIEŚ NO nowy_ruch
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ruch(n, "sufit")
+                O KURDE MAM POMYSŁA nowy_ruch.zgniata A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+            DO CHAŁUPY ALE JUŻ
+        JAK JE "sufit_najwyzej"
+            W MORDĘ JEŻA rusz(n, "sufit", W MORDĘ JEŻA najwiecej(sufity_obok, sektor.sufit), szybkosc, brak, 0)
         JAK JE "podloga_najnizej"
-            W MORDĘ JEŻA rusz(n, "podloga", W MORDĘ JEŻA najmniej(W MORDĘ JEŻA POŁÓŻ NA WERSALCE(W MORDĘ JEŻA u_sasiadow(n, "podloga"), sektor.podloga), 0), szybkosc, brak, 0)
+            W MORDĘ JEŻA rusz(n, "podloga", W MORDĘ JEŻA najmniej(W MORDĘ JEŻA POŁÓŻ NA WERSALCE(podlogi_obok, sektor.podloga), 0), szybkosc, brak, 0)
+        JAK JE "podloga_najnizej_tekstura"
+            RYM CYM CYM nowa tekstura - z sąsiada, do którego podłogi opadamy
+            CYCU PRZYNIEŚ NO cel, wzor
+            TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA najmniej(W MORDĘ JEŻA POŁÓŻ NA WERSALCE(podlogi_obok, sektor.podloga), 0), sektor.podloga_tekstura]
+            KRĘCI CEMENT BETONIARA m Z sasiedzi[n]
+                NO JAK NIE JAK TAK mapa.sektory[m]["podloga"] TO PANU SIĘ CHCE WTEDY KIEDY MNIE cel
+                    O KURDE MAM POMYSŁA wzor A PROSZĘ BARDZO mapa.sektory[m]["podloga_tekstura"] NO I GITARA
+                DO CHAŁUPY ALE JUŻ
+            A ROBIĆ NI MA KOMU
+            NO JAK NIE JAK TAK W MORDĘ JEŻA rusz(n, "podloga", cel, szybkosc, brak, 0)
+                CYCU PRZYNIEŚ NO nowy_ruch
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ruch(n, "podloga")
+                O KURDE MAM POMYSŁA nowy_ruch.tekstura A PROSZĘ BARDZO wzor NO I GITARA
+            DO CHAŁUPY ALE JUŻ
         JAK JE "podloga_najwyzej"
-            W MORDĘ JEŻA rusz(n, "podloga", W MORDĘ JEŻA najwiecej(W MORDĘ JEŻA u_sasiadow(n, "podloga"), -100000), szybkosc, brak, 0)
+            W MORDĘ JEŻA rusz(n, "podloga", W MORDĘ JEŻA najwiecej(podlogi_obok, sektor.podloga), szybkosc, brak, 0)
         JAK JE "podloga_najwyzej8"
-            W MORDĘ JEŻA rusz(n, "podloga", W MORDĘ JEŻA najwiecej(W MORDĘ JEŻA u_sasiadow(n, "podloga"), -100000) BABKA DAWAJ RENTĘ 8, szybkosc, brak, 0)
-        JAK JE "podloga_wyzej"
+            W MORDĘ JEŻA rusz(n, "podloga", W MORDĘ JEŻA najwiecej(podlogi_obok, sektor.podloga) BABKA DAWAJ RENTĘ 8, szybkosc, brak, 0)
+        JAK JE "podloga_wyzej", "podloga_wyzej_tekstura"
             CYCU PRZYNIEŚ NO wyzej
             TO NIE SĄ TANIE RZECZY []
-            KRĘCI CEMENT BETONIARA h Z W MORDĘ JEŻA u_sasiadow(n, "podloga")
+            KRĘCI CEMENT BETONIARA h Z podlogi_obok
                 NO JAK NIE JAK TAK h GRUBA ŚWINIA sektor.podloga
                     O KURDE MAM POMYSŁA wyzej A PROSZĘ BARDZO W MORDĘ JEŻA POŁÓŻ NA WERSALCE(wyzej, h) NO I GITARA
                 DO CHAŁUPY ALE JUŻ
             A ROBIĆ NI MA KOMU
-            W MORDĘ JEŻA rusz(n, "podloga", W MORDĘ JEŻA najmniej(wyzej, sektor.podloga), szybkosc, brak, 0)
+            NO JAK NIE JAK TAK W MORDĘ JEŻA rusz(n, "podloga", W MORDĘ JEŻA najmniej(wyzej, sektor.podloga), szybkosc, brak, 0) PIWO I TELEWIZOR co TO PANU SIĘ CHCE WTEDY KIEDY MNIE "podloga_wyzej_tekstura"
+                O KURDE MAM POMYSŁA sektor.podloga_tekstura A PROSZĘ BARDZO tekstura_linii NO I GITARA
+                O KURDE MAM POMYSŁA sektor.specjalny A PROSZĘ BARDZO 0 NO I GITARA
+            DO CHAŁUPY ALE JUŻ
+        JAK JE "podloga_24", "podloga_24_tekstura", "podloga_32_tekstura"
+            CYCU PRZYNIEŚ NO o_ile
+            TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK co TO PANU SIĘ CHCE WTEDY KIEDY MNIE "podloga_32_tekstura" A PROSZĘ BARDZO 32 A DUPA TAM 24
+            NO JAK NIE JAK TAK W MORDĘ JEŻA rusz(n, "podloga", sektor.podloga BABKA DAWAJ RENTĘ o_ile, szybkosc, brak, 0) PIWO I TELEWIZOR co PAN TU NIE MIESZKASZ "podloga_24"
+                O KURDE MAM POMYSŁA sektor.podloga_tekstura A PROSZĘ BARDZO tekstura_linii NO I GITARA
+            DO CHAŁUPY ALE JUŻ
+        JAK JE "podloga_tekstura_dolna"
+            W MORDĘ JEŻA rusz(n, "podloga", sektor.podloga BABKA DAWAJ RENTĘ W MORDĘ JEŻA najnizsza_dolna(n), szybkosc, brak, 0)
         JAK JE "podloga_do_sufitu"
-            W MORDĘ JEŻA rusz(n, "podloga", W MORDĘ JEŻA najmniej(W MORDĘ JEŻA u_sasiadow(n, "sufit"), sektor.sufit), szybkosc, brak, 0)
+            W MORDĘ JEŻA rusz(n, "podloga", W MORDĘ JEŻA najmniej(sufity_obok, sektor.sufit), szybkosc, brak, 0)
+        JAK JE "podloga_zgniot"
+            NO JAK NIE JAK TAK W MORDĘ JEŻA rusz(n, "podloga", sektor.sufit PASZOŁ WON 8, szybkosc, brak, 0)
+                CYCU PRZYNIEŚ NO nowy_ruch
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ruch(n, "podloga")
+                O KURDE MAM POMYSŁA nowy_ruch.zgniata A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+            DO CHAŁUPY ALE JUŻ
+        JAK JE "schody8"
+            W MORDĘ JEŻA schody(n, 8, szybkosc)
+        JAK JE "schody16"
+            W MORDĘ JEŻA schody(n, 16, szybkosc)
+        JAK JE "donut"
+            W MORDĘ JEŻA donut(n, szybkosc)
+        JAK JE "teleport"
+            W MORDĘ JEŻA teleport(n)
+        JAK JE "swiatlo_255", "swiatlo_35", "swiatlo_max", "swiatlo_min"
+            CYCU PRZYNIEŚ NO nowe
+            TO NIE SĄ TANIE RZECZY 255
+            CO TO JE co
+                JAK JE "swiatlo_35"
+                    O KURDE MAM POMYSŁA nowe A PROSZĘ BARDZO 35 NO I GITARA
+                JAK JE "swiatlo_max"
+                    O KURDE MAM POMYSŁA nowe A PROSZĘ BARDZO W MORDĘ JEŻA najwiecej(W MORDĘ JEŻA u_sasiadow(n, "swiatlo"), sektor.swiatlo) NO I GITARA
+                JAK JE "swiatlo_min"
+                    O KURDE MAM POMYSŁA nowe A PROSZĘ BARDZO W MORDĘ JEŻA najmniej(W MORDĘ JEŻA u_sasiadow(n, "swiatlo"), sektor.swiatlo) NO I GITARA
+            KONIEC GADANIA
+            O KURDE MAM POMYSŁA sektor.swiatlo A PROSZĘ BARDZO nowe NO I GITARA
+            O KURDE MAM POMYSŁA swiatlo_bazowe[n] A PROSZĘ BARDZO nowe NO I GITARA
+        JAK JE "migaj"
+            O KURDE MAM POMYSŁA sektor.specjalny A PROSZĘ BARDZO 3 NO I GITARA
     KONIEC GADANIA
 DO WIDZENIA PANU
 
-RYM CYM CYM Linia l została użyta (jak = "R" albo "S" Spacją, "W" przejściem); prawda, gdy coś zrobiła
+RYM CYM CYM Linia l została użyta (jak: "R" albo "S" - Spacja, "W" - przejście, "G" - strzał); prawda, gdy coś zrobiła
 ALE WIE PAN JA ZASADNICZO akcja_linii
 NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
 NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO l, jak
@@ -1012,8 +1271,9 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO l, jak
     DO CHAŁUPY ALE JUŻ
     CYCU PRZYNIEŚ NO sposob, raz, co, szybkosc
     TO NIE SĄ TANIE RZECZY AKCJE[klucz]
+    RYM CYM CYM Spacja działa na R i S, przejście tylko na W, strzał tylko na G
     CYCU PRZYNIEŚ NO pasuje
-    TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK jak TO PANU SIĘ CHCE WTEDY KIEDY MNIE "W" A PROSZĘ BARDZO sposob TO PANU SIĘ CHCE WTEDY KIEDY MNIE "W" A DUPA TAM sposob PAN TU NIE MIESZKASZ "W"
+    TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK jak TO PANU SIĘ CHCE WTEDY KIEDY MNIE "S" A PROSZĘ BARDZO (sposob TO PANU SIĘ CHCE WTEDY KIEDY MNIE "S" ALBO JUTRO U ADWOKATA sposob TO PANU SIĘ CHCE WTEDY KIEDY MNIE "R") A DUPA TAM sposob TO PANU SIĘ CHCE WTEDY KIEDY MNIE jak
     NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE pasuje
         I JA INFORMUJĘ ŻE WYCHODZĘ GÓWNO PRAWDA
     DO CHAŁUPY ALE JUŻ
@@ -1031,19 +1291,23 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO l, jak
         DO CHAŁUPY ALE JUŻ
         CYCU PRZYNIEŚ NO n
         TO NIE SĄ TANIE RZECZY mapa.strony[l.lewa]["sektor"]
-        CYCU PRZYNIEŚ NO m
-        TO NIE SĄ TANIE RZECZY POWIEM PANU TAK "{n}"
         RYM CYM CYM drzwi, które się właśnie zamykają, Spacja otwiera z powrotem
-        NO JAK NIE JAK TAK W MORDĘ JEŻA CZY W SZAFCE(ruchy, m) PIWO I TELEWIZOR ruchy[m]["cel"] ŁYSA PAŁA ruchy[m]["otwarte"]
-            O KURDE MAM POMYSŁA ruchy[m]["cel"] A PROSZĘ BARDZO ruchy[m]["otwarte"] NO I GITARA
-            O KURDE MAM POMYSŁA ruchy[m]["powrot"] A PROSZĘ BARDZO mapa.sektory[n]["podloga"] NO I GITARA
+        NO JAK NIE JAK TAK W MORDĘ JEŻA zajety(n, "sufit")
+            CYCU PRZYNIEŚ NO r
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ruch(n, "sufit")
+            NO JAK NIE JAK TAK r.cel ŁYSA PAŁA r.otwarte PIWO I TELEWIZOR r.petla TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+                O KURDE MAM POMYSŁA r.cel A PROSZĘ BARDZO r.otwarte NO I GITARA
+                O KURDE MAM POMYSŁA r.powrot A PROSZĘ BARDZO mapa.sektory[n]["podloga"] NO I GITARA
+            DO CHAŁUPY ALE JUŻ
         A DUPA TAM
-            W MORDĘ JEŻA zrob(n, co, szybkosc)
+            W MORDĘ JEŻA zrob(n, co, szybkosc, l)
         DO CHAŁUPY ALE JUŻ
     A DUPA TAM
         KRĘCI CEMENT BETONIARA n, sektor Z mapa.sektory
             NO JAK NIE JAK TAK sektor.znacznik TO PANU SIĘ CHCE WTEDY KIEDY MNIE l.znacznik PIWO I TELEWIZOR l.znacznik PAN TU NIE MIESZKASZ 0
-                W MORDĘ JEŻA zrob(n, co, szybkosc)
+                NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE teleportowano
+                    W MORDĘ JEŻA zrob(n, co, szybkosc, l)
+                DO CHAŁUPY ALE JUŻ
             DO CHAŁUPY ALE JUŻ
         A ROBIĆ NI MA KOMU
     DO CHAŁUPY ALE JUŻ
@@ -1077,20 +1341,24 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO l
     A ROBIĆ NI MA KOMU
 DO WIDZENIA PANU
 
-RYM CYM CYM Ruchy o dt milisekund; prawda, gdy coś się ruszyło (trzeba narysować klatkę)
+RYM CYM CYM Ruchy o dt milisekund; prawda, gdy coś się ruszyło
 ALE WIE PAN JA ZASADNICZO ruchy_krok
 NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
 NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO teraz, dt
-    CYCU PRZYNIEŚ NO ruszylo, skonczone
-    TO NIE SĄ TANIE RZECZY [GÓWNO PRAWDA, []]
+    CYCU PRZYNIEŚ NO ruszylo, skonczone, sektor_gracza
+    TO NIE SĄ TANIE RZECZY [GÓWNO PRAWDA, [], W MORDĘ JEŻA sektor_pod(px, py)]
     KRĘCI CEMENT BETONIARA klucz, r Z ruchy
         CYCU PRZYNIEŚ NO sektor
         TO NIE SĄ TANIE RZECZY mapa.sektory[r.n]
         NO JAK NIE JAK TAK r.od_kiedy GRUBA ŚWINIA 0
-            RYM CYM CYM czeka na powrót
+            RYM CYM CYM czeka: potem pętla jedzie w drugą stronę, a zwykły ruch wraca
             NO JAK NIE JAK TAK teraz PASZOŁ WON r.od_kiedy JA JESTEM PONAD TO r.czekaj
-                O KURDE MAM POMYSŁA r.cel A PROSZĘ BARDZO r.powrot NO I GITARA
-                O KURDE MAM POMYSŁA r.powrot A PROSZĘ BARDZO W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM NO I GITARA
+                NO JAK NIE JAK TAK r.petla PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+                    O KURDE MAM POMYSŁA r.cel A PROSZĘ BARDZO NO JAK NIE JAK TAK r.cel TO PANU SIĘ CHCE WTEDY KIEDY MNIE r.petla[0] A PROSZĘ BARDZO r.petla[1] A DUPA TAM r.petla[0] NO I GITARA
+                A DUPA TAM
+                    O KURDE MAM POMYSŁA r.cel A PROSZĘ BARDZO r.powrot NO I GITARA
+                    O KURDE MAM POMYSŁA r.powrot A PROSZĘ BARDZO W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM NO I GITARA
+                DO CHAŁUPY ALE JUŻ
                 O KURDE MAM POMYSŁA r.od_kiedy A PROSZĘ BARDZO 0 NO I GITARA
             DO CHAŁUPY ALE JUŻ
         A DUPA TAM
@@ -1100,18 +1368,53 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO teraz, dt
             TO NIE SĄ TANIE RZECZY r.szybkosc ROZDUPCĘ BANK dt MUSZĘ DO SRACZA 1000.0
             CYCU PRZYNIEŚ NO nowa
             TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK teraz_h ŁYSA PAŁA r.cel A PROSZĘ BARDZO W MORDĘ JEŻA MNIEJSZA ZE SKRZYNEK(r.cel, teraz_h BABKA DAWAJ RENTĘ krok) A DUPA TAM W MORDĘ JEŻA WIĘKSZA ZE SKRZYNEK(r.cel, teraz_h PASZOŁ WON krok)
-            RYM CYM CYM zamykane drzwi nie zgniotą gracza - otwierają się z powrotem
-            NO JAK NIE JAK TAK r.pole TO PANU SIĘ CHCE WTEDY KIEDY MNIE "sufit" PIWO I TELEWIZOR nowa ŁYSA PAŁA teraz_h PIWO I TELEWIZOR W MORDĘ JEŻA sektor_pod(px, py) TO PANU SIĘ CHCE WTEDY KIEDY MNIE r.n PIWO I TELEWIZOR nowa PASZOŁ WON sektor.podloga ŁYSA PAŁA 56
-                O KURDE MAM POMYSŁA r.powrot A PROSZĘ BARDZO r.cel NO I GITARA
-                O KURDE MAM POMYSŁA r.cel A PROSZĘ BARDZO r.otwarte NO I GITARA
-            A DUPA TAM
+            RYM CYM CYM czy gracz się zmieści pod sufitem tego sektora (56 jednostek wzrostu)
+            CYCU PRZYNIEŚ NO ciasno
+            TO NIE SĄ TANIE RZECZY sektor_gracza TO PANU SIĘ CHCE WTEDY KIEDY MNIE r.n PIWO I TELEWIZOR (NO JAK NIE JAK TAK r.pole TO PANU SIĘ CHCE WTEDY KIEDY MNIE "sufit" A PROSZĘ BARDZO nowa PASZOŁ WON sektor.podloga A DUPA TAM sektor.sufit PASZOŁ WON nowa) ŁYSA PAŁA 56
+            CYCU PRZYNIEŚ NO zbliza
+            TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK r.pole TO PANU SIĘ CHCE WTEDY KIEDY MNIE "sufit" A PROSZĘ BARDZO nowa ŁYSA PAŁA teraz_h A DUPA TAM nowa GRUBA ŚWINIA teraz_h
+            CYCU PRZYNIEŚ NO jedzie
+            TO NIE SĄ TANIE RZECZY A ŻEBYŚ PAN WIEDZIAŁ
+            NO JAK NIE JAK TAK ciasno PIWO I TELEWIZOR zbliza
+                NO JAK NIE JAK TAK r.zgniata
+                    RYM CYM CYM zgniatacz: rani co ćwierć sekundy i jedzie dalej
+                    NO JAK NIE JAK TAK teraz PASZOŁ WON r.rana_od JA JESTEM PONAD TO 250
+                        O KURDE MAM POMYSŁA r.rana_od A PROSZĘ BARDZO teraz NO I GITARA
+                        W MORDĘ JEŻA zran_gracza(10)
+                    DO CHAŁUPY ALE JUŻ
+                AAA TO ZMIENIA POSTAĆ RZECZY r.pole TO PANU SIĘ CHCE WTEDY KIEDY MNIE "sufit" PIWO I TELEWIZOR r.petla TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+                    RYM CYM CYM zamykane drzwi nie zgniotą gracza - otwierają się z powrotem
+                    O KURDE MAM POMYSŁA r.powrot A PROSZĘ BARDZO r.cel NO I GITARA
+                    O KURDE MAM POMYSŁA r.cel A PROSZĘ BARDZO r.otwarte NO I GITARA
+                    O KURDE MAM POMYSŁA jedzie A PROSZĘ BARDZO GÓWNO PRAWDA NO I GITARA
+                A DUPA TAM
+                    RYM CYM CYM podłoga podnosząca gracza pod sufit staje
+                    O KURDE MAM POMYSŁA jedzie A PROSZĘ BARDZO GÓWNO PRAWDA NO I GITARA
+                DO CHAŁUPY ALE JUŻ
+            DO CHAŁUPY ALE JUŻ
+            RYM CYM CYM zgniatacz rani też potwory w swoim sektorze
+            NO JAK NIE JAK TAK r.zgniata PIWO I TELEWIZOR zbliza PIWO I TELEWIZOR (NO JAK NIE JAK TAK r.pole TO PANU SIĘ CHCE WTEDY KIEDY MNIE "sufit" A PROSZĘ BARDZO nowa PASZOŁ WON sektor.podloga A DUPA TAM sektor.sufit PASZOŁ WON nowa) ŁYSA PAŁA 56 PIWO I TELEWIZOR teraz PASZOŁ WON r.rana_od JA JESTEM PONAD TO 250
+                O KURDE MAM POMYSŁA r.rana_od A PROSZĘ BARDZO teraz NO I GITARA
+                KRĘCI CEMENT BETONIARA rz Z rzeczy
+                    NO JAK NIE JAK TAK rz[8] PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM PIWO I TELEWIZOR rz[3] TO PANU SIĘ CHCE WTEDY KIEDY MNIE r.n
+                        NO JAK NIE JAK TAK rz[8]["stan"] PAN TU NIE MIESZKASZ "martwy"
+                            W MORDĘ JEŻA zran_potwora(rz, 10)
+                        DO CHAŁUPY ALE JUŻ
+                    DO CHAŁUPY ALE JUŻ
+                A ROBIĆ NI MA KOMU
+            DO CHAŁUPY ALE JUŻ
+            NO JAK NIE JAK TAK jedzie
                 O KURDE MAM POMYSŁA sektor[r.pole] A PROSZĘ BARDZO nowa NO I GITARA
                 O KURDE MAM POMYSŁA ruszylo A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
                 NO JAK NIE JAK TAK nowa TO PANU SIĘ CHCE WTEDY KIEDY MNIE r.cel
-                    NO JAK NIE JAK TAK r.powrot TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+                    NO JAK NIE JAK TAK r.tekstura PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+                        O KURDE MAM POMYSŁA sektor.podloga_tekstura A PROSZĘ BARDZO r.tekstura NO I GITARA
+                        O KURDE MAM POMYSŁA r.tekstura A PROSZĘ BARDZO W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM NO I GITARA
+                    DO CHAŁUPY ALE JUŻ
+                    NO JAK NIE JAK TAK r.petla TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM PIWO I TELEWIZOR r.powrot TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
                         O KURDE MAM POMYSŁA skonczone A PROSZĘ BARDZO W MORDĘ JEŻA POŁÓŻ NA WERSALCE(skonczone, klucz) NO I GITARA
                     A DUPA TAM
-                        O KURDE MAM POMYSŁA r.od_kiedy A PROSZĘ BARDZO teraz NO I GITARA
+                        O KURDE MAM POMYSŁA r.od_kiedy A PROSZĘ BARDZO W MORDĘ JEŻA WIĘKSZA ZE SKRZYNEK(1, teraz) NO I GITARA
                     DO CHAŁUPY ALE JUŻ
                 DO CHAŁUPY ALE JUŻ
             DO CHAŁUPY ALE JUŻ
@@ -1123,12 +1426,88 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO teraz, dt
     I JA INFORMUJĘ ŻE WYCHODZĘ ruszylo
 DO WIDZENIA PANU
 
-RYM CYM CYM Czy "użycie" staje na tej linii: coś robi, ściana albo zamknięte przejście (przez otwarte idzie dalej)
+RYM CYM CYM Specjalne sektory: migające światła, raniąca podłoga (szlam, lawa), sekrety; przewijane ściany
+CYCU PRZYNIEŚ NO swiatlo_bazowe, swiatlo_min, przewijane, rana_podlogi_od, sekretow, znalezionych
+TO NIE SĄ TANIE RZECZY [[], [], [], 0, 0, 0]
+
+ALE WIE PAN JA ZASADNICZO sektory_krok
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO teraz, dt
+    KRĘCI CEMENT BETONIARA n, sektor Z mapa.sektory
+        CYCU PRZYNIEŚ NO sp
+        TO NIE SĄ TANIE RZECZY sektor.specjalny
+        NO JAK NIE JAK TAK sp PAN TU NIE MIESZKASZ 0 PIWO I TELEWIZOR sp PAN TU NIE MIESZKASZ 9
+            CYCU PRZYNIEŚ NO jasno, ciemno
+            TO NIE SĄ TANIE RZECZY [swiatlo_bazowe[n], swiatlo_min[n]]
+            CYCU PRZYNIEŚ NO faza
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ZRÓB DŁUGI(teraz) BABKA DAWAJ RENTĘ n ROZDUPCĘ BANK 137
+            CO TO JE sp
+                JAK JE 1, 17
+                    RYM CYM CYM migotanie: czasem na chwilę gaśnie
+                    O KURDE MAM POMYSŁA sektor.swiatlo A PROSZĘ BARDZO NO JAK NIE JAK TAK (faza MUSZĘ DO SRACZA 90) PROSZĘ MNIE NATYCHMIAST OPUŚCIĆ 7 TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0 A PROSZĘ BARDZO ciemno A DUPA TAM jasno NO I GITARA
+                JAK JE 2, 4, 13
+                    RYM CYM CYM szybki stroboskop: jasno 0,15 s z 0,57 s
+                    O KURDE MAM POMYSŁA sektor.swiatlo A PROSZĘ BARDZO NO JAK NIE JAK TAK faza PROSZĘ MNIE NATYCHMIAST OPUŚCIĆ 570 ŁYSA PAŁA 150 A PROSZĘ BARDZO jasno A DUPA TAM ciemno NO I GITARA
+                JAK JE 3, 12
+                    O KURDE MAM POMYSŁA sektor.swiatlo A PROSZĘ BARDZO NO JAK NIE JAK TAK faza PROSZĘ MNIE NATYCHMIAST OPUŚCIĆ 1140 ŁYSA PAŁA 150 A PROSZĘ BARDZO jasno A DUPA TAM ciemno NO I GITARA
+                JAK JE 8
+                    RYM CYM CYM pulsowanie między jasnym a ciemnym co 2 s
+                    CYCU PRZYNIEŚ NO f
+                    TO NIE SĄ TANIE RZECZY (teraz PROSZĘ MNIE NATYCHMIAST OPUŚCIĆ 2000) MUSZĘ DO SRACZA 1000.0
+                    O KURDE MAM POMYSŁA sektor.swiatlo A PROSZĘ BARDZO W MORDĘ JEŻA ZRÓB DŁUGI(ciemno BABKA DAWAJ RENTĘ (jasno PASZOŁ WON ciemno) ROZDUPCĘ BANK W MORDĘ JEŻA MODUŁ ZE SKRZYNKI(1 PASZOŁ WON f)) NO I GITARA
+            KONIEC GADANIA
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    RYM CYM CYM podłoga pod graczem: sekret, rany co sekundę (tylko gdy stoi na podłodze)
+    CYCU PRZYNIEŚ NO n
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA sektor_pod(px, py)
+    CYCU PRZYNIEŚ NO sektor
+    TO NIE SĄ TANIE RZECZY mapa.sektory[n]
+    CO TO JE sektor.specjalny
+        JAK JE 9
+            O KURDE MAM POMYSŁA sektor.specjalny A PROSZĘ BARDZO 0 NO I GITARA
+            DOLEJ 1 DO znalezionych
+            W MORDĘ JEŻA powiedz(POWIEM PANU TAK "ZNALAZLES SEKRET! ({znalezionych} Z {sekretow})")
+        JAK JE 5, 7, 16, 4, 11
+            NO JAK NIE JAK TAK teraz PASZOŁ WON rana_podlogi_od JA JESTEM PONAD TO 1000 PIWO I TELEWIZOR TAK BYĆ NIE BĘDZIE (oko PASZOŁ WON 41 GRUBA ŚWINIA sektor.podloga BABKA DAWAJ RENTĘ 1)
+                O KURDE MAM POMYSŁA rana_podlogi_od A PROSZĘ BARDZO teraz NO I GITARA
+                W MORDĘ JEŻA zran_gracza(CO TO JE sektor.specjalny JAK JE 7 A PROSZĘ BARDZO 5 JAK JE 5 A PROSZĘ BARDZO 10 A JAK NIC Z TEGO 20 KONIEC GADANIA)
+                RYM CYM CYM E1M8: na końcu poziomu podłoga rani, a przy 10% zdrowia poziom się kończy
+                NO JAK NIE JAK TAK sektor.specjalny TO PANU SIĘ CHCE WTEDY KIEDY MNIE 11 PIWO I TELEWIZOR TAK BYĆ NIE BĘDZIE (zdrowie GRUBA ŚWINIA 10)
+                    O KURDE MAM POMYSŁA koniec_poziomu A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+                DO CHAŁUPY ALE JUŻ
+            DO CHAŁUPY ALE JUŻ
+    KONIEC GADANIA
+    RYM CYM CYM przewijane ściany (linia typu 48): tekstura jedzie w lewo, 35 jednostek na sekundę
+    KRĘCI CEMENT BETONIARA s Z przewijane
+        DOLEJ 35 ROZDUPCĘ BANK dt MUSZĘ DO SRACZA 1000.0 DO OU[s]
+    A ROBIĆ NI MA KOMU
+DO WIDZENIA PANU
+
+RYM CYM CYM Czy przez linię nic nie przejdzie ani nie przeleci: jednostronna albo przejście zamknięte (sufit na podłodze)
+ALE WIE PAN JA ZASADNICZO zamknieta
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO l
+    NO JAK NIE JAK TAK l.lewa ŁYSA PAŁA 0
+        I JA INFORMUJĘ ŻE WYCHODZĘ A ŻEBYŚ PAN WIEDZIAŁ
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO s1, s2
+    TO NIE SĄ TANIE RZECZY [mapa.sektory[mapa.strony[l.prawa]["sektor"]], mapa.sektory[mapa.strony[l.lewa]["sektor"]]]
+    I JA INFORMUJĘ ŻE WYCHODZĘ TAK BYĆ NIE BĘDZIE (W MORDĘ JEŻA MNIEJSZA ZE SKRZYNEK(s1.sufit, s2.sufit) GRUBA ŚWINIA W MORDĘ JEŻA WIĘKSZA ZE SKRZYNEK(s1.podloga, s2.podloga))
+DO WIDZENIA PANU
+
+RYM CYM CYM Czy "użycie" staje na tej linii: coś robi Spacją, ściana albo zamknięte przejście (przez otwarte idzie dalej)
 ALE WIE PAN JA ZASADNICZO zatrzymuje
 NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
 NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO l
-    NO JAK NIE JAK TAK l.lewa ŁYSA PAŁA 0 ALBO JUTRO U ADWOKATA (l.specjalna PAN TU NIE MIESZKASZ 0 PIWO I TELEWIZOR W MORDĘ JEŻA CZY W SZAFCE(AKCJE, POWIEM PANU TAK "{l.specjalna}") PIWO I TELEWIZOR AKCJE[POWIEM PANU TAK "{l.specjalna}"][0] PAN TU NIE MIESZKASZ "W")
+    NO JAK NIE JAK TAK l.lewa ŁYSA PAŁA 0
         I JA INFORMUJĘ ŻE WYCHODZĘ A ŻEBYŚ PAN WIEDZIAŁ
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO klucz
+    TO NIE SĄ TANIE RZECZY POWIEM PANU TAK "{l.specjalna}"
+    NO JAK NIE JAK TAK l.specjalna PAN TU NIE MIESZKASZ 0 PIWO I TELEWIZOR W MORDĘ JEŻA CZY W SZAFCE(AKCJE, klucz)
+        NO JAK NIE JAK TAK AKCJE[klucz][0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "R" ALBO JUTRO U ADWOKATA AKCJE[klucz][0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "S"
+            I JA INFORMUJĘ ŻE WYCHODZĘ A ŻEBYŚ PAN WIEDZIAŁ
+        DO CHAŁUPY ALE JUŻ
     DO CHAŁUPY ALE JUŻ
     CYCU PRZYNIEŚ NO s1, s2
     TO NIE SĄ TANIE RZECZY [mapa.sektory[mapa.strony[l.prawa]["sektor"]], mapa.sektory[mapa.strony[l.lewa]["sektor"]]]
@@ -1159,6 +1538,15 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO l, x0, y0, x1, y1
     I JA INFORMUJĘ ŻE WYCHODZĘ -1
 DO WIDZENIA PANU
 
+RYM CYM CYM Czy punkt (x, y) leży z przodu linii (po jej prawej stronie, patrząc od początku do końca)
+ALE WIE PAN JA ZASADNICZO z_przodu
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO l, x, y
+    CYCU PRZYNIEŚ NO a, b
+    TO NIE SĄ TANIE RZECZY [mapa.wierzcholki[l.od], mapa.wierzcholki[l.do]]
+    I JA INFORMUJĘ ŻE WYCHODZĘ (b.x PASZOŁ WON a.x) ROZDUPCĘ BANK (y PASZOŁ WON a.y) PASZOŁ WON (b.y PASZOŁ WON a.y) ROZDUPCĘ BANK (x PASZOŁ WON a.x) ŁYSA PAŁA 0
+DO WIDZENIA PANU
+
 RYM CYM CYM Spacja: najbliższa linia na 64 jednostki przed graczem, na której "użycie" staje
 ALE WIE PAN JA ZASADNICZO uzyj
     CYCU PRZYNIEŚ NO x1, y1
@@ -1181,15 +1569,50 @@ ALE WIE PAN JA ZASADNICZO uzyj
 DO WIDZENIA PANU
 
 RYM CYM CYM Gracz przeszedł z (x0, y0) do (x1, y1): linie przejścia po drodze robią swoje
+RYM CYM CYM (teleport tylko przy wejściu z przodu linii, jak w DOOM-ie)
 ALE WIE PAN JA ZASADNICZO przeszedl
 NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO x0, y0, x1, y1
     KRĘCI CEMENT BETONIARA i Z W MORDĘ JEŻA linie_w(x0, y0, x1, y1)
         CYCU PRZYNIEŚ NO l
         TO NIE SĄ TANIE RZECZY mapa.linie[i]
-        NO JAK NIE JAK TAK l.specjalna PAN TU NIE MIESZKASZ 0
+        NO JAK NIE JAK TAK l.specjalna PAN TU NIE MIESZKASZ 0 PIWO I TELEWIZOR TAK BYĆ NIE BĘDZIE teleportowano
             NO JAK NIE JAK TAK W MORDĘ JEŻA przeciecie(l, x0, y0, x1, y1) JA JESTEM PONAD TO 0
-                W MORDĘ JEŻA akcja_linii(l, "W")
+                CYCU PRZYNIEŚ NO klucz
+                TO NIE SĄ TANIE RZECZY POWIEM PANU TAK "{l.specjalna}"
+                NO JAK NIE JAK TAK W MORDĘ JEŻA CZY W SZAFCE(AKCJE, klucz)
+                    NO JAK NIE JAK TAK AKCJE[klucz][2] PAN TU NIE MIESZKASZ "teleport" ALBO JUTRO U ADWOKATA W MORDĘ JEŻA z_przodu(l, x0, y0)
+                        W MORDĘ JEŻA akcja_linii(l, "W")
+                    DO CHAŁUPY ALE JUŻ
+                DO CHAŁUPY ALE JUŻ
             DO CHAŁUPY ALE JUŻ
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+DO WIDZENIA PANU
+
+RYM CYM CYM Strzał z (px, py) pod kątem a: linie G po drodze (do pierwszej pełnej ściany) robią swoje
+ALE WIE PAN JA ZASADNICZO strzal_w_linie
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO a
+    CYCU PRZYNIEŚ NO x1, y1
+    TO NIE SĄ TANIE RZECZY [px BABKA DAWAJ RENTĘ W MORDĘ JEŻA COSINUS ZE SKRZYNKI(a) ROZDUPCĘ BANK 2048, py BABKA DAWAJ RENTĘ W MORDĘ JEŻA SINUS ZE SKRZYNKI(a) ROZDUPCĘ BANK 2048]
+    CYCU PRZYNIEŚ NO trafione
+    TO NIE SĄ TANIE RZECZY []
+    KRĘCI CEMENT BETONIARA i Z W MORDĘ JEŻA linie_w(px, py, x1, y1)
+        CYCU PRZYNIEŚ NO l
+        TO NIE SĄ TANIE RZECZY mapa.linie[i]
+        CYCU PRZYNIEŚ NO t
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA przeciecie(l, px, py, x1, y1)
+        NO JAK NIE JAK TAK t JA JESTEM PONAD TO 0
+            O KURDE MAM POMYSŁA trafione A PROSZĘ BARDZO W MORDĘ JEŻA POŁÓŻ NA WERSALCE(trafione, [t, l]) NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    KRĘCI CEMENT BETONIARA k Z W MORDĘ JEŻA POSKŁADAJ WERSALKĘ(trafione, JAK ROBIĆ ŻEBY SIĘ NIE NAROBIĆ(p, q) NO JAK NIE JAK TAK p[0] ŁYSA PAŁA q[0] A PROSZĘ BARDZO -1 A DUPA TAM 1)
+        CYCU PRZYNIEŚ NO l
+        TO NIE SĄ TANIE RZECZY k[1]
+        NO JAK NIE JAK TAK l.specjalna PAN TU NIE MIESZKASZ 0
+            W MORDĘ JEŻA akcja_linii(l, "G")
+        DO CHAŁUPY ALE JUŻ
+        NO JAK NIE JAK TAK W MORDĘ JEŻA zamknieta(l)
+            I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
         DO CHAŁUPY ALE JUŻ
     A ROBIĆ NI MA KOMU
 DO WIDZENIA PANU
@@ -1597,10 +2020,10 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO dt
                         CYCU PRZYNIEŚ NO nx, ny, podl
                         TO NIE SĄ TANIE RZECZY [rz[0] BABKA DAWAJ RENTĘ rz[4] ROZDUPCĘ BANK krok, rz[1] BABKA DAWAJ RENTĘ rz[5] ROZDUPCĘ BANK krok, mapa.sektory[rz[3]]["podloga"]]
                         NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA potwor_w(nx, ny, rz[6])
-                            NO JAK NIE JAK TAK W MORDĘ JEŻA przejscie(rz[0], rz[1], nx, rz[1], podl)
+                            NO JAK NIE JAK TAK W MORDĘ JEŻA przejscie(rz[0], rz[1], nx, rz[1], podl, A ŻEBYŚ PAN WIEDZIAŁ)
                                 O KURDE MAM POMYSŁA rz[0] A PROSZĘ BARDZO nx NO I GITARA
                             DO CHAŁUPY ALE JUŻ
-                            NO JAK NIE JAK TAK W MORDĘ JEŻA przejscie(rz[0], rz[1], rz[0], ny, podl)
+                            NO JAK NIE JAK TAK W MORDĘ JEŻA przejscie(rz[0], rz[1], rz[0], ny, podl, A ŻEBYŚ PAN WIEDZIAŁ)
                                 O KURDE MAM POMYSŁA rz[1] A PROSZĘ BARDZO ny NO I GITARA
                             DO CHAŁUPY ALE JUŻ
                             O KURDE MAM POMYSŁA rz[3] A PROSZĘ BARDZO W MORDĘ JEŻA sektor_pod(rz[0], rz[1]) NO I GITARA
@@ -1670,6 +2093,7 @@ ALE WIE PAN JA ZASADNICZO strzel
         DOLEJ -1 DO naboje
     DO CHAŁUPY ALE JUŻ
     O KURDE MAM POMYSŁA strzal_od A PROSZĘ BARDZO czas NO I GITARA
+    W MORDĘ JEŻA strzal_w_linie(kat)
     RYM CYM CYM strzelba: 7 śrucin w wachlarzu, reszta: jeden pocisk, lekko niecelny
     CYCU PRZYNIEŚ NO ile, rozrzut
     TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK bron TO PANU SIĘ CHCE WTEDY KIEDY MNIE "3" A PROSZĘ BARDZO [7, 0.1] A DUPA TAM [1, 0.04]
@@ -1826,6 +2250,54 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO nazwa
     O KURDE MAM POMYSŁA ruchy A PROSZĘ BARDZO W MORDĘ JEŻA OTWÓRZ SZAFKĘ() NO I GITARA
     O KURDE MAM POMYSŁA koniec_poziomu A PROSZĘ BARDZO GÓWNO PRAWDA NO I GITARA
     O KURDE MAM POMYSŁA klucze A PROSZĘ BARDZO W MORDĘ JEŻA OTWÓRZ SZAFKĘ() NO I GITARA
+
+    RYM CYM CYM linie każdego sektora
+    O KURDE MAM POMYSŁA linie_sektora A PROSZĘ BARDZO [] NO I GITARA
+    KRĘCI CEMENT BETONIARA k OD 1 DO W MORDĘ JEŻA ILE NA WERSALCE(mapa.sektory)
+        O KURDE MAM POMYSŁA linie_sektora A PROSZĘ BARDZO W MORDĘ JEŻA POŁÓŻ NA WERSALCE(linie_sektora, []) NO I GITARA
+    A ROBIĆ NI MA KOMU
+    KRĘCI CEMENT BETONIARA i, l Z mapa.linie
+        KRĘCI CEMENT BETONIARA strona Z [l.prawa, l.lewa]
+            NO JAK NIE JAK TAK strona JA JESTEM PONAD TO 0
+                CYCU PRZYNIEŚ NO n
+                TO NIE SĄ TANIE RZECZY mapa.strony[strona]["sektor"]
+                O KURDE MAM POMYSŁA linie_sektora[n] A PROSZĘ BARDZO W MORDĘ JEŻA POŁÓŻ NA WERSALCE(linie_sektora[n], i) NO I GITARA
+            DO CHAŁUPY ALE JUŻ
+        A ROBIĆ NI MA KOMU
+    A ROBIĆ NI MA KOMU
+    RYM CYM CYM światła (jasne i najciemniejsze z sąsiadów - do migania), sekrety, drzwi na czas, przewijane ściany
+    O KURDE MAM POMYSŁA swiatlo_bazowe A PROSZĘ BARDZO [] NO I GITARA
+    O KURDE MAM POMYSŁA swiatlo_min A PROSZĘ BARDZO [] NO I GITARA
+    O KURDE MAM POMYSŁA sekretow A PROSZĘ BARDZO 0 NO I GITARA
+    O KURDE MAM POMYSŁA znalezionych A PROSZĘ BARDZO 0 NO I GITARA
+    KRĘCI CEMENT BETONIARA n, sektor Z mapa.sektory
+        O KURDE MAM POMYSŁA swiatlo_bazowe A PROSZĘ BARDZO W MORDĘ JEŻA POŁÓŻ NA WERSALCE(swiatlo_bazowe, sektor.swiatlo) NO I GITARA
+        CYCU PRZYNIEŚ NO ciemno
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA najmniej(W MORDĘ JEŻA u_sasiadow(n, "swiatlo"), sektor.swiatlo)
+        O KURDE MAM POMYSŁA swiatlo_min A PROSZĘ BARDZO W MORDĘ JEŻA POŁÓŻ NA WERSALCE(swiatlo_min, NO JAK NIE JAK TAK ciemno ŁYSA PAŁA sektor.swiatlo A PROSZĘ BARDZO ciemno A DUPA TAM 0) NO I GITARA
+        CO TO JE sektor.specjalny
+            JAK JE 9
+                DOLEJ 1 DO sekretow
+            JAK JE 10
+                RYM CYM CYM drzwi otwarte na starcie zamkną się po 30 s
+                W MORDĘ JEŻA rusz(n, "sufit", sektor.sufit, 70, sektor.podloga, 30000)
+                CYCU PRZYNIEŚ NO r
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ruch(n, "sufit")
+                O KURDE MAM POMYSŁA r.od_kiedy A PROSZĘ BARDZO W MORDĘ JEŻA WIĘKSZA ZE SKRZYNEK(1, czas) NO I GITARA
+            JAK JE 14
+                RYM CYM CYM drzwi zamknięte na starcie otworzą się po 5 minutach
+                W MORDĘ JEŻA rusz(n, "sufit", sektor.sufit, 70, W MORDĘ JEŻA najmniej(W MORDĘ JEŻA u_sasiadow(n, "sufit"), sektor.sufit) PASZOŁ WON 4, 300000)
+                CYCU PRZYNIEŚ NO r
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ruch(n, "sufit")
+                O KURDE MAM POMYSŁA r.od_kiedy A PROSZĘ BARDZO W MORDĘ JEŻA WIĘKSZA ZE SKRZYNEK(1, czas) NO I GITARA
+        KONIEC GADANIA
+    A ROBIĆ NI MA KOMU
+    O KURDE MAM POMYSŁA przewijane A PROSZĘ BARDZO [] NO I GITARA
+    KRĘCI CEMENT BETONIARA s, o Z mapa.odcinki
+        NO JAK NIE JAK TAK mapa.linie[o.linia]["specjalna"] TO PANU SIĘ CHCE WTEDY KIEDY MNIE 48
+            O KURDE MAM POMYSŁA przewijane A PROSZĘ BARDZO W MORDĘ JEŻA POŁÓŻ NA WERSALCE(przewijane, s) NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
 DO WIDZENIA PANU
 
 W MORDĘ JEŻA wczytaj_poziom(nazwa_mapy)
@@ -1855,8 +2327,8 @@ NO JAK NIE JAK TAK zrzut
 A DUPA TAM
     W MORDĘ JEŻA OKNO_OTWORZ(SZER, EKRAN_WYS, "Piwnica 3D")
     W MORDĘ JEŻA PALETA_USTAW(paleta)
-    CYCU PRZYNIEŚ NO krok, obrot, ogien
-    TO NIE SĄ TANIE RZECZY [0, 0, GÓWNO PRAWDA]
+    CYCU PRZYNIEŚ NO krok, obrot, ogien, bokiem
+    TO NIE SĄ TANIE RZECZY [0, 0, GÓWNO PRAWDA, 0]
     CYCU PRZYNIEŚ NO gramy, z_gory
     TO NIE SĄ TANIE RZECZY [A ŻEBYŚ PAN WIEDZIAŁ, GÓWNO PRAWDA]
     CYCU PRZYNIEŚ NO ostatnio, ustawiona_paleta
@@ -1883,6 +2355,10 @@ A DUPA TAM
                         O KURDE MAM POMYSŁA obrot A PROSZĘ BARDZO ile NO I GITARA
                     JAK JE 65363, 100
                         O KURDE MAM POMYSŁA obrot A PROSZĘ BARDZO 0 PASZOŁ WON ile NO I GITARA
+                    JAK JE 44, 113
+                        O KURDE MAM POMYSŁA bokiem A PROSZĘ BARDZO 0 PASZOŁ WON ile NO I GITARA
+                    JAK JE 46, 101
+                        O KURDE MAM POMYSŁA bokiem A PROSZĘ BARDZO ile NO I GITARA
                     JAK JE 65507, 65508, 102
                         O KURDE MAM POMYSŁA ogien A PROSZĘ BARDZO ile TO PANU SIĘ CHCE WTEDY KIEDY MNIE 1 NO I GITARA
                     JAK JE 50, 51, 52
@@ -1923,25 +2399,34 @@ A DUPA TAM
         O KURDE MAM POMYSŁA ostatnio A PROSZĘ BARDZO teraz NO I GITARA
         O KURDE MAM POMYSŁA czas A PROSZĘ BARDZO teraz NO I GITARA
         W MORDĘ JEŻA ruchy_krok(teraz, dt)
+        W MORDĘ JEŻA sektory_krok(teraz, dt)
         W MORDĘ JEŻA potwory_krok(dt)
         NO JAK NIE JAK TAK ogien
             W MORDĘ JEŻA strzel()
         DO CHAŁUPY ALE JUŻ
 
-        NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE martwy PIWO I TELEWIZOR (obrot PAN TU NIE MIESZKASZ 0 ALBO JUTRO U ADWOKATA krok PAN TU NIE MIESZKASZ 0)
+        NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE martwy PIWO I TELEWIZOR (obrot PAN TU NIE MIESZKASZ 0 ALBO JUTRO U ADWOKATA krok PAN TU NIE MIESZKASZ 0 ALBO JUTRO U ADWOKATA bokiem PAN TU NIE MIESZKASZ 0)
             DOLEJ obrot ROZDUPCĘ BANK 2.6 ROZDUPCĘ BANK dt MUSZĘ DO SRACZA 1000.0 DO kat
-            RYM CYM CYM ruch osobno wzdłuż x i y - przy ścianie można się po niej ślizgać; 300 jednostek na sekundę
+            RYM CYM CYM do przodu i bokiem (Q/E albo przecinek i kropka); osobno wzdłuż x i y - przy ścianie można się
+            RYM CYM CYM po niej ślizgać; 300 jednostek na sekundę
             CYCU PRZYNIEŚ NO droga
-            TO NIE SĄ TANIE RZECZY 300.0 ROZDUPCĘ BANK dt MUSZĘ DO SRACZA 1000.0 ROZDUPCĘ BANK krok
+            TO NIE SĄ TANIE RZECZY 300.0 ROZDUPCĘ BANK dt MUSZĘ DO SRACZA 1000.0
+            CYCU PRZYNIEŚ NO c, s
+            TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA COSINUS ZE SKRZYNKI(kat), W MORDĘ JEŻA SINUS ZE SKRZYNKI(kat)]
             CYCU PRZYNIEŚ NO nx, ny, podl
-            TO NIE SĄ TANIE RZECZY [px BABKA DAWAJ RENTĘ W MORDĘ JEŻA COSINUS ZE SKRZYNKI(kat) ROZDUPCĘ BANK droga, py BABKA DAWAJ RENTĘ W MORDĘ JEŻA SINUS ZE SKRZYNKI(kat) ROZDUPCĘ BANK droga, oko PASZOŁ WON 41]
-            NO JAK NIE JAK TAK W MORDĘ JEŻA przejscie(px, py, nx, py, podl) PIWO I TELEWIZOR TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA potwor_w(nx, py, -1)
-                W MORDĘ JEŻA przeszedl(px, py, nx, py)
+            TO NIE SĄ TANIE RZECZY [px BABKA DAWAJ RENTĘ (c ROZDUPCĘ BANK krok BABKA DAWAJ RENTĘ s ROZDUPCĘ BANK bokiem) ROZDUPCĘ BANK droga, py BABKA DAWAJ RENTĘ (s ROZDUPCĘ BANK krok PASZOŁ WON c ROZDUPCĘ BANK bokiem) ROZDUPCĘ BANK droga, oko PASZOŁ WON 41]
+            O KURDE MAM POMYSŁA teleportowano A PROSZĘ BARDZO GÓWNO PRAWDA NO I GITARA
+            NO JAK NIE JAK TAK W MORDĘ JEŻA przejscie(px, py, nx, py, podl, GÓWNO PRAWDA) PIWO I TELEWIZOR TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA potwor_w(nx, py, -1)
+                CYCU PRZYNIEŚ NO stare_x
+                TO NIE SĄ TANIE RZECZY px
                 O KURDE MAM POMYSŁA px A PROSZĘ BARDZO nx NO I GITARA
+                W MORDĘ JEŻA przeszedl(stare_x, py, nx, py)
             DO CHAŁUPY ALE JUŻ
-            NO JAK NIE JAK TAK W MORDĘ JEŻA przejscie(px, py, px, ny, podl) PIWO I TELEWIZOR TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA potwor_w(px, ny, -1)
-                W MORDĘ JEŻA przeszedl(px, py, px, ny)
+            NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE teleportowano PIWO I TELEWIZOR W MORDĘ JEŻA przejscie(px, py, px, ny, podl, GÓWNO PRAWDA) PIWO I TELEWIZOR TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA potwor_w(px, ny, -1)
+                CYCU PRZYNIEŚ NO stare_y
+                TO NIE SĄ TANIE RZECZY py
                 O KURDE MAM POMYSŁA py A PROSZĘ BARDZO ny NO I GITARA
+                W MORDĘ JEŻA przeszedl(px, stare_y, px, ny)
             DO CHAŁUPY ALE JUŻ
             W MORDĘ JEŻA zbieraj()
         DO CHAŁUPY ALE JUŻ
