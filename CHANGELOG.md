@@ -40,9 +40,11 @@
   BSP nodes), wall textures built from patches (`TEKSTURA_Z_PIWNICY`, `SPIS_TEKSTUR`) and flats
   (`PODŁOGA_Z_PIWNICY`); checked against an independent decoder on Freedoom. `examples/graphics_doom.ferdek`
   walks through a level: BSP front to back, textured walls, floors, ceilings and sky, COLORMAP lighting,
-  collisions and steps; Tab shows the map from above. Monsters and items stand still (frame A), grates
-  on passages are see-through, Space opens doors (no keys needed, they stay open). With a third argument
-  it writes both views to PPM files instead of opening a window (`... zrzut x y angle` picks the spot).
+  collisions and steps; Tab shows the map from above, 320x200. Monsters walk on the spot and are seen
+  from all 8 sides, torches and items are animated, grates on passages are see-through. Space opens
+  doors (they close after 4 s) and uses switches; walk-over lines, lifts, rising and lowering floors and
+  the exit work (about 60 line types; no keys needed). With a third argument it writes both views to
+  PPM files instead of opening a window (`... zrzut x y angle` picks the spot).
 - New stdlib module `KLAMOTY/PIWNICA` reads WAD files (DOOM): directory, lumps as bytes, the palette and
   pictures (`OBRAZEK_Z_PIWNICY`, `NAMALUJ_OBRAZEK`). Checked against Freedoom's `TITLEPIC`, a sprite and a
   wall patch. `playground/przyklady/piwnica.ferdek` writes a small WAD and shows a picture from it; with
