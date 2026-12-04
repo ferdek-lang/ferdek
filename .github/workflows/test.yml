@@ -27,8 +27,9 @@ jobs:
         with:
           ocaml-compiler: 5.2
 
+      # js_of_ocaml: "dune build" buduje też plac zabaw (playground/), bez niego budowanie się wywraca
       - name: Zależności OCaml
-        run: opam install -y dune menhir menhirLib yojson
+        run: opam install -y dune menhir menhirLib yojson js_of_ocaml js_of_ocaml-compiler
 
       # Testy jednostkowe, integracyjne (interpreter + kompilacja do C), błędy, REPL,
       # --check, aktualność docs/JEZYK.md. Bez sieci (test-network) i bez okien X11.

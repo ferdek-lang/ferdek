@@ -1,5 +1,6 @@
 ; Plac zabaw: interpreter Ferdka jako Web Worker (js_of_ocaml).
-; optional - bez js_of_ocaml zwykły build i CI go pomijają. Budowanie: make playground
+; Budowanie: make playground. Zwykły "dune build" też go buduje i wtedy potrzebuje js_of_ocaml
+; (opam install js_of_ocaml js_of_ocaml-compiler) - samo (optional) go nie pomija.
 
 (rule
  (targets embedded.ml)
