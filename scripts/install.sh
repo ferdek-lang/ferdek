@@ -84,10 +84,11 @@ echo "Kopiowanie plików... (Fizyczna robota, brzydzę się tym)"
 
 if [ "$NEED_SUDO" = true ]; then
     echo -e "${YELLOW}Wymagane sudo... Halinka, pożycz uprawnienia!${NC}"
-    sudo cp _build/default/src/ferdek.exe "$INSTALL_DIR/ferdek"
+    sudo cp -f _build/default/src/ferdek.exe "$INSTALL_DIR/ferdek"
     sudo chmod +x "$INSTALL_DIR/ferdek"
 else
-    cp _build/default/src/ferdek.exe "$INSTALL_DIR/ferdek"
+    # -f: plik z _build jest tylko do odczytu, a jego kopia też - bez -f drugi raz by się nie nadpisał
+    cp -f _build/default/src/ferdek.exe "$INSTALL_DIR/ferdek"
     chmod +x "$INSTALL_DIR/ferdek"
 fi
 

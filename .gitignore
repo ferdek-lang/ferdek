@@ -58,3 +58,6 @@ pomysl.c
 
 # Python
 __pycache__/
+
+# Pliki WAD (Freedoom, DOOM) - duże, nie do repo
+*.wad
