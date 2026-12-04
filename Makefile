@@ -83,13 +83,15 @@ run_compiled = @fail=0; for t in $(1); do \
 FERDEK0_TESTS = \
 	examples/bubble_sort examples/classes examples/fizzbuzz examples/hello \
 	examples/operations examples/selection_sort examples/simple_compile tests/integration/features/array_literals \
-	tests/integration/features/arrays tests/integration/features/co_to_je tests/integration/features/conditional tests/integration/features/else_if \
-	tests/integration/features/exceptions tests/integration/features/exceptions_nested tests/integration/features/for_loop tests/integration/features/functions \
-	tests/integration/features/inheritance tests/integration/features/logic tests/integration/features/logika_leniwa tests/integration/features/na_dzien_dobry \
-	tests/integration/features/petla_lokalna tests/integration/features/polskie_nazwy tests/integration/features/print tests/integration/features/puste_linie \
-	tests/integration/features/rozpakowanie tests/integration/features/scopes tests/integration/features/szafka_duza tests/integration/features/szafka_literal \
-	tests/integration/features/test_interpreter tests/integration/features/variables tests/integration/stdlib/test_dodaj_inline tests/integration/stdlib/test_szafka \
-	tests/integration/stdlib/test_wersalka
+	tests/integration/features/arrays tests/integration/features/co_to_je tests/integration/features/conditional tests/integration/features/dolej_ulej \
+	tests/integration/features/else_if tests/integration/features/exceptions tests/integration/features/exceptions_nested tests/integration/features/for_loop \
+	tests/integration/features/functions tests/integration/features/imports tests/integration/features/inheritance tests/integration/features/logic \
+	tests/integration/features/logika_leniwa tests/integration/features/matematyka tests/integration/features/na_dzien_dobry tests/integration/features/petla_lokalna \
+	tests/integration/features/po_pierwsze_primo tests/integration/features/polskie_nazwy tests/integration/features/print tests/integration/features/puste_linie \
+	tests/integration/features/rozpakowanie tests/integration/features/scopes tests/integration/features/stale tests/integration/features/szafka_duza \
+	tests/integration/features/szafka_literal tests/integration/features/test_interpreter tests/integration/features/variables tests/integration/stdlib/test_dodaj_inline \
+	tests/integration/stdlib/test_losowanie tests/integration/stdlib/test_simple_skrzynka tests/integration/stdlib/test_skrzynka tests/integration/stdlib/test_skrzynka_matma \
+	tests/integration/stdlib/test_stdlib tests/integration/stdlib/test_szafka tests/integration/stdlib/test_szafka_pelna tests/integration/stdlib/test_wersalka
 F0 = _build/ferdek0
 F0_LD = ld -arch arm64 -lSystem -syslibroot "$$(xcrun --show-sdk-path)" -e _main
 F0_ARM = [ "$$(uname -s)-$$(uname -m)" = "Darwin-arm64" ] || { echo "--- ferdek0: tylko macOS ARM64, pomijam"; exit 0; }

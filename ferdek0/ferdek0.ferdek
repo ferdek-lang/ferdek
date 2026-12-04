@@ -10,6 +10,7 @@ O KOGO MOJE PIĘKNE OCZY WIDZĄ lekser
 O KOGO MOJE PIĘKNE OCZY WIDZĄ parser
 O KOGO MOJE PIĘKNE OCZY WIDZĄ arm64
 O KOGO MOJE PIĘKNE OCZY WIDZĄ runtime_arm64
+O KOGO MOJE PIĘKNE OCZY WIDZĄ typy
 
 CYCU PRZYNIEŚ NO argumenty
 TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA CO PAN PRZYNIÓSŁ()
@@ -95,7 +96,7 @@ CYCU PRZYNIEŚ NO sciezka_rt
 TO NIE SĄ TANIE RZECZY "ferdek0/rt.ferdek"
 
 CYCU PRZYNIEŚ NO asm
-TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA GENERUJ_ARM64(["Program", W MORDĘ JEŻA JAKO_TABLICA(deklaracje)], wejscie, W MORDĘ JEŻA RUNTIME_ARM64(), W MORDĘ JEŻA wczytaj(sciezka_rt), sciezka_rt)
+TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA GENERUJ_ARM64(W MORDĘ JEŻA TYPY(["Program", W MORDĘ JEŻA JAKO_TABLICA(deklaracje)]), wejscie, W MORDĘ JEŻA RUNTIME_ARM64(), W MORDĘ JEŻA wczytaj(sciezka_rt), sciezka_rt)
 CYCU PRZYNIEŚ NO plik_s
 TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWORZ(wyjscie BABKA DAWAJ RENTĘ ".s", "wb")
 W MORDĘ JEŻA PISZ(plik_s, asm)

@@ -1,0 +1,197 @@
+CO JEST KURDE
+
+RYM CYM CYM ferdek0: zmienna zadeklarowana z typem (CYCU PRZYNIEŚ NO x TO JE LICZBA SYNEK ...) ma go na zawsze - każde
+RYM CYM CYM późniejsze ustawienie (przypisanie, wczytanie, pętla, AFERA JEST, zmienna łapania) dostaje to samo
+RYM CYM CYM sprawdzenie (Checked). Ten sam przebieg co Type_checks w interpreterze: deklaracja lokalna przesłania globalną,
+RYM CYM CYM w metodzie globalne typy nie sięgają. ponytail: bez wnętrz lambd (interpreter je przepisuje).
+
+O KOGO MOJE PIĘKNE OCZY WIDZĄ lista
+
+RYM CYM CYM Zmienne z typem zadeklarowane w bloku: szafka nazwa -> typ
+ALE WIE PAN JA ZASADNICZO typy_w_bloku
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO blok, wynik
+    KRĘCI CEMENT BETONIARA s Z blok
+        CO TO JE s[0]
+            JAK JE "VarDecl", "ConstDecl"
+                NO JAK NIE JAK TAK s[3][0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "Checked"
+                    O KURDE MAM POMYSŁA wynik[s[2]] A PROSZĘ BARDZO s[3][2] NO I GITARA
+                DO CHAŁUPY ALE JUŻ
+            JAK JE "Assign"
+                CYCU PRZYNIEŚ NO e
+                TO NIE SĄ TANIE RZECZY s[3]
+                NO JAK NIE JAK TAK e[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "Checked" PIWO I TELEWIZOR e[1][0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "Identifier" PIWO I TELEWIZOR e[1][1] TO PANU SIĘ CHCE WTEDY KIEDY MNIE s[2] PIWO I TELEWIZOR W MORDĘ JEŻA ZACZYNA SIĘ OD(e[3], "Parametr ")
+                    O KURDE MAM POMYSŁA wynik[s[2]] A PROSZĘ BARDZO e[2] NO I GITARA
+                DO CHAŁUPY ALE JUŻ
+            JAK JE "If"
+                W MORDĘ JEŻA typy_w_bloku(s[3], wynik)
+                NO JAK NIE JAK TAK s[4] PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+                    W MORDĘ JEŻA typy_w_bloku(s[4], wynik)
+                DO CHAŁUPY ALE JUŻ
+            JAK JE "While"
+                W MORDĘ JEŻA typy_w_bloku(s[3], wynik)
+            JAK JE "For"
+                W MORDĘ JEŻA typy_w_bloku(s[6], wynik)
+            JAK JE "ForEach"
+                W MORDĘ JEŻA typy_w_bloku(s[4], wynik)
+            JAK JE "Try"
+                W MORDĘ JEŻA typy_w_bloku(s[2], wynik)
+                W MORDĘ JEŻA typy_w_bloku(s[4], wynik)
+                W MORDĘ JEŻA typy_w_bloku(s[5], wynik)
+        KONIEC GADANIA
+    A ROBIĆ NI MA KOMU
+DO WIDZENIA PANU
+
+RYM CYM CYM Nazwy deklarowane w bloku (block_decls)
+ALE WIE PAN JA ZASADNICZO deklaracje_w_bloku
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO blok, wynik
+    KRĘCI CEMENT BETONIARA s Z blok
+        CO TO JE s[0]
+            JAK JE "VarDecl", "ConstDecl", "ArrayDecl"
+                O KURDE MAM POMYSŁA wynik[s[2]] A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+            JAK JE "If"
+                W MORDĘ JEŻA deklaracje_w_bloku(s[3], wynik)
+                NO JAK NIE JAK TAK s[4] PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+                    W MORDĘ JEŻA deklaracje_w_bloku(s[4], wynik)
+                DO CHAŁUPY ALE JUŻ
+            JAK JE "While"
+                W MORDĘ JEŻA deklaracje_w_bloku(s[3], wynik)
+            JAK JE "For"
+                W MORDĘ JEŻA deklaracje_w_bloku(s[6], wynik)
+            JAK JE "ForEach"
+                W MORDĘ JEŻA deklaracje_w_bloku(s[4], wynik)
+            JAK JE "Try"
+                O KURDE MAM POMYSŁA wynik[s[3]] A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+                W MORDĘ JEŻA deklaracje_w_bloku(s[2], wynik)
+                W MORDĘ JEŻA deklaracje_w_bloku(s[4], wynik)
+                W MORDĘ JEŻA deklaracje_w_bloku(s[5], wynik)
+        KONIEC GADANIA
+    A ROBIĆ NI MA KOMU
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO sprawdzone
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO typy, n, e
+    NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA CZY W SZAFCE(typy, n)
+        I JA INFORMUJĘ ŻE WYCHODZĘ e
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK e[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "Checked" PIWO I TELEWIZOR e[2] TO PANU SIĘ CHCE WTEDY KIEDY MNIE typy[n]
+        I JA INFORMUJĘ ŻE WYCHODZĘ e
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ ["Checked", e, typy[n], "Zmienna " BABKA DAWAJ RENTĘ n]
+DO WIDZENIA PANU
+
+RYM CYM CYM Sprawdzenie zmiennej po ustawieniu (pętla, wczytanie, łapanie): [] gdy bez typu
+ALE WIE PAN JA ZASADNICZO po_ustawieniu
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO typy, n, l
+    NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA CZY W SZAFCE(typy, n)
+        I JA INFORMUJĘ ŻE WYCHODZĘ []
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ [["Assign", l, n, ["Checked", ["Identifier", n], typy[n], "Zmienna " BABKA DAWAJ RENTĘ n]]]
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO przepisz_blok
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO typy, blok
+    CYCU PRZYNIEŚ NO w
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA NOWA_LISTA()
+    KRĘCI CEMENT BETONIARA s Z blok
+        W MORDĘ JEŻA DODAJ(w, W MORDĘ JEŻA przepisz(typy, s))
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA JAKO_TABLICA(w)
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO przepisz
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO typy, s
+    CYCU PRZYNIEŚ NO l
+    TO NIE SĄ TANIE RZECZY s[1]
+    CO TO JE s[0]
+        JAK JE "VarDecl", "ConstDecl", "Assign"
+            I JA INFORMUJĘ ŻE WYCHODZĘ [s[0], l, s[2], W MORDĘ JEŻA sprawdzone(typy, s[2], s[3])]
+        JAK JE "FunctionCallWithAssign"
+            NO JAK NIE JAK TAK W MORDĘ JEŻA CZY W SZAFCE(typy, s[2])
+                I JA INFORMUJĘ ŻE WYCHODZĘ ["Assign", l, s[2], W MORDĘ JEŻA sprawdzone(typy, s[2], ["FunctionCall", s[3], s[4]])]
+            DO CHAŁUPY ALE JUŻ
+        JAK JE "Read"
+            NO JAK NIE JAK TAK W MORDĘ JEŻA CZY W SZAFCE(typy, s[2])
+                I JA INFORMUJĘ ŻE WYCHODZĘ ["If", l, ["BoolLiteral", A ŻEBYŚ PAN WIEDZIAŁ], W MORDĘ JEŻA ZESTAW WERSALKI([s], W MORDĘ JEŻA po_ustawieniu(typy, s[2], l)), W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM]
+            DO CHAŁUPY ALE JUŻ
+        JAK JE "For"
+            CYCU PRZYNIEŚ NO przed
+            TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK W MORDĘ JEŻA CZY W SZAFCE(typy, s[2]) PIWO I TELEWIZOR typy[s[2]] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "int" A PROSZĘ BARDZO [] A DUPA TAM W MORDĘ JEŻA po_ustawieniu(typy, s[2], l)
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["For", l, s[2], s[3], s[4], s[5], W MORDĘ JEŻA ZESTAW WERSALKI(przed, W MORDĘ JEŻA przepisz_blok(typy, s[6]))]
+        JAK JE "ForEach"
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["ForEach", l, s[2], s[3], W MORDĘ JEŻA ZESTAW WERSALKI(W MORDĘ JEŻA po_ustawieniu(typy, s[2], l), W MORDĘ JEŻA przepisz_blok(typy, s[4]))]
+        JAK JE "Try"
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["Try", l, W MORDĘ JEŻA przepisz_blok(typy, s[2]), s[3], W MORDĘ JEŻA ZESTAW WERSALKI(W MORDĘ JEŻA po_ustawieniu(typy, s[3], l), W MORDĘ JEŻA przepisz_blok(typy, s[4])), W MORDĘ JEŻA przepisz_blok(typy, s[5])]
+        JAK JE "If"
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["If", l, s[2], W MORDĘ JEŻA przepisz_blok(typy, s[3]), NO JAK NIE JAK TAK s[4] TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM A PROSZĘ BARDZO s[4] A DUPA TAM W MORDĘ JEŻA przepisz_blok(typy, s[4])]
+        JAK JE "While"
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["While", l, s[2], W MORDĘ JEŻA przepisz_blok(typy, s[3])]
+    KONIEC GADANIA
+    I JA INFORMUJĘ ŻE WYCHODZĘ s
+DO WIDZENIA PANU
+
+RYM CYM CYM Ciało funkcji: typy własne, a poza metodami - globalne niezasłonięte parametrami i deklaracjami
+ALE WIE PAN JA ZASADNICZO funkcja_z_typami
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO f, globalne, metoda
+    CYCU PRZYNIEŚ NO typy
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWÓRZ SZAFKĘ()
+    NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE metoda
+        CYCU PRZYNIEŚ NO lokalne
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWÓRZ SZAFKĘ()
+        KRĘCI CEMENT BETONIARA p Z f[2]
+            O KURDE MAM POMYSŁA lokalne[p] A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+        A ROBIĆ NI MA KOMU
+        NO JAK NIE JAK TAK f[3]
+            O KURDE MAM POMYSŁA lokalne["varargs"] A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+        W MORDĘ JEŻA deklaracje_w_bloku(f[5], lokalne)
+        KRĘCI CEMENT BETONIARA n Z W MORDĘ JEŻA WSZYSTKIE SZUFLADKI(globalne)
+            NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA CZY W SZAFCE(lokalne, n)
+                O KURDE MAM POMYSŁA typy[n] A PROSZĘ BARDZO globalne[n] NO I GITARA
+            DO CHAŁUPY ALE JUŻ
+        A ROBIĆ NI MA KOMU
+    DO CHAŁUPY ALE JUŻ
+    W MORDĘ JEŻA typy_w_bloku(f[5], typy)
+    I JA INFORMUJĘ ŻE WYCHODZĘ ["Funkcja", f[1], f[2], f[3], f[4], W MORDĘ JEŻA przepisz_blok(typy, f[5]), f[6]]
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO TYPY
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO program
+    CYCU PRZYNIEŚ NO gora
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA NOWA_LISTA()
+    KRĘCI CEMENT BETONIARA d Z program[1]
+        NO JAK NIE JAK TAK d[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "Statement"
+            W MORDĘ JEŻA DODAJ(gora, d[1])
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    CYCU PRZYNIEŚ NO globalne
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWÓRZ SZAFKĘ()
+    W MORDĘ JEŻA typy_w_bloku(W MORDĘ JEŻA JAKO_TABLICA(gora), globalne)
+    CYCU PRZYNIEŚ NO wynik
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA NOWA_LISTA()
+    KRĘCI CEMENT BETONIARA d Z program[1]
+        CO TO JE d[0]
+            JAK JE "Statement"
+                W MORDĘ JEŻA DODAJ(wynik, ["Statement", W MORDĘ JEŻA przepisz(globalne, d[1])])
+            JAK JE "FunctionDecl"
+                W MORDĘ JEŻA DODAJ(wynik, ["FunctionDecl", W MORDĘ JEŻA funkcja_z_typami(d[1], globalne, GÓWNO PRAWDA)])
+            JAK JE "ClassDecl"
+                CYCU PRZYNIEŚ NO metody
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA NOWA_LISTA()
+                KRĘCI CEMENT BETONIARA m Z d[4]
+                    W MORDĘ JEŻA DODAJ(metody, W MORDĘ JEŻA funkcja_z_typami(m, globalne, A ŻEBYŚ PAN WIEDZIAŁ))
+                A ROBIĆ NI MA KOMU
+                W MORDĘ JEŻA DODAJ(wynik, ["ClassDecl", d[1], d[2], d[3], W MORDĘ JEŻA JAKO_TABLICA(metody)])
+            A JAK NIC Z TEGO
+                W MORDĘ JEŻA DODAJ(wynik, d)
+        KONIEC GADANIA
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ ["Program", W MORDĘ JEŻA JAKO_TABLICA(wynik)]
+DO WIDZENIA PANU
+
+MOJA NOGA JUŻ TUTAJ NIE POSTANIE
