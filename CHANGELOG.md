@@ -40,11 +40,15 @@
   BSP nodes), wall textures built from patches (`TEKSTURA_Z_PIWNICY`, `SPIS_TEKSTUR`) and flats
   (`PODŁOGA_Z_PIWNICY`); checked against an independent decoder on Freedoom. `examples/graphics_doom.ferdek`
   walks through a level: BSP front to back, textured walls, floors, ceilings and sky, COLORMAP lighting,
-  collisions and steps; Tab shows the map from above, 320x200. Monsters walk on the spot and are seen
-  from all 8 sides, torches and items are animated, grates on passages are see-through. Space opens
-  doors (they close after 4 s) and uses switches; walk-over lines, lifts, rising and lowering floors and
-  the exit work (about 60 line types; no keys needed). With a third argument it writes both views to
-  PPM files instead of opening a window (`... zrzut x y angle` picks the spot).
+  collisions and steps; Tab shows the map from above, 320x200 with the DOOM status bar. Monsters wake up
+  when they see you or hear a shot, chase, attack, flinch and die (frames and all 8 sides); you shoot
+  with the pistol, shotgun and chaingun (Ctrl, F or mouse; 2-4 pick), pick up health, armour, ammo,
+  weapons and keys, and die. Space opens doors (they close after 4 s; coloured ones need the key) and
+  uses switches; walk-over lines, lifts, floors and the exit work (about 60 line types), and the exit
+  loads the next level. Torches and items are animated, grates on passages are see-through. With a
+  third argument it writes both views to PPM files instead of opening a window (`... zrzut x y angle`).
+- `ferdek --fmt-check` no longer reports a changed program when the formatter folds a double blank line
+  above a multiple assignment, a pair loop or `CO TO JE` (their helper variables are named after the line).
 - New stdlib module `KLAMOTY/PIWNICA` reads WAD files (DOOM): directory, lumps as bytes, the palette and
   pictures (`OBRAZEK_Z_PIWNICY`, `NAMALUJ_OBRAZEK`). Checked against Freedoom's `TITLEPIC`, a sprite and a
   wall patch. `playground/przyklady/piwnica.ferdek` writes a small WAD and shows a picture from it; with
