@@ -1,8 +1,20 @@
-PWAD, wpisów: 4
+PWAD, wpisów: 16
   PLAYPAL: pozycja 12, rozmiar 768
   PIWO: pozycja 780, rozmiar 3
   KUFEL: pozycja 783, rozmiar 39
   PIWO: pozycja 822, rozmiar 4
+  E1M1: pozycja 826, rozmiar 0
+  THINGS: pozycja 826, rozmiar 10
+  LINEDEFS: pozycja 836, rozmiar 14
+  SIDEDEFS: pozycja 850, rozmiar 30
+  VERTEXES: pozycja 880, rozmiar 8
+  SEGS: pozycja 888, rozmiar 12
+  SSECTORS: pozycja 900, rozmiar 4
+  NODES: pozycja 904, rozmiar 28
+  SECTORS: pozycja 932, rozmiar 26
+  PNAMES: pozycja 958, rozmiar 12
+  TEXTURE1: pozycja 970, rozmiar 40
+  PODLOGA: pozycja 1010, rozmiar 4096
 true
 false
 [9, 8, 7, 6]
@@ -13,6 +25,22 @@ false
 [11, -1, 20]
 [-1, -1, -1]
 [-1, -1, 30]
+E1M1
+[{x: 0, y: 0}, {x: 128, y: -64}]
+[{do: 1, flagi: 1, lewa: -1, od: 0, prawa: 0, specjalna: 0, znacznik: 0}]
+[{dol: -, gora: -, przesuniecie_x: 0, przesuniecie_y: -8, sektor: 0, srodek: SCIANA}]
+[{podloga: -16, podloga_tekstura: PODLOGA, specjalny: 0, sufit: 72, sufit_tekstura: F_SKY1, swiatlo: 160, znacznik: 0}]
+[{flagi: 7, kat: 90, typ: 1, x: 64, y: -32}]
+[{do: 1, kat: 0, linia: 0, od: 0, przesuniecie: 5, strona: 0}]
+[{ile: 1, pierwszy: 0}]
+[{dx: 128, dy: 0, lewy: 32768, prawy: 32768, ramka_lewa: [5, 6, 7, 8], ramka_prawa: [1, 2, 3, 4], x: 0, y: 0}]
+4x5
+[-1, -1, -1, -1]
+[-1, 10, -1, -1]
+[-1, 11, -1, 20]
+[-1, -1, -1, -1]
+[-1, -1, -1, 30]
+64x64 5 66 255
 67305985
 65535
 -1
@@ -22,6 +50,10 @@ PIWNICA: nie ma wpisu WODA
 PIWNICA: to nie jest obrazek: PIWO
 PIWNICA: to nie jest obrazek: PLAYPAL
 PIWNICA: w PLAYPAL nie ma palety numer 1
+PIWNICA: nie ma mapy E9M9
+PIWNICA: KUFEL to nie jest mapa (brak THINGS)
+PIWNICA: nie ma tekstury TAPETA
+PIWNICA: to nie jest podłoga: PIWO
 PIWNICA: to nie jest plik WAD: _build/test_piwnica.txt
 PIWNICA: to nie jest plik WAD: _build/test_piwnica.txt
 Program zakończony pomyślnie. Piwo dla Pana!

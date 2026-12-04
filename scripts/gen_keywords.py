@@ -382,6 +382,11 @@ SECTIONS = [
         "NAMALUJ_OBRAZEK(obrazek, x, y)": "PIWNICA: namaluj obrazek w oknie, lewy górny róg w (x, y)",
         "LICZBA_Z_BAJTÓW(bajty, od, ile)": "PIWNICA: liczba bez znaku z ile bajtów od pozycji od (najmłodszy bajt pierwszy)",
         "LICZBA_ZE_ZNAKIEM(bajty, od, ile)": "PIWNICA: to samo ze znakiem (bajty 255, 255 to -1)",
+        "MAPA_Z_PIWNICY(wad, nazwa)": "PIWNICA: poziom (\"E1M1\", \"MAP01\") jako szafka tablic wierzcholki, linie, strony, sektory, rzeczy, odcinki, podsektory, wezly - pola opisane w module",
+        "TEKSTURA_Z_PIWNICY(wad, nazwa)": "PIWNICA: tekstura ściany złożona z łatek (TEXTURE1/2, PNAMES), jak obrazek: {szerokosc, wysokosc, piksele}",
+        "PODŁOGA_Z_PIWNICY(wad, nazwa)": "PIWNICA: podłoga albo sufit 64x64 (flat), {szerokosc, wysokosc, piksele}",
+        "SPIS_TEKSTUR(wad)": "PIWNICA: nazwa tekstury -> {szerokosc, wysokosc, latki: [{x, y, nazwa}]}",
+        "WYNIEŚ_WPIS(wad, numer)": "PIWNICA: zawartość wpisu numer n (kolejność z pliku) jako tablica bajtów",
     }),
     ("BABKA - testy (import BABKA)", {
         "TAK JEST I KROPKA(warunek)": "BABKA: asercja prawdy",

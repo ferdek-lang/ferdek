@@ -111,13 +111,20 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO wad, nazwa
     NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA CZY W SZAFCE(wad.spis, duza)
         O KARWASZ TWARZ "PIWNICA: nie ma wpisu " BABKA DAWAJ RENTĘ duza
     DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA WYNIEŚ_WPIS(wad, wad.spis[duza])
+DO WIDZENIA PANU
+
+RYM CYM CYM Zawartość wpisu numer n (kolejność z pliku) jako tablica bajtów
+ALE WIE PAN JA ZASADNICZO WYNIEŚ_WPIS
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO wad, n
     CYCU PRZYNIEŚ NO wpis
-    TO NIE SĄ TANIE RZECZY wad.wpisy[wad.spis[duza]]
+    TO NIE SĄ TANIE RZECZY wad.wpisy[n]
     W MORDĘ JEŻA SKOCZ(wad.plik, wpis.pozycja)
     CYCU PRZYNIEŚ NO dane
     TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA CZYTAJ(wad.plik, wpis.rozmiar)
     NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(dane) ŁYSA PAŁA wpis.rozmiar
-        O KARWASZ TWARZ "PIWNICA: ucięty wpis " BABKA DAWAJ RENTĘ duza
+        O KARWASZ TWARZ "PIWNICA: ucięty wpis " BABKA DAWAJ RENTĘ wpis.nazwa
     DO CHAŁUPY ALE JUŻ
     I JA INFORMUJĘ ŻE WYCHODZĘ dane
 DO WIDZENIA PANU
@@ -195,6 +202,227 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO obrazek, x0, y0
             DO CHAŁUPY ALE JUŻ
         A ROBIĆ NI MA KOMU
     A ROBIĆ NI MA KOMU
+DO WIDZENIA PANU
+
+RYM CYM CYM Nazwa z 8 bajtów od pozycji od (krótsza dopełniona zerami), wielkimi literami
+ALE WIE PAN JA ZASADNICZO NAZWA_Z_BAJTÓW
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO b, od
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA KANAPA DO GÓRY(W MORDĘ JEŻA KANAPA Z BAJTÓW(W MORDĘ JEŻA WYTNIJ Z WERSALKI(b, od, od BABKA DAWAJ RENTĘ 8)))
+DO WIDZENIA PANU
+
+RYM CYM CYM Numer strony albo linii z 2 bajtów; 65535 (brak) to -1
+ALE WIE PAN JA ZASADNICZO NUMER_Z_BAJTÓW
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO b, od
+    CYCU PRZYNIEŚ NO n
+    TO NIE SĄ TANIE RZECZY b[od] BABKA DAWAJ RENTĘ b[od BABKA DAWAJ RENTĘ 1] ROZDUPCĘ BANK 256
+    I JA INFORMUJĘ ŻE WYCHODZĘ NO JAK NIE JAK TAK n TO PANU SIĘ CHCE WTEDY KIEDY MNIE 65535 A PROSZĘ BARDZO -1 A DUPA TAM n
+DO WIDZENIA PANU
+
+RYM CYM CYM Liczba 16-bitowa ze znakiem (współrzędne, wysokości)
+ALE WIE PAN JA ZASADNICZO KRÓTKA_Z_BAJTÓW
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO b, od
+    CYCU PRZYNIEŚ NO n
+    TO NIE SĄ TANIE RZECZY b[od] BABKA DAWAJ RENTĘ b[od BABKA DAWAJ RENTĘ 1] ROZDUPCĘ BANK 256
+    I JA INFORMUJĘ ŻE WYCHODZĘ NO JAK NIE JAK TAK n JA JESTEM PONAD TO 32768 A PROSZĘ BARDZO n PASZOŁ WON 65536 A DUPA TAM n
+DO WIDZENIA PANU
+
+RYM CYM CYM Mapa (np. "E1M1" albo "MAP01") jako szafka tablic; liczby to numery w innych tablicach:
+RYM CYM CYM   wierzcholki - {x, y}
+RYM CYM CYM   linie       - {od, do, flagi, specjalna, znacznik, prawa, lewa} (od, do: wierzchołki; prawa, lewa: strony, -1 gdy nie ma)
+RYM CYM CYM   strony      - {przesuniecie_x, przesuniecie_y, gora, dol, srodek, sektor} (gora, dol, srodek: nazwy tekstur, "-" to brak)
+RYM CYM CYM   sektory     - {podloga, sufit, podloga_tekstura, sufit_tekstura, swiatlo, specjalny, znacznik}
+RYM CYM CYM   rzeczy      - {x, y, kat, typ, flagi} (typ 1 to start gracza)
+RYM CYM CYM   odcinki     - {od, do, kat, linia, strona, przesuniecie} (strona 0 - prawa strona linii, 1 - lewa)
+RYM CYM CYM   podsektory  - {ile, pierwszy} (odcinki od pierwszy do pierwszy + ile - 1)
+RYM CYM CYM   wezly       - {x, y, dx, dy, prawy, lewy, ramka_prawa, ramka_lewa} (dzieci: liczba od 32768 to
+RYM CYM CYM                 podsektor numer liczba - 32768; ramka: [góra, dół, lewo, prawo]); korzeń to ostatni węzeł
+ALE WIE PAN JA ZASADNICZO MAPA_Z_PIWNICY
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO wad, nazwa
+    CYCU PRZYNIEŚ NO duza
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA KANAPA DO GÓRY(nazwa)
+    NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA CZY W SZAFCE(wad.spis, duza)
+        O KARWASZ TWARZ "PIWNICA: nie ma mapy " BABKA DAWAJ RENTĘ duza
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO n
+    TO NIE SĄ TANIE RZECZY wad.spis[duza]
+    CYCU PRZYNIEŚ NO nazwy
+    TO NIE SĄ TANIE RZECZY ["THINGS", "LINEDEFS", "SIDEDEFS", "VERTEXES", "SEGS", "SSECTORS", "NODES", "SECTORS"]
+    CYCU PRZYNIEŚ NO wpisy
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWÓRZ SZAFKĘ()
+    KRĘCI CEMENT BETONIARA i, kto Z nazwy
+        NO JAK NIE JAK TAK n BABKA DAWAJ RENTĘ 1 BABKA DAWAJ RENTĘ i JA JESTEM PONAD TO W MORDĘ JEŻA ILE NA WERSALCE(wad.wpisy) ALBO JUTRO U ADWOKATA wad.wpisy[n BABKA DAWAJ RENTĘ 1 BABKA DAWAJ RENTĘ i]["nazwa"] PAN TU NIE MIESZKASZ kto
+            O KARWASZ TWARZ POWIEM PANU TAK "PIWNICA: {duza} to nie jest mapa (brak {kto})"
+        DO CHAŁUPY ALE JUŻ
+        O KURDE MAM POMYSŁA wpisy[kto] A PROSZĘ BARDZO W MORDĘ JEŻA WYNIEŚ_WPIS(wad, n BABKA DAWAJ RENTĘ 1 BABKA DAWAJ RENTĘ i) NO I GITARA
+    A ROBIĆ NI MA KOMU
+
+    CYCU PRZYNIEŚ NO b
+    TO NIE SĄ TANIE RZECZY wpisy["VERTEXES"]
+    CYCU PRZYNIEŚ NO wierzcholki
+    TO NIE SĄ TANIE RZECZY []
+    KRĘCI CEMENT BETONIARA p OD 0 DO W MORDĘ JEŻA ILE NA WERSALCE(b) PASZOŁ WON 4 CO 4
+        O KURDE MAM POMYSŁA wierzcholki A PROSZĘ BARDZO W MORDĘ JEŻA POŁÓŻ NA WERSALCE(wierzcholki, W MORDĘ JEŻA OTWÓRZ SZAFKĘ("x", W MORDĘ JEŻA KRÓTKA_Z_BAJTÓW(b, p), "y", W MORDĘ JEŻA KRÓTKA_Z_BAJTÓW(b, p BABKA DAWAJ RENTĘ 2))) NO I GITARA
+    A ROBIĆ NI MA KOMU
+
+    O KURDE MAM POMYSŁA b A PROSZĘ BARDZO wpisy["LINEDEFS"] NO I GITARA
+    CYCU PRZYNIEŚ NO linie
+    TO NIE SĄ TANIE RZECZY []
+    KRĘCI CEMENT BETONIARA p OD 0 DO W MORDĘ JEŻA ILE NA WERSALCE(b) PASZOŁ WON 14 CO 14
+        O KURDE MAM POMYSŁA linie A PROSZĘ BARDZO W MORDĘ JEŻA POŁÓŻ NA WERSALCE(linie, W MORDĘ JEŻA OTWÓRZ SZAFKĘ("od", W MORDĘ JEŻA NUMER_Z_BAJTÓW(b, p), "do", W MORDĘ JEŻA NUMER_Z_BAJTÓW(b, p BABKA DAWAJ RENTĘ 2), "flagi", W MORDĘ JEŻA NUMER_Z_BAJTÓW(b, p BABKA DAWAJ RENTĘ 4), "specjalna", W MORDĘ JEŻA NUMER_Z_BAJTÓW(b, p BABKA DAWAJ RENTĘ 6), "znacznik", W MORDĘ JEŻA NUMER_Z_BAJTÓW(b, p BABKA DAWAJ RENTĘ 8), "prawa", W MORDĘ JEŻA NUMER_Z_BAJTÓW(b, p BABKA DAWAJ RENTĘ 10), "lewa", W MORDĘ JEŻA NUMER_Z_BAJTÓW(b, p BABKA DAWAJ RENTĘ 12))) NO I GITARA
+    A ROBIĆ NI MA KOMU
+
+    O KURDE MAM POMYSŁA b A PROSZĘ BARDZO wpisy["SIDEDEFS"] NO I GITARA
+    CYCU PRZYNIEŚ NO strony
+    TO NIE SĄ TANIE RZECZY []
+    KRĘCI CEMENT BETONIARA p OD 0 DO W MORDĘ JEŻA ILE NA WERSALCE(b) PASZOŁ WON 30 CO 30
+        O KURDE MAM POMYSŁA strony A PROSZĘ BARDZO W MORDĘ JEŻA POŁÓŻ NA WERSALCE(strony, W MORDĘ JEŻA OTWÓRZ SZAFKĘ("przesuniecie_x", W MORDĘ JEŻA KRÓTKA_Z_BAJTÓW(b, p), "przesuniecie_y", W MORDĘ JEŻA KRÓTKA_Z_BAJTÓW(b, p BABKA DAWAJ RENTĘ 2), "gora", W MORDĘ JEŻA NAZWA_Z_BAJTÓW(b, p BABKA DAWAJ RENTĘ 4), "dol", W MORDĘ JEŻA NAZWA_Z_BAJTÓW(b, p BABKA DAWAJ RENTĘ 12), "srodek", W MORDĘ JEŻA NAZWA_Z_BAJTÓW(b, p BABKA DAWAJ RENTĘ 20), "sektor", W MORDĘ JEŻA NUMER_Z_BAJTÓW(b, p BABKA DAWAJ RENTĘ 28))) NO I GITARA
+    A ROBIĆ NI MA KOMU
+
+    O KURDE MAM POMYSŁA b A PROSZĘ BARDZO wpisy["SECTORS"] NO I GITARA
+    CYCU PRZYNIEŚ NO sektory
+    TO NIE SĄ TANIE RZECZY []
+    KRĘCI CEMENT BETONIARA p OD 0 DO W MORDĘ JEŻA ILE NA WERSALCE(b) PASZOŁ WON 26 CO 26
+        O KURDE MAM POMYSŁA sektory A PROSZĘ BARDZO W MORDĘ JEŻA POŁÓŻ NA WERSALCE(sektory, W MORDĘ JEŻA OTWÓRZ SZAFKĘ("podloga", W MORDĘ JEŻA KRÓTKA_Z_BAJTÓW(b, p), "sufit", W MORDĘ JEŻA KRÓTKA_Z_BAJTÓW(b, p BABKA DAWAJ RENTĘ 2), "podloga_tekstura", W MORDĘ JEŻA NAZWA_Z_BAJTÓW(b, p BABKA DAWAJ RENTĘ 4), "sufit_tekstura", W MORDĘ JEŻA NAZWA_Z_BAJTÓW(b, p BABKA DAWAJ RENTĘ 12), "swiatlo", W MORDĘ JEŻA KRÓTKA_Z_BAJTÓW(b, p BABKA DAWAJ RENTĘ 20), "specjalny", W MORDĘ JEŻA KRÓTKA_Z_BAJTÓW(b, p BABKA DAWAJ RENTĘ 22), "znacznik", W MORDĘ JEŻA KRÓTKA_Z_BAJTÓW(b, p BABKA DAWAJ RENTĘ 24))) NO I GITARA
+    A ROBIĆ NI MA KOMU
+
+    O KURDE MAM POMYSŁA b A PROSZĘ BARDZO wpisy["THINGS"] NO I GITARA
+    CYCU PRZYNIEŚ NO rzeczy
+    TO NIE SĄ TANIE RZECZY []
+    KRĘCI CEMENT BETONIARA p OD 0 DO W MORDĘ JEŻA ILE NA WERSALCE(b) PASZOŁ WON 10 CO 10
+        O KURDE MAM POMYSŁA rzeczy A PROSZĘ BARDZO W MORDĘ JEŻA POŁÓŻ NA WERSALCE(rzeczy, W MORDĘ JEŻA OTWÓRZ SZAFKĘ("x", W MORDĘ JEŻA KRÓTKA_Z_BAJTÓW(b, p), "y", W MORDĘ JEŻA KRÓTKA_Z_BAJTÓW(b, p BABKA DAWAJ RENTĘ 2), "kat", W MORDĘ JEŻA KRÓTKA_Z_BAJTÓW(b, p BABKA DAWAJ RENTĘ 4), "typ", W MORDĘ JEŻA NUMER_Z_BAJTÓW(b, p BABKA DAWAJ RENTĘ 6), "flagi", W MORDĘ JEŻA NUMER_Z_BAJTÓW(b, p BABKA DAWAJ RENTĘ 8))) NO I GITARA
+    A ROBIĆ NI MA KOMU
+
+    O KURDE MAM POMYSŁA b A PROSZĘ BARDZO wpisy["SEGS"] NO I GITARA
+    CYCU PRZYNIEŚ NO odcinki
+    TO NIE SĄ TANIE RZECZY []
+    KRĘCI CEMENT BETONIARA p OD 0 DO W MORDĘ JEŻA ILE NA WERSALCE(b) PASZOŁ WON 12 CO 12
+        O KURDE MAM POMYSŁA odcinki A PROSZĘ BARDZO W MORDĘ JEŻA POŁÓŻ NA WERSALCE(odcinki, W MORDĘ JEŻA OTWÓRZ SZAFKĘ("od", W MORDĘ JEŻA NUMER_Z_BAJTÓW(b, p), "do", W MORDĘ JEŻA NUMER_Z_BAJTÓW(b, p BABKA DAWAJ RENTĘ 2), "kat", W MORDĘ JEŻA KRÓTKA_Z_BAJTÓW(b, p BABKA DAWAJ RENTĘ 4), "linia", W MORDĘ JEŻA NUMER_Z_BAJTÓW(b, p BABKA DAWAJ RENTĘ 6), "strona", W MORDĘ JEŻA NUMER_Z_BAJTÓW(b, p BABKA DAWAJ RENTĘ 8), "przesuniecie", W MORDĘ JEŻA KRÓTKA_Z_BAJTÓW(b, p BABKA DAWAJ RENTĘ 10))) NO I GITARA
+    A ROBIĆ NI MA KOMU
+
+    O KURDE MAM POMYSŁA b A PROSZĘ BARDZO wpisy["SSECTORS"] NO I GITARA
+    CYCU PRZYNIEŚ NO podsektory
+    TO NIE SĄ TANIE RZECZY []
+    KRĘCI CEMENT BETONIARA p OD 0 DO W MORDĘ JEŻA ILE NA WERSALCE(b) PASZOŁ WON 4 CO 4
+        O KURDE MAM POMYSŁA podsektory A PROSZĘ BARDZO W MORDĘ JEŻA POŁÓŻ NA WERSALCE(podsektory, W MORDĘ JEŻA OTWÓRZ SZAFKĘ("ile", W MORDĘ JEŻA NUMER_Z_BAJTÓW(b, p), "pierwszy", W MORDĘ JEŻA NUMER_Z_BAJTÓW(b, p BABKA DAWAJ RENTĘ 2))) NO I GITARA
+    A ROBIĆ NI MA KOMU
+
+    O KURDE MAM POMYSŁA b A PROSZĘ BARDZO wpisy["NODES"] NO I GITARA
+    CYCU PRZYNIEŚ NO wezly
+    TO NIE SĄ TANIE RZECZY []
+    KRĘCI CEMENT BETONIARA p OD 0 DO W MORDĘ JEŻA ILE NA WERSALCE(b) PASZOŁ WON 28 CO 28
+        CYCU PRZYNIEŚ NO ramki
+        TO NIE SĄ TANIE RZECZY []
+        KRĘCI CEMENT BETONIARA k OD 0 DO 7
+            O KURDE MAM POMYSŁA ramki A PROSZĘ BARDZO W MORDĘ JEŻA POŁÓŻ NA WERSALCE(ramki, W MORDĘ JEŻA KRÓTKA_Z_BAJTÓW(b, p BABKA DAWAJ RENTĘ 8 BABKA DAWAJ RENTĘ k ROZDUPCĘ BANK 2)) NO I GITARA
+        A ROBIĆ NI MA KOMU
+        O KURDE MAM POMYSŁA wezly A PROSZĘ BARDZO W MORDĘ JEŻA POŁÓŻ NA WERSALCE(wezly, W MORDĘ JEŻA OTWÓRZ SZAFKĘ("x", W MORDĘ JEŻA KRÓTKA_Z_BAJTÓW(b, p), "y", W MORDĘ JEŻA KRÓTKA_Z_BAJTÓW(b, p BABKA DAWAJ RENTĘ 2), "dx", W MORDĘ JEŻA KRÓTKA_Z_BAJTÓW(b, p BABKA DAWAJ RENTĘ 4), "dy", W MORDĘ JEŻA KRÓTKA_Z_BAJTÓW(b, p BABKA DAWAJ RENTĘ 6), "ramka_prawa", W MORDĘ JEŻA WYTNIJ Z WERSALKI(ramki, 0, 4), "ramka_lewa", W MORDĘ JEŻA WYTNIJ Z WERSALKI(ramki, 4, 8), "prawy", W MORDĘ JEŻA NUMER_Z_BAJTÓW(b, p BABKA DAWAJ RENTĘ 24), "lewy", W MORDĘ JEŻA NUMER_Z_BAJTÓW(b, p BABKA DAWAJ RENTĘ 26))) NO I GITARA
+    A ROBIĆ NI MA KOMU
+
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA OTWÓRZ SZAFKĘ("nazwa", duza, "wierzcholki", wierzcholki, "linie", linie, "strony", strony, "sektory", sektory, "rzeczy", rzeczy, "odcinki", odcinki, "podsektory", podsektory, "wezly", wezly)
+DO WIDZENIA PANU
+
+RYM CYM CYM Opisy tekstur ścian z TEXTURE1 i TEXTURE2 (czytane raz, potem pamiętane w wad):
+RYM CYM CYM nazwa -> {szerokosc, wysokosc, latki: [{x, y, nazwa}]} - tekstura to łatki (obrazki) poukładane na płótnie
+ALE WIE PAN JA ZASADNICZO SPIS_TEKSTUR
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO wad
+    NO JAK NIE JAK TAK W MORDĘ JEŻA CZY W SZAFCE(wad, "tekstury")
+        I JA INFORMUJĘ ŻE WYCHODZĘ wad.tekstury
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO pn
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA WYNIEŚ_Z_PIWNICY(wad, "PNAMES")
+    CYCU PRZYNIEŚ NO latki
+    TO NIE SĄ TANIE RZECZY []
+    KRĘCI CEMENT BETONIARA i OD 0 DO W MORDĘ JEŻA LICZBA_Z_BAJTÓW(pn, 0, 4) PASZOŁ WON 1
+        O KURDE MAM POMYSŁA latki A PROSZĘ BARDZO W MORDĘ JEŻA POŁÓŻ NA WERSALCE(latki, W MORDĘ JEŻA NAZWA_Z_BAJTÓW(pn, 4 BABKA DAWAJ RENTĘ i ROZDUPCĘ BANK 8)) NO I GITARA
+    A ROBIĆ NI MA KOMU
+    CYCU PRZYNIEŚ NO spis
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWÓRZ SZAFKĘ()
+    KRĘCI CEMENT BETONIARA wpis Z ["TEXTURE1", "TEXTURE2"]
+        NO JAK NIE JAK TAK W MORDĘ JEŻA CZY_W_PIWNICY(wad, wpis)
+            CYCU PRZYNIEŚ NO b
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA WYNIEŚ_Z_PIWNICY(wad, wpis)
+            KRĘCI CEMENT BETONIARA t OD 0 DO W MORDĘ JEŻA LICZBA_Z_BAJTÓW(b, 0, 4) PASZOŁ WON 1
+                CYCU PRZYNIEŚ NO p
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA LICZBA_Z_BAJTÓW(b, 4 BABKA DAWAJ RENTĘ t ROZDUPCĘ BANK 4, 4)
+                CYCU PRZYNIEŚ NO jej_latki
+                TO NIE SĄ TANIE RZECZY []
+                KRĘCI CEMENT BETONIARA k OD 0 DO W MORDĘ JEŻA KRÓTKA_Z_BAJTÓW(b, p BABKA DAWAJ RENTĘ 20) PASZOŁ WON 1
+                    CYCU PRZYNIEŚ NO q
+                    TO NIE SĄ TANIE RZECZY p BABKA DAWAJ RENTĘ 22 BABKA DAWAJ RENTĘ k ROZDUPCĘ BANK 10
+                    O KURDE MAM POMYSŁA jej_latki A PROSZĘ BARDZO W MORDĘ JEŻA POŁÓŻ NA WERSALCE(jej_latki, W MORDĘ JEŻA OTWÓRZ SZAFKĘ("x", W MORDĘ JEŻA KRÓTKA_Z_BAJTÓW(b, q), "y", W MORDĘ JEŻA KRÓTKA_Z_BAJTÓW(b, q BABKA DAWAJ RENTĘ 2), "nazwa", latki[W MORDĘ JEŻA NUMER_Z_BAJTÓW(b, q BABKA DAWAJ RENTĘ 4)])) NO I GITARA
+                A ROBIĆ NI MA KOMU
+                O KURDE MAM POMYSŁA spis[W MORDĘ JEŻA NAZWA_Z_BAJTÓW(b, p)] A PROSZĘ BARDZO W MORDĘ JEŻA OTWÓRZ SZAFKĘ("szerokosc", W MORDĘ JEŻA KRÓTKA_Z_BAJTÓW(b, p BABKA DAWAJ RENTĘ 12), "wysokosc", W MORDĘ JEŻA KRÓTKA_Z_BAJTÓW(b, p BABKA DAWAJ RENTĘ 14), "latki", jej_latki) NO I GITARA
+            A ROBIĆ NI MA KOMU
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    O KURDE MAM POMYSŁA wad.tekstury A PROSZĘ BARDZO spis NO I GITARA
+    I JA INFORMUJĘ ŻE WYCHODZĘ spis
+DO WIDZENIA PANU
+
+RYM CYM CYM Tekstura ściany złożona z łatek, jak obrazek: {szerokosc, wysokosc, piksele[y][x]}; -1 to przezroczyste
+ALE WIE PAN JA ZASADNICZO TEKSTURA_Z_PIWNICY
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO wad, nazwa
+    CYCU PRZYNIEŚ NO spis
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA SPIS_TEKSTUR(wad)
+    CYCU PRZYNIEŚ NO duza
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA KANAPA DO GÓRY(nazwa)
+    NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA CZY W SZAFCE(spis, duza)
+        O KARWASZ TWARZ "PIWNICA: nie ma tekstury " BABKA DAWAJ RENTĘ duza
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO opis
+    TO NIE SĄ TANIE RZECZY spis[duza]
+    CYCU PRZYNIEŚ NO szer, wys
+    TO NIE SĄ TANIE RZECZY [opis.szerokosc, opis.wysokosc]
+    CYCU PRZYNIEŚ NO piksele
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA TABLICA 2D(wys, szer)
+    KRĘCI CEMENT BETONIARA y OD 0 DO wys PASZOŁ WON 1
+        KRĘCI CEMENT BETONIARA x OD 0 DO szer PASZOŁ WON 1
+            O KURDE MAM POMYSŁA piksele[y][x] A PROSZĘ BARDZO -1 NO I GITARA
+        A ROBIĆ NI MA KOMU
+    A ROBIĆ NI MA KOMU
+    KRĘCI CEMENT BETONIARA l Z opis.latki
+        CYCU PRZYNIEŚ NO o
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OBRAZEK_Z_PIWNICY(wad, l.nazwa)
+        KRĘCI CEMENT BETONIARA y OD 0 DO o.wysokosc PASZOŁ WON 1
+            CYCU PRZYNIEŚ NO ty
+            TO NIE SĄ TANIE RZECZY l.y BABKA DAWAJ RENTĘ y
+            NO JAK NIE JAK TAK ty JA JESTEM PONAD TO 0 PIWO I TELEWIZOR ty ŁYSA PAŁA wys
+                CYCU PRZYNIEŚ NO skad, dokad
+                TO NIE SĄ TANIE RZECZY [o.piksele[y], piksele[ty]]
+                KRĘCI CEMENT BETONIARA x OD 0 DO o.szerokosc PASZOŁ WON 1
+                    CYCU PRZYNIEŚ NO tx
+                    TO NIE SĄ TANIE RZECZY l.x BABKA DAWAJ RENTĘ x
+                    NO JAK NIE JAK TAK skad[x] JA JESTEM PONAD TO 0 PIWO I TELEWIZOR tx JA JESTEM PONAD TO 0 PIWO I TELEWIZOR tx ŁYSA PAŁA szer
+                        O KURDE MAM POMYSŁA dokad[tx] A PROSZĘ BARDZO skad[x] NO I GITARA
+                    DO CHAŁUPY ALE JUŻ
+                A ROBIĆ NI MA KOMU
+            DO CHAŁUPY ALE JUŻ
+        A ROBIĆ NI MA KOMU
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA OTWÓRZ SZAFKĘ("szerokosc", szer, "wysokosc", wys, "piksele", piksele)
+DO WIDZENIA PANU
+
+RYM CYM CYM Podłoga albo sufit (flat): 64x64 kolorów bez przezroczystości, {szerokosc, wysokosc, piksele[y][x]}
+ALE WIE PAN JA ZASADNICZO PODŁOGA_Z_PIWNICY
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO wad, nazwa
+    CYCU PRZYNIEŚ NO b
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA WYNIEŚ_Z_PIWNICY(wad, nazwa)
+    NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(b) ŁYSA PAŁA 4096
+        O KARWASZ TWARZ "PIWNICA: to nie jest podłoga: " BABKA DAWAJ RENTĘ nazwa
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO piksele
+    TO NIE SĄ TANIE RZECZY []
+    KRĘCI CEMENT BETONIARA y OD 0 DO 63
+        O KURDE MAM POMYSŁA piksele A PROSZĘ BARDZO W MORDĘ JEŻA POŁÓŻ NA WERSALCE(piksele, W MORDĘ JEŻA WYTNIJ Z WERSALKI(b, y ROZDUPCĘ BANK 64, y ROZDUPCĘ BANK 64 BABKA DAWAJ RENTĘ 64)) NO I GITARA
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA OTWÓRZ SZAFKĘ("szerokosc", 64, "wysokosc", 64, "piksele", piksele)
 DO WIDZENIA PANU
 
 MOJA NOGA JUŻ TUTAJ NIE POSTANIE
