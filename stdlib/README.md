@@ -13,7 +13,6 @@ Pełna lista słów z opisami: [docs/JEZYK.md](../docs/JEZYK.md) (generowana, `m
 | TELEWIZOR | `O KOGO MOJE PIĘKNE OCZY WIDZĄ KLAMOTY/TELEWIZOR` | `PRZEŁĄCZ_KANAŁ(wiadomość)` - wypisywanie jako funkcja |
 | PIWNICA | `O KOGO MOJE PIĘKNE OCZY WIDZĄ KLAMOTY/PIWNICA` | pliki WAD (DOOM): katalog, wpisy jako bajty, paleta, obrazki, mapy, tekstury, podłogi; przykład: `playground/przyklady/piwnica.ferdek` |
 | PIWNICA_3D | `O KOGO MOJE PIĘKNE OCZY WIDZĄ KLAMOTY/PIWNICA_3D JAKO doom` | DOOM w Ferdku: silnik 3D, potwory, broń, drzwi, windy, dźwięk; `doom.GRAJ_W_PIWNICY(wad, "")`, `doom.ZRZUT_PIWNICY(...)`; przykład: `examples/graphics_doom.ferdek` |
-| BABKA | `O KOGO MOJE PIĘKNE OCZY WIDZĄ BABKA` | asercje do testów (`ferdek test`), opis w [KLAMOTY/BABKA/README.md](KLAMOTY/BABKA/README.md) |
 
 Z `JAKO` nazwy modułu dostają przedrostek:
 

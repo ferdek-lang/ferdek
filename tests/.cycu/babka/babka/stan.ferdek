@@ -1,0 +1,50 @@
+CO JEST KURDE
+
+RYM CYM CYM Stan BABKI: liczniki, porażki do raportu, bieżący przypadek i grupa, haki przed/po.
+RYM CYM CYM Asercja poza PRZYPADKIEM liczy się jak osobny test (jak w pierwszej BABCE); w PRZYPADKU - porażka
+RYM CYM CYM oblewa cały przypadek, a reszta jego asercji dalej się wykonuje.
+
+CYCU PRZYNIEŚ NO babka_ok, babka_zle, babka_pominiete
+TO NIE SĄ TANIE RZECZY [0, 0, 0]
+RYM CYM CYM porażki: [nazwa, komunikat]
+CYCU PRZYNIEŚ NO babka_porazki
+TO NIE SĄ TANIE RZECZY []
+RYM CYM CYM w przypadku: nazwa (null - poza), jego porażki i czy pominięty
+CYCU PRZYNIEŚ NO babka_przypadek, babka_bledy_przypadku, babka_pomin_przypadek
+TO NIE SĄ TANIE RZECZY [W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM, [], W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM]
+RYM CYM CYM grupy: nazwy od zewnętrznej; haki: [[przed...], [po...]] na poziom grupy
+CYCU PRZYNIEŚ NO babka_grupy, babka_przed, babka_po
+TO NIE SĄ TANIE RZECZY [[], [[]], [[]]]
+RYM CYM CYM BABKA_TYLKO=fragment (ferdek test -n fragment): tylko przypadki z fragmentem w pełnej nazwie
+CYCU PRZYNIEŚ NO babka_tylko
+TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA CO MÓWI SĄSIAD("BABKA_TYLKO")
+
+RYM CYM CYM Wartość do komunikatu: tekst w cudzysłowie, reszta jak wypisana
+ALE WIE PAN JA ZASADNICZO babka_pokaz
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO v
+    NO JAK NIE JAK TAK W MORDĘ JEŻA CO TO ZA TYP(v) TO PANU SIĘ CHCE WTEDY KIEDY MNIE "TEKST"
+        I JA INFORMUJĘ ŻE WYCHODZĘ "\"" BABKA DAWAJ RENTĘ v BABKA DAWAJ RENTĘ "\""
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ "" BABKA DAWAJ RENTĘ v
+DO WIDZENIA PANU
+
+RYM CYM CYM Wynik asercji: true zalicza; false oblewa z komunikatem. Zwraca ok (jak w pierwszej BABCE: 1/0).
+ALE WIE PAN JA ZASADNICZO babka_wynik
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO ok, komunikat
+    NO JAK NIE JAK TAK babka_przypadek PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE ok
+            O KURDE MAM POMYSŁA babka_bledy_przypadku A PROSZĘ BARDZO W MORDĘ JEŻA POŁÓŻ NA WERSALCE(babka_bledy_przypadku, komunikat) NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+    AAA TO ZMIENIA POSTAĆ RZECZY ok
+        DOLEJ 1 DO babka_ok
+    A DUPA TAM
+        DOLEJ 1 DO babka_zle
+        PANIE SENSACJA REWELACJA "✗ " BABKA DAWAJ RENTĘ komunikat
+        O KURDE MAM POMYSŁA babka_porazki A PROSZĘ BARDZO W MORDĘ JEŻA POŁÓŻ NA WERSALCE(babka_porazki, ["asercja", komunikat]) NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ NO JAK NIE JAK TAK ok A PROSZĘ BARDZO 1 A DUPA TAM 0
+DO WIDZENIA PANU
+
+MOJA NOGA JUŻ TUTAJ NIE POSTANIE

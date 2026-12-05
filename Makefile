@@ -33,7 +33,7 @@ distclean: clean
 FERDEK = _build/kompilator/f2
 
 # ponytail: test_klatka pominięty - wymaga internetu (make test-network)
-STDLIB_TESTS = $(filter-out %test_klatka,$(basename $(wildcard tests/integration/stdlib/*.ferdek))) stdlib/KLAMOTY/BABKA/przyklad_testow
+STDLIB_TESTS = $(filter-out %test_klatka,$(basename $(wildcard tests/integration/stdlib/*.ferdek)))
 FEATURE_TESTS = $(basename $(wildcard tests/integration/features/*.ferdek))
 # Pominięte: graphics_* (X11), udp_* (porty sieciowe) - te sprawdza tylko test-check (składnia i nazwy)
 EXAMPLE_TESTS = $(addprefix examples/,advanced_features arrays2d bitwise bubble_sort classes enums \
@@ -146,7 +146,7 @@ test: test-kompilator test-repl test-errors test-check test-docs test-runner tes
 
 # ferdek --fmt: dla każdego programu w repo formatowanie nie zmienia AST i jest stabilne
 FMT_FILES = $(wildcard examples/*.ferdek kompilator/*.ferdek kompilator/*/*.ferdek tests/integration/*/*.ferdek tests/integration/features/moduly/*.ferdek \
-	stdlib/KLAMOTY/*.ferdek stdlib/KLAMOTY/BABKA/*.ferdek tests/errors/*.ferdek tests/check/*.ferdek tests/ferdek_test/*/*.ferdek)
+	stdlib/KLAMOTY/*.ferdek tests/errors/*.ferdek tests/check/*.ferdek tests/ferdek_test/*/*.ferdek)
 test-fmt: build
 	@fail=0; for f in $(FMT_FILES); do $(FERDEK) --fmt-check $$f || fail=$$((fail+1)); done; \
 	[ $$fail -eq 0 ] && echo "--- ferdek --fmt: OK" || { echo "Padło testów formattera: $$fail"; exit 1; }
@@ -157,7 +157,8 @@ test-runner: build
 	@! $(FERDEK) test tests/ferdek_test/zle > _build/ferdek_runner.log 2>&1 || { echo "ferdek test nie wykrył oblanego testu"; exit 1; }
 	@echo "--- ferdek test: OK"
 	@rm -rf _build/nowy_projekt && cd _build && $(FERDEK_ROOT)/$(FERDEK) nowy nowy_projekt > /dev/null \
-	  && cd nowy_projekt && $(FERDEK_ROOT)/$(FERDEK) nowy_projekt.ferdek | grep -q "to jest Ferdek" \
+	  && cd nowy_projekt && cp -R $(FERDEK_ROOT)/tests/.cycu . \
+	  && $(FERDEK_ROOT)/$(FERDEK) nowy_projekt.ferdek | grep -q "to jest Ferdek" \
 	  && $(FERDEK_ROOT)/$(FERDEK) test > /dev/null && echo "--- ferdek nowy: OK"
 
 # docs/JEZYK.md i opisy słów muszą nadążać za lekserem

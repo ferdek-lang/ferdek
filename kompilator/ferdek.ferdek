@@ -41,7 +41,7 @@ ALE WIE PAN JA ZASADNICZO pomoc
     PANIE SENSACJA REWELACJA "  -S <plik> [-o plik.s]   Sam asembler (bez binarki) - do podejrzenia."
     PANIE SENSACJA REWELACJA "  -o <wyjście>            Gdzie to schować, żeby Halina nie znalazła? (Plik wyjściowy)"
     PANIE SENSACJA REWELACJA "  --check <plik>          Sprawdź bez uruchamiania: nieznane funkcje, liczba argumentów, składnia."
-    PANIE SENSACJA REWELACJA "  test [katalog]          Uruchom wszystkie pliki *_test.ferdek (np. z BABKĄ) i podsumuj."
+    PANIE SENSACJA REWELACJA "  test [katalog] [-n x]   Uruchom pliki *_test.ferdek (pakiet babka) i podsumuj; -n x - tylko przypadki z x."
     PANIE SENSACJA REWELACJA "  nowy <nazwa>            Nowy projekt: program, moduł, test BABKI i README."
     PANIE SENSACJA REWELACJA "  --fmt <plik>            Wypisz program z uporządkowanymi wcięciami."
     PANIE SENSACJA REWELACJA "  --fmt-check <plik>      Sprawdź, że formatowanie jest stabilne."
@@ -82,7 +82,19 @@ NO JAK NIE JAK TAK pierwszy TO PANU SIĘ CHCE WTEDY KIEDY MNIE "nowy"
     W MORDĘ JEŻA ZAMYKAM INTERES(W MORDĘ JEŻA nowy_projekt(argumenty[1]))
 DO CHAŁUPY ALE JUŻ
 NO JAK NIE JAK TAK pierwszy TO PANU SIĘ CHCE WTEDY KIEDY MNIE "test"
-    W MORDĘ JEŻA ZAMYKAM INTERES(W MORDĘ JEŻA testy(NO JAK NIE JAK TAK n_arg GRUBA ŚWINIA 1 A PROSZĘ BARDZO argumenty[1] A DUPA TAM "."))
+    RYM CYM CYM ferdek test [katalog] [-n fragment]
+    CYCU PRZYNIEŚ NO kat, tylko, i
+    TO NIE SĄ TANIE RZECZY [".", "", 1]
+    CHLUŚNIEM BO UŚNIEM i ŁYSA PAŁA n_arg
+        NO JAK NIE JAK TAK argumenty[i] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "-n" PIWO I TELEWIZOR i BABKA DAWAJ RENTĘ 1 ŁYSA PAŁA n_arg
+            O KURDE MAM POMYSŁA tylko A PROSZĘ BARDZO argumenty[i BABKA DAWAJ RENTĘ 1] NO I GITARA
+            DOLEJ 1 DO i
+        A DUPA TAM
+            O KURDE MAM POMYSŁA kat A PROSZĘ BARDZO argumenty[i] NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+        DOLEJ 1 DO i
+    A ROBIĆ NI MA KOMU
+    W MORDĘ JEŻA ZAMYKAM INTERES(W MORDĘ JEŻA testy(kat, tylko))
 DO CHAŁUPY ALE JUŻ
 NO JAK NIE JAK TAK pierwszy TO PANU SIĘ CHCE WTEDY KIEDY MNIE "--check"
     NO JAK NIE JAK TAK n_arg ŁYSA PAŁA 2

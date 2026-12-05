@@ -1,10 +1,11 @@
 CO JEST KURDE
 
-RYM CYM CYM ferdek test [katalog] - wszystkie pliki *_test.ferdek, podsumowanie.
+RYM CYM CYM ferdek test [katalog] [-n fragment] - wszystkie pliki *_test.ferdek, podsumowanie. -n: tylko przypadki
+RYM CYM CYM z fragmentem w nazwie (zmienna BABKA_TYLKO dla pakietu babka).
 
 ALE WIE PAN JA ZASADNICZO testy
 NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
-NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO kat
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO kat, tylko
     CYCU PRZYNIEŚ NO pliki
     TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA linie(W MORDĘ JEŻA SYSTEM("find " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(kat) BABKA DAWAJ RENTĘ " -name '*_test.ferdek' -not -path '*/_build/*' -not -path '*/.*' 2>/dev/null | LC_ALL=C sort"))
     NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(pliki) TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0
@@ -15,7 +16,7 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO kat
     TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA WYTRZEP KANAPĘ(W MORDĘ JEŻA SYSTEM("mktemp \"${TMPDIR:-/tmp}/ferdek_test.XXXXXX\"")), 0]
     KRĘCI CEMENT BETONIARA f Z pliki
         CYCU PRZYNIEŚ NO rc
-        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA odpal(W MORDĘ JEŻA cudzyslow(W MORDĘ JEŻA ja_sam()) BABKA DAWAJ RENTĘ " " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(f) BABKA DAWAJ RENTĘ " > " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(log) BABKA DAWAJ RENTĘ " 2>&1 < /dev/null")
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA odpal((NO JAK NIE JAK TAK tylko PAN TU NIE MIESZKASZ "" A PROSZĘ BARDZO "BABKA_TYLKO=" BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(tylko) BABKA DAWAJ RENTĘ " " A DUPA TAM "") BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(W MORDĘ JEŻA ja_sam()) BABKA DAWAJ RENTĘ " " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(f) BABKA DAWAJ RENTĘ " > " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(log) BABKA DAWAJ RENTĘ " 2>&1 < /dev/null")
         NO JAK NIE JAK TAK rc TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0
             PANIE SENSACJA REWELACJA "--- " BABKA DAWAJ RENTĘ f BABKA DAWAJ RENTĘ ": OK"
         A DUPA TAM

@@ -3,16 +3,6 @@ x
 [1, 2, 3]
 true
 
-========================================
-        BABKA - RAPORT TESTOW
-========================================
-Testy zaliczone: 
-1
-Testy niezaliczone: 
-0
-Testy pominiete: 
-0
-========================================
-WYNIK: BABKA ZADOWOLONA!
-========================================
+Zaliczone: 1, oblane: 0, pominięte: 0
+BABKA ZADOWOLONA!
 Program zakończony pomyślnie. Piwo dla Pana!

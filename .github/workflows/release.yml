@@ -35,7 +35,7 @@ jobs:
           cp _build/kompilator/f2 paczka/ferdek
           cp -R kompilator paczka/ && rm -rf paczka/kompilator/ziarno
           cp -r stdlib/KLAMOTY paczka/stdlib/
-          (cd paczka && FERDEK_HOME="$PWD" ./ferdek ../stdlib/KLAMOTY/BABKA/przyklad_testow.ferdek)
+          (cd paczka && ./ferdek ../tests/integration/stdlib/test_klatka_bezpieczna.ferdek > /dev/null)
           tar -czf ferdek-${{ matrix.name }}.tar.gz -C paczka ferdek kompilator stdlib
 
       - name: Wydanie latest

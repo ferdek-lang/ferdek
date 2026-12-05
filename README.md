@@ -66,7 +66,9 @@ Dependencies: [Cycu](https://github.com/ferdek-lang/cycu), the package manager, 
 into `.cycu/` (from a `Cycufile`); `O KOGO MOJE PIĘKNE OCZY WIDZĄ piwnica` then finds
 `.cycu/piwnica/piwnica.ferdek` before the standard library (`piwnica/modul` - another module of the package).
 
-Run your tests - every `*_test.ferdek` file under a directory (use BABKA for assertions):
+Run your tests - every `*_test.ferdek` file under a directory (assertions, groups and cases come from
+[BABKA](https://github.com/ferdek-lang/babka), a package - `babka` in `Cycufile`; `-n fragment` runs only
+matching cases):
 
 ```bash
 ferdek test            # current directory
