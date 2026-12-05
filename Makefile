@@ -1,12 +1,12 @@
-# Makefile dla języka Ferdek - komenda ferdek to ferdek0 (kompilator w Ferdku) zbudowany z ziarna
+# Makefile dla języka Ferdek - komenda ferdek to kompilator w Ferdku (kompilator/) zbudowany z ziarna
 
 FERDEK_ROOT = $(shell pwd)
 
 all: build
 
-build: ferdek0-bootstrap
+build: bootstrap
 	@mkdir -p .build
-	@ln -sf ../_build/ferdek0/f2 .build/ferdek
+	@ln -sf ../_build/kompilator/f2 .build/ferdek
 
 # .build/ferdek is created by build; kept as a name for the README
 link: build
@@ -30,7 +30,7 @@ clean:
 distclean: clean
 	rm -f *.conflicts
 
-FERDEK = _build/ferdek0/f2
+FERDEK = _build/kompilator/f2
 
 # ponytail: test_klatka pominięty - wymaga internetu (make test-network)
 STDLIB_TESTS = $(filter-out %test_klatka,$(basename $(wildcard tests/integration/stdlib/*.ferdek))) stdlib/KLAMOTY/BABKA/przyklad_testow
@@ -54,8 +54,8 @@ run_ferdek = @fail=0; for t in $(1); do \
 	  else echo OK; fi; \
 	done; [ $$fail -eq 0 ] || { echo "Padło testów: $$fail"; exit 1; }
 
-# Programy, które test-ferdek0 kompiluje do binarki i porównuje z tests/expected (bez linii "Piwo dla Pana")
-FERDEK0_TESTS = \
+# Programy, które test-kompilator kompiluje do binarki i porównuje z tests/expected (bez linii "Piwo dla Pana")
+PROGRAMY_TESTOWE = \
 	examples/advanced_features examples/arrays2d examples/bitwise examples/bubble_sort \
 	examples/classes examples/enums examples/fizzbuzz examples/framebuffer \
 	examples/function_pointers examples/hello examples/io examples/lodowka \
@@ -83,53 +83,53 @@ FERDEK0_TESTS = \
 	tests/integration/stdlib/test_losowanie tests/integration/stdlib/test_simple_skrzynka tests/integration/stdlib/test_skrzynka tests/integration/stdlib/test_skrzynka_matma \
 	tests/integration/stdlib/test_stdlib tests/integration/stdlib/test_szafka tests/integration/stdlib/test_szafka_pelna tests/integration/stdlib/test_wersalka \
 	tests/integration/stdlib/test_wersalka_funkcje
-F0 = _build/ferdek0
+F0 = _build/kompilator
 F0_SYS = $$(uname -s)-$$(uname -m)
 # Asembler -> binarka (l plik.s binarka): macOS as i ld, Linux cc
 F0_LINK = l() { if [ "$(F0_SYS)" = Darwin-arm64 ]; then as -arch arm64 -o "$$2.o" "$$1" && ld -arch arm64 -lSystem -syslibroot "$$(xcrun --show-sdk-path)" -e _main -o "$$2" "$$2.o" && rm -f "$$2.o"; else cc -no-pie -o "$$2" "$$1" -lm; fi; }
-F0_OK = case "$(F0_SYS)" in Darwin-arm64|Linux-x86_64) ;; *) echo "--- ferdek0: tylko macOS ARM64 i Linux x86-64, pomijam"; exit 0;; esac
-# Kompilator z ziarna (ferdek0 skompilowany sobą): macOS ARM64 - ferdek0/ziarno/ferdek0.s przez as i ld,
-# Linux x86-64 - ferdek0/ziarno/ferdek0_x86_64.s (to samo przetłumaczone na x86-64) przez cc. Bez OCamla.
-# Bootstrap: ziarno kompiluje ferdek0 do f1, f1 do f2; f1.s = f2.s (punkt stały) i f2.s = ziarno (ziarno aktualne).
-ferdek0-bootstrap:
+F0_OK = case "$(F0_SYS)" in Darwin-arm64|Linux-x86_64) ;; *) echo "--- kompilator: tylko macOS ARM64 i Linux x86-64, pomijam"; exit 0;; esac
+# Kompilator z ziarna (kompilator/ skompilowany sobą): macOS ARM64 - kompilator/ziarno/ferdek.s przez as i ld,
+# Linux x86-64 - kompilator/ziarno/ferdek_x86_64.s (to samo przetłumaczone na x86-64) przez cc. Bez OCamla.
+# Bootstrap: ziarno kompiluje kompilator do f1, f1 do f2; f1.s = f2.s (punkt stały) i f2.s = ziarno (ziarno aktualne).
+bootstrap:
 	@$(F0_OK); mkdir -p $(F0) && $(F0_LINK) && \
-	if [ "$(F0_SYS)" = Darwin-arm64 ]; then z=ferdek0/ziarno/ferdek0.s; else z=ferdek0/ziarno/ferdek0_x86_64.s; fi && \
+	if [ "$(F0_SYS)" = Darwin-arm64 ]; then z=kompilator/ziarno/ferdek.s; else z=kompilator/ziarno/ferdek_x86_64.s; fi && \
 	l $$z $(F0)/z0 && \
-	$(F0)/z0 -S ferdek0/ferdek0.ferdek -o $(F0)/f1.s && l $(F0)/f1.s $(F0)/f1 && \
-	$(F0)/f1 -S ferdek0/ferdek0.ferdek -o $(F0)/f2.s && l $(F0)/f2.s $(F0)/f2 && \
-	cmp $(F0)/f1.s $(F0)/f2.s && echo "--- ferdek0: bootstrap z ziarna OK (f1 = f2)" && \
-	{ cmp -s $(F0)/f2.s $$z || { echo "--- ferdek0: ziarno nieaktualne - make ferdek0-ziarno"; exit 1; }; }
-# Nowe ziarna po zmianach w ferdek0 (na macOS ARM64); ziarno x86-64 to ferdek0 przetłumaczony przez siebie.
-# Gdy nowy kod używa czegoś, czego stare ziarno nie zna: FERDEK0_STARY=<binarka pośrednia>.
-FERDEK0_STARY ?= $(F0)/z0
-ferdek0-ziarno:
-	@[ "$(F0_SYS)" = Darwin-arm64 ] || { echo "--- ferdek0-ziarno: tylko na macOS ARM64"; exit 1; }; mkdir -p $(F0) && \
-	$(F0_LINK) && { [ -x $(F0)/z0 ] || l ferdek0/ziarno/ferdek0.s $(F0)/z0; } && \
-	$(FERDEK0_STARY) -c ferdek0/ferdek0.ferdek -o $(F0)/f0 && \
-	$(F0)/f0 -S ferdek0/ferdek0.ferdek -o $(F0)/f1.s && l $(F0)/f1.s $(F0)/f1 && \
-	$(F0)/f1 -S ferdek0/ferdek0.ferdek -o $(F0)/f2.s && l $(F0)/f2.s $(F0)/f2 && \
-	cmp $(F0)/f1.s $(F0)/f2.s && cp $(F0)/f2.s ferdek0/ziarno/ferdek0.s && \
-	$(F0)/f2 --x86-64-linux ferdek0/ferdek0.ferdek ferdek0/ziarno/ferdek0_x86_64.s && \
-	echo "--- ferdek0: nowe ziarna"
-test-ferdek0: ferdek0-bootstrap
+	$(F0)/z0 -S kompilator/ferdek.ferdek -o $(F0)/f1.s && l $(F0)/f1.s $(F0)/f1 && \
+	$(F0)/f1 -S kompilator/ferdek.ferdek -o $(F0)/f2.s && l $(F0)/f2.s $(F0)/f2 && \
+	cmp $(F0)/f1.s $(F0)/f2.s && echo "--- kompilator: bootstrap z ziarna OK (f1 = f2)" && \
+	{ cmp -s $(F0)/f2.s $$z || { echo "--- kompilator: ziarno nieaktualne - make ziarno"; exit 1; }; }
+# Nowe ziarna po zmianach w kompilator/ (na macOS ARM64); ziarno x86-64 to kompilator przetłumaczony przez siebie.
+# Gdy nowy kod używa czegoś, czego stare ziarno nie zna: FERDEK_STARY=<binarka pośrednia>.
+FERDEK_STARY ?= $(F0)/z0
+ziarno:
+	@[ "$(F0_SYS)" = Darwin-arm64 ] || { echo "--- ziarno: tylko na macOS ARM64"; exit 1; }; mkdir -p $(F0) && \
+	$(F0_LINK) && { [ -x $(F0)/z0 ] || l kompilator/ziarno/ferdek.s $(F0)/z0; } && \
+	$(FERDEK_STARY) -c kompilator/ferdek.ferdek -o $(F0)/f0 && \
+	$(F0)/f0 -S kompilator/ferdek.ferdek -o $(F0)/f1.s && l $(F0)/f1.s $(F0)/f1 && \
+	$(F0)/f1 -S kompilator/ferdek.ferdek -o $(F0)/f2.s && l $(F0)/f2.s $(F0)/f2 && \
+	cmp $(F0)/f1.s $(F0)/f2.s && cp $(F0)/f2.s kompilator/ziarno/ferdek.s && \
+	$(F0)/f2 --x86-64-linux kompilator/ferdek.ferdek kompilator/ziarno/ferdek_x86_64.s && \
+	echo "--- kompilator: nowe ziarna"
+test-kompilator: bootstrap
 	@$(F0_OK); \
-	fail=0; for t in $(FERDEK0_TESTS); do \
-	  printf -- "--- [ferdek0] %s: " $$t; $(oczekiwane) \
+	fail=0; for t in $(PROGRAMY_TESTOWE); do \
+	  printf -- "--- [kompilator] %s: " $$t; $(oczekiwane) \
 	  if ! $(F0)/f2 -c $$t.ferdek -o $(F0)/t > $(F0)/t.log 2>&1; then \
 	    echo "FAIL (kompilacja)"; tail -3 $(F0)/t.log; fail=$$((fail+1)); \
 	  else $(F0)/t > $(F0)/t.out 2>&1 < /dev/null; \
 	    if ! grep -v "Piwo dla Pana" $$exp | diff -u - $(F0)/t.out > $(F0)/t.diff; then \
 	      echo "FAIL (inne wyjście)"; head -20 $(F0)/t.diff; fail=$$((fail+1)); else echo OK; fi; fi; \
-	done; [ $$fail -eq 0 ] || { echo "Padło testów ferdek0: $$fail"; exit 1; }
+	done; [ $$fail -eq 0 ] || { echo "Padło testów kompilatora: $$fail"; exit 1; }
 
-# Odśmiecacz ferdek0 pod stresem (FERDEK_GC_STRESS: odśmiecanie co 4 KB): te same programy, to samo wyjście
-test-ferdek0-gc: ferdek0-bootstrap
+# Odśmiecacz pod stresem (FERDEK_GC_STRESS: odśmiecanie co 4 KB): te same programy, to samo wyjście
+test-kompilator-gc: bootstrap
 	@$(F0_OK); \
-	fail=0; for t in $(FERDEK0_TESTS); do \
+	fail=0; for t in $(PROGRAMY_TESTOWE); do \
 	  $(oczekiwane) $(F0)/f2 -c $$t.ferdek -o $(F0)/t > /dev/null 2>&1 && \
 	  FERDEK_GC_STRESS=1 $(F0)/t > $(F0)/t.out 2>&1 < /dev/null; \
 	  grep -v "Piwo dla Pana" $$exp | diff -q - $(F0)/t.out > /dev/null || { echo "FAIL (GC) $$t"; fail=$$((fail+1)); }; \
-	done; [ $$fail -eq 0 ] && echo "--- ferdek0: odśmiecacz pod stresem OK" || { echo "Padło: $$fail"; exit 1; }
+	done; [ $$fail -eq 0 ] && echo "--- kompilator: odśmiecacz pod stresem OK" || { echo "Padło: $$fail"; exit 1; }
 
 test-stdlib: build
 	$(call run_ferdek,$(STDLIB_TESTS))
@@ -141,11 +141,11 @@ test-examples: build
 	$(call run_ferdek,$(EXAMPLE_TESTS))
 
 # Wszystkie testy
-test: test-ferdek0 test-repl test-errors test-check test-docs test-runner test-fmt test-lsp test-tutorial test-debug test-dap test-args test-input test-patterns test-cycu
+test: test-kompilator test-repl test-errors test-check test-docs test-runner test-fmt test-lsp test-tutorial test-debug test-dap test-args test-input test-patterns test-cycu
 	$(call run_ferdek,$(ALL_TESTS))
 
 # ferdek --fmt: dla każdego programu w repo formatowanie nie zmienia AST i jest stabilne
-FMT_FILES = $(wildcard examples/*.ferdek ferdek0/*.ferdek tests/integration/*/*.ferdek tests/integration/features/moduly/*.ferdek \
+FMT_FILES = $(wildcard examples/*.ferdek kompilator/*.ferdek kompilator/*/*.ferdek tests/integration/*/*.ferdek tests/integration/features/moduly/*.ferdek \
 	stdlib/KLAMOTY/*.ferdek stdlib/KLAMOTY/BABKA/*.ferdek tests/errors/*.ferdek tests/check/*.ferdek tests/ferdek_test/*/*.ferdek)
 test-fmt: build
 	@fail=0; for f in $(FMT_FILES); do $(FERDEK) --fmt-check $$f || fail=$$((fail+1)); done; \

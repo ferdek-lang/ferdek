@@ -173,9 +173,9 @@
   themselves end with an error (`Porównanie: za głęboko`) that `HELENA MAM ZAWAŁ` can catch. Before, the
   program crashed with a stack overflow.
 
-### Ferdek written in Ferdek (ferdek0)
-- `ferdek0/` is a native compiler (macOS ARM64, Linux x86-64) written in Ferdek that builds itself from
-  the seed in `ferdek0/ziarno/`. Its binary is the whole `ferdek` command: run, `-c`, `--check`, `--fmt`,
+### Ferdek written in Ferdek
+- `kompilator/` (front, tyl, runtime, narzedzia) is a native compiler (macOS ARM64, Linux x86-64) written in Ferdek that builds itself from
+  the seed in `kompilator/ziarno/`. Its binary is the whole `ferdek` command: run, `-c`, `--check`, `--fmt`,
   `test`, `nowy`, `--repl`, `--lsp`, `--debug` and `--dap`, without OCaml or a C compiler.
 - `BAJTY Z KANAPY` returns plain numbers (`DŁUGI`), not `BAJCIK` values.
 - Imports find packages installed by [Cycu](https://github.com/ferdek-lang/cycu), the package manager,

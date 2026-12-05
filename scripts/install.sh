@@ -21,9 +21,9 @@ echo ""
 # ETAP 1: Sprawdzenie pliku (PAŹDZIOCH i WALDUŚ)
 # ---------------------------------------------------------
 
-if [ ! -f "_build/ferdek0/f2" ]; then
+if [ ! -f "_build/kompilator/f2" ]; then
     echo -e "${RED}A NIECH TO DUNDER ŚWIŚNIE! BŁĄD!${NC}"
-    echo "Nie ma pliku '_build/ferdek0/f2'!"
+    echo "Nie ma pliku '_build/kompilator/f2'!"
     echo -e "${YELLOW}Paździoch:${NC} 'Panie Kiepski, ja nic nie brałem! To pomówienia!'"
     echo -e "${GREEN}Ferdek:${NC} 'Menda jedna... na pewno ukradł i opchnął na bazarze!'"
     echo -e "${CYAN}Walduś:${NC} 'Tato, a po co w ogóle jest ten plik?'"
@@ -84,21 +84,22 @@ echo "Kopiowanie plików... (Fizyczna robota, brzydzę się tym)"
 
 if [ "$NEED_SUDO" = true ]; then
     echo -e "${YELLOW}Wymagane sudo... Halinka, pożycz uprawnienia!${NC}"
-    sudo cp -f _build/ferdek0/f2 "$INSTALL_DIR/ferdek"
+    sudo cp -f _build/kompilator/f2 "$INSTALL_DIR/ferdek"
     sudo chmod +x "$INSTALL_DIR/ferdek"
 else
     # -f: plik z _build jest tylko do odczytu, a jego kopia też - bez -f drugi raz by się nie nadpisał
-    cp -f _build/ferdek0/f2 "$INSTALL_DIR/ferdek"
+    cp -f _build/kompilator/f2 "$INSTALL_DIR/ferdek"
     chmod +x "$INSTALL_DIR/ferdek"
 fi
 
 echo -e "${GREEN}✓ Zainstalowano: $INSTALL_DIR/ferdek${NC}"
 
-# Runtime kompilatora (ferdek0/*.ferdek) i stdlib (KLAMOTY) tam, gdzie szuka ich ferdek: bin/../share/ferdek
+# Źródła kompilatora (runtime, debugger) i stdlib (KLAMOTY) tam, gdzie szuka ich ferdek: bin/../share/ferdek
 SHARE_DIR="$INSTALL_DIR/../share/ferdek"
-mkdir -p "$SHARE_DIR/ferdek0" "$SHARE_DIR/stdlib"
+mkdir -p "$SHARE_DIR/stdlib"
+rm -rf "$SHARE_DIR/kompilator" "$SHARE_DIR/ferdek0"
 rm -rf "$SHARE_DIR/stdlib/KLAMOTY"
-cp -f ferdek0/*.ferdek "$SHARE_DIR/ferdek0/"
+cp -R kompilator "$SHARE_DIR/" && rm -rf "$SHARE_DIR/kompilator/ziarno"
 cp -r stdlib/KLAMOTY "$SHARE_DIR/stdlib/"
 echo -e "${GREEN}✓ Runtime i stdlib: $SHARE_DIR${NC}"
 echo ""

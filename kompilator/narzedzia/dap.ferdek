@@ -1,0 +1,87 @@
+CO JEST KURDE
+
+RYM CYM CYM ============ ferdek --dap: adapter ============
+RYM CYM CYM Do launch rozmawia sam; potem kompiluje program z debuggerem i uruchamia go z tym samym stdin (protokół),
+RYM CYM CYM deskryptorem 3 = stdout (protokół) i wyjściem programu do pliku - dalej rozmawia program (debuger.ferdek).
+RYM CYM CYM Po jego końcu: reszta wyjścia, exited, terminated i czekanie na disconnect.
+
+ALE WIE PAN JA ZASADNICZO adapter_dap
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    O KURDE MAM POMYSŁA dbg_seq A PROSZĘ BARDZO 0 NO I GITARA
+    CHLUŚNIEM BO UŚNIEM A ŻEBYŚ PAN WIEDZIAŁ
+        CYCU PRZYNIEŚ NO req
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA DAP_CZYTAJ()
+        NO JAK NIE JAK TAK req TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+            I JA INFORMUJĘ ŻE WYCHODZĘ 0
+        DO CHAŁUPY ALE JUŻ
+        CYCU PRZYNIEŚ NO args
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA WYJMIJ Z SZAFKI(req, "arguments")
+        NO JAK NIE JAK TAK W MORDĘ JEŻA CO TO ZA TYP(args) PAN TU NIE MIESZKASZ "SZAFKA"
+            O KURDE MAM POMYSŁA args A PROSZĘ BARDZO W MORDĘ JEŻA OTWÓRZ SZAFKĘ() NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+        CYCU PRZYNIEŚ NO cmd
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA WYJMIJ Z SZAFKI(req, "command")
+        NO JAK NIE JAK TAK cmd TO PANU SIĘ CHCE WTEDY KIEDY MNIE "initialize"
+            W MORDĘ JEŻA DAP_ODPOWIEDZ(1, req, A ŻEBYŚ PAN WIEDZIAŁ, W MORDĘ JEŻA OTWÓRZ SZAFKĘ("supportsConfigurationDoneRequest", A ŻEBYŚ PAN WIEDZIAŁ, "supportsEvaluateForHovers", A ŻEBYŚ PAN WIEDZIAŁ))
+            W MORDĘ JEŻA DAP_ZDARZENIE(1, "initialized", W MORDĘ JEŻA OTWÓRZ SZAFKĘ())
+        AAA TO ZMIENIA POSTAĆ RZECZY cmd TO PANU SIĘ CHCE WTEDY KIEDY MNIE "launch"
+            CYCU PRZYNIEŚ NO program
+            TO NIE SĄ TANIE RZECZY "" BABKA DAWAJ RENTĘ W MORDĘ JEŻA WYJMIJ Z SZAFKI(args, "program")
+            CYCU PRZYNIEŚ NO tmp
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA WYTRZEP KANAPĘ(W MORDĘ JEŻA SYSTEM("mktemp \"${TMPDIR:-/tmp}/ferdek_dap.XXXXXX\""))
+            RYM CYM CYM wejście programu: tekst albo plik z konfiguracji; bez nich CO TAM U PANA SŁYCHAĆ zgłasza błąd
+            CYCU PRZYNIEŚ NO wejscie
+            TO NIE SĄ TANIE RZECZY ""
+            NO JAK NIE JAK TAK W MORDĘ JEŻA CO TO ZA TYP(W MORDĘ JEŻA WYJMIJ Z SZAFKI(args, "input")) TO PANU SIĘ CHCE WTEDY KIEDY MNIE "TEKST"
+                O KURDE MAM POMYSŁA wejscie A PROSZĘ BARDZO tmp BABKA DAWAJ RENTĘ ".in" NO I GITARA
+                W MORDĘ JEŻA zapisz_plik(wejscie, args["input"])
+            AAA TO ZMIENIA POSTAĆ RZECZY W MORDĘ JEŻA CO TO ZA TYP(W MORDĘ JEŻA WYJMIJ Z SZAFKI(args, "inputFile")) TO PANU SIĘ CHCE WTEDY KIEDY MNIE "TEKST"
+                O KURDE MAM POMYSŁA wejscie A PROSZĘ BARDZO args["inputFile"] NO I GITARA
+            DO CHAŁUPY ALE JUŻ
+            O KURDE MAM POMYSŁA tryb_debug A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+            CYCU PRZYNIEŚ NO blad
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA kompiluj(program, tmp, GÓWNO PRAWDA)
+            NO JAK NIE JAK TAK blad PAN TU NIE MIESZKASZ ""
+                W MORDĘ JEŻA DAP_ZDARZENIE(1, "output", W MORDĘ JEŻA OTWÓRZ SZAFKĘ("category", "stderr", "output", blad BABKA DAWAJ RENTĘ "\n"))
+                W MORDĘ JEŻA DAP_ODPOWIEDZ(1, req, GÓWNO PRAWDA, W MORDĘ JEŻA OTWÓRZ SZAFKĘ())
+            A DUPA TAM
+                W MORDĘ JEŻA DAP_ODPOWIEDZ(1, req, A ŻEBYŚ PAN WIEDZIAŁ, W MORDĘ JEŻA OTWÓRZ SZAFKĘ())
+                CYCU PRZYNIEŚ NO wyj, stan
+                TO NIE SĄ TANIE RZECZY [tmp BABKA DAWAJ RENTĘ ".out", tmp BABKA DAWAJ RENTĘ ".stan"]
+                W MORDĘ JEŻA zapisz_plik(wyj, "")
+                W MORDĘ JEŻA zapisz_plik(stan, dbg_seq BABKA DAWAJ RENTĘ " 0")
+                CYCU PRZYNIEŚ NO stop
+                TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK W MORDĘ JEŻA WYJMIJ Z SZAFKI(args, "stopOnEntry") TO PANU SIĘ CHCE WTEDY KIEDY MNIE A ŻEBYŚ PAN WIEDZIAŁ A PROSZĘ BARDZO "1" A DUPA TAM "0"
+                CYCU PRZYNIEŚ NO rc
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA odpal("FERDEK_DAP=1 FERDEK_DAP_SEQ=" BABKA DAWAJ RENTĘ dbg_seq BABKA DAWAJ RENTĘ " FERDEK_DAP_STOP=" BABKA DAWAJ RENTĘ stop BABKA DAWAJ RENTĘ " FERDEK_DAP_WYJSCIE=" BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(wyj) BABKA DAWAJ RENTĘ " FERDEK_DAP_STAN=" BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(stan) BABKA DAWAJ RENTĘ " FERDEK_DAP_WEJSCIE=" BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(wejscie) BABKA DAWAJ RENTĘ " " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(tmp) BABKA DAWAJ RENTĘ " 3>&1 1>" BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(wyj) BABKA DAWAJ RENTĘ " 2>&1")
+                CYCU PRZYNIEŚ NO st
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA linie(W MORDĘ JEŻA PODMIEŃ NA KANAPIE(W MORDĘ JEŻA czytaj_caly(stan), " ", "\n"))
+                O KURDE MAM POMYSŁA dbg_seq A PROSZĘ BARDZO W MORDĘ JEŻA ZRÓB DŁUGI(st[0]) NO I GITARA
+                CYCU PRZYNIEŚ NO wyslane
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ZRÓB DŁUGI(st[1])
+                CYCU PRZYNIEŚ NO reszta
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA od_bajtu(W MORDĘ JEŻA czytaj_caly(wyj), wyslane)
+                W MORDĘ JEŻA SYSTEM("rm -f " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(tmp) BABKA DAWAJ RENTĘ " " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(tmp BABKA DAWAJ RENTĘ ".s") BABKA DAWAJ RENTĘ " " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(wyj) BABKA DAWAJ RENTĘ " " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(stan) BABKA DAWAJ RENTĘ " " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(tmp BABKA DAWAJ RENTĘ ".in"))
+                RYM CYM CYM 98: edytor rozłączył się w trakcie
+                NO JAK NIE JAK TAK rc TO PANU SIĘ CHCE WTEDY KIEDY MNIE 98
+                    I JA INFORMUJĘ ŻE WYCHODZĘ 0
+                DO CHAŁUPY ALE JUŻ
+                NO JAK NIE JAK TAK reszta PAN TU NIE MIESZKASZ ""
+                    W MORDĘ JEŻA DAP_ZDARZENIE(1, "output", W MORDĘ JEŻA OTWÓRZ SZAFKĘ("category", "stdout", "output", reszta))
+                DO CHAŁUPY ALE JUŻ
+                W MORDĘ JEŻA DAP_ZDARZENIE(1, "exited", W MORDĘ JEŻA OTWÓRZ SZAFKĘ("exitCode", rc))
+                W MORDĘ JEŻA DAP_ZDARZENIE(1, "terminated", W MORDĘ JEŻA OTWÓRZ SZAFKĘ())
+            DO CHAŁUPY ALE JUŻ
+        AAA TO ZMIENIA POSTAĆ RZECZY cmd TO PANU SIĘ CHCE WTEDY KIEDY MNIE "disconnect" ALBO JUTRO U ADWOKATA cmd TO PANU SIĘ CHCE WTEDY KIEDY MNIE "terminate"
+            W MORDĘ JEŻA DAP_ODPOWIEDZ(1, req, A ŻEBYŚ PAN WIEDZIAŁ, W MORDĘ JEŻA OTWÓRZ SZAFKĘ())
+            I JA INFORMUJĘ ŻE WYCHODZĘ 0
+        AAA TO ZMIENIA POSTAĆ RZECZY cmd TO PANU SIĘ CHCE WTEDY KIEDY MNIE "configurationDone"
+            W MORDĘ JEŻA DAP_ODPOWIEDZ(1, req, A ŻEBYŚ PAN WIEDZIAŁ, W MORDĘ JEŻA OTWÓRZ SZAFKĘ())
+            W MORDĘ JEŻA DAP_ZDARZENIE(1, "terminated", W MORDĘ JEŻA OTWÓRZ SZAFKĘ())
+        A DUPA TAM
+            W MORDĘ JEŻA DAP_ODPOWIEDZ(1, req, A ŻEBYŚ PAN WIEDZIAŁ, W MORDĘ JEŻA OTWÓRZ SZAFKĘ())
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+DO WIDZENIA PANU
+
+MOJA NOGA JUŻ TUTAJ NIE POSTANIE

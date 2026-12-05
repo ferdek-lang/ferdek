@@ -1,0 +1,634 @@
+CO JEST KURDE
+
+RYM CYM CYM debugger (ferdek --debug) i Debug Adapter Protocol (ferdek --dap) jak src/tools/debugger.ml i dap.ml.
+RYM CYM CYM Dołączany do programu skompilowanego w trybie debug: generator woła FERDEK_DEBUG_HOOK(linia, lokalne) przed
+RYM CYM CYM każdą instrukcją programu. Miejsce z R_MIEJSCE ("plik, linia N"), ślad wywołań z R_GLEBIA/R_RAMKA,
+RYM CYM CYM zmienne globalne z R_DEBUG_GLOBALNE. Wyrażenia (p, evaluate) liczy tu, na własnej kopii leksera i parsera.
+RYM CYM CYM --dap: zmienne środowiska od ferdek --dap (FERDEK_DAP...), protokół: stdin (bez bufora) i deskryptor 3.
+
+O KOGO MOJE PIĘKNE OCZY WIDZĄ front/lekser JAKO dbg_lekser
+O KOGO MOJE PIĘKNE OCZY WIDZĄ front/parser JAKO dbg_parser
+
+CYCU PRZYNIEŚ NO dbg_tryb, dbg_glebia, dbg_ostatnie, dbg_interaktywny, dbg_punkty, dbg_dap, dbg_seq, dbg_wyslane, dbg_start, dbg_lokalne
+TO NIE SĄ TANIE RZECZY ["k", 0, "k", A ŻEBYŚ PAN WIEDZIAŁ, W MORDĘ JEŻA OTWÓRZ SZAFKĘ(), GÓWNO PRAWDA, 0, 0, GÓWNO PRAWDA, W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM]
+CYCU PRZYNIEŚ NO dbg_na_wejsciu
+TO NIE SĄ TANIE RZECZY GÓWNO PRAWDA
+
+ALE WIE PAN JA ZASADNICZO dbg_pomoc
+    JEDZIEM Z TYM ŚLEDZIEM "Polecenia (Enter powtarza ostatnie):\n  k            krok - następna instrukcja, także wewnątrz wołanej funkcji\n  n            następna instrukcja w tej funkcji (wywołania bez zatrzymywania)\n  w            wyjdź z bieżącej funkcji\n  c            jedź do najbliższego punktu zatrzymania\n  b 12         punkt zatrzymania w linii 12 (b plik.ferdek:12 - w innym pliku)\n  u 12         usuń punkt zatrzymania\n  p wyrażenie  pokaż wartość, np. p licznik BABKA DAWAJ RENTĘ 1\n  z            zmienne (lokalne i globalne)\n  g            gdzie jestem - ścieżka wywołań\n  l            kod wokół bieżącej linii\n  q            przerwij program\n  h            ta pomoc\n"
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO dbg_nazwa_pliku
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO f
+    CYCU PRZYNIEŚ NO b, i
+    TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA BAJTY Z KANAPY(f), 0]
+    KRĘCI CEMENT BETONIARA k, c Z b
+        NO JAK NIE JAK TAK c TO PANU SIĘ CHCE WTEDY KIEDY MNIE 47
+            O KURDE MAM POMYSŁA i A PROSZĘ BARDZO k BABKA DAWAJ RENTĘ 1 NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA KANAPA Z BAJTÓW(W MORDĘ JEŻA WYTNIJ Z WERSALKI(b, i, W MORDĘ JEŻA ILE NA WERSALCE(b)))
+DO WIDZENIA PANU
+
+RYM CYM CYM "plik, linia N" -> [plik, N]
+ALE WIE PAN JA ZASADNICZO dbg_rozbij
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO m
+    CYCU PRZYNIEŚ NO z
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ZNAJDŹ NA KANAPIE("" BABKA DAWAJ RENTĘ m, ", linia \\d+$")
+    NO JAK NIE JAK TAK z TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        I JA INFORMUJĘ ŻE WYCHODZĘ ["", 0]
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO b
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA BAJTY Z KANAPY("" BABKA DAWAJ RENTĘ m)
+    I JA INFORMUJĘ ŻE WYCHODZĘ [W MORDĘ JEŻA KANAPA Z BAJTÓW(W MORDĘ JEŻA WYTNIJ Z WERSALKI(b, 0, W MORDĘ JEŻA ILE NA WERSALCE(b) PASZOŁ WON W MORDĘ JEŻA ILE NA WERSALCE(W MORDĘ JEŻA BAJTY Z KANAPY(z)))), W MORDĘ JEŻA ZRÓB DŁUGI(W MORDĘ JEŻA ZNAJDŹ NA KANAPIE(z, "\\d+"))]
+DO WIDZENIA PANU
+
+RYM CYM CYM Linia n pliku (bez końcowych odstępów) albo null
+ALE WIE PAN JA ZASADNICZO dbg_linia_pliku
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO f, n
+    NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA CZY KIBEL ZAJĘTY(f) ALBO JUTRO U ADWOKATA n ŁYSA PAŁA 1
+        I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO h
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWORZ(f, "rb")
+    CYCU PRZYNIEŚ NO t
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA KANAPA Z BAJTÓW(W MORDĘ JEŻA CZYTAJ(h, 100000000))
+    W MORDĘ JEŻA ZAMKNIJ(h)
+    CYCU PRZYNIEŚ NO b, nr, od
+    TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA BAJTY Z KANAPY(t), 1, 0]
+    KRĘCI CEMENT BETONIARA i OD 0 DO W MORDĘ JEŻA ILE NA WERSALCE(b)
+        NO JAK NIE JAK TAK i TO PANU SIĘ CHCE WTEDY KIEDY MNIE W MORDĘ JEŻA ILE NA WERSALCE(b) ALBO JUTRO U ADWOKATA b[i] TO PANU SIĘ CHCE WTEDY KIEDY MNIE 10
+            NO JAK NIE JAK TAK nr TO PANU SIĘ CHCE WTEDY KIEDY MNIE n
+                CYCU PRZYNIEŚ NO k
+                TO NIE SĄ TANIE RZECZY i
+                CHLUŚNIEM BO UŚNIEM k GRUBA ŚWINIA od PIWO I TELEWIZOR (b[k PASZOŁ WON 1] TO PANU SIĘ CHCE WTEDY KIEDY MNIE 32 ALBO JUTRO U ADWOKATA b[k PASZOŁ WON 1] TO PANU SIĘ CHCE WTEDY KIEDY MNIE 9 ALBO JUTRO U ADWOKATA b[k PASZOŁ WON 1] TO PANU SIĘ CHCE WTEDY KIEDY MNIE 13)
+                    ULEJ 1 Z k
+                A ROBIĆ NI MA KOMU
+                I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA KANAPA Z BAJTÓW(W MORDĘ JEŻA WYTNIJ Z WERSALKI(b, od, k))
+            DO CHAŁUPY ALE JUŻ
+            DOLEJ 1 DO nr
+            O KURDE MAM POMYSŁA od A PROSZĘ BARDZO i BABKA DAWAJ RENTĘ 1 NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+DO WIDZENIA PANU
+
+RYM CYM CYM Ramki wywołań od najgłębszej (bez ramki haka): [nazwa, miejsce wywołania]
+ALE WIE PAN JA ZASADNICZO dbg_ramki
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    CYCU PRZYNIEŚ NO w, g
+    TO NIE SĄ TANIE RZECZY [[], W MORDĘ JEŻA NAJMNIEJSZY NA WERSALCE([W MORDĘ JEŻA R_GLEBIA(), 1024])]
+    CYCU PRZYNIEŚ NO i
+    TO NIE SĄ TANIE RZECZY g PASZOŁ WON 1
+    CHLUŚNIEM BO UŚNIEM i JA JESTEM PONAD TO 0
+        CYCU PRZYNIEŚ NO nz
+        TO NIE SĄ TANIE RZECZY "" BABKA DAWAJ RENTĘ W MORDĘ JEŻA R_RAMKA(i, 0)
+        NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA ZACZYNA SIĘ OD(nz, "dbg_") PIWO I TELEWIZOR TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA ZACZYNA SIĘ OD(nz, "DAP_") PIWO I TELEWIZOR nz PAN TU NIE MIESZKASZ "FERDEK_DEBUG_HOOK"
+            AFERA JEST w W MORDĘ JEŻA POŁÓŻ NA WERSALCE(w, [nz, W MORDĘ JEŻA R_RAMKA(i, 1)])
+        DO CHAŁUPY ALE JUŻ
+        ULEJ 1 Z i
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ w
+DO WIDZENIA PANU
+
+RYM CYM CYM ---- wartość wyrażenia (p, evaluate): [true, wartość] albo [false, komunikat] ----
+
+ALE WIE PAN JA ZASADNICZO dbg_zmienna
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO n
+    NO JAK NIE JAK TAK dbg_lokalne PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        NO JAK NIE JAK TAK W MORDĘ JEŻA CZY W SZAFCE(dbg_lokalne, n)
+            I JA INFORMUJĘ ŻE WYCHODZĘ dbg_lokalne[n]
+        DO CHAŁUPY ALE JUŻ
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO g
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA R_DEBUG_GLOBALNE()
+    NO JAK NIE JAK TAK W MORDĘ JEŻA CZY W SZAFCE(g, n)
+        I JA INFORMUJĘ ŻE WYCHODZĘ g[n]
+    DO CHAŁUPY ALE JUŻ
+    O KARWASZ TWARZ "Nieznana zmienna: " BABKA DAWAJ RENTĘ n
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO dbg_licz
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO e
+    CO TO JE e[0]
+        JAK JE "IntLiteral", "StringLiteral", "BoolLiteral"
+            I JA INFORMUJĘ ŻE WYCHODZĘ e[1]
+        JAK JE "NullLiteral"
+            I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        JAK JE "Identifier"
+            I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA dbg_zmienna(e[1])
+        JAK JE "Parenthesized"
+            I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA dbg_licz(e[1])
+        JAK JE "ArrayLiteral"
+            I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA PRZERABIAJ WERSALKĘ(e[1], JAK ROBIĆ ŻEBY SIĘ NIE NAROBIĆ(x) W MORDĘ JEŻA dbg_licz(x))
+        JAK JE "ArrayAccess"
+            CYCU PRZYNIEŚ NO t
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA dbg_licz(e[1])
+            I JA INFORMUJĘ ŻE WYCHODZĘ t[W MORDĘ JEŻA dbg_licz(e[2])]
+        JAK JE "LogicalNot"
+            I JA INFORMUJĘ ŻE WYCHODZĘ TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA dbg_licz(e[1])
+        JAK JE "Conditional"
+            NO JAK NIE JAK TAK W MORDĘ JEŻA dbg_licz(e[1])
+                I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA dbg_licz(e[2])
+            DO CHAŁUPY ALE JUŻ
+            I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA dbg_licz(e[3])
+        JAK JE "LogicalOp"
+            CYCU PRZYNIEŚ NO a
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA dbg_licz(e[1])
+            NO JAK NIE JAK TAK e[2] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "&&"
+                I JA INFORMUJĘ ŻE WYCHODZĘ a PIWO I TELEWIZOR W MORDĘ JEŻA dbg_licz(e[3])
+            DO CHAŁUPY ALE JUŻ
+            I JA INFORMUJĘ ŻE WYCHODZĘ a ALBO JUTRO U ADWOKATA W MORDĘ JEŻA dbg_licz(e[3])
+        JAK JE "BinaryOp", "ComparisonOp", "BitwiseOp"
+            CYCU PRZYNIEŚ NO a, b
+            TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA dbg_licz(e[1]), W MORDĘ JEŻA dbg_licz(e[3])]
+            CO TO JE e[2]
+                JAK JE "+"
+                    I JA INFORMUJĘ ŻE WYCHODZĘ a BABKA DAWAJ RENTĘ b
+                JAK JE "-"
+                    I JA INFORMUJĘ ŻE WYCHODZĘ a PASZOŁ WON b
+                JAK JE "*"
+                    I JA INFORMUJĘ ŻE WYCHODZĘ a ROZDUPCĘ BANK b
+                JAK JE "/"
+                    I JA INFORMUJĘ ŻE WYCHODZĘ a MUSZĘ DO SRACZA b
+                JAK JE "%"
+                    I JA INFORMUJĘ ŻE WYCHODZĘ a PROSZĘ MNIE NATYCHMIAST OPUŚCIĆ b
+                JAK JE "=="
+                    I JA INFORMUJĘ ŻE WYCHODZĘ a TO PANU SIĘ CHCE WTEDY KIEDY MNIE b
+                JAK JE "!="
+                    I JA INFORMUJĘ ŻE WYCHODZĘ a PAN TU NIE MIESZKASZ b
+                JAK JE ">"
+                    I JA INFORMUJĘ ŻE WYCHODZĘ a GRUBA ŚWINIA b
+                JAK JE "<"
+                    I JA INFORMUJĘ ŻE WYCHODZĘ a ŁYSA PAŁA b
+                JAK JE ">="
+                    I JA INFORMUJĘ ŻE WYCHODZĘ a JA JESTEM PONAD TO b
+                JAK JE "&"
+                    I JA INFORMUJĘ ŻE WYCHODZĘ a WSZYSTKO MUSI BYĆ b
+                JAK JE "|"
+                    I JA INFORMUJĘ ŻE WYCHODZĘ a COKOLWIEK MOŻE BYĆ b
+                A JAK NIC Z TEGO
+                    O KARWASZ TWARZ "debugger nie umie działania " BABKA DAWAJ RENTĘ e[2]
+            KONIEC GADANIA
+        A JAK NIC Z TEGO
+            O KARWASZ TWARZ "debugger tego nie policzy (" BABKA DAWAJ RENTĘ e[0] BABKA DAWAJ RENTĘ ")"
+    KONIEC GADANIA
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO dbg_wyrazenie
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO tekst
+    CYCU PRZYNIEŚ NO e
+    TO NIE SĄ TANIE RZECZY W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+    HELENA MUSZĘ CI COŚ POWIEDZIEĆ
+        CYCU PRZYNIEŚ NO p
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA dbg_parser.PARSUJ(W MORDĘ JEŻA dbg_lekser.LEKSUJ("CO JEST KURDE\nPANIE SENSACJA REWELACJA " BABKA DAWAJ RENTĘ tekst BABKA DAWAJ RENTĘ "\nMOJA NOGA JUŻ TUTAJ NIE POSTANIE\n"), "debugger")
+        NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(p[1]) TO PANU SIĘ CHCE WTEDY KIEDY MNIE 1 PIWO I TELEWIZOR p[1][0][0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "Statement"
+            NO JAK NIE JAK TAK p[1][0][1][0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "Print"
+                O KURDE MAM POMYSŁA e A PROSZĘ BARDZO p[1][0][1][2] NO I GITARA
+            DO CHAŁUPY ALE JUŻ
+        DO CHAŁUPY ALE JUŻ
+    HELENA MAM ZAWAŁ blad
+        I JA INFORMUJĘ ŻE WYCHODZĘ [GÓWNO PRAWDA, "Nie rozumiem tego wyrażenia"]
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK e TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        I JA INFORMUJĘ ŻE WYCHODZĘ [GÓWNO PRAWDA, "Nie rozumiem tego wyrażenia"]
+    DO CHAŁUPY ALE JUŻ
+    HELENA MUSZĘ CI COŚ POWIEDZIEĆ
+        I JA INFORMUJĘ ŻE WYCHODZĘ [A ŻEBYŚ PAN WIEDZIAŁ, W MORDĘ JEŻA dbg_licz(e)]
+    HELENA MAM ZAWAŁ blad
+        I JA INFORMUJĘ ŻE WYCHODZĘ [GÓWNO PRAWDA, "Błąd: " BABKA DAWAJ RENTĘ blad]
+    DO CHAŁUPY ALE JUŻ
+DO WIDZENIA PANU
+
+RYM CYM CYM Zmienne do pokazania: nazwa -> tekst, bez funkcji i klas, po nazwie
+ALE WIE PAN JA ZASADNICZO dbg_pokaz_zmienne
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO m
+    CYCU PRZYNIEŚ NO w
+    TO NIE SĄ TANIE RZECZY []
+    KRĘCI CEMENT BETONIARA n Z W MORDĘ JEŻA POSKŁADAJ WERSALKĘ(W MORDĘ JEŻA WSZYSTKIE SZUFLADKI(m))
+        CYCU PRZYNIEŚ NO t
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA CO TO ZA TYP(m[n])
+        NO JAK NIE JAK TAK t PAN TU NIE MIESZKASZ "FUNKCJA" PIWO I TELEWIZOR t PAN TU NIE MIESZKASZ "KLASA" PIWO I TELEWIZOR t PAN TU NIE MIESZKASZ "MEBEL" PIWO I TELEWIZOR t PAN TU NIE MIESZKASZ "UNIA"
+            AFERA JEST w W MORDĘ JEŻA POŁÓŻ NA WERSALCE(w, [n, "" BABKA DAWAJ RENTĘ m[n]])
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ w
+DO WIDZENIA PANU
+
+RYM CYM CYM ---- terminal (ferdek --debug) ----
+
+ALE WIE PAN JA ZASADNICZO dbg_terminal
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO plik, linia, glebia
+    CYCU PRZYNIEŚ NO l
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA dbg_linia_pliku(plik, linia)
+    PANIE SENSACJA REWELACJA W MORDĘ JEŻA dbg_nazwa_pliku(plik) BABKA DAWAJ RENTĘ ":" BABKA DAWAJ RENTĘ linia BABKA DAWAJ RENTĘ (NO JAK NIE JAK TAK l TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM A PROSZĘ BARDZO "" A DUPA TAM "  " BABKA DAWAJ RENTĘ l)
+    CHLUŚNIEM BO UŚNIEM A ŻEBYŚ PAN WIEDZIAŁ
+        JEDZIEM Z TYM ŚLEDZIEM "(ferdek) "
+        CYCU PRZYNIEŚ NO wej
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA NASTĘPNA LINIJKA()
+        NO JAK NIE JAK TAK wej TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+            RYM CYM CYM koniec wejścia: program jedzie dalej bez zatrzymań
+            O KURDE MAM POMYSŁA dbg_interaktywny A PROSZĘ BARDZO GÓWNO PRAWDA NO I GITARA
+            I JA INFORMUJĘ ŻE WYCHODZĘ
+        DO CHAŁUPY ALE JUŻ
+        O KURDE MAM POMYSŁA wej A PROSZĘ BARDZO W MORDĘ JEŻA WYTRZEP KANAPĘ(wej) NO I GITARA
+        NO JAK NIE JAK TAK wej TO PANU SIĘ CHCE WTEDY KIEDY MNIE ""
+            O KURDE MAM POMYSŁA wej A PROSZĘ BARDZO dbg_ostatnie NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+        O KURDE MAM POMYSŁA dbg_ostatnie A PROSZĘ BARDZO wej NO I GITARA
+        CYCU PRZYNIEŚ NO cmd, arg
+        TO NIE SĄ TANIE RZECZY [wej, ""]
+        CYCU PRZYNIEŚ NO sp
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA GDZIE SIEDZI NA KANAPIE(wej, " ")
+        NO JAK NIE JAK TAK sp JA JESTEM PONAD TO 0
+            O KURDE MAM POMYSŁA cmd A PROSZĘ BARDZO W MORDĘ JEŻA POTNIJ KANAPĘ(wej, 0, sp) NO I GITARA
+            O KURDE MAM POMYSŁA arg A PROSZĘ BARDZO W MORDĘ JEŻA WYTRZEP KANAPĘ(W MORDĘ JEŻA POTNIJ KANAPĘ(wej, sp, W MORDĘ JEŻA ILE MIEJSCA NA KANAPIE(wej))) NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+        CO TO JE cmd
+            JAK JE "k"
+                O KURDE MAM POMYSŁA dbg_tryb A PROSZĘ BARDZO "k" NO I GITARA
+                I JA INFORMUJĘ ŻE WYCHODZĘ
+            JAK JE "n"
+                O KURDE MAM POMYSŁA dbg_tryb A PROSZĘ BARDZO "n" NO I GITARA
+                O KURDE MAM POMYSŁA dbg_glebia A PROSZĘ BARDZO glebia NO I GITARA
+                I JA INFORMUJĘ ŻE WYCHODZĘ
+            JAK JE "w"
+                O KURDE MAM POMYSŁA dbg_tryb A PROSZĘ BARDZO "w" NO I GITARA
+                O KURDE MAM POMYSŁA dbg_glebia A PROSZĘ BARDZO glebia NO I GITARA
+                I JA INFORMUJĘ ŻE WYCHODZĘ
+            JAK JE "c"
+                O KURDE MAM POMYSŁA dbg_tryb A PROSZĘ BARDZO "c" NO I GITARA
+                I JA INFORMUJĘ ŻE WYCHODZĘ
+            JAK JE "q"
+                PANIE SENSACJA REWELACJA "Przerwane."
+                W MORDĘ JEŻA ZAMYKAM INTERES(99)
+            JAK JE "b", "u"
+                CYCU PRZYNIEŚ NO f, nr
+                TO NIE SĄ TANIE RZECZY [plik, W MORDĘ JEŻA ZNAJDŹ NA KANAPIE(arg, "\\d+$")]
+                NO JAK NIE JAK TAK W MORDĘ JEŻA CZY SIEDZI NA KANAPIE(arg, ":")
+                    O KURDE MAM POMYSŁA f A PROSZĘ BARDZO W MORDĘ JEŻA POTNIJ KANAPĘ(arg, 0, W MORDĘ JEŻA GDZIE SIEDZI NA KANAPIE(arg, ":")) NO I GITARA
+                DO CHAŁUPY ALE JUŻ
+                NO JAK NIE JAK TAK nr TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+                    PANIE SENSACJA REWELACJA "Podaj linię, np. b 12"
+                A DUPA TAM
+                    CYCU PRZYNIEŚ NO klucz
+                    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA dbg_nazwa_pliku(f) BABKA DAWAJ RENTĘ ":" BABKA DAWAJ RENTĘ nr
+                    NO JAK NIE JAK TAK cmd TO PANU SIĘ CHCE WTEDY KIEDY MNIE "b"
+                        O KURDE MAM POMYSŁA dbg_punkty[klucz] A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+                        PANIE SENSACJA REWELACJA "Punkt zatrzymania: " BABKA DAWAJ RENTĘ klucz
+                    A DUPA TAM
+                        NO JAK NIE JAK TAK W MORDĘ JEŻA CZY W SZAFCE(dbg_punkty, klucz)
+                            W MORDĘ JEŻA WYRZUĆ ZE SZAFKI(dbg_punkty, klucz)
+                        DO CHAŁUPY ALE JUŻ
+                        PANIE SENSACJA REWELACJA "Usunięty: " BABKA DAWAJ RENTĘ klucz
+                    DO CHAŁUPY ALE JUŻ
+                DO CHAŁUPY ALE JUŻ
+            JAK JE "p"
+                CYCU PRZYNIEŚ NO r
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA dbg_wyrazenie(arg)
+                PANIE SENSACJA REWELACJA "" BABKA DAWAJ RENTĘ r[1]
+            JAK JE "z"
+                NO JAK NIE JAK TAK glebia GRUBA ŚWINIA 0
+                    CYCU PRZYNIEŚ NO lz
+                    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA dbg_pokaz_zmienne(dbg_lokalne)
+                    NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(lz) GRUBA ŚWINIA 0
+                        PANIE SENSACJA REWELACJA "lokalne:"
+                        KRĘCI CEMENT BETONIARA x Z lz
+                            PANIE SENSACJA REWELACJA "  " BABKA DAWAJ RENTĘ x[0] BABKA DAWAJ RENTĘ " = " BABKA DAWAJ RENTĘ x[1]
+                        A ROBIĆ NI MA KOMU
+                    DO CHAŁUPY ALE JUŻ
+                DO CHAŁUPY ALE JUŻ
+                CYCU PRZYNIEŚ NO gz
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA dbg_pokaz_zmienne(W MORDĘ JEŻA R_DEBUG_GLOBALNE())
+                NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(gz) GRUBA ŚWINIA 0
+                    PANIE SENSACJA REWELACJA "globalne:"
+                    KRĘCI CEMENT BETONIARA x Z gz
+                        PANIE SENSACJA REWELACJA "  " BABKA DAWAJ RENTĘ x[0] BABKA DAWAJ RENTĘ " = " BABKA DAWAJ RENTĘ x[1]
+                    A ROBIĆ NI MA KOMU
+                DO CHAŁUPY ALE JUŻ
+            JAK JE "g"
+                CYCU PRZYNIEŚ NO rs
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA dbg_ramki()
+                NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(rs) TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0
+                    PANIE SENSACJA REWELACJA "Program główny"
+                DO CHAŁUPY ALE JUŻ
+                KRĘCI CEMENT BETONIARA r Z rs
+                    PANIE SENSACJA REWELACJA "  w funkcji " BABKA DAWAJ RENTĘ r[0] BABKA DAWAJ RENTĘ ", wywołanej w linii " BABKA DAWAJ RENTĘ W MORDĘ JEŻA dbg_rozbij(r[1])[1]
+                A ROBIĆ NI MA KOMU
+            JAK JE "l"
+                KRĘCI CEMENT BETONIARA k OD W MORDĘ JEŻA NAJWIĘKSZY NA WERSALCE([1, linia PASZOŁ WON 3]) DO linia BABKA DAWAJ RENTĘ 3
+                    CYCU PRZYNIEŚ NO tk
+                    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA dbg_linia_pliku(plik, k)
+                    NO JAK NIE JAK TAK tk PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+                        PANIE SENSACJA REWELACJA (NO JAK NIE JAK TAK k TO PANU SIĘ CHCE WTEDY KIEDY MNIE linia A PROSZĘ BARDZO "->" A DUPA TAM "  ") BABKA DAWAJ RENTĘ W MORDĘ JEŻA ROZCIĄGNIJ Z LEWEJ("" BABKA DAWAJ RENTĘ k, 4) BABKA DAWAJ RENTĘ "  " BABKA DAWAJ RENTĘ tk
+                    DO CHAŁUPY ALE JUŻ
+                A ROBIĆ NI MA KOMU
+            JAK JE "h", "?"
+                W MORDĘ JEŻA dbg_pomoc()
+            A JAK NIC Z TEGO
+                PANIE SENSACJA REWELACJA "Nie znam polecenia - h pokaże listę"
+        KONIEC GADANIA
+    A ROBIĆ NI MA KOMU
+DO WIDZENIA PANU
+
+RYM CYM CYM ---- DAP (ferdek --dap): protokół na stdin (bajt po bajcie, bez bufora) i deskryptorze 3 ----
+
+ALE WIE PAN JA ZASADNICZO dbg_bajt
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    CYCU PRZYNIEŚ NO b
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA R_NOWY_TEKST(1)
+    NO JAK NIE JAK TAK W MORDĘ JEŻA R_C32("read", 0, b, 1) PAN TU NIE MIESZKASZ 1
+        I JA INFORMUJĘ ŻE WYCHODZĘ -1
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA R_BAJT(b, 0)
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO DAP_CZYTAJ
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    CYCU PRZYNIEŚ NO dl
+    TO NIE SĄ TANIE RZECZY -1
+    CHLUŚNIEM BO UŚNIEM A ŻEBYŚ PAN WIEDZIAŁ
+        CYCU PRZYNIEŚ NO l, c
+        TO NIE SĄ TANIE RZECZY [[], W MORDĘ JEŻA dbg_bajt()]
+        CHLUŚNIEM BO UŚNIEM c JA JESTEM PONAD TO 0 PIWO I TELEWIZOR c PAN TU NIE MIESZKASZ 10
+            AFERA JEST l W MORDĘ JEŻA POŁÓŻ NA WERSALCE(l, c)
+            O KURDE MAM POMYSŁA c A PROSZĘ BARDZO W MORDĘ JEŻA dbg_bajt() NO I GITARA
+        A ROBIĆ NI MA KOMU
+        NO JAK NIE JAK TAK c ŁYSA PAŁA 0
+            I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        DO CHAŁUPY ALE JUŻ
+        CYCU PRZYNIEŚ NO t
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA WYTRZEP KANAPĘ(W MORDĘ JEŻA KANAPA Z BAJTÓW(l))
+        NO JAK NIE JAK TAK t TO PANU SIĘ CHCE WTEDY KIEDY MNIE ""
+            NO JAK NIE JAK TAK dl JA JESTEM PONAD TO 0
+                A POCAŁUJCIE MNIE WSZYSCY W DUPĘ
+            DO CHAŁUPY ALE JUŻ
+        AAA TO ZMIENIA POSTAĆ RZECZY W MORDĘ JEŻA ZACZYNA SIĘ OD(W MORDĘ JEŻA KANAPA W DÓŁ(t), "content-length:")
+            O KURDE MAM POMYSŁA dl A PROSZĘ BARDZO W MORDĘ JEŻA ZRÓB DŁUGI(W MORDĘ JEŻA WYTRZEP KANAPĘ(W MORDĘ JEŻA POTNIJ KANAPĘ(t, 15, W MORDĘ JEŻA ILE MIEJSCA NA KANAPIE(t)))) NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    CYCU PRZYNIEŚ NO b
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA NOWA_LISTA()
+    KRĘCI CEMENT BETONIARA k OD 1 DO dl
+        CYCU PRZYNIEŚ NO c
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA dbg_bajt()
+        NO JAK NIE JAK TAK c ŁYSA PAŁA 0
+            I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        DO CHAŁUPY ALE JUŻ
+        W MORDĘ JEŻA DODAJ(b, c)
+    A ROBIĆ NI MA KOMU
+    HELENA MUSZĘ CI COŚ POWIEDZIEĆ
+        I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA WYJMIJ ZE SŁOIKA(W MORDĘ JEŻA KANAPA Z BAJTÓW(W MORDĘ JEŻA JAKO_TABLICA(b)))
+    HELENA MAM ZAWAŁ e
+        I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA OTWÓRZ SZAFKĘ()
+    DO CHAŁUPY ALE JUŻ
+DO WIDZENIA PANU
+
+RYM CYM CYM Wiadomość z numerem seq na deskryptor fd (1 - adapter, 3 - program w debuggerze)
+ALE WIE PAN JA ZASADNICZO DAP_WYSLIJ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO fd, m
+    DOLEJ 1 DO dbg_seq
+    O KURDE MAM POMYSŁA m["seq"] A PROSZĘ BARDZO dbg_seq NO I GITARA
+    CYCU PRZYNIEŚ NO body
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ZAPAKUJ DO SŁOIKA(m)
+    CYCU PRZYNIEŚ NO t
+    TO NIE SĄ TANIE RZECZY "Content-Length: " BABKA DAWAJ RENTĘ W MORDĘ JEŻA ILE NA WERSALCE(W MORDĘ JEŻA BAJTY Z KANAPY(body)) BABKA DAWAJ RENTĘ W MORDĘ JEŻA KANAPA Z BAJTÓW([13, 10, 13, 10]) BABKA DAWAJ RENTĘ body
+    W MORDĘ JEŻA R_C32("write", fd, t, W MORDĘ JEŻA R_DLUGOSC_BAJTOW(t))
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO DAP_ZDARZENIE
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO fd, nazwa, body
+    W MORDĘ JEŻA DAP_WYSLIJ(fd, W MORDĘ JEŻA OTWÓRZ SZAFKĘ("type", "event", "event", nazwa, "body", body))
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO DAP_ODPOWIEDZ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO fd, req, ok, body
+    W MORDĘ JEŻA DAP_WYSLIJ(fd, W MORDĘ JEŻA OTWÓRZ SZAFKĘ("type", "response", "request_seq", W MORDĘ JEŻA WYJMIJ Z SZAFKI(req, "seq"), "command", W MORDĘ JEŻA WYJMIJ Z SZAFKI(req, "command"), "success", ok, "body", body))
+DO WIDZENIA PANU
+
+RYM CYM CYM Nowe wyjście programu (plik FERDEK_DAP_WYJSCIE) jako zdarzenie output; stan (seq, wysłane) do pliku dla adaptera
+ALE WIE PAN JA ZASADNICZO dbg_wyjscie
+    CYCU PRZYNIEŚ NO f
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA CO MÓWI SĄSIAD("FERDEK_DAP_WYJSCIE")
+    NO JAK NIE JAK TAK f TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        I JA INFORMUJĘ ŻE WYCHODZĘ
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO h
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWORZ(f, "rb")
+    CYCU PRZYNIEŚ NO b
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA CZYTAJ(h, 100000000)
+    W MORDĘ JEŻA ZAMKNIJ(h)
+    NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(b) GRUBA ŚWINIA dbg_wyslane
+        W MORDĘ JEŻA DAP_ZDARZENIE(3, "output", W MORDĘ JEŻA OTWÓRZ SZAFKĘ("category", "stdout", "output", W MORDĘ JEŻA KANAPA Z BAJTÓW(W MORDĘ JEŻA WYTNIJ Z WERSALKI(b, dbg_wyslane, W MORDĘ JEŻA ILE NA WERSALCE(b)))))
+        O KURDE MAM POMYSŁA dbg_wyslane A PROSZĘ BARDZO W MORDĘ JEŻA ILE NA WERSALCE(b) NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    W MORDĘ JEŻA dbg_zapisz_stan()
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO dbg_zapisz_stan
+    CYCU PRZYNIEŚ NO s
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA CO MÓWI SĄSIAD("FERDEK_DAP_STAN")
+    NO JAK NIE JAK TAK s PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        CYCU PRZYNIEŚ NO h
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWORZ(s, "wb")
+        W MORDĘ JEŻA PISZ(h, dbg_seq BABKA DAWAJ RENTĘ " " BABKA DAWAJ RENTĘ dbg_wyslane)
+        W MORDĘ JEŻA ZAMKNIJ(h)
+    DO CHAŁUPY ALE JUŻ
+DO WIDZENIA PANU
+
+RYM CYM CYM Ramki DAP od najgłębszej: [nazwa, plik, linia]
+ALE WIE PAN JA ZASADNICZO dbg_ramki_dap
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO plik, linia
+    CYCU PRZYNIEŚ NO rs
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA dbg_ramki()
+    CYCU PRZYNIEŚ NO w, gdzie
+    TO NIE SĄ TANIE RZECZY [[], [plik, linia]]
+    KRĘCI CEMENT BETONIARA r Z rs
+        AFERA JEST w W MORDĘ JEŻA POŁÓŻ NA WERSALCE(w, [r[0], gdzie[0], gdzie[1]])
+        CYCU PRZYNIEŚ NO m
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA dbg_rozbij(r[1])
+        O KURDE MAM POMYSŁA gdzie A PROSZĘ BARDZO [NO JAK NIE JAK TAK m[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "" A PROSZĘ BARDZO plik A DUPA TAM m[0], m[1]] NO I GITARA
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA POŁÓŻ NA WERSALCE(w, ["program", gdzie[0], gdzie[1]])
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO dbg_zmienne_dap
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO m
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA PRZERABIAJ WERSALKĘ(W MORDĘ JEŻA dbg_pokaz_zmienne(m), JAK ROBIĆ ŻEBY SIĘ NIE NAROBIĆ(x) W MORDĘ JEŻA OTWÓRZ SZAFKĘ("name", x[0], "value", x[1], "variablesReference", 0))
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO dbg_sciezka_kanoniczna
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO f
+    CYCU PRZYNIEŚ NO r
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA WYTRZEP KANAPĘ(W MORDĘ JEŻA SYSTEM("realpath '" BABKA DAWAJ RENTĘ W MORDĘ JEŻA ZAMIEŃ NA KANAPIE(f, "'", "'\\''") BABKA DAWAJ RENTĘ "' 2>/dev/null"))
+    I JA INFORMUJĘ ŻE WYCHODZĘ NO JAK NIE JAK TAK r TO PANU SIĘ CHCE WTEDY KIEDY MNIE "" A PROSZĘ BARDZO f A DUPA TAM r
+DO WIDZENIA PANU
+
+RYM CYM CYM Obsługa próśb, aż któraś każe ruszyć (true); plik/linia/głębia: miejsce zatrzymania (null przed startem)
+ALE WIE PAN JA ZASADNICZO dbg_obsluz_dap
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO plik, linia, glebia
+    CHLUŚNIEM BO UŚNIEM A ŻEBYŚ PAN WIEDZIAŁ
+        CYCU PRZYNIEŚ NO req
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA DAP_CZYTAJ()
+        NO JAK NIE JAK TAK req TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+            W MORDĘ JEŻA ZAMYKAM INTERES(0)
+        DO CHAŁUPY ALE JUŻ
+        CYCU PRZYNIEŚ NO args
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA WYJMIJ Z SZAFKI(req, "arguments")
+        NO JAK NIE JAK TAK W MORDĘ JEŻA CO TO ZA TYP(args) PAN TU NIE MIESZKASZ "SZAFKA"
+            O KURDE MAM POMYSŁA args A PROSZĘ BARDZO W MORDĘ JEŻA OTWÓRZ SZAFKĘ() NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+        CYCU PRZYNIEŚ NO pusta
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWÓRZ SZAFKĘ()
+        CO TO JE W MORDĘ JEŻA WYJMIJ Z SZAFKI(req, "command")
+            JAK JE "setBreakpoints"
+                CYCU PRZYNIEŚ NO p
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA dbg_sciezka_kanoniczna("" BABKA DAWAJ RENTĘ args["source"]["path"])
+                CYCU PRZYNIEŚ NO linie
+                TO NIE SĄ TANIE RZECZY []
+                NO JAK NIE JAK TAK W MORDĘ JEŻA CZY W SZAFCE(args, "breakpoints")
+                    O KURDE MAM POMYSŁA linie A PROSZĘ BARDZO W MORDĘ JEŻA PRZERABIAJ WERSALKĘ(args["breakpoints"], JAK ROBIĆ ŻEBY SIĘ NIE NAROBIĆ(b) b["line"]) NO I GITARA
+                DO CHAŁUPY ALE JUŻ
+                O KURDE MAM POMYSŁA dbg_punkty[p] A PROSZĘ BARDZO linie NO I GITARA
+                W MORDĘ JEŻA DAP_ODPOWIEDZ(3, req, A ŻEBYŚ PAN WIEDZIAŁ, W MORDĘ JEŻA OTWÓRZ SZAFKĘ("breakpoints", W MORDĘ JEŻA PRZERABIAJ WERSALKĘ(linie, JAK ROBIĆ ŻEBY SIĘ NIE NAROBIĆ(l) W MORDĘ JEŻA OTWÓRZ SZAFKĘ("verified", A ŻEBYŚ PAN WIEDZIAŁ, "line", l))))
+            JAK JE "threads"
+                W MORDĘ JEŻA DAP_ODPOWIEDZ(3, req, A ŻEBYŚ PAN WIEDZIAŁ, W MORDĘ JEŻA OTWÓRZ SZAFKĘ("threads", [W MORDĘ JEŻA OTWÓRZ SZAFKĘ("id", 1, "name", "Ferdek")]))
+            JAK JE "stackTrace"
+                CYCU PRZYNIEŚ NO fs
+                TO NIE SĄ TANIE RZECZY []
+                NO JAK NIE JAK TAK plik PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+                    KRĘCI CEMENT BETONIARA i, r Z W MORDĘ JEŻA dbg_ramki_dap(plik, linia)
+                        AFERA JEST fs W MORDĘ JEŻA POŁÓŻ NA WERSALCE(fs, W MORDĘ JEŻA OTWÓRZ SZAFKĘ("id", i, "name", r[0], "line", r[2], "column", 1, "source", W MORDĘ JEŻA OTWÓRZ SZAFKĘ("path", r[1], "name", W MORDĘ JEŻA dbg_nazwa_pliku(r[1]))))
+                    A ROBIĆ NI MA KOMU
+                DO CHAŁUPY ALE JUŻ
+                W MORDĘ JEŻA DAP_ODPOWIEDZ(3, req, A ŻEBYŚ PAN WIEDZIAŁ, W MORDĘ JEŻA OTWÓRZ SZAFKĘ("stackFrames", fs))
+            JAK JE "scopes"
+                CYCU PRZYNIEŚ NO sc
+                TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA OTWÓRZ SZAFKĘ("name", "Lokalne", "variablesReference", 1, "expensive", GÓWNO PRAWDA), W MORDĘ JEŻA OTWÓRZ SZAFKĘ("name", "Globalne", "variablesReference", 2, "expensive", GÓWNO PRAWDA)]
+                NO JAK NIE JAK TAK W MORDĘ JEŻA CZY W SZAFCE(args, "frameId") PIWO I TELEWIZOR W MORDĘ JEŻA WYJMIJ Z SZAFKI(args, "frameId") PAN TU NIE MIESZKASZ 0
+                    O KURDE MAM POMYSŁA sc A PROSZĘ BARDZO [] NO I GITARA
+                DO CHAŁUPY ALE JUŻ
+                W MORDĘ JEŻA DAP_ODPOWIEDZ(3, req, A ŻEBYŚ PAN WIEDZIAŁ, W MORDĘ JEŻA OTWÓRZ SZAFKĘ("scopes", sc))
+            JAK JE "variables"
+                CYCU PRZYNIEŚ NO ref, vs
+                TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA WYJMIJ Z SZAFKI(args, "variablesReference"), []]
+                NO JAK NIE JAK TAK ref TO PANU SIĘ CHCE WTEDY KIEDY MNIE 1 PIWO I TELEWIZOR glebia GRUBA ŚWINIA 0 PIWO I TELEWIZOR dbg_lokalne PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+                    O KURDE MAM POMYSŁA vs A PROSZĘ BARDZO W MORDĘ JEŻA dbg_zmienne_dap(dbg_lokalne) NO I GITARA
+                AAA TO ZMIENIA POSTAĆ RZECZY ref TO PANU SIĘ CHCE WTEDY KIEDY MNIE 2 PIWO I TELEWIZOR plik PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+                    O KURDE MAM POMYSŁA vs A PROSZĘ BARDZO W MORDĘ JEŻA dbg_zmienne_dap(W MORDĘ JEŻA R_DEBUG_GLOBALNE()) NO I GITARA
+                DO CHAŁUPY ALE JUŻ
+                W MORDĘ JEŻA DAP_ODPOWIEDZ(3, req, A ŻEBYŚ PAN WIEDZIAŁ, W MORDĘ JEŻA OTWÓRZ SZAFKĘ("variables", vs))
+            JAK JE "evaluate"
+                CYCU PRZYNIEŚ NO r
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA dbg_wyrazenie("" BABKA DAWAJ RENTĘ args["expression"])
+                NO JAK NIE JAK TAK r[0]
+                    W MORDĘ JEŻA DAP_ODPOWIEDZ(3, req, A ŻEBYŚ PAN WIEDZIAŁ, W MORDĘ JEŻA OTWÓRZ SZAFKĘ("result", "" BABKA DAWAJ RENTĘ r[1], "variablesReference", 0))
+                A DUPA TAM
+                    W MORDĘ JEŻA DAP_ODPOWIEDZ(3, req, GÓWNO PRAWDA, W MORDĘ JEŻA OTWÓRZ SZAFKĘ("error", W MORDĘ JEŻA OTWÓRZ SZAFKĘ("format", r[1])))
+                DO CHAŁUPY ALE JUŻ
+            JAK JE "continue"
+                O KURDE MAM POMYSŁA dbg_tryb A PROSZĘ BARDZO "c" NO I GITARA
+                W MORDĘ JEŻA DAP_ODPOWIEDZ(3, req, A ŻEBYŚ PAN WIEDZIAŁ, W MORDĘ JEŻA OTWÓRZ SZAFKĘ("allThreadsContinued", A ŻEBYŚ PAN WIEDZIAŁ))
+                I JA INFORMUJĘ ŻE WYCHODZĘ
+            JAK JE "next"
+                O KURDE MAM POMYSŁA dbg_tryb A PROSZĘ BARDZO "n" NO I GITARA
+                O KURDE MAM POMYSŁA dbg_glebia A PROSZĘ BARDZO glebia NO I GITARA
+                W MORDĘ JEŻA DAP_ODPOWIEDZ(3, req, A ŻEBYŚ PAN WIEDZIAŁ, pusta)
+                I JA INFORMUJĘ ŻE WYCHODZĘ
+            JAK JE "stepIn"
+                O KURDE MAM POMYSŁA dbg_tryb A PROSZĘ BARDZO "k" NO I GITARA
+                W MORDĘ JEŻA DAP_ODPOWIEDZ(3, req, A ŻEBYŚ PAN WIEDZIAŁ, pusta)
+                I JA INFORMUJĘ ŻE WYCHODZĘ
+            JAK JE "stepOut"
+                O KURDE MAM POMYSŁA dbg_tryb A PROSZĘ BARDZO "w" NO I GITARA
+                O KURDE MAM POMYSŁA dbg_glebia A PROSZĘ BARDZO glebia NO I GITARA
+                W MORDĘ JEŻA DAP_ODPOWIEDZ(3, req, A ŻEBYŚ PAN WIEDZIAŁ, pusta)
+                I JA INFORMUJĘ ŻE WYCHODZĘ
+            JAK JE "configurationDone"
+                W MORDĘ JEŻA DAP_ODPOWIEDZ(3, req, A ŻEBYŚ PAN WIEDZIAŁ, pusta)
+                I JA INFORMUJĘ ŻE WYCHODZĘ
+            JAK JE "disconnect", "terminate"
+                W MORDĘ JEŻA DAP_ODPOWIEDZ(3, req, A ŻEBYŚ PAN WIEDZIAŁ, pusta)
+                W MORDĘ JEŻA dbg_zapisz_stan()
+                W MORDĘ JEŻA ZAMYKAM INTERES(98)
+            A JAK NIC Z TEGO
+                W MORDĘ JEŻA DAP_ODPOWIEDZ(3, req, A ŻEBYŚ PAN WIEDZIAŁ, pusta)
+        KONIEC GADANIA
+    A ROBIĆ NI MA KOMU
+DO WIDZENIA PANU
+
+RYM CYM CYM ---- hak przed każdą instrukcją programu ----
+ALE WIE PAN JA ZASADNICZO FERDEK_DEBUG_HOOK
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO linia, lokalne, plik
+    NO JAK NIE JAK TAK dbg_na_wejsciu
+        I JA INFORMUJĘ ŻE WYCHODZĘ
+    DO CHAŁUPY ALE JUŻ
+    O KURDE MAM POMYSŁA dbg_na_wejsciu A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+    CYCU PRZYNIEŚ NO glebia
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA R_GLEBIA() PASZOŁ WON 1
+    O KURDE MAM POMYSŁA dbg_lokalne A PROSZĘ BARDZO lokalne NO I GITARA
+    NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE dbg_start
+        O KURDE MAM POMYSŁA dbg_start A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+        NO JAK NIE JAK TAK W MORDĘ JEŻA CO MÓWI SĄSIAD("FERDEK_DAP") PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+            O KURDE MAM POMYSŁA dbg_dap A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+            O KURDE MAM POMYSŁA dbg_seq A PROSZĘ BARDZO W MORDĘ JEŻA ZRÓB DŁUGI(W MORDĘ JEŻA CO MÓWI SĄSIAD("FERDEK_DAP_SEQ")) NO I GITARA
+            W MORDĘ JEŻA R_WEJSCIE_Z_PLIKU(W MORDĘ JEŻA CO MÓWI SĄSIAD("FERDEK_DAP_WEJSCIE"))
+            O KURDE MAM POMYSŁA dbg_tryb A PROSZĘ BARDZO NO JAK NIE JAK TAK W MORDĘ JEŻA CO MÓWI SĄSIAD("FERDEK_DAP_STOP") TO PANU SIĘ CHCE WTEDY KIEDY MNIE "1" A PROSZĘ BARDZO "k" A DUPA TAM "c" NO I GITARA
+            RYM CYM CYM do configurationDone: punkty zatrzymania i reszta konfiguracji
+            W MORDĘ JEŻA dbg_obsluz_dap(W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM, 0, 0)
+        DO CHAŁUPY ALE JUŻ
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK dbg_dap
+        W MORDĘ JEŻA dbg_wyjscie()
+        CYCU PRZYNIEŚ NO punkt
+        TO NIE SĄ TANIE RZECZY GÓWNO PRAWDA
+        CYCU PRZYNIEŚ NO kan
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA dbg_sciezka_kanoniczna(plik)
+        NO JAK NIE JAK TAK W MORDĘ JEŻA CZY W SZAFCE(dbg_punkty, kan)
+            O KURDE MAM POMYSŁA punkt A PROSZĘ BARDZO W MORDĘ JEŻA CZY LEŻY NA WERSALCE(dbg_punkty[kan], linia) NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+        CYCU PRZYNIEŚ NO powod
+        TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK punkt A PROSZĘ BARDZO "breakpoint" A DUPA TAM W MORDĘ JEŻA dbg_powod(glebia)
+        NO JAK NIE JAK TAK powod PAN TU NIE MIESZKASZ ""
+            W MORDĘ JEŻA DAP_ZDARZENIE(3, "stopped", W MORDĘ JEŻA OTWÓRZ SZAFKĘ("reason", powod, "threadId", 1, "allThreadsStopped", A ŻEBYŚ PAN WIEDZIAŁ))
+            W MORDĘ JEŻA dbg_zapisz_stan()
+            W MORDĘ JEŻA dbg_obsluz_dap(plik, linia, glebia)
+            W MORDĘ JEŻA dbg_zapisz_stan()
+        DO CHAŁUPY ALE JUŻ
+    AAA TO ZMIENIA POSTAĆ RZECZY dbg_interaktywny
+        CYCU PRZYNIEŚ NO stop
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA CZY W SZAFCE(dbg_punkty, W MORDĘ JEŻA dbg_nazwa_pliku(plik) BABKA DAWAJ RENTĘ ":" BABKA DAWAJ RENTĘ linia) ALBO JUTRO U ADWOKATA W MORDĘ JEŻA dbg_powod(glebia) PAN TU NIE MIESZKASZ ""
+        NO JAK NIE JAK TAK stop
+            W MORDĘ JEŻA dbg_terminal(plik, linia, glebia)
+        DO CHAŁUPY ALE JUŻ
+    DO CHAŁUPY ALE JUŻ
+    O KURDE MAM POMYSŁA dbg_na_wejsciu A PROSZĘ BARDZO GÓWNO PRAWDA NO I GITARA
+DO WIDZENIA PANU
+
+RYM CYM CYM Czy zatrzymać się według trybu: "step" albo ""
+ALE WIE PAN JA ZASADNICZO dbg_powod
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO glebia
+    CO TO JE dbg_tryb
+        JAK JE "k"
+            I JA INFORMUJĘ ŻE WYCHODZĘ "step"
+        JAK JE "n"
+            I JA INFORMUJĘ ŻE WYCHODZĘ NO JAK NIE JAK TAK glebia GRUBA ŚWINIA dbg_glebia A PROSZĘ BARDZO "" A DUPA TAM "step"
+        JAK JE "w"
+            I JA INFORMUJĘ ŻE WYCHODZĘ NO JAK NIE JAK TAK glebia ŁYSA PAŁA dbg_glebia A PROSZĘ BARDZO "step" A DUPA TAM ""
+        A JAK NIC Z TEGO
+            I JA INFORMUJĘ ŻE WYCHODZĘ ""
+    KONIEC GADANIA
+DO WIDZENIA PANU
+
+MOJA NOGA JUŻ TUTAJ NIE POSTANIE

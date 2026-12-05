@@ -26,17 +26,17 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      # ferdek0 z ziarna (bez OCamla); paczka: ferdek + runtime (ferdek0/*.ferdek) + stdlib/KLAMOTY.
+      # kompilator z ziarna (bez OCamla); paczka: ferdek + źródła kompilatora (runtime, debugger) + stdlib/KLAMOTY.
       # Zanim trafi do wydania, musi uruchomić program z importem.
       - name: Paczka
         run: |
           make build
-          mkdir -p paczka/stdlib paczka/ferdek0
-          cp _build/ferdek0/f2 paczka/ferdek
-          cp ferdek0/*.ferdek paczka/ferdek0/
+          mkdir -p paczka/stdlib
+          cp _build/kompilator/f2 paczka/ferdek
+          cp -R kompilator paczka/ && rm -rf paczka/kompilator/ziarno
           cp -r stdlib/KLAMOTY paczka/stdlib/
           (cd paczka && FERDEK_HOME="$PWD" ./ferdek ../stdlib/KLAMOTY/BABKA/przyklad_testow.ferdek)
-          tar -czf ferdek-${{ matrix.name }}.tar.gz -C paczka ferdek ferdek0 stdlib
+          tar -czf ferdek-${{ matrix.name }}.tar.gz -C paczka ferdek kompilator stdlib
 
       - name: Wydanie latest
         env:

@@ -1,0 +1,34 @@
+CO JEST KURDE
+
+RYM CYM CYM ferdek nowy nazwa - szkielet projektu: program, moduł, test, README, Cycufile.
+
+ALE WIE PAN JA ZASADNICZO nowy_projekt
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO n
+    CYCU PRZYNIEŚ NO dobra
+    TO NIE SĄ TANIE RZECZY n PAN TU NIE MIESZKASZ ""
+    KRĘCI CEMENT BETONIARA c Z W MORDĘ JEŻA BAJTY Z KANAPY(n)
+        NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE ((c JA JESTEM PONAD TO 97 PIWO I TELEWIZOR c ŁYSA PAŁA 123) ALBO JUTRO U ADWOKATA (c JA JESTEM PONAD TO 65 PIWO I TELEWIZOR c ŁYSA PAŁA 91) ALBO JUTRO U ADWOKATA (c JA JESTEM PONAD TO 48 PIWO I TELEWIZOR c ŁYSA PAŁA 58) ALBO JUTRO U ADWOKATA c TO PANU SIĘ CHCE WTEDY KIEDY MNIE 95 ALBO JUTRO U ADWOKATA c TO PANU SIĘ CHCE WTEDY KIEDY MNIE 45)
+            O KURDE MAM POMYSŁA dobra A PROSZĘ BARDZO GÓWNO PRAWDA NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE dobra
+        PANIE SENSACJA REWELACJA "A fe! Nazwa projektu: litery, cyfry, _ i - (bez polskich znaków i spacji)"
+        I JA INFORMUJĘ ŻE WYCHODZĘ 1
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK W MORDĘ JEŻA CZY KIBEL ZAJĘTY(n)
+        PANIE SENSACJA REWELACJA "A fe! " BABKA DAWAJ RENTĘ n BABKA DAWAJ RENTĘ " już istnieje - nie ruszam"
+        I JA INFORMUJĘ ŻE WYCHODZĘ 1
+    DO CHAŁUPY ALE JUŻ
+    W MORDĘ JEŻA ZRÓB KIBEL(n)
+    W MORDĘ JEŻA zapisz_plik(n BABKA DAWAJ RENTĘ "/" BABKA DAWAJ RENTĘ n BABKA DAWAJ RENTĘ ".ferdek", "CO JEST KURDE\nRYM CYM CYM " BABKA DAWAJ RENTĘ n BABKA DAWAJ RENTĘ " - uruchom: ferdek " BABKA DAWAJ RENTĘ n BABKA DAWAJ RENTĘ ".ferdek\nO KOGO MOJE PIĘKNE OCZY WIDZĄ pomocnik\n\nPANIE SENSACJA REWELACJA W MORDĘ JEŻA powitanie(\"Ferdek\")\nMOJA NOGA JUŻ TUTAJ NIE POSTANIE\n")
+    W MORDĘ JEŻA zapisz_plik(n BABKA DAWAJ RENTĘ "/pomocnik.ferdek", "CO JEST KURDE\nRYM CYM CYM Moduł projektu - funkcje do użycia w programie i w testach\n\nALE WIE PAN JA ZASADNICZO powitanie\nNO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ TO SĄ STRINGI\nNA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO kto TO SĄ STRINGI\n    I JA INFORMUJĘ ŻE WYCHODZĘ \"Walduś, to jest \" BABKA DAWAJ RENTĘ kto BABKA DAWAJ RENTĘ \"!\"\nDO WIDZENIA PANU\nMOJA NOGA JUŻ TUTAJ NIE POSTANIE\n")
+    W MORDĘ JEŻA zapisz_plik(n BABKA DAWAJ RENTĘ "/pomocnik_test.ferdek", "CO JEST KURDE\nRYM CYM CYM Testy - uruchom: ferdek test\nO KOGO MOJE PIĘKNE OCZY WIDZĄ BABKA\nO KOGO MOJE PIĘKNE OCZY WIDZĄ pomocnik\n\nW MORDĘ JEŻA MA BYĆ RÓWNE(\"Walduś, to jest Boczek!\", W MORDĘ JEŻA powitanie(\"Boczek\"))\nW MORDĘ JEŻA BABKA PODSUMUJ\nMOJA NOGA JUŻ TUTAJ NIE POSTANIE\n")
+    W MORDĘ JEŻA zapisz_plik(n BABKA DAWAJ RENTĘ "/README.md", "# " BABKA DAWAJ RENTĘ n BABKA DAWAJ RENTĘ "\n\nProjekt w języku Ferdek.\n\n- `ferdek " BABKA DAWAJ RENTĘ n BABKA DAWAJ RENTĘ ".ferdek` - uruchom\n- `ferdek test` - testy (pliki `*_test.ferdek`, asercje z modułu BABKA)\n- `ferdek -c " BABKA DAWAJ RENTĘ n BABKA DAWAJ RENTĘ ".ferdek -o " BABKA DAWAJ RENTĘ n BABKA DAWAJ RENTĘ "` - skompiluj do pliku wykonywalnego\n- `ferdek --check " BABKA DAWAJ RENTĘ n BABKA DAWAJ RENTĘ ".ferdek` - sprawdź bez uruchamiania\n")
+    W MORDĘ JEŻA zapisz_plik(n BABKA DAWAJ RENTĘ "/.gitignore", n BABKA DAWAJ RENTĘ "\n.cycu/\n")
+    W MORDĘ JEŻA zapisz_plik(n BABKA DAWAJ RENTĘ "/Cycufile", "# Zależności (cycu - menedżer pakietów): nazwa [adres gita] [wersja], np.:\n# piwnica\n# narzedzia https://github.com/ktos/narzedzia.git v1.0\n")
+    PANIE SENSACJA REWELACJA "Zrobione! Projekt " BABKA DAWAJ RENTĘ n BABKA DAWAJ RENTĘ ":\n  cd " BABKA DAWAJ RENTĘ n BABKA DAWAJ RENTĘ "\n  ferdek " BABKA DAWAJ RENTĘ n BABKA DAWAJ RENTĘ ".ferdek\n  ferdek test"
+    I JA INFORMUJĘ ŻE WYCHODZĘ 0
+DO WIDZENIA PANU
+
+MOJA NOGA JUŻ TUTAJ NIE POSTANIE

@@ -1,0 +1,973 @@
+CO JEST KURDE
+
+RYM CYM CYM parser. Tokeny -> drzewo programu, ta sama gramatyka co src/language/parser.mly (zejście
+RYM CYM CYM rekurencyjne, te same poziomy priorytetu) i te same uproszczenia: CO TO JE i KRĘCI ... k, w Z jako łańcuch if
+RYM CYM CYM ze zmienną pomocniczą, CYCU PRZYNIEŚ NO a, b jako rozpakowanie, POWIEM PANU TAK jako sklejanie tekstu.
+RYM CYM CYM
+RYM CYM CYM Węzły to tablice z nazwą jak w src/language/ast.ml na początku:
+RYM CYM CYM   wyrażenia: ["IntLiteral", n], ["BinaryOp", a, "+", b], ["FunctionCall", nazwa, argumenty], ...
+RYM CYM CYM   instrukcje: [nazwa, linia, ...], np. ["Print", 5, wyrażenie], ["If", 8, warunek, blok, blok_inaczej albo null]
+RYM CYM CYM   funkcja: ["Funkcja", nazwa, parametry, wariadyczna, zwraca, ciało, domyślne [[nazwa, wyrażenie]]]
+RYM CYM CYM   program: ["Program", deklaracje]; deklaracja: ["Import", ścieżka], ["ImportAs", ścieżka, alias],
+RYM CYM CYM     ["Statement", instrukcja], ["FunctionDecl", funkcja], ["ClassDecl", nazwa, rodzic, pola, metody],
+RYM CYM CYM     ["StructDecl", nazwa, pola], ["UnionDecl", nazwa, pola], ["EnumDecl", nazwa, [[nazwa, wartość, czy podana]]]
+
+O KOGO MOJE PIĘKNE OCZY WIDZĄ wspolne/lista
+
+CYCU PRZYNIEŚ NO tokeny, poz, plik_zrodlowy
+TO NIE SĄ TANIE RZECZY [[], 0, ""]
+
+ALE WIE PAN JA ZASADNICZO teraz
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    I JA INFORMUJĘ ŻE WYCHODZĘ tokeny[poz][0]
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO dalej
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    I JA INFORMUJĘ ŻE WYCHODZĘ NO JAK NIE JAK TAK poz BABKA DAWAJ RENTĘ 1 ŁYSA PAŁA W MORDĘ JEŻA ILE NA WERSALCE(tokeny) A PROSZĘ BARDZO tokeny[poz BABKA DAWAJ RENTĘ 1][0] A DUPA TAM "EOF"
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO linia
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    I JA INFORMUJĘ ŻE WYCHODZĘ tokeny[poz][2]
+DO WIDZENIA PANU
+
+RYM CYM CYM Bieżący token i przejście dalej
+ALE WIE PAN JA ZASADNICZO bierz
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    CYCU PRZYNIEŚ NO t
+    TO NIE SĄ TANIE RZECZY tokeny[poz]
+    DOLEJ 1 DO poz
+    I JA INFORMUJĘ ŻE WYCHODZĘ t
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO blad
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO czego
+    W MORDĘ JEŻA blad_lista([czego])
+DO WIDZENIA PANU
+
+RYM CYM CYM Jak napisać token w podpowiedzi (pierwsza pisownia z tabeli słów); null - token nic nie mówi (operator,
+RYM CYM CYM początek instrukcji - pasują prawie wszędzie, jak is_noise w syntax_errors.ml)
+ALE WIE PAN JA ZASADNICZO pisownia
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO rodzaj
+    NO JAK NIE JAK TAK W MORDĘ JEŻA CZY LEŻY NA WERSALCE(["PLUS", "MINUS", "MULTIPLY", "DIVIDE", "MODULO", "EQUAL", "NOT_EQUAL", "GREATER", "LESS", "GREATER_EQUAL", "AND", "OR", "BIT_AND", "BIT_OR", "BIT_XOR", "BIT_SHIFT_LEFT", "BIT_SHIFT_RIGHT", "VAR_DECL", "ARRAY_DECL", "PRINT", "PRINT_INLINE", "PRINT_NEWLINE", "READ", "ASSIGN_START", "INCREMENT", "DECREMENT", "IF", "WHILE", "FOR", "SWITCH", "CONST", "FUNC_CALL", "FUNC_CALL_ASSIGN", "RETURN", "TRY", "THROW", "BREAK", "CONTINUE", "FUNC_DECL", "CLASS", "STRUCT", "UNION", "ENUM", "IMPORT", "PROGRAM_END", "EOF"], rodzaj)
+        I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO znaki
+    TO NIE SĄ TANIE RZECZY CO TO JE rodzaj JAK JE "LPAREN" A PROSZĘ BARDZO "(" JAK JE "RPAREN" A PROSZĘ BARDZO ")" JAK JE "COMMA" A PROSZĘ BARDZO "," JAK JE "LBRACKET" A PROSZĘ BARDZO "[" JAK JE "RBRACKET" A PROSZĘ BARDZO "]" JAK JE "INTERP_END", "INTERP_PART" A PROSZĘ BARDZO "}" JAK JE "IDENTIFIER" A PROSZĘ BARDZO "nazwa" JAK JE "SLASH" A PROSZĘ BARDZO "/" JAK JE "ELLIPSIS" A PROSZĘ BARDZO "..." A JAK NIC Z TEGO "" KONIEC GADANIA
+    NO JAK NIE JAK TAK znaki PAN TU NIE MIESZKASZ ""
+        I JA INFORMUJĘ ŻE WYCHODZĘ znaki
+    DO CHAŁUPY ALE JUŻ
+    KRĘCI CEMENT BETONIARA w Z W MORDĘ JEŻA SLOWA_KLUCZOWE()
+        NO JAK NIE JAK TAK w[1] TO PANU SIĘ CHCE WTEDY KIEDY MNIE rodzaj
+            I JA INFORMUJĘ ŻE WYCHODZĘ w[0]
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+DO WIDZENIA PANU
+
+RYM CYM CYM Błąd składni jak w interpreterze (loader.ml): wyjątek ["SKLADNIA", linia znaczka, kolumna znaczka,
+RYM CYM CYM linia poprzedniego tokenu, linia błędu, kolumna błędu, komunikat]. Na początku linii instrukcja urwała się
+RYM CYM CYM na końcu poprzedniej - tam znaczek. czego: rodzaje tokenów albo opis ("wyrażenia ...", "instrukcji").
+ALE WIE PAN JA ZASADNICZO blad_lista
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO czego
+    CYCU PRZYNIEŚ NO t, p
+    TO NIE SĄ TANIE RZECZY [tokeny[poz], tokeny[NO JAK NIE JAK TAK poz GRUBA ŚWINIA 0 A PROSZĘ BARDZO poz PASZOŁ WON 1 A DUPA TAM 0]]
+    CYCU PRZYNIEŚ NO slowa, wyrazenie
+    TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA NOWA_LISTA(), GÓWNO PRAWDA]
+    KRĘCI CEMENT BETONIARA c Z czego
+        NO JAK NIE JAK TAK W MORDĘ JEŻA ZACZYNA SIĘ OD(c, "wyrażenia") ALBO JUTRO U ADWOKATA W MORDĘ JEŻA ZACZYNA SIĘ OD(c, "nazwy")
+            O KURDE MAM POMYSŁA wyrazenie A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+        AAA TO ZMIENIA POSTAĆ RZECZY W MORDĘ JEŻA ZACZYNA SIĘ OD(c, "instrukcji") ALBO JUTRO U ADWOKATA W MORDĘ JEŻA ZACZYNA SIĘ OD(c, "deklaracji")
+            RYM CYM CYM na początku instrukcji: wyrażenie tylko wtedy, gdy poprzednie mogło się ciągnąć ( ( [ ... )
+            O KURDE MAM POMYSŁA wyrazenie A PROSZĘ BARDZO W MORDĘ JEŻA CZY LEŻY NA WERSALCE(["IDENTIFIER", "INTEGER", "FLOAT", "STRING", "RPAREN", "RBRACKET", "TRUE", "FALSE", "NULL", "INTERP_END"], p[0]) NO I GITARA
+        A DUPA TAM
+            CYCU PRZYNIEŚ NO w
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA pisownia(c)
+            NO JAK NIE JAK TAK w PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+                W MORDĘ JEŻA DODAJ(slowa, w)
+            DO CHAŁUPY ALE JUŻ
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    CYCU PRZYNIEŚ NO l
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA BEZ POWTÓREK(W MORDĘ JEŻA POSKŁADAJ WERSALKĘ(W MORDĘ JEŻA JAKO_TABLICA(slowa)))
+    CYCU PRZYNIEŚ NO podp
+    TO NIE SĄ TANIE RZECZY ""
+    NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(l) GRUBA ŚWINIA 0
+        O KURDE MAM POMYSŁA podp A PROSZĘ BARDZO " Spodziewałem się: " BABKA DAWAJ RENTĘ W MORDĘ JEŻA POSKŁADAJ KANAPĘ(W MORDĘ JEŻA PRZERABIAJ WERSALKĘ(l, JAK ROBIĆ ŻEBY SIĘ NIE NAROBIĆ(x) "'" BABKA DAWAJ RENTĘ x BABKA DAWAJ RENTĘ "'"), " albo ") BABKA DAWAJ RENTĘ "." NO I GITARA
+    AAA TO ZMIENIA POSTAĆ RZECZY wyrazenie
+        O KURDE MAM POMYSŁA podp A PROSZĘ BARDZO " Spodziewałem się wyrażenia (liczby, tekstu, nazwy...)." NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO naglowek
+    TO NIE SĄ TANIE RZECZY "Błąd Parsowania! Walduś, coś tu jest pokręcone! W " BABKA DAWAJ RENTĘ plik_zrodlowy
+    NO JAK NIE JAK TAK p[2] ŁYSA PAŁA t[2] PIWO I TELEWIZOR t[5] PAN TU NIE MIESZKASZ ""
+        O KARWASZ TWARZ ["SKLADNIA", p[2], p[4], p[2], t[2], t[3], naglowek BABKA DAWAJ RENTĘ ", linia " BABKA DAWAJ RENTĘ p[2] BABKA DAWAJ RENTĘ ", na końcu linii (dalej jest '" BABKA DAWAJ RENTĘ t[5] BABKA DAWAJ RENTĘ "')." BABKA DAWAJ RENTĘ podp]
+    DO CHAŁUPY ALE JUŻ
+    O KARWASZ TWARZ ["SKLADNIA", t[2], t[3], p[2], t[2], t[3], naglowek BABKA DAWAJ RENTĘ ", linia " BABKA DAWAJ RENTĘ t[2] BABKA DAWAJ RENTĘ ", kolumna " BABKA DAWAJ RENTĘ t[3] BABKA DAWAJ RENTĘ ", przy '" BABKA DAWAJ RENTĘ t[5] BABKA DAWAJ RENTĘ "'." BABKA DAWAJ RENTĘ podp]
+DO WIDZENIA PANU
+
+RYM CYM CYM Token danego rodzaju (inaczej błąd); wynik: jego wartość
+ALE WIE PAN JA ZASADNICZO oczekuj
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO rodzaj
+    NO JAK NIE JAK TAK W MORDĘ JEŻA teraz() PAN TU NIE MIESZKASZ rodzaj
+        W MORDĘ JEŻA blad(rodzaj)
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA bierz()[1]
+DO WIDZENIA PANU
+
+RYM CYM CYM Jeśli bieżący token jest tego rodzaju - zabiera go i daje prawdę
+ALE WIE PAN JA ZASADNICZO jesli
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO rodzaj
+    NO JAK NIE JAK TAK W MORDĘ JEŻA teraz() TO PANU SIĘ CHCE WTEDY KIEDY MNIE rodzaj
+        DOLEJ 1 DO poz
+        I JA INFORMUJĘ ŻE WYCHODZĘ A ŻEBYŚ PAN WIEDZIAŁ
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ GÓWNO PRAWDA
+DO WIDZENIA PANU
+
+RYM CYM CYM ============ wyrażenia ============
+
+RYM CYM CYM Tokeny, od których może zaczynać się wyrażenie (do "I JA INFORMUJĘ ŻE WYCHODZĘ" z wartością albo bez)
+ALE WIE PAN JA ZASADNICZO poczatek_wyrazenia
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO r
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA CZY LEŻY NA WERSALCE(["INTEGER", "FLOAT", "STRING", "INTERP_HEAD", "TRUE", "FALSE", "NULL", "IDENTIFIER", "ARRAY_INDEX", "FUNC_CALL", "NEW", "NEW_STRUCT", "NEW_UNION", "POINTER_REF", "POINTER_DEREF", "POINTER_ADDR", "BIT_NOT", "TO_FIXED", "FROM_FIXED", "LPAREN", "LBRACKET", "NOT", "IF", "SWITCH", "LAMBDA"], r)
+DO WIDZENIA PANU
+
+RYM CYM CYM Lista wyrażeń po przecinku aż do zamykającego tokenu (który zabiera)
+ALE WIE PAN JA ZASADNICZO lista_wyrazen
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO zamyka
+    CYCU PRZYNIEŚ NO wynik
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA NOWA_LISTA()
+    NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA jesli(zamyka)
+        W MORDĘ JEŻA DODAJ(wynik, W MORDĘ JEŻA wyrazenie())
+        CHLUŚNIEM BO UŚNIEM W MORDĘ JEŻA jesli("COMMA")
+            W MORDĘ JEŻA DODAJ(wynik, W MORDĘ JEŻA wyrazenie())
+        A ROBIĆ NI MA KOMU
+        W MORDĘ JEŻA oczekuj(zamyka)
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA JAKO_TABLICA(wynik)
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO wyrazenie
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    CYCU PRZYNIEŚ NO r
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA teraz()
+    RYM CYM CYM jedno albo drugie: NO JAK NIE JAK TAK w A PROSZĘ BARDZO a A DUPA TAM b
+    NO JAK NIE JAK TAK r TO PANU SIĘ CHCE WTEDY KIEDY MNIE "IF"
+        DOLEJ 1 DO poz
+        CYCU PRZYNIEŚ NO c
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA logiczne()
+        W MORDĘ JEŻA oczekuj("ASSIGN_OP")
+        CYCU PRZYNIEŚ NO a
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA wyrazenie()
+        W MORDĘ JEŻA oczekuj("ELSE")
+        I JA INFORMUJĘ ŻE WYCHODZĘ ["Conditional", c, a, W MORDĘ JEŻA wyrazenie()]
+    DO CHAŁUPY ALE JUŻ
+    RYM CYM CYM wybór jako wartość: CO TO JE x JAK JE 1, 2 A PROSZĘ BARDZO a ... A JAK NIC Z TEGO b KONIEC GADANIA
+    NO JAK NIE JAK TAK r TO PANU SIĘ CHCE WTEDY KIEDY MNIE "SWITCH"
+        DOLEJ 1 DO poz
+        CYCU PRZYNIEŚ NO e
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA wyrazenie()
+        CYCU PRZYNIEŚ NO przypadki
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA NOWA_LISTA()
+        CHLUŚNIEM BO UŚNIEM W MORDĘ JEŻA jesli("CASE")
+            CYCU PRZYNIEŚ NO wartosci
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA NOWA_LISTA()
+            W MORDĘ JEŻA DODAJ(wartosci, W MORDĘ JEŻA wyrazenie())
+            CHLUŚNIEM BO UŚNIEM W MORDĘ JEŻA jesli("COMMA")
+                W MORDĘ JEŻA DODAJ(wartosci, W MORDĘ JEŻA wyrazenie())
+            A ROBIĆ NI MA KOMU
+            W MORDĘ JEŻA oczekuj("ASSIGN_OP")
+            W MORDĘ JEŻA DODAJ(przypadki, [W MORDĘ JEŻA JAKO_TABLICA(wartosci), W MORDĘ JEŻA wyrazenie()])
+        A ROBIĆ NI MA KOMU
+        CYCU PRZYNIEŚ NO domyslne
+        TO NIE SĄ TANIE RZECZY ["NullLiteral"]
+        NO JAK NIE JAK TAK W MORDĘ JEŻA jesli("DEFAULT")
+            O KURDE MAM POMYSŁA domyslne A PROSZĘ BARDZO W MORDĘ JEŻA wyrazenie() NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+        W MORDĘ JEŻA oczekuj("END_SWITCH")
+        I JA INFORMUJĘ ŻE WYCHODZĘ ["Switch", e, W MORDĘ JEŻA JAKO_TABLICA(przypadki), domyslne]
+    DO CHAŁUPY ALE JUŻ
+    RYM CYM CYM lambda: ciało to wyrażenie (sięga jak najdalej) albo blok instrukcji
+    NO JAK NIE JAK TAK r TO PANU SIĘ CHCE WTEDY KIEDY MNIE "LAMBDA"
+        DOLEJ 1 DO poz
+        W MORDĘ JEŻA oczekuj("LPAREN")
+        CYCU PRZYNIEŚ NO parametry
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA NOWA_LISTA()
+        NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA jesli("RPAREN")
+            W MORDĘ JEŻA DODAJ(parametry, W MORDĘ JEŻA oczekuj("IDENTIFIER"))
+            CHLUŚNIEM BO UŚNIEM W MORDĘ JEŻA jesli("COMMA")
+                W MORDĘ JEŻA DODAJ(parametry, W MORDĘ JEŻA oczekuj("IDENTIFIER"))
+            A ROBIĆ NI MA KOMU
+            W MORDĘ JEŻA oczekuj("RPAREN")
+        DO CHAŁUPY ALE JUŻ
+        NO JAK NIE JAK TAK W MORDĘ JEŻA jesli("FUNC_RETURNS")
+            CYCU PRZYNIEŚ NO cialo
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA instrukcje()
+            W MORDĘ JEŻA oczekuj("FUNC_END")
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["Lambda", W MORDĘ JEŻA JAKO_TABLICA(parametry), cialo]
+        DO CHAŁUPY ALE JUŻ
+        CYCU PRZYNIEŚ NO l
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA linia()
+        I JA INFORMUJĘ ŻE WYCHODZĘ ["Lambda", W MORDĘ JEŻA JAKO_TABLICA(parametry), [["Return", l, W MORDĘ JEŻA wyrazenie()]]]
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA logiczne()
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO logiczne
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    CYCU PRZYNIEŚ NO e
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA negacja()
+    CHLUŚNIEM BO UŚNIEM W MORDĘ JEŻA teraz() TO PANU SIĘ CHCE WTEDY KIEDY MNIE "AND" ALBO JUTRO U ADWOKATA W MORDĘ JEŻA teraz() TO PANU SIĘ CHCE WTEDY KIEDY MNIE "OR"
+        CYCU PRZYNIEŚ NO op
+        TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK W MORDĘ JEŻA bierz()[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "AND" A PROSZĘ BARDZO "&&" A DUPA TAM "||"
+        O KURDE MAM POMYSŁA e A PROSZĘ BARDZO ["LogicalOp", e, op, W MORDĘ JEŻA negacja()] NO I GITARA
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ e
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO negacja
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    NO JAK NIE JAK TAK W MORDĘ JEŻA jesli("NOT")
+        I JA INFORMUJĘ ŻE WYCHODZĘ ["LogicalNot", W MORDĘ JEŻA negacja()]
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA bitowe()
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO bitowe
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    CYCU PRZYNIEŚ NO e
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA porownanie()
+    CYCU PRZYNIEŚ NO ops
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWÓRZ SZAFKĘ("BIT_AND", "&", "BIT_OR", "|", "BIT_XOR", "^", "BIT_SHIFT_LEFT", "<<", "BIT_SHIFT_RIGHT", ">>")
+    CHLUŚNIEM BO UŚNIEM W MORDĘ JEŻA CZY W SZAFCE(ops, W MORDĘ JEŻA teraz())
+        CYCU PRZYNIEŚ NO op
+        TO NIE SĄ TANIE RZECZY ops[W MORDĘ JEŻA bierz()[0]]
+        O KURDE MAM POMYSŁA e A PROSZĘ BARDZO ["BitwiseOp", e, op, W MORDĘ JEŻA porownanie()] NO I GITARA
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ e
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO porownanie
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    CYCU PRZYNIEŚ NO e
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA arytmetyka()
+    CYCU PRZYNIEŚ NO ops
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWÓRZ SZAFKĘ("EQUAL", "==", "NOT_EQUAL", "!=", "GREATER", ">", "LESS", "<", "GREATER_EQUAL", ">=")
+    CHLUŚNIEM BO UŚNIEM W MORDĘ JEŻA CZY W SZAFCE(ops, W MORDĘ JEŻA teraz())
+        CYCU PRZYNIEŚ NO op
+        TO NIE SĄ TANIE RZECZY ops[W MORDĘ JEŻA bierz()[0]]
+        O KURDE MAM POMYSŁA e A PROSZĘ BARDZO ["ComparisonOp", e, op, W MORDĘ JEŻA arytmetyka()] NO I GITARA
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ e
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO arytmetyka
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    CYCU PRZYNIEŚ NO e
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA skladnik()
+    CHLUŚNIEM BO UŚNIEM W MORDĘ JEŻA CZY LEŻY NA WERSALCE(["PLUS", "MINUS", "POINTER_STEP_FORWARD", "POINTER_STEP_BACK"], W MORDĘ JEŻA teraz())
+        CYCU PRZYNIEŚ NO r
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA bierz()[0]
+        CYCU PRZYNIEŚ NO b
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA skladnik()
+        CO TO JE r
+            JAK JE "PLUS"
+                O KURDE MAM POMYSŁA e A PROSZĘ BARDZO ["BinaryOp", e, "+", b] NO I GITARA
+            JAK JE "MINUS"
+                O KURDE MAM POMYSŁA e A PROSZĘ BARDZO ["BinaryOp", e, "-", b] NO I GITARA
+            JAK JE "POINTER_STEP_FORWARD"
+                O KURDE MAM POMYSŁA e A PROSZĘ BARDZO ["PointerArithmetic", e, "+", b] NO I GITARA
+            A JAK NIC Z TEGO
+                O KURDE MAM POMYSŁA e A PROSZĘ BARDZO ["PointerArithmetic", e, "-", b] NO I GITARA
+        KONIEC GADANIA
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ e
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO skladnik
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    CYCU PRZYNIEŚ NO e
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA czynnik()
+    CYCU PRZYNIEŚ NO ops
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWÓRZ SZAFKĘ("MULTIPLY", "*", "DIVIDE", "/", "MODULO", "%")
+    CHLUŚNIEM BO UŚNIEM W MORDĘ JEŻA CZY W SZAFCE(ops, W MORDĘ JEŻA teraz())
+        CYCU PRZYNIEŚ NO op
+        TO NIE SĄ TANIE RZECZY ops[W MORDĘ JEŻA bierz()[0]]
+        O KURDE MAM POMYSŁA e A PROSZĘ BARDZO ["BinaryOp", e, op, W MORDĘ JEŻA czynnik()] NO I GITARA
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ e
+DO WIDZENIA PANU
+
+RYM CYM CYM Indeksy po nazwie, wywołaniu albo nawiasie: t[0], f()[1], (a)[2], t[0][1]
+ALE WIE PAN JA ZASADNICZO indeksy
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO e
+    CHLUŚNIEM BO UŚNIEM W MORDĘ JEŻA jesli("LBRACKET")
+        CYCU PRZYNIEŚ NO idx
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA wyrazenie()
+        W MORDĘ JEŻA oczekuj("RBRACKET")
+        O KURDE MAM POMYSŁA e A PROSZĘ BARDZO ["ArrayAccess", e, idx] NO I GITARA
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ e
+DO WIDZENIA PANU
+
+RYM CYM CYM Wywołanie: W MORDĘ JEŻA nazwa(argumenty) albo bez nawiasów
+ALE WIE PAN JA ZASADNICZO wywolanie
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    W MORDĘ JEŻA oczekuj("FUNC_CALL")
+    CYCU PRZYNIEŚ NO nazwa
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA oczekuj("IDENTIFIER")
+    NO JAK NIE JAK TAK W MORDĘ JEŻA jesli("LPAREN")
+        I JA INFORMUJĘ ŻE WYCHODZĘ ["FunctionCall", nazwa, W MORDĘ JEŻA lista_wyrazen("RPAREN")]
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ ["FunctionCall", nazwa, []]
+DO WIDZENIA PANU
+
+RYM CYM CYM Dalsze kawałki tekstu ze wstawkami: INTERP_PART wyrażenie ... INTERP_END
+ALE WIE PAN JA ZASADNICZO reszta_wstawek
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    CYCU PRZYNIEŚ NO wynik
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA NOWA_LISTA()
+    CHLUŚNIEM BO UŚNIEM W MORDĘ JEŻA teraz() TO PANU SIĘ CHCE WTEDY KIEDY MNIE "INTERP_PART"
+        W MORDĘ JEŻA DODAJ(wynik, ["StringLiteral", W MORDĘ JEŻA bierz()[1]])
+        W MORDĘ JEŻA DODAJ(wynik, ["Parenthesized", W MORDĘ JEŻA wyrazenie()])
+    A ROBIĆ NI MA KOMU
+    W MORDĘ JEŻA DODAJ(wynik, ["StringLiteral", W MORDĘ JEŻA oczekuj("INTERP_END")])
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA JAKO_TABLICA(wynik)
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO czynnik
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    CYCU PRZYNIEŚ NO t
+    TO NIE SĄ TANIE RZECZY tokeny[poz]
+    CO TO JE t[0]
+        JAK JE "INTEGER"
+            DOLEJ 1 DO poz
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["IntLiteral", t[1]]
+        JAK JE "FLOAT"
+            DOLEJ 1 DO poz
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["FloatLiteral", t[1]]
+        JAK JE "STRING"
+            DOLEJ 1 DO poz
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["StringLiteral", t[1]]
+        JAK JE "INTERP_HEAD"
+            RYM CYM CYM "a {x} b" to "a " + (x) + " b"; puste kawałki tekstu pomijane
+            DOLEJ 1 DO poz
+            CYCU PRZYNIEŚ NO acc
+            TO NIE SĄ TANIE RZECZY ["StringLiteral", t[1]]
+            CYCU PRZYNIEŚ NO czesci
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ZESTAW WERSALKI([["Parenthesized", W MORDĘ JEŻA wyrazenie()]], W MORDĘ JEŻA reszta_wstawek())
+            KRĘCI CEMENT BETONIARA c Z czesci
+                NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE (c[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "StringLiteral" PIWO I TELEWIZOR c[1] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "")
+                    O KURDE MAM POMYSŁA acc A PROSZĘ BARDZO ["BinaryOp", acc, "+", c] NO I GITARA
+                DO CHAŁUPY ALE JUŻ
+            A ROBIĆ NI MA KOMU
+            I JA INFORMUJĘ ŻE WYCHODZĘ acc
+        JAK JE "TRUE"
+            DOLEJ 1 DO poz
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["BoolLiteral", A ŻEBYŚ PAN WIEDZIAŁ]
+        JAK JE "FALSE"
+            DOLEJ 1 DO poz
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["BoolLiteral", GÓWNO PRAWDA]
+        JAK JE "NULL"
+            DOLEJ 1 DO poz
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["NullLiteral"]
+        JAK JE "IDENTIFIER"
+            DOLEJ 1 DO poz
+            I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA indeksy(["Identifier", t[1]])
+        JAK JE "ARRAY_INDEX"
+            RYM CYM CYM WYPIERDZIELAJ PAN NA POZYCJĘ - musi być co najmniej jeden indeks
+            DOLEJ 1 DO poz
+            CYCU PRZYNIEŚ NO baza
+            TO NIE SĄ TANIE RZECZY W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+            CO TO JE W MORDĘ JEŻA teraz()
+                JAK JE "IDENTIFIER"
+                    O KURDE MAM POMYSŁA baza A PROSZĘ BARDZO ["Identifier", W MORDĘ JEŻA bierz()[1]] NO I GITARA
+                JAK JE "FUNC_CALL"
+                    O KURDE MAM POMYSŁA baza A PROSZĘ BARDZO W MORDĘ JEŻA wywolanie() NO I GITARA
+                JAK JE "LPAREN"
+                    DOLEJ 1 DO poz
+                    O KURDE MAM POMYSŁA baza A PROSZĘ BARDZO ["Parenthesized", W MORDĘ JEŻA wyrazenie()] NO I GITARA
+                    W MORDĘ JEŻA oczekuj("RPAREN")
+                A JAK NIC Z TEGO
+                    W MORDĘ JEŻA blad("nazwy, wywołania albo nawiasu z indeksem")
+            KONIEC GADANIA
+            NO JAK NIE JAK TAK W MORDĘ JEŻA teraz() PAN TU NIE MIESZKASZ "LBRACKET"
+                W MORDĘ JEŻA blad("LBRACKET")
+            DO CHAŁUPY ALE JUŻ
+            I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA indeksy(baza)
+        JAK JE "FUNC_CALL"
+            I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA indeksy(W MORDĘ JEŻA wywolanie())
+        JAK JE "NEW"
+            DOLEJ 1 DO poz
+            CYCU PRZYNIEŚ NO klasa
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA oczekuj("IDENTIFIER")
+            NO JAK NIE JAK TAK W MORDĘ JEŻA jesli("LPAREN")
+                I JA INFORMUJĘ ŻE WYCHODZĘ ["NewObject", klasa, W MORDĘ JEŻA lista_wyrazen("RPAREN")]
+            DO CHAŁUPY ALE JUŻ
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["NewObject", klasa, []]
+        JAK JE "NEW_STRUCT"
+            DOLEJ 1 DO poz
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["NewStruct", W MORDĘ JEŻA oczekuj("IDENTIFIER")]
+        JAK JE "NEW_UNION"
+            DOLEJ 1 DO poz
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["NewUnion", W MORDĘ JEŻA oczekuj("IDENTIFIER")]
+        JAK JE "POINTER_REF"
+            DOLEJ 1 DO poz
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["Reference", W MORDĘ JEŻA czynnik()]
+        JAK JE "POINTER_DEREF"
+            DOLEJ 1 DO poz
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["Dereference", W MORDĘ JEŻA czynnik()]
+        JAK JE "POINTER_ADDR"
+            DOLEJ 1 DO poz
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["AddressOf", W MORDĘ JEŻA oczekuj("IDENTIFIER")]
+        JAK JE "BIT_NOT"
+            DOLEJ 1 DO poz
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["BitwiseNot", W MORDĘ JEŻA czynnik()]
+        JAK JE "TO_FIXED"
+            DOLEJ 1 DO poz
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["ToFixed", W MORDĘ JEŻA czynnik()]
+        JAK JE "FROM_FIXED"
+            DOLEJ 1 DO poz
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["FromFixed", W MORDĘ JEŻA czynnik()]
+        JAK JE "LPAREN"
+            DOLEJ 1 DO poz
+            CYCU PRZYNIEŚ NO e
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA wyrazenie()
+            W MORDĘ JEŻA oczekuj("RPAREN")
+            I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA indeksy(["Parenthesized", e])
+        JAK JE "LBRACKET"
+            DOLEJ 1 DO poz
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["ArrayLiteral", W MORDĘ JEŻA lista_wyrazen("RBRACKET")]
+    KONIEC GADANIA
+    W MORDĘ JEŻA blad("wyrażenia (liczby, tekstu, nazwy...)")
+DO WIDZENIA PANU
+
+RYM CYM CYM ============ instrukcje ============
+
+ALE WIE PAN JA ZASADNICZO poczatek_instrukcji
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO r
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA CZY LEŻY NA WERSALCE(["VAR_DECL", "CONST", "ARRAY_DECL", "PRINT", "PRINT_INLINE", "PRINT_NEWLINE", "READ", "ASSIGN_START", "INCREMENT", "DECREMENT", "IF", "SWITCH", "WHILE", "FOR", "FUNC_CALL", "FUNC_CALL_ASSIGN", "RETURN", "TRY", "THROW", "BREAK", "CONTINUE"], r)
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO instrukcje
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    CYCU PRZYNIEŚ NO wynik
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA NOWA_LISTA()
+    CHLUŚNIEM BO UŚNIEM W MORDĘ JEŻA poczatek_instrukcji(W MORDĘ JEŻA teraz())
+        W MORDĘ JEŻA DODAJ(wynik, W MORDĘ JEŻA instrukcja())
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA JAKO_TABLICA(wynik)
+DO WIDZENIA PANU
+
+RYM CYM CYM Typ po nazwie (TO JE LICZBA SYNEK...) albo null
+ALE WIE PAN JA ZASADNICZO typ_opcjonalny
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    NO JAK NIE JAK TAK W MORDĘ JEŻA teraz() TO PANU SIĘ CHCE WTEDY KIEDY MNIE "TYPE"
+        I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA bierz()[1]
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+DO WIDZENIA PANU
+
+RYM CYM CYM Wartość z typem owinięta sprawdzeniem (jak typed w parser.mly)
+ALE WIE PAN JA ZASADNICZO z_typem
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO czego, typ, e
+    I JA INFORMUJĘ ŻE WYCHODZĘ NO JAK NIE JAK TAK typ TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM A PROSZĘ BARDZO e A DUPA TAM ["Checked", e, typ, czego]
+DO WIDZENIA PANU
+
+RYM CYM CYM Cel przypisania DOLEJ / ULEJ / O KURDE: nazwa albo element t[..], f()[..], (e)[..]
+ALE WIE PAN JA ZASADNICZO cel
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    CYCU PRZYNIEŚ NO e
+    TO NIE SĄ TANIE RZECZY W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+    CO TO JE W MORDĘ JEŻA teraz()
+        JAK JE "IDENTIFIER"
+            O KURDE MAM POMYSŁA e A PROSZĘ BARDZO ["Identifier", W MORDĘ JEŻA bierz()[1]] NO I GITARA
+        JAK JE "FUNC_CALL"
+            O KURDE MAM POMYSŁA e A PROSZĘ BARDZO W MORDĘ JEŻA wywolanie() NO I GITARA
+            NO JAK NIE JAK TAK W MORDĘ JEŻA teraz() PAN TU NIE MIESZKASZ "LBRACKET"
+                W MORDĘ JEŻA blad("LBRACKET")
+            DO CHAŁUPY ALE JUŻ
+        JAK JE "LPAREN"
+            DOLEJ 1 DO poz
+            O KURDE MAM POMYSŁA e A PROSZĘ BARDZO ["Parenthesized", W MORDĘ JEŻA wyrazenie()] NO I GITARA
+            W MORDĘ JEŻA oczekuj("RPAREN")
+            NO JAK NIE JAK TAK W MORDĘ JEŻA teraz() PAN TU NIE MIESZKASZ "LBRACKET"
+                W MORDĘ JEŻA blad("LBRACKET")
+            DO CHAŁUPY ALE JUŻ
+        A JAK NIC Z TEGO
+            W MORDĘ JEŻA blad("nazwy albo elementu tablicy")
+    KONIEC GADANIA
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA indeksy(e)
+DO WIDZENIA PANU
+
+RYM CYM CYM Przypisanie do celu: nazwa -> Assign, element -> ArrayAssign
+ALE WIE PAN JA ZASADNICZO przypisz
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO l, c, e
+    NO JAK NIE JAK TAK c[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "Identifier"
+        I JA INFORMUJĘ ŻE WYCHODZĘ ["Assign", l, c[1], e]
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ ["ArrayAssign", l, c, e]
+DO WIDZENIA PANU
+
+RYM CYM CYM Reszta ifa: DO CHAŁUPY ALE JUŻ / A DUPA TAM ... / AAA TO ZMIENIA POSTAĆ RZECZY ... (zagnieżdżony If)
+ALE WIE PAN JA ZASADNICZO reszta_ifa
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    NO JAK NIE JAK TAK W MORDĘ JEŻA jesli("END_IF")
+        I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK W MORDĘ JEŻA jesli("ELSE")
+        CYCU PRZYNIEŚ NO blok
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA instrukcje()
+        W MORDĘ JEŻA oczekuj("END_IF")
+        I JA INFORMUJĘ ŻE WYCHODZĘ blok
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO l
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA linia()
+    NO JAK NIE JAK TAK W MORDĘ JEŻA teraz() PAN TU NIE MIESZKASZ "ELSE_IF"
+        W MORDĘ JEŻA blad_lista(["ELSE", "ELSE_IF", "END_IF"])
+    DO CHAŁUPY ALE JUŻ
+    W MORDĘ JEŻA oczekuj("ELSE_IF")
+    CYCU PRZYNIEŚ NO c
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA wyrazenie()
+    CYCU PRZYNIEŚ NO blok
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA instrukcje()
+    I JA INFORMUJĘ ŻE WYCHODZĘ [["If", l, c, blok, W MORDĘ JEŻA reszta_ifa()]]
+DO WIDZENIA PANU
+
+RYM CYM CYM CO TO JE x / JAK JE a, b ... / A JAK NIC Z TEGO ... / KONIEC GADANIA jako łańcuch if: wartość raz do
+RYM CYM CYM zmiennej "(co to je LINIA)", przypadek to równość z którąkolwiek wartością
+ALE WIE PAN JA ZASADNICZO wybor
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO l
+    CYCU PRZYNIEŚ NO e
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA wyrazenie()
+    CYCU PRZYNIEŚ NO tmp
+    TO NIE SĄ TANIE RZECZY POWIEM PANU TAK "(co to je {l})"
+    CYCU PRZYNIEŚ NO przypadki
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA NOWA_LISTA()
+    CHLUŚNIEM BO UŚNIEM W MORDĘ JEŻA teraz() TO PANU SIĘ CHCE WTEDY KIEDY MNIE "CASE"
+        CYCU PRZYNIEŚ NO lc
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA linia()
+        DOLEJ 1 DO poz
+        CYCU PRZYNIEŚ NO test
+        TO NIE SĄ TANIE RZECZY ["ComparisonOp", ["Identifier", tmp], "==", W MORDĘ JEŻA wyrazenie()]
+        CHLUŚNIEM BO UŚNIEM W MORDĘ JEŻA jesli("COMMA")
+            O KURDE MAM POMYSŁA test A PROSZĘ BARDZO ["LogicalOp", test, "||", ["ComparisonOp", ["Identifier", tmp], "==", W MORDĘ JEŻA wyrazenie()]] NO I GITARA
+        A ROBIĆ NI MA KOMU
+        W MORDĘ JEŻA DODAJ(przypadki, [test, W MORDĘ JEŻA instrukcje(), lc])
+    A ROBIĆ NI MA KOMU
+    CYCU PRZYNIEŚ NO domyslne
+    TO NIE SĄ TANIE RZECZY W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+    NO JAK NIE JAK TAK W MORDĘ JEŻA jesli("DEFAULT")
+        O KURDE MAM POMYSŁA domyslne A PROSZĘ BARDZO W MORDĘ JEŻA instrukcje() NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    W MORDĘ JEŻA oczekuj("END_SWITCH")
+    RYM CYM CYM łańcuch od końca: ostatni przypadek ma w "inaczej" domyślny blok
+    CYCU PRZYNIEŚ NO lancuch
+    TO NIE SĄ TANIE RZECZY domyslne
+    CYCU PRZYNIEŚ NO p
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA JAKO_TABLICA(przypadki)
+    CYCU PRZYNIEŚ NO k
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ILE NA WERSALCE(p) PASZOŁ WON 1
+    CHLUŚNIEM BO UŚNIEM k JA JESTEM PONAD TO 0
+        O KURDE MAM POMYSŁA lancuch A PROSZĘ BARDZO [["If", p[k][2], p[k][0], p[k][1], lancuch]] NO I GITARA
+        ULEJ 1 Z k
+    A ROBIĆ NI MA KOMU
+    CYCU PRZYNIEŚ NO cialo
+    TO NIE SĄ TANIE RZECZY [["VarDecl", l, tmp, e]]
+    NO JAK NIE JAK TAK lancuch PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        O KURDE MAM POMYSŁA cialo A PROSZĘ BARDZO W MORDĘ JEŻA ZESTAW WERSALKI(cialo, lancuch) NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ ["If", l, ["BoolLiteral", A ŻEBYŚ PAN WIEDZIAŁ], cialo, W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM]
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO instrukcja
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    CYCU PRZYNIEŚ NO l
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA linia()
+    CYCU PRZYNIEŚ NO r
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA bierz()[0]
+    CO TO JE r
+        JAK JE "VAR_DECL"
+            CYCU PRZYNIEŚ NO nazwa
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA oczekuj("IDENTIFIER")
+            NO JAK NIE JAK TAK W MORDĘ JEŻA teraz() TO PANU SIĘ CHCE WTEDY KIEDY MNIE "COMMA"
+                RYM CYM CYM CYCU PRZYNIEŚ NO a, b / TO NIE SĄ TANIE RZECZY tablica - zmienna pomocnicza i elementy po kolei
+                CYCU PRZYNIEŚ NO nazwy
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA NOWA_LISTA()
+                W MORDĘ JEŻA DODAJ(nazwy, nazwa)
+                CHLUŚNIEM BO UŚNIEM W MORDĘ JEŻA jesli("COMMA")
+                    W MORDĘ JEŻA DODAJ(nazwy, W MORDĘ JEŻA oczekuj("IDENTIFIER"))
+                A ROBIĆ NI MA KOMU
+                W MORDĘ JEŻA oczekuj("VAR_INIT")
+                CYCU PRZYNIEŚ NO tmp
+                TO NIE SĄ TANIE RZECZY POWIEM PANU TAK "(rozpakowane {l})"
+                CYCU PRZYNIEŚ NO cialo
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA NOWA_LISTA()
+                W MORDĘ JEŻA DODAJ(cialo, ["VarDecl", l, tmp, W MORDĘ JEŻA wyrazenie()])
+                KRĘCI CEMENT BETONIARA i, n Z W MORDĘ JEŻA JAKO_TABLICA(nazwy)
+                    W MORDĘ JEŻA DODAJ(cialo, ["VarDecl", l, n, ["ArrayAccess", ["Identifier", tmp], ["IntLiteral", i]]])
+                A ROBIĆ NI MA KOMU
+                I JA INFORMUJĘ ŻE WYCHODZĘ ["If", l, ["BoolLiteral", A ŻEBYŚ PAN WIEDZIAŁ], W MORDĘ JEŻA JAKO_TABLICA(cialo), W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM]
+            DO CHAŁUPY ALE JUŻ
+            CYCU PRZYNIEŚ NO typ
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA typ_opcjonalny()
+            W MORDĘ JEŻA oczekuj("VAR_INIT")
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["VarDecl", l, nazwa, W MORDĘ JEŻA z_typem("Zmienna " BABKA DAWAJ RENTĘ nazwa, typ, W MORDĘ JEŻA wyrazenie())]
+        JAK JE "CONST"
+            CYCU PRZYNIEŚ NO nazwa
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA oczekuj("IDENTIFIER")
+            CYCU PRZYNIEŚ NO typ
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA typ_opcjonalny()
+            W MORDĘ JEŻA oczekuj("VAR_INIT")
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["ConstDecl", l, nazwa, W MORDĘ JEŻA z_typem("Stała " BABKA DAWAJ RENTĘ nazwa, typ, W MORDĘ JEŻA wyrazenie())]
+        JAK JE "ARRAY_DECL"
+            CYCU PRZYNIEŚ NO nazwa
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA oczekuj("IDENTIFIER")
+            W MORDĘ JEŻA oczekuj("VAR_INIT")
+            W MORDĘ JEŻA oczekuj("LBRACKET")
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["ArrayDecl", l, nazwa, W MORDĘ JEŻA lista_wyrazen("RBRACKET")]
+        JAK JE "PRINT"
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["Print", l, W MORDĘ JEŻA wyrazenie()]
+        JAK JE "PRINT_INLINE"
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["PrintInline", l, W MORDĘ JEŻA wyrazenie()]
+        JAK JE "PRINT_NEWLINE"
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["Print", l, ["StringLiteral", ""]]
+        JAK JE "READ"
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["Read", l, W MORDĘ JEŻA oczekuj("IDENTIFIER")]
+        JAK JE "ASSIGN_START"
+            CYCU PRZYNIEŚ NO c
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA cel()
+            W MORDĘ JEŻA oczekuj("ASSIGN_OP")
+            CYCU PRZYNIEŚ NO e
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA wyrazenie()
+            W MORDĘ JEŻA oczekuj("ASSIGN_END")
+            I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA przypisz(l, c, e)
+        JAK JE "INCREMENT", "DECREMENT"
+            RYM CYM CYM DOLEJ e DO x / ULEJ e Z x - to samo co x = x + e / x - e
+            CYCU PRZYNIEŚ NO e
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA wyrazenie()
+            W MORDĘ JEŻA oczekuj(NO JAK NIE JAK TAK r TO PANU SIĘ CHCE WTEDY KIEDY MNIE "INCREMENT" A PROSZĘ BARDZO "FOR_TO" A DUPA TAM "FOR_IN")
+            CYCU PRZYNIEŚ NO c
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA cel()
+            I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA przypisz(l, c, ["BinaryOp", c, NO JAK NIE JAK TAK r TO PANU SIĘ CHCE WTEDY KIEDY MNIE "INCREMENT" A PROSZĘ BARDZO "+" A DUPA TAM "-", e])
+        JAK JE "IF"
+            CYCU PRZYNIEŚ NO c
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA wyrazenie()
+            CYCU PRZYNIEŚ NO blok
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA instrukcje()
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["If", l, c, blok, W MORDĘ JEŻA reszta_ifa()]
+        JAK JE "SWITCH"
+            I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA wybor(l)
+        JAK JE "WHILE"
+            CYCU PRZYNIEŚ NO c
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA wyrazenie()
+            CYCU PRZYNIEŚ NO blok
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA instrukcje()
+            W MORDĘ JEŻA oczekuj("END_WHILE")
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["While", l, c, blok]
+        JAK JE "FOR"
+            CYCU PRZYNIEŚ NO zm
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA oczekuj("IDENTIFIER")
+            NO JAK NIE JAK TAK W MORDĘ JEŻA jesli("COMMA")
+                RYM CYM CYM KRĘCI CEMENT BETONIARA k, w Z kolekcja - po kluczach (numerach), wartość w każdym obrocie
+                CYCU PRZYNIEŚ NO w
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA oczekuj("IDENTIFIER")
+                W MORDĘ JEŻA oczekuj("FOR_IN")
+                CYCU PRZYNIEŚ NO kolekcja
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA wyrazenie()
+                CYCU PRZYNIEŚ NO blok
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA instrukcje()
+                W MORDĘ JEŻA oczekuj("END_WHILE")
+                CYCU PRZYNIEŚ NO tmp
+                TO NIE SĄ TANIE RZECZY POWIEM PANU TAK "(para {l})"
+                I JA INFORMUJĘ ŻE WYCHODZĘ ["If", l, ["BoolLiteral", A ŻEBYŚ PAN WIEDZIAŁ], [["VarDecl", l, tmp, kolekcja], ["ForEach", l, zm, ["FunctionCall", "WSZYSTKIE SZUFLADKI", [["Identifier", tmp]]], W MORDĘ JEŻA ZESTAW WERSALKI([["VarDecl", l, w, ["ArrayAccess", ["Identifier", tmp], ["Identifier", zm]]]], blok)]], W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM]
+            DO CHAŁUPY ALE JUŻ
+            NO JAK NIE JAK TAK W MORDĘ JEŻA jesli("FOR_IN")
+                CYCU PRZYNIEŚ NO kolekcja
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA wyrazenie()
+                CYCU PRZYNIEŚ NO blok
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA instrukcje()
+                W MORDĘ JEŻA oczekuj("END_WHILE")
+                I JA INFORMUJĘ ŻE WYCHODZĘ ["ForEach", l, zm, kolekcja, blok]
+            DO CHAŁUPY ALE JUŻ
+            W MORDĘ JEŻA oczekuj("FOR_FROM")
+            CYCU PRZYNIEŚ NO a
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA wyrazenie()
+            W MORDĘ JEŻA oczekuj("FOR_TO")
+            CYCU PRZYNIEŚ NO b
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA wyrazenie()
+            CYCU PRZYNIEŚ NO krok
+            TO NIE SĄ TANIE RZECZY W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+            NO JAK NIE JAK TAK W MORDĘ JEŻA jesli("FOR_STEP")
+                O KURDE MAM POMYSŁA krok A PROSZĘ BARDZO W MORDĘ JEŻA wyrazenie() NO I GITARA
+            DO CHAŁUPY ALE JUŻ
+            CYCU PRZYNIEŚ NO blok
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA instrukcje()
+            W MORDĘ JEŻA oczekuj("END_WHILE")
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["For", l, zm, a, b, krok, blok]
+        JAK JE "FUNC_CALL"
+            DOLEJ -1 DO poz
+            CYCU PRZYNIEŚ NO w
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA wywolanie()
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["FunctionCallStmt", l, w[1], w[2]]
+        JAK JE "FUNC_CALL_ASSIGN"
+            CYCU PRZYNIEŚ NO zm
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA oczekuj("IDENTIFIER")
+            CYCU PRZYNIEŚ NO w
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA wywolanie()
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["FunctionCallWithAssign", l, zm, w[1], w[2]]
+        JAK JE "RETURN"
+            RYM CYM CYM z wartością, gdy dalej może zaczynać się wyrażenie (jak %prec w parser.mly)
+            NO JAK NIE JAK TAK W MORDĘ JEŻA poczatek_wyrazenia(W MORDĘ JEŻA teraz())
+                I JA INFORMUJĘ ŻE WYCHODZĘ ["Return", l, W MORDĘ JEŻA wyrazenie()]
+            DO CHAŁUPY ALE JUŻ
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["Return", l, W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM]
+        JAK JE "TRY"
+            CYCU PRZYNIEŚ NO proba
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA instrukcje()
+            W MORDĘ JEŻA oczekuj("CATCH")
+            CYCU PRZYNIEŚ NO zm
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA oczekuj("IDENTIFIER")
+            CYCU PRZYNIEŚ NO zlap
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA instrukcje()
+            CYCU PRZYNIEŚ NO zawsze
+            TO NIE SĄ TANIE RZECZY []
+            NO JAK NIE JAK TAK W MORDĘ JEŻA jesli("FINALLY")
+                O KURDE MAM POMYSŁA zawsze A PROSZĘ BARDZO W MORDĘ JEŻA instrukcje() NO I GITARA
+            DO CHAŁUPY ALE JUŻ
+            W MORDĘ JEŻA oczekuj("END_IF")
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["Try", l, proba, zm, zlap, zawsze]
+        JAK JE "THROW"
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["Throw", l, W MORDĘ JEŻA wyrazenie()]
+        JAK JE "BREAK"
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["Break", l]
+        JAK JE "CONTINUE"
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["Continue", l]
+    KONIEC GADANIA
+    DOLEJ -1 DO poz
+    W MORDĘ JEŻA blad("instrukcji")
+DO WIDZENIA PANU
+
+RYM CYM CYM ============ deklaracje ============
+
+RYM CYM CYM Każdy return owinięty typem wyniku (wnętrz lambd nie ruszamy) - jak wrap_returns w parser.mly
+ALE WIE PAN JA ZASADNICZO owin_returny
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO czego, typ, s
+    CO TO JE s[0]
+        JAK JE "Return"
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["Return", s[1], ["Checked", NO JAK NIE JAK TAK s[2] TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM A PROSZĘ BARDZO ["NullLiteral"] A DUPA TAM s[2], typ, czego]]
+        JAK JE "If"
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["If", s[1], s[2], W MORDĘ JEŻA owin_blok(czego, typ, s[3]), NO JAK NIE JAK TAK s[4] TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM A PROSZĘ BARDZO s[4] A DUPA TAM W MORDĘ JEŻA owin_blok(czego, typ, s[4])]
+        JAK JE "While"
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["While", s[1], s[2], W MORDĘ JEŻA owin_blok(czego, typ, s[3])]
+        JAK JE "For"
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["For", s[1], s[2], s[3], s[4], s[5], W MORDĘ JEŻA owin_blok(czego, typ, s[6])]
+        JAK JE "ForEach"
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["ForEach", s[1], s[2], s[3], W MORDĘ JEŻA owin_blok(czego, typ, s[4])]
+        JAK JE "Try"
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["Try", s[1], W MORDĘ JEŻA owin_blok(czego, typ, s[2]), s[3], W MORDĘ JEŻA owin_blok(czego, typ, s[4]), W MORDĘ JEŻA owin_blok(czego, typ, s[5])]
+    KONIEC GADANIA
+    I JA INFORMUJĘ ŻE WYCHODZĘ s
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO owin_blok
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO czego, typ, blok
+    CYCU PRZYNIEŚ NO wynik
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA NOWA_LISTA()
+    KRĘCI CEMENT BETONIARA s Z blok
+        W MORDĘ JEŻA DODAJ(wynik, W MORDĘ JEŻA owin_returny(czego, typ, s))
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA JAKO_TABLICA(wynik)
+DO WIDZENIA PANU
+
+RYM CYM CYM Funkcja: nazwa [NO DOBRZE... [typ]] [NA TAKIE TEMATY... parametry] ciało DO WIDZENIA PANU
+ALE WIE PAN JA ZASADNICZO funkcja
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    W MORDĘ JEŻA oczekuj("FUNC_DECL")
+    CYCU PRZYNIEŚ NO l
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA linia()
+    CYCU PRZYNIEŚ NO nazwa
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA oczekuj("IDENTIFIER")
+    CYCU PRZYNIEŚ NO zwraca, typ_wyniku
+    TO NIE SĄ TANIE RZECZY [GÓWNO PRAWDA, W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM]
+    NO JAK NIE JAK TAK W MORDĘ JEŻA jesli("FUNC_RETURNS")
+        O KURDE MAM POMYSŁA zwraca A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+        O KURDE MAM POMYSŁA typ_wyniku A PROSZĘ BARDZO W MORDĘ JEŻA typ_opcjonalny() NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO parametry, domyslne, typy, wariadyczna
+    TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA NOWA_LISTA(), W MORDĘ JEŻA NOWA_LISTA(), W MORDĘ JEŻA NOWA_LISTA(), GÓWNO PRAWDA]
+    NO JAK NIE JAK TAK W MORDĘ JEŻA jesli("FUNC_PARAMS")
+        CYCU PRZYNIEŚ NO dalej_param
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA teraz() TO PANU SIĘ CHCE WTEDY KIEDY MNIE "IDENTIFIER" ALBO JUTRO U ADWOKATA W MORDĘ JEŻA teraz() TO PANU SIĘ CHCE WTEDY KIEDY MNIE "ELLIPSIS"
+        CHLUŚNIEM BO UŚNIEM dalej_param
+            NO JAK NIE JAK TAK W MORDĘ JEŻA jesli("ELLIPSIS")
+                O KURDE MAM POMYSŁA wariadyczna A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+                O KURDE MAM POMYSŁA dalej_param A PROSZĘ BARDZO GÓWNO PRAWDA NO I GITARA
+            A DUPA TAM
+                CYCU PRZYNIEŚ NO p
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA oczekuj("IDENTIFIER")
+                W MORDĘ JEŻA DODAJ(parametry, p)
+                CYCU PRZYNIEŚ NO t
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA typ_opcjonalny()
+                NO JAK NIE JAK TAK t PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+                    W MORDĘ JEŻA DODAJ(typy, [p, t])
+                DO CHAŁUPY ALE JUŻ
+                NO JAK NIE JAK TAK W MORDĘ JEŻA jesli("VAR_INIT")
+                    W MORDĘ JEŻA DODAJ(domyslne, [p, W MORDĘ JEŻA wyrazenie()])
+                DO CHAŁUPY ALE JUŻ
+                O KURDE MAM POMYSŁA dalej_param A PROSZĘ BARDZO W MORDĘ JEŻA jesli("COMMA") NO I GITARA
+            DO CHAŁUPY ALE JUŻ
+        A ROBIĆ NI MA KOMU
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO cialo
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA instrukcje()
+    W MORDĘ JEŻA oczekuj("FUNC_END")
+    RYM CYM CYM typy: sprawdzenie parametrów na początku, returny i domyślny return na końcu z typem wyniku
+    CYCU PRZYNIEŚ NO wynik
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA NOWA_LISTA()
+    KRĘCI CEMENT BETONIARA pt Z W MORDĘ JEŻA JAKO_TABLICA(typy)
+        W MORDĘ JEŻA DODAJ(wynik, ["Assign", l, pt[0], ["Checked", ["Identifier", pt[0]], pt[1], POWIEM PANU TAK "Parametr {pt[0]} funkcji {nazwa}"]])
+    A ROBIĆ NI MA KOMU
+    NO JAK NIE JAK TAK typ_wyniku PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        CYCU PRZYNIEŚ NO czego
+        TO NIE SĄ TANIE RZECZY "Wynik funkcji " BABKA DAWAJ RENTĘ nazwa
+        KRĘCI CEMENT BETONIARA s Z W MORDĘ JEŻA owin_blok(czego, typ_wyniku, cialo)
+            W MORDĘ JEŻA DODAJ(wynik, s)
+        A ROBIĆ NI MA KOMU
+        W MORDĘ JEŻA DODAJ(wynik, ["Return", l, ["Checked", ["NullLiteral"], typ_wyniku, czego]])
+    A DUPA TAM
+        KRĘCI CEMENT BETONIARA s Z cialo
+            W MORDĘ JEŻA DODAJ(wynik, s)
+        A ROBIĆ NI MA KOMU
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ ["Funkcja", nazwa, W MORDĘ JEŻA JAKO_TABLICA(parametry), wariadyczna, zwraca, W MORDĘ JEŻA JAKO_TABLICA(wynik), W MORDĘ JEŻA JAKO_TABLICA(domyslne)]
+DO WIDZENIA PANU
+
+RYM CYM CYM Pola MEBLA / UNII: CYCU PRZYNIEŚ NO nazwa TO NIE SĄ TANIE RZECZY wartość ... aż do końca
+ALE WIE PAN JA ZASADNICZO pola
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO koniec
+    CYCU PRZYNIEŚ NO wynik
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA NOWA_LISTA()
+    CHLUŚNIEM BO UŚNIEM W MORDĘ JEŻA jesli("VAR_DECL")
+        CYCU PRZYNIEŚ NO n
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA oczekuj("IDENTIFIER")
+        W MORDĘ JEŻA oczekuj("VAR_INIT")
+        W MORDĘ JEŻA DODAJ(wynik, [n, W MORDĘ JEŻA wyrazenie()])
+    A ROBIĆ NI MA KOMU
+    W MORDĘ JEŻA oczekuj(koniec)
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA JAKO_TABLICA(wynik)
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO deklaracja
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    CO TO JE W MORDĘ JEŻA teraz()
+        JAK JE "IMPORT"
+            DOLEJ 1 DO poz
+            CYCU PRZYNIEŚ NO sciezka
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA oczekuj("IDENTIFIER")
+            CHLUŚNIEM BO UŚNIEM W MORDĘ JEŻA jesli("SLASH")
+                O KURDE MAM POMYSŁA sciezka A PROSZĘ BARDZO sciezka BABKA DAWAJ RENTĘ "/" BABKA DAWAJ RENTĘ W MORDĘ JEŻA oczekuj("IDENTIFIER") NO I GITARA
+            A ROBIĆ NI MA KOMU
+            NO JAK NIE JAK TAK W MORDĘ JEŻA jesli("IMPORT_AS")
+                I JA INFORMUJĘ ŻE WYCHODZĘ ["ImportAs", sciezka, W MORDĘ JEŻA oczekuj("IDENTIFIER")]
+            DO CHAŁUPY ALE JUŻ
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["Import", sciezka]
+        JAK JE "FUNC_DECL"
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["FunctionDecl", W MORDĘ JEŻA funkcja()]
+        JAK JE "CLASS"
+            DOLEJ 1 DO poz
+            CYCU PRZYNIEŚ NO nazwa
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA oczekuj("IDENTIFIER")
+            CYCU PRZYNIEŚ NO rodzic
+            TO NIE SĄ TANIE RZECZY W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+            NO JAK NIE JAK TAK W MORDĘ JEŻA jesli("EXTENDS")
+                O KURDE MAM POMYSŁA rodzic A PROSZĘ BARDZO W MORDĘ JEŻA oczekuj("IDENTIFIER") NO I GITARA
+            DO CHAŁUPY ALE JUŻ
+            CYCU PRZYNIEŚ NO pola_klasy, metody
+            TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA NOWA_LISTA(), W MORDĘ JEŻA NOWA_LISTA()]
+            CYCU PRZYNIEŚ NO dalej_czlonek
+            TO NIE SĄ TANIE RZECZY A ŻEBYŚ PAN WIEDZIAŁ
+            CHLUŚNIEM BO UŚNIEM dalej_czlonek
+                NO JAK NIE JAK TAK W MORDĘ JEŻA jesli("VAR_DECL")
+                    CYCU PRZYNIEŚ NO n
+                    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA oczekuj("IDENTIFIER")
+                    W MORDĘ JEŻA oczekuj("VAR_INIT")
+                    W MORDĘ JEŻA DODAJ(pola_klasy, [n, W MORDĘ JEŻA wyrazenie()])
+                AAA TO ZMIENIA POSTAĆ RZECZY W MORDĘ JEŻA teraz() TO PANU SIĘ CHCE WTEDY KIEDY MNIE "FUNC_DECL"
+                    W MORDĘ JEŻA DODAJ(metody, W MORDĘ JEŻA funkcja())
+                A DUPA TAM
+                    O KURDE MAM POMYSŁA dalej_czlonek A PROSZĘ BARDZO GÓWNO PRAWDA NO I GITARA
+                DO CHAŁUPY ALE JUŻ
+            A ROBIĆ NI MA KOMU
+            W MORDĘ JEŻA oczekuj("FUNC_END")
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["ClassDecl", nazwa, rodzic, W MORDĘ JEŻA JAKO_TABLICA(pola_klasy), W MORDĘ JEŻA JAKO_TABLICA(metody)]
+        JAK JE "STRUCT"
+            DOLEJ 1 DO poz
+            CYCU PRZYNIEŚ NO nazwa
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA oczekuj("IDENTIFIER")
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["StructDecl", nazwa, W MORDĘ JEŻA pola("END_STRUCT")]
+        JAK JE "UNION"
+            DOLEJ 1 DO poz
+            CYCU PRZYNIEŚ NO nazwa
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA oczekuj("IDENTIFIER")
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["UnionDecl", nazwa, W MORDĘ JEŻA pola("END_UNION")]
+        JAK JE "ENUM"
+            DOLEJ 1 DO poz
+            CYCU PRZYNIEŚ NO nazwa
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA oczekuj("IDENTIFIER")
+            CYCU PRZYNIEŚ NO wartosci
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA NOWA_LISTA()
+            CHLUŚNIEM BO UŚNIEM W MORDĘ JEŻA teraz() TO PANU SIĘ CHCE WTEDY KIEDY MNIE "IDENTIFIER"
+                CYCU PRZYNIEŚ NO n
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA bierz()[1]
+                RYM CYM CYM [nazwa, wartość, czy podana] - bez flagi 0 myliłoby się z null (0 == null w Ferdku)
+                CYCU PRZYNIEŚ NO v, podana
+                TO NIE SĄ TANIE RZECZY [0, GÓWNO PRAWDA]
+                NO JAK NIE JAK TAK W MORDĘ JEŻA jesli("VAR_INIT")
+                    O KURDE MAM POMYSŁA v A PROSZĘ BARDZO W MORDĘ JEŻA oczekuj("INTEGER") NO I GITARA
+                    O KURDE MAM POMYSŁA podana A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+                DO CHAŁUPY ALE JUŻ
+                W MORDĘ JEŻA DODAJ(wartosci, [n, v, podana])
+            A ROBIĆ NI MA KOMU
+            W MORDĘ JEŻA oczekuj("END_ENUM")
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["EnumDecl", nazwa, W MORDĘ JEŻA JAKO_TABLICA(wartosci)]
+    KONIEC GADANIA
+    NO JAK NIE JAK TAK W MORDĘ JEŻA poczatek_instrukcji(W MORDĘ JEŻA teraz())
+        I JA INFORMUJĘ ŻE WYCHODZĘ ["Statement", W MORDĘ JEŻA instrukcja()]
+    DO CHAŁUPY ALE JUŻ
+    W MORDĘ JEŻA blad("deklaracji albo instrukcji")
+DO WIDZENIA PANU
+
+RYM CYM CYM Cały program: CO JEST KURDE deklaracje MOJA NOGA JUŻ TUTAJ NIE POSTANIE
+ALE WIE PAN JA ZASADNICZO PARSUJ
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO t, plik
+    O KURDE MAM POMYSŁA tokeny A PROSZĘ BARDZO t NO I GITARA
+    O KURDE MAM POMYSŁA poz A PROSZĘ BARDZO 0 NO I GITARA
+    O KURDE MAM POMYSŁA plik_zrodlowy A PROSZĘ BARDZO plik NO I GITARA
+    W MORDĘ JEŻA oczekuj("PROGRAM_START")
+    CYCU PRZYNIEŚ NO deklaracje
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA NOWA_LISTA()
+    CHLUŚNIEM BO UŚNIEM W MORDĘ JEŻA teraz() PAN TU NIE MIESZKASZ "PROGRAM_END"
+        W MORDĘ JEŻA DODAJ(deklaracje, W MORDĘ JEŻA deklaracja())
+    A ROBIĆ NI MA KOMU
+    W MORDĘ JEŻA oczekuj("PROGRAM_END")
+    W MORDĘ JEŻA oczekuj("EOF")
+    I JA INFORMUJĘ ŻE WYCHODZĘ ["Program", W MORDĘ JEŻA JAKO_TABLICA(deklaracje)]
+DO WIDZENIA PANU
+
+MOJA NOGA JUŻ TUTAJ NIE POSTANIE

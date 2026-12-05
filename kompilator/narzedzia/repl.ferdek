@@ -1,0 +1,134 @@
+CO JEST KURDE
+
+RYM CYM CYM ============ REPL ============
+RYM CYM CYM Kompilator nie ma stanu między liniami, więc sesja to program z udanych kawałków: każdy nowy kawałek
+RYM CYM CYM kompilujemy razem z poprzednimi, uruchamiamy i pokazujemy tylko nowe wyjście.
+RYM CYM CYM ponytail: poprzednie kawałki wykonują się od nowa (pliki, czekanie, losowanie powtarzają się po cichu).
+
+
+ALE WIE PAN JA ZASADNICZO bez_miejsca
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO m
+    CYCU PRZYNIEŚ NO z
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ZNAJDŹ NA KANAPIE(m, " \\(.*, linia \\d+\\)$")
+    NO JAK NIE JAK TAK z TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        I JA INFORMUJĘ ŻE WYCHODZĘ [m, 0]
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO n
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ZRÓB DŁUGI(W MORDĘ JEŻA ZNAJDŹ NA KANAPIE(W MORDĘ JEŻA ZNAJDŹ NA KANAPIE(z, "linia \\d+\\)$"), "\\d+"))
+    CYCU PRZYNIEŚ NO bm, bz
+    TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA BAJTY Z KANAPY(m), W MORDĘ JEŻA BAJTY Z KANAPY(z)]
+    I JA INFORMUJĘ ŻE WYCHODZĘ [W MORDĘ JEŻA KANAPA Z BAJTÓW(W MORDĘ JEŻA WYTNIJ Z WERSALKI(bm, 0, W MORDĘ JEŻA ILE NA WERSALCE(bm) PASZOŁ WON W MORDĘ JEŻA ILE NA WERSALCE(bz))), n]
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO repl
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    PANIE SENSACJA REWELACJA "Ferdek REPL - Gadka Szmatka v1.0"
+    PANIE SENSACJA REWELACJA "Wpisz 'wypad' albo 'spadaj' aby iść na piwo (exit/quit)"
+    PANIE SENSACJA REWELACJA "Instrukcje na kilka linii zbieram, aż będą kompletne. Pusta linia = porzuć."
+    PANIE SENSACJA REWELACJA ""
+    CYCU PRZYNIEŚ NO poczatek, koniec
+    TO NIE SĄ TANIE RZECZY ["CO JEST KURDE\n", "\nMOJA NOGA JUŻ TUTAJ NIE POSTANIE\n"]
+    CYCU PRZYNIEŚ NO historia, bylo_wyjscia, buf
+    TO NIE SĄ TANIE RZECZY ["", 0, ""]
+    CYCU PRZYNIEŚ NO tmp
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA WYTRZEP KANAPĘ(W MORDĘ JEŻA SYSTEM("mktemp \"${TMPDIR:-/tmp}/ferdek_repl.XXXXXX\""))
+    CYCU PRZYNIEŚ NO plik, wyj
+    TO NIE SĄ TANIE RZECZY [tmp BABKA DAWAJ RENTĘ ".ferdek", tmp BABKA DAWAJ RENTĘ ".out"]
+    CHLUŚNIEM BO UŚNIEM A ŻEBYŚ PAN WIEDZIAŁ
+        JEDZIEM Z TYM ŚLEDZIEM NO JAK NIE JAK TAK buf TO PANU SIĘ CHCE WTEDY KIEDY MNIE "" A PROSZĘ BARDZO "(Ferdek)> " A DUPA TAM "      ...> "
+        CYCU PRZYNIEŚ NO linia
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA NASTĘPNA LINIJKA()
+        NO JAK NIE JAK TAK linia TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+            PANIE SENSACJA REWELACJA ""
+            A POCAŁUJCIE MNIE WSZYSCY W DUPĘ
+        DO CHAŁUPY ALE JUŻ
+        CYCU PRZYNIEŚ NO l
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA WYTRZEP KANAPĘ(linia)
+        NO JAK NIE JAK TAK buf TO PANU SIĘ CHCE WTEDY KIEDY MNIE "" PIWO I TELEWIZOR W MORDĘ JEŻA CZY LEŻY NA WERSALCE(["exit", "quit", "wypad", "spadaj"], l)
+            PANIE SENSACJA REWELACJA "Trzeba kończyć, robota czeka... (na kanapie)"
+            A POCAŁUJCIE MNIE WSZYSCY W DUPĘ
+        DO CHAŁUPY ALE JUŻ
+        NO JAK NIE JAK TAK l TO PANU SIĘ CHCE WTEDY KIEDY MNIE ""
+            NO JAK NIE JAK TAK buf PAN TU NIE MIESZKASZ ""
+                PANIE SENSACJA REWELACJA "Porzucam niedokończoną instrukcję."
+            DO CHAŁUPY ALE JUŻ
+            O KURDE MAM POMYSŁA buf A PROSZĘ BARDZO "" NO I GITARA
+            AKUKARACZA
+        DO CHAŁUPY ALE JUŻ
+        O KURDE MAM POMYSŁA buf A PROSZĘ BARDZO NO JAK NIE JAK TAK buf TO PANU SIĘ CHCE WTEDY KIEDY MNIE "" A PROSZĘ BARDZO linia A DUPA TAM buf BABKA DAWAJ RENTĘ "\n" BABKA DAWAJ RENTĘ linia NO I GITARA
+        RYM CYM CYM kompletne? parser potknął się dopiero na doklejonym końcu programu = brakuje reszty
+        CYCU PRZYNIEŚ NO zly
+        TO NIE SĄ TANIE RZECZY W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        HELENA MUSZĘ CI COŚ POWIEDZIEĆ
+            W MORDĘ JEŻA PARSUJ(W MORDĘ JEŻA LEKSUJ(poczatek BABKA DAWAJ RENTĘ buf BABKA DAWAJ RENTĘ koniec), "repl.ferdek")
+        HELENA MAM ZAWAŁ e
+            O KURDE MAM POMYSŁA zly A PROSZĘ BARDZO e NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+        NO JAK NIE JAK TAK zly PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+            NO JAK NIE JAK TAK W MORDĘ JEŻA CO TO ZA TYP(zly) PAN TU NIE MIESZKASZ "TABLICA"
+                PANIE SENSACJA REWELACJA "Błąd leksera: Ktoś tu kłamie! " BABKA DAWAJ RENTĘ zly
+                O KURDE MAM POMYSŁA buf A PROSZĘ BARDZO "" NO I GITARA
+                AKUKARACZA
+            DO CHAŁUPY ALE JUŻ
+            NO JAK NIE JAK TAK W MORDĘ JEŻA CZY SIEDZI NA KANAPIE(zly[6], "'MOJA NOGA JUŻ TUTAJ NIE POSTANIE'")
+                AKUKARACZA
+            DO CHAŁUPY ALE JUŻ
+            CYCU PRZYNIEŚ NO podp
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ZNAJDŹ NA KANAPIE(zly[6], " Spodziewałem się.*$")
+            PANIE SENSACJA REWELACJA "Błąd parsowania. Jak ten Walduś w szkole!" BABKA DAWAJ RENTĘ (NO JAK NIE JAK TAK podp TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM A PROSZĘ BARDZO "" A DUPA TAM podp)
+            O KURDE MAM POMYSŁA buf A PROSZĘ BARDZO "" NO I GITARA
+            AKUKARACZA
+        DO CHAŁUPY ALE JUŻ
+        RYM CYM CYM cała sesja z nowym kawałkiem: kompilacja, uruchomienie, nowe wyjście
+        CYCU PRZYNIEŚ NO start
+        TO NIE SĄ TANIE RZECZY 2 BABKA DAWAJ RENTĘ W MORDĘ JEŻA ile_linii(historia)
+        W MORDĘ JEŻA zapisz_plik(plik, poczatek BABKA DAWAJ RENTĘ historia BABKA DAWAJ RENTĘ buf BABKA DAWAJ RENTĘ koniec)
+        CYCU PRZYNIEŚ NO blad
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA kompiluj(plik, tmp, GÓWNO PRAWDA)
+        NO JAK NIE JAK TAK blad PAN TU NIE MIESZKASZ ""
+            CYCU PRZYNIEŚ NO stala
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ZNAJDŹ NA KANAPIE(blad, "^A to nie tak! W [^:]*: ")
+            NO JAK NIE JAK TAK stala PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+                CYCU PRZYNIEŚ NO tresc
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA linie(W MORDĘ JEŻA od_bajtu(blad, W MORDĘ JEŻA ILE NA WERSALCE(W MORDĘ JEŻA BAJTY Z KANAPY(stala))))[0]
+                PANIE SENSACJA REWELACJA "A to nie tak! " BABKA DAWAJ RENTĘ tresc
+            A DUPA TAM
+                CYCU PRZYNIEŚ NO bm
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA bez_miejsca(W MORDĘ JEŻA linie(blad)[0])
+                PANIE SENSACJA REWELACJA "Błąd: " BABKA DAWAJ RENTĘ bm[0] BABKA DAWAJ RENTĘ (NO JAK NIE JAK TAK bm[1] GRUBA ŚWINIA 0 A PROSZĘ BARDZO " (linia " BABKA DAWAJ RENTĘ (bm[1] PASZOŁ WON start BABKA DAWAJ RENTĘ 1) BABKA DAWAJ RENTĘ ")" A DUPA TAM "")
+            DO CHAŁUPY ALE JUŻ
+            O KURDE MAM POMYSŁA buf A PROSZĘ BARDZO "" NO I GITARA
+            AKUKARACZA
+        DO CHAŁUPY ALE JUŻ
+        CYCU PRZYNIEŚ NO rc
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA odpal(W MORDĘ JEŻA cudzyslow(tmp) BABKA DAWAJ RENTĘ " > " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(wyj) BABKA DAWAJ RENTĘ " 2>&1 < /dev/null")
+        CYCU PRZYNIEŚ NO wszystko
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA czytaj_caly(wyj)
+        CYCU PRZYNIEŚ NO nowe
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA od_bajtu(wszystko, bylo_wyjscia)
+        NO JAK NIE JAK TAK rc TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0
+            JEDZIEM Z TYM ŚLEDZIEM nowe
+            O KURDE MAM POMYSŁA historia A PROSZĘ BARDZO historia BABKA DAWAJ RENTĘ buf BABKA DAWAJ RENTĘ "\n" NO I GITARA
+            O KURDE MAM POMYSŁA bylo_wyjscia A PROSZĘ BARDZO W MORDĘ JEŻA ILE NA WERSALCE(W MORDĘ JEŻA BAJTY Z KANAPY(wszystko)) NO I GITARA
+        A DUPA TAM
+            RYM CYM CYM wyjście przed błędem, potem błąd z linią liczoną od początku kawałka
+            KRĘCI CEMENT BETONIARA x Z W MORDĘ JEŻA linie(nowe)
+                NO JAK NIE JAK TAK W MORDĘ JEŻA ZACZYNA SIĘ OD(x, "Błąd Wykonania: ")
+                    CYCU PRZYNIEŚ NO bm
+                    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA bez_miejsca(W MORDĘ JEŻA PODMIEŃ NA KANAPIE(x, "^Błąd Wykonania: 'W mordę jeża!'. Nie działa, bo: ", ""))
+                    PANIE SENSACJA REWELACJA "Błąd: " BABKA DAWAJ RENTĘ bm[0] BABKA DAWAJ RENTĘ (NO JAK NIE JAK TAK bm[1] GRUBA ŚWINIA 0 A PROSZĘ BARDZO " (linia " BABKA DAWAJ RENTĘ (bm[1] PASZOŁ WON start BABKA DAWAJ RENTĘ 1) BABKA DAWAJ RENTĘ ")" A DUPA TAM "")
+                    A POCAŁUJCIE MNIE WSZYSCY W DUPĘ
+                DO CHAŁUPY ALE JUŻ
+                PANIE SENSACJA REWELACJA x
+            A ROBIĆ NI MA KOMU
+        DO CHAŁUPY ALE JUŻ
+        O KURDE MAM POMYSŁA buf A PROSZĘ BARDZO "" NO I GITARA
+    A ROBIĆ NI MA KOMU
+    W MORDĘ JEŻA SYSTEM("rm -f " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(tmp) BABKA DAWAJ RENTĘ " " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(plik) BABKA DAWAJ RENTĘ " " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(wyj) BABKA DAWAJ RENTĘ " " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(tmp BABKA DAWAJ RENTĘ ".s"))
+    I JA INFORMUJĘ ŻE WYCHODZĘ 0
+DO WIDZENIA PANU
+
+RYM CYM CYM ---- rozbiór argumentów ----
+
+MOJA NOGA JUŻ TUTAJ NIE POSTANIE

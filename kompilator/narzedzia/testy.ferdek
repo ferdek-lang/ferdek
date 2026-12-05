@@ -1,0 +1,36 @@
+CO JEST KURDE
+
+RYM CYM CYM ferdek test [katalog] - wszystkie pliki *_test.ferdek, podsumowanie.
+
+ALE WIE PAN JA ZASADNICZO testy
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO kat
+    CYCU PRZYNIEŚ NO pliki
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA linie(W MORDĘ JEŻA SYSTEM("find " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(kat) BABKA DAWAJ RENTĘ " -name '*_test.ferdek' -not -path '*/_build/*' -not -path '*/.*' 2>/dev/null | LC_ALL=C sort"))
+    NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(pliki) TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0
+        PANIE SENSACJA REWELACJA "Nie ma żadnych plików *_test.ferdek w " BABKA DAWAJ RENTĘ kat
+        I JA INFORMUJĘ ŻE WYCHODZĘ 1
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO log, zle
+    TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA WYTRZEP KANAPĘ(W MORDĘ JEŻA SYSTEM("mktemp \"${TMPDIR:-/tmp}/ferdek_test.XXXXXX\"")), 0]
+    KRĘCI CEMENT BETONIARA f Z pliki
+        CYCU PRZYNIEŚ NO rc
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA odpal(W MORDĘ JEŻA cudzyslow(W MORDĘ JEŻA ja_sam()) BABKA DAWAJ RENTĘ " " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(f) BABKA DAWAJ RENTĘ " > " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(log) BABKA DAWAJ RENTĘ " 2>&1 < /dev/null")
+        NO JAK NIE JAK TAK rc TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0
+            PANIE SENSACJA REWELACJA "--- " BABKA DAWAJ RENTĘ f BABKA DAWAJ RENTĘ ": OK"
+        A DUPA TAM
+            PANIE SENSACJA REWELACJA "--- " BABKA DAWAJ RENTĘ f BABKA DAWAJ RENTĘ ": OBLANY"
+            KRĘCI CEMENT BETONIARA l Z W MORDĘ JEŻA linie(W MORDĘ JEŻA SYSTEM("tail -3 " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(log)))
+                PANIE SENSACJA REWELACJA "    " BABKA DAWAJ RENTĘ l
+            A ROBIĆ NI MA KOMU
+            DOLEJ 1 DO zle
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    W MORDĘ JEŻA SYSTEM("rm -f " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(log))
+    CYCU PRZYNIEŚ NO n
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ILE NA WERSALCE(pliki)
+    PANIE SENSACJA REWELACJA "Zaliczone: " BABKA DAWAJ RENTĘ (n PASZOŁ WON zle) BABKA DAWAJ RENTĘ "/" BABKA DAWAJ RENTĘ n BABKA DAWAJ RENTĘ (NO JAK NIE JAK TAK zle TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0 A PROSZĘ BARDZO " - Babka zadowolona!" A DUPA TAM " - Babka niezadowolona.")
+    I JA INFORMUJĘ ŻE WYCHODZĘ NO JAK NIE JAK TAK zle TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0 A PROSZĘ BARDZO 0 A DUPA TAM 1
+DO WIDZENIA PANU
+
+MOJA NOGA JUŻ TUTAJ NIE POSTANIE

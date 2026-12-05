@@ -128,18 +128,18 @@ With `FERDEK_ZE_ZRODEL=1` it builds from source.
 
 ### Build from source
 
-The compiler (`ferdek0/`) is written in Ferdek and starts from a seed - itself compiled to assembly
-(`ferdek0/ziarno/`). Building needs only an assembler and linker: Xcode Command Line Tools on macOS
+The compiler (`kompilator/`) is written in Ferdek and starts from a seed - itself compiled to assembly
+(`kompilator/ziarno/`). Building needs only an assembler and linker: Xcode Command Line Tools on macOS
 ARM64, `cc` on Linux x86-64.
 
 ```bash
 git clone https://github.com/kupolak/ferdek.git
 cd ferdek
-make                 # seed -> ferdek0 -> ferdek0 again; .build/ferdek points at the result
+make                 # seed -> compiler -> compiler again; .build/ferdek points at the result
 ./scripts/install.sh # binary to ~/.local/bin (or /usr/local/bin as root), runtime and stdlib to ../share/ferdek
 ```
 
-Run tests with `make test` (fails if any test fails). After changing `ferdek0/`, `make ferdek0-ziarno`
+Run tests with `make test` (fails if any test fails). After changing `kompilator/`, `make ziarno`
 refreshes the seeds.
 
 ## Usage

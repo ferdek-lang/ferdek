@@ -102,7 +102,7 @@ if [ -z "$BIN" ]; then
 
     cd "$TEMP_DIR"
 
-    # ferdek0 z ziarna: na macOS as/ld (Xcode CLT), na Linuksie cc
+    # kompilator z ziarna: na macOS as/ld (Xcode CLT), na Linuksie cc
     make build
 
     if [ $? -ne 0 ]; then
@@ -116,7 +116,7 @@ if [ -z "$BIN" ]; then
     echo -e "${GREEN}✓ Skompilowano!${NC}"
     echo ""
 
-    BIN="$TEMP_DIR/_build/ferdek0/f2"
+    BIN="$TEMP_DIR/_build/kompilator/f2"
 fi
 
 # ---------------------------------------------------------
@@ -199,9 +199,10 @@ SUDO=""; [ "$NEED_SUDO" = true ] && SUDO="sudo"
 echo -e "${CYAN}Kopiowanie runtime i KLAMOTY...${NC}"
 echo -e "${GREEN}Ferdek:${NC} 'Bez KLAMOTY to ja nie żyję!'"
 
-$SUDO mkdir -p "$SHARE_DIR/ferdek0" "$SHARE_DIR/stdlib"
+$SUDO mkdir -p "$SHARE_DIR/stdlib"
+$SUDO rm -rf "$SHARE_DIR/kompilator" "$SHARE_DIR/ferdek0"
 $SUDO rm -rf "$SHARE_DIR/stdlib/KLAMOTY"
-$SUDO cp -f "$TEMP_DIR"/ferdek0/*.ferdek "$SHARE_DIR/ferdek0/"
+$SUDO cp -R "$TEMP_DIR/kompilator" "$SHARE_DIR/" && $SUDO rm -rf "$SHARE_DIR/kompilator/ziarno"
 $SUDO cp -r "$TEMP_DIR/stdlib/KLAMOTY" "$SHARE_DIR/stdlib/"
 
 echo -e "${GREEN}✓ Runtime i KLAMOTY w: $SHARE_DIR${NC}"

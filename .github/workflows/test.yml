@@ -14,6 +14,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      # ferdek0 z ziarna: na macOS as/ld, na Linuksie cc - bez OCamla
+      # kompilator z ziarna: na macOS as/ld, na Linuksie cc - bez OCamla
       - name: make test
         run: make test

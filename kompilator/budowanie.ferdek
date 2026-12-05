@@ -1,0 +1,387 @@
+CO JEST KURDE
+
+RYM CYM CYM Budowanie programu: wczytanie z importami (moduły, katalogi nadrzędne, .cycu, KLAMOTY), dom Ferdka,
+RYM CYM CYM kompiluj (asembler -> binarka przez as/ld albo cc) i drobne pomocnicze (pliki, powłoka).
+
+RYM CYM CYM Cel: macOS ARM64 (as + ld) albo Linux x86-64 (tłumaczenie asemblera, cc). --x86-64-linux: sam asembler
+RYM CYM CYM x86-64 (np. do złożenia na Linuksie), bez budowania.
+CYCU PRZYNIEŚ NO argumenty
+TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA CO PAN PRZYNIÓSŁ()
+CYCU PRZYNIEŚ NO tylko_x86
+TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ILE NA WERSALCE(argumenty) GRUBA ŚWINIA 0 PIWO I TELEWIZOR argumenty[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "--x86-64-linux"
+NO JAK NIE JAK TAK tylko_x86
+    O KURDE MAM POMYSŁA argumenty A PROSZĘ BARDZO W MORDĘ JEŻA WYTNIJ Z WERSALKI(argumenty, 1, W MORDĘ JEŻA ILE NA WERSALCE(argumenty)) NO I GITARA
+DO CHAŁUPY ALE JUŻ
+CYCU PRZYNIEŚ NO linux
+TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ZACZYNA SIĘ OD(W MORDĘ JEŻA SYSTEM("uname -s"), "Linux")
+
+RYM CYM CYM Program z importami: moduł wklejany raz, w miejscu pierwszego importu (jak w interpreterze - wspólne
+RYM CYM CYM zmienne globalne). Szukany obok importującego pliku, potem w stdlib/KLAMOTY. Przed deklaracjami modułu
+RYM CYM CYM znacznik ["File", ścieżka] - generator podaje w błędach właściwy plik.
+CYCU PRZYNIEŚ NO zaladowane
+TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWÓRZ SZAFKĘ()
+RYM CYM CYM teksty plików otwartych w edytorze (--lsp): ścieżka -> tekst; wczytaj bierze je zamiast dysku
+CYCU PRZYNIEŚ NO teksty_edytora
+TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWÓRZ SZAFKĘ()
+RYM CYM CYM błędy składni zamiast wyjątku: lista [linia, kolumna, komunikat] (null - rzucaj jak zwykle)
+CYCU PRZYNIEŚ NO zbieraj_bledy
+TO NIE SĄ TANIE RZECZY W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+
+
+ALE WIE PAN JA ZASADNICZO wczytaj
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO sciezka
+    CYCU PRZYNIEŚ NO t
+    TO NIE SĄ TANIE RZECZY ""
+    NO JAK NIE JAK TAK W MORDĘ JEŻA CZY W SZAFCE(teksty_edytora, sciezka)
+        O KURDE MAM POMYSŁA t A PROSZĘ BARDZO teksty_edytora[sciezka] NO I GITARA
+    A DUPA TAM
+        CYCU PRZYNIEŚ NO f
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWORZ(sciezka, "rb")
+        O KURDE MAM POMYSŁA t A PROSZĘ BARDZO W MORDĘ JEŻA KANAPA Z BAJTÓW(W MORDĘ JEŻA CZYTAJ(f, 100000000)) NO I GITARA
+        W MORDĘ JEŻA ZAMKNIJ(f)
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO pt
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA PREPROCESUJ(t, linux ALBO JUTRO U ADWOKATA tylko_x86)
+    CYCU PRZYNIEŚ NO program
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA parsuj_z_bledami(pt, sciezka)
+    RYM CYM CYM stałe i parametry domyślne - błędy z linią i znaczkiem pod początkiem instrukcji (jak Loader)
+    CYCU PRZYNIEŚ NO bledy
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA SPRAWDZ_STALE(program)
+    NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(bledy) GRUBA ŚWINIA 0
+        CYCU PRZYNIEŚ NO linie_pliku
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA linie_wszystkie(pt)
+        CYCU PRZYNIEŚ NO teksty
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA NOWA_LISTA()
+        KRĘCI CEMENT BETONIARA b Z bledy
+            NO JAK NIE JAK TAK b[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0
+                W MORDĘ JEŻA DODAJ(teksty, "A to nie tak! W " BABKA DAWAJ RENTĘ sciezka BABKA DAWAJ RENTĘ ": " BABKA DAWAJ RENTĘ b[1] BABKA DAWAJ RENTĘ ".")
+            A DUPA TAM
+                CYCU PRZYNIEŚ NO l
+                TO NIE SĄ TANIE RZECZY linie_pliku[b[0] PASZOŁ WON 1]
+                CYCU PRZYNIEŚ NO wc
+                TO NIE SĄ TANIE RZECZY ""
+                KRĘCI CEMENT BETONIARA c Z W MORDĘ JEŻA BAJTY Z KANAPY(l)
+                    NO JAK NIE JAK TAK c TO PANU SIĘ CHCE WTEDY KIEDY MNIE 32 ALBO JUTRO U ADWOKATA c TO PANU SIĘ CHCE WTEDY KIEDY MNIE 9
+                        O KURDE MAM POMYSŁA wc A PROSZĘ BARDZO wc BABKA DAWAJ RENTĘ W MORDĘ JEŻA KANAPA Z BAJTÓW([c]) NO I GITARA
+                    A DUPA TAM
+                        A POCAŁUJCIE MNIE WSZYSCY W DUPĘ
+                    DO CHAŁUPY ALE JUŻ
+                A ROBIĆ NI MA KOMU
+                W MORDĘ JEŻA DODAJ(teksty, "A to nie tak! W " BABKA DAWAJ RENTĘ sciezka BABKA DAWAJ RENTĘ ", linia " BABKA DAWAJ RENTĘ b[0] BABKA DAWAJ RENTĘ ": " BABKA DAWAJ RENTĘ b[1] BABKA DAWAJ RENTĘ ".\n" BABKA DAWAJ RENTĘ W MORDĘ JEŻA ROZCIĄGNIJ Z LEWEJ("" BABKA DAWAJ RENTĘ b[0], 5) BABKA DAWAJ RENTĘ " | " BABKA DAWAJ RENTĘ l BABKA DAWAJ RENTĘ "\n      | " BABKA DAWAJ RENTĘ wc BABKA DAWAJ RENTĘ "^")
+            DO CHAŁUPY ALE JUŻ
+        A ROBIĆ NI MA KOMU
+        NO JAK NIE JAK TAK zbieraj_bledy PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+            KRĘCI CEMENT BETONIARA b Z bledy
+                CYCU PRZYNIEŚ NO kol
+                TO NIE SĄ TANIE RZECZY 1
+                NO JAK NIE JAK TAK b[0] GRUBA ŚWINIA 0 PIWO I TELEWIZOR b[0] ŁYSA PAŁA W MORDĘ JEŻA ILE NA WERSALCE(linie_pliku) BABKA DAWAJ RENTĘ 1
+                    KRĘCI CEMENT BETONIARA c Z W MORDĘ JEŻA BAJTY Z KANAPY(linie_pliku[b[0] PASZOŁ WON 1])
+                        NO JAK NIE JAK TAK c TO PANU SIĘ CHCE WTEDY KIEDY MNIE 32 ALBO JUTRO U ADWOKATA c TO PANU SIĘ CHCE WTEDY KIEDY MNIE 9
+                            DOLEJ 1 DO kol
+                        A DUPA TAM
+                            A POCAŁUJCIE MNIE WSZYSCY W DUPĘ
+                        DO CHAŁUPY ALE JUŻ
+                    A ROBIĆ NI MA KOMU
+                DO CHAŁUPY ALE JUŻ
+                W MORDĘ JEŻA DODAJ(zbieraj_bledy, [b[0], kol, NO JAK NIE JAK TAK b[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0 A PROSZĘ BARDZO "A to nie tak! W " BABKA DAWAJ RENTĘ sciezka BABKA DAWAJ RENTĘ ": " BABKA DAWAJ RENTĘ b[1] BABKA DAWAJ RENTĘ "." A DUPA TAM "A to nie tak! W " BABKA DAWAJ RENTĘ sciezka BABKA DAWAJ RENTĘ ", linia " BABKA DAWAJ RENTĘ b[0] BABKA DAWAJ RENTĘ ": " BABKA DAWAJ RENTĘ b[1] BABKA DAWAJ RENTĘ "."])
+            A ROBIĆ NI MA KOMU
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["Program", []]
+        DO CHAŁUPY ALE JUŻ
+        O KARWASZ TWARZ W MORDĘ JEŻA POSKŁADAJ KANAPĘ(W MORDĘ JEŻA JAKO_TABLICA(teksty), "\nA fe! ")
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ program
+DO WIDZENIA PANU
+
+RYM CYM CYM Linie tekstu (także puste), bez końcowych spacji, tabulatorów i \r
+ALE WIE PAN JA ZASADNICZO linie_wszystkie
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO t
+    CYCU PRZYNIEŚ NO b, wynik, od
+    TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA BAJTY Z KANAPY(t), W MORDĘ JEŻA NOWA_LISTA(), 0]
+    KRĘCI CEMENT BETONIARA i OD 0 DO W MORDĘ JEŻA ILE NA WERSALCE(b)
+        NO JAK NIE JAK TAK i TO PANU SIĘ CHCE WTEDY KIEDY MNIE W MORDĘ JEŻA ILE NA WERSALCE(b) ALBO JUTRO U ADWOKATA b[i] TO PANU SIĘ CHCE WTEDY KIEDY MNIE 10
+            CYCU PRZYNIEŚ NO k
+            TO NIE SĄ TANIE RZECZY i
+            CHLUŚNIEM BO UŚNIEM k GRUBA ŚWINIA od PIWO I TELEWIZOR (b[k PASZOŁ WON 1] TO PANU SIĘ CHCE WTEDY KIEDY MNIE 32 ALBO JUTRO U ADWOKATA b[k PASZOŁ WON 1] TO PANU SIĘ CHCE WTEDY KIEDY MNIE 9 ALBO JUTRO U ADWOKATA b[k PASZOŁ WON 1] TO PANU SIĘ CHCE WTEDY KIEDY MNIE 13)
+                ULEJ 1 Z k
+            A ROBIĆ NI MA KOMU
+            W MORDĘ JEŻA DODAJ(wynik, W MORDĘ JEŻA KANAPA Z BAJTÓW(W MORDĘ JEŻA WYTNIJ Z WERSALKI(b, od, k)))
+            O KURDE MAM POMYSŁA od A PROSZĘ BARDZO i BABKA DAWAJ RENTĘ 1 NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA JAKO_TABLICA(wynik)
+DO WIDZENIA PANU
+
+
+ALE WIE PAN JA ZASADNICZO katalog
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO sciezka
+    CYCU PRZYNIEŚ NO b
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA BAJTY Z KANAPY(sciezka)
+    CYCU PRZYNIEŚ NO i
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ILE NA WERSALCE(b) PASZOŁ WON 1
+    CHLUŚNIEM BO UŚNIEM i JA JESTEM PONAD TO 0 PIWO I TELEWIZOR b[i] PAN TU NIE MIESZKASZ 47
+        ULEJ 1 Z i
+    A ROBIĆ NI MA KOMU
+    NO JAK NIE JAK TAK i ŁYSA PAŁA 0
+        I JA INFORMUJĘ ŻE WYCHODZĘ ""
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA KANAPA Z BAJTÓW(W MORDĘ JEŻA WYTNIJ Z WERSALKI(b, 0, i BABKA DAWAJ RENTĘ 1))
+DO WIDZENIA PANU
+
+RYM CYM CYM a/./b -> a/b, a/x/../b -> a/b: ten sam plik importowany różnymi drogami (../wspolne/lista) ładuje się raz
+ALE WIE PAN JA ZASADNICZO normuj_sciezke
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO p
+    CYCU PRZYNIEŚ NO w
+    TO NIE SĄ TANIE RZECZY []
+    KRĘCI CEMENT BETONIARA c Z W MORDĘ JEŻA ZNAJDŹ WSZYSTKO NA KANAPIE(p, "[^/]+")
+        NO JAK NIE JAK TAK c TO PANU SIĘ CHCE WTEDY KIEDY MNIE ".." PIWO I TELEWIZOR W MORDĘ JEŻA ILE NA WERSALCE(w) GRUBA ŚWINIA 0
+            NO JAK NIE JAK TAK w[W MORDĘ JEŻA ILE NA WERSALCE(w) PASZOŁ WON 1] PAN TU NIE MIESZKASZ ".."
+                AFERA JEST w W MORDĘ JEŻA WYTNIJ Z WERSALKI(w, 0, W MORDĘ JEŻA ILE NA WERSALCE(w) PASZOŁ WON 1)
+                AKUKARACZA
+            DO CHAŁUPY ALE JUŻ
+        DO CHAŁUPY ALE JUŻ
+        NO JAK NIE JAK TAK c PAN TU NIE MIESZKASZ "."
+            AFERA JEST w W MORDĘ JEŻA POŁÓŻ NA WERSALCE(w, c)
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ (NO JAK NIE JAK TAK W MORDĘ JEŻA ZACZYNA SIĘ OD(p, "/") A PROSZĘ BARDZO "/" A DUPA TAM "") BABKA DAWAJ RENTĘ W MORDĘ JEŻA POSKŁADAJ KANAPĘ(w, "/")
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO znajdz_modul
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO nazwa, skad
+    CYCU PRZYNIEŚ NO krotka
+    TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK W MORDĘ JEŻA ZACZYNA SIĘ OD(nazwa, "KLAMOTY/") A PROSZĘ BARDZO W MORDĘ JEŻA KANAPA Z BAJTÓW(W MORDĘ JEŻA WYTNIJ Z WERSALKI(W MORDĘ JEŻA BAJTY Z KANAPY(nazwa), 8, W MORDĘ JEŻA ILE NA WERSALCE(W MORDĘ JEŻA BAJTY Z KANAPY(nazwa)))) A DUPA TAM nazwa
+    RYM CYM CYM obok pliku, względem bieżącego katalogu, zależności z cycu (menedżer pakietów, osobne repo; .cycu/pakiet/pakiet.ferdek
+    RYM CYM CYM albo .cycu/pakiet/moduł.ferdek przy imporcie pakiet/moduł), na końcu KLAMOTY
+    CYCU PRZYNIEŚ NO k
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA katalog(skad)
+    RYM CYM CYM katalogi nadrzędne importującego pliku: w projekcie z folderami moduł z front/ importuje wspolne/lista
+    CYCU PRZYNIEŚ NO wyzej
+    TO NIE SĄ TANIE RZECZY []
+    CYCU PRZYNIEŚ NO d
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA normuj_sciezke(k)
+    CHLUŚNIEM BO UŚNIEM d PAN TU NIE MIESZKASZ "" PIWO I TELEWIZOR d PAN TU NIE MIESZKASZ "/"
+        O KURDE MAM POMYSŁA d A PROSZĘ BARDZO W MORDĘ JEŻA normuj_sciezke(d BABKA DAWAJ RENTĘ "/..") NO I GITARA
+        AFERA JEST wyzej W MORDĘ JEŻA POŁÓŻ NA WERSALCE(wyzej, (NO JAK NIE JAK TAK d TO PANU SIĘ CHCE WTEDY KIEDY MNIE "" ALBO JUTRO U ADWOKATA d TO PANU SIĘ CHCE WTEDY KIEDY MNIE "/" A PROSZĘ BARDZO d A DUPA TAM d BABKA DAWAJ RENTĘ "/") BABKA DAWAJ RENTĘ nazwa BABKA DAWAJ RENTĘ ".ferdek")
+    A ROBIĆ NI MA KOMU
+    KRĘCI CEMENT BETONIARA p Z W MORDĘ JEŻA ZESTAW WERSALKI(W MORDĘ JEŻA ZESTAW WERSALKI([k BABKA DAWAJ RENTĘ nazwa BABKA DAWAJ RENTĘ ".ferdek", nazwa BABKA DAWAJ RENTĘ ".ferdek"], wyzej), [k BABKA DAWAJ RENTĘ ".cycu/" BABKA DAWAJ RENTĘ nazwa BABKA DAWAJ RENTĘ "/" BABKA DAWAJ RENTĘ nazwa BABKA DAWAJ RENTĘ ".ferdek", k BABKA DAWAJ RENTĘ ".cycu/" BABKA DAWAJ RENTĘ nazwa BABKA DAWAJ RENTĘ ".ferdek", ".cycu/" BABKA DAWAJ RENTĘ nazwa BABKA DAWAJ RENTĘ "/" BABKA DAWAJ RENTĘ nazwa BABKA DAWAJ RENTĘ ".ferdek", ".cycu/" BABKA DAWAJ RENTĘ nazwa BABKA DAWAJ RENTĘ ".ferdek", dom BABKA DAWAJ RENTĘ "stdlib/KLAMOTY/" BABKA DAWAJ RENTĘ krotka BABKA DAWAJ RENTĘ "/" BABKA DAWAJ RENTĘ krotka BABKA DAWAJ RENTĘ ".ferdek", dom BABKA DAWAJ RENTĘ "stdlib/KLAMOTY/" BABKA DAWAJ RENTĘ krotka BABKA DAWAJ RENTĘ ".ferdek"])
+        NO JAK NIE JAK TAK W MORDĘ JEŻA CZY KIBEL ZAJĘTY(p)
+            I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA normuj_sciezke(p)
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    O KARWASZ TWARZ POWIEM PANU TAK "Nie ma takiego modułu: {nazwa} ({skad})"
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO dolacz
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO sciezka, wynik
+    W MORDĘ JEŻA dolacz_deklaracje(sciezka, W MORDĘ JEŻA wczytaj(sciezka)[1], wynik)
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO dolacz_deklaracje
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO sciezka, deklaracje, wynik
+    W MORDĘ JEŻA DODAJ(wynik, ["File", sciezka])
+    KRĘCI CEMENT BETONIARA d Z deklaracje
+        NO JAK NIE JAK TAK d[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "Import"
+            CYCU PRZYNIEŚ NO m
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA znajdz_modul(d[1], sciezka)
+            NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA CZY W SZAFCE(zaladowane, m)
+                O KURDE MAM POMYSŁA zaladowane[m] A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+                W MORDĘ JEŻA dolacz(m, wynik)
+                W MORDĘ JEŻA DODAJ(wynik, ["File", sciezka])
+            DO CHAŁUPY ALE JUŻ
+        AAA TO ZMIENIA POSTAĆ RZECZY d[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "ImportAs"
+            RYM CYM CYM każdy alias to osobna kopia modułu, nazwy z przedrostkiem "alias."
+            CYCU PRZYNIEŚ NO m
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA znajdz_modul(d[1], sciezka)
+            CYCU PRZYNIEŚ NO dm
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA wczytaj(m)[1]
+            W MORDĘ JEŻA KWALIFIKUJ(dm, d[2])
+            W MORDĘ JEŻA DODAJ(wynik, ["Alias", d[2]])
+            W MORDĘ JEŻA dolacz_deklaracje(m, dm, wynik)
+            W MORDĘ JEŻA DODAJ(wynik, ["File", sciezka])
+        A DUPA TAM
+            W MORDĘ JEŻA DODAJ(wynik, d)
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+DO WIDZENIA PANU
+
+
+ALE WIE PAN JA ZASADNICZO cudzyslow
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO t
+    I JA INFORMUJĘ ŻE WYCHODZĘ "'" BABKA DAWAJ RENTĘ W MORDĘ JEŻA ZAMIEŃ NA KANAPIE(t, "'", "'\\''") BABKA DAWAJ RENTĘ "'"
+DO WIDZENIA PANU
+
+RYM CYM CYM Tekst na linie (bez pustych)
+ALE WIE PAN JA ZASADNICZO linie
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO t
+    CYCU PRZYNIEŚ NO b, wynik, od
+    TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA BAJTY Z KANAPY(t), W MORDĘ JEŻA NOWA_LISTA(), 0]
+    KRĘCI CEMENT BETONIARA i OD 0 DO W MORDĘ JEŻA ILE NA WERSALCE(b)
+        NO JAK NIE JAK TAK i TO PANU SIĘ CHCE WTEDY KIEDY MNIE W MORDĘ JEŻA ILE NA WERSALCE(b) ALBO JUTRO U ADWOKATA b[i] TO PANU SIĘ CHCE WTEDY KIEDY MNIE 10
+            NO JAK NIE JAK TAK i GRUBA ŚWINIA od
+                W MORDĘ JEŻA DODAJ(wynik, W MORDĘ JEŻA KANAPA Z BAJTÓW(W MORDĘ JEŻA WYTNIJ Z WERSALKI(b, od, i)))
+            DO CHAŁUPY ALE JUŻ
+            O KURDE MAM POMYSŁA od A PROSZĘ BARDZO i BABKA DAWAJ RENTĘ 1 NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA JAKO_TABLICA(wynik)
+DO WIDZENIA PANU
+
+RYM CYM CYM Ścieżka tej binarki (do wołania samej siebie i szukania runtime); "" pod interpreterem
+ALE WIE PAN JA ZASADNICZO ja_sam
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    CYCU PRZYNIEŚ NO a0
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA R_ARGV(0)
+    NO JAK NIE JAK TAK W MORDĘ JEŻA katalog(a0) TO PANU SIĘ CHCE WTEDY KIEDY MNIE ""
+        O KURDE MAM POMYSŁA a0 A PROSZĘ BARDZO W MORDĘ JEŻA WYTRZEP KANAPĘ(W MORDĘ JEŻA SYSTEM("command -v " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(a0))) NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO r
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA WYTRZEP KANAPĘ(W MORDĘ JEŻA SYSTEM("realpath " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(a0) BABKA DAWAJ RENTĘ " 2>/dev/null"))
+    I JA INFORMUJĘ ŻE WYCHODZĘ NO JAK NIE JAK TAK r TO PANU SIĘ CHCE WTEDY KIEDY MNIE "" A PROSZĘ BARDZO a0 A DUPA TAM r
+DO WIDZENIA PANU
+
+RYM CYM CYM Katalog z ferdek0/rt.ferdek i stdlib: bieżący, $FERDEK_HOME, obok binarki (../, ../share/ferdek/)
+ALE WIE PAN JA ZASADNICZO znajdz_dom
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    NO JAK NIE JAK TAK W MORDĘ JEŻA CZY KIBEL ZAJĘTY("kompilator/runtime/rt.ferdek")
+        I JA INFORMUJĘ ŻE WYCHODZĘ ""
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO env
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA WYTRZEP KANAPĘ(W MORDĘ JEŻA SYSTEM("printf %s \"$FERDEK_HOME\""))
+    CYCU PRZYNIEŚ NO k
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA katalog(W MORDĘ JEŻA ja_sam())
+    KRĘCI CEMENT BETONIARA d Z [env BABKA DAWAJ RENTĘ "/", k, k BABKA DAWAJ RENTĘ "../", k BABKA DAWAJ RENTĘ "../../", k BABKA DAWAJ RENTĘ "../share/ferdek/"]
+        NO JAK NIE JAK TAK d PAN TU NIE MIESZKASZ "/" PIWO I TELEWIZOR W MORDĘ JEŻA CZY KIBEL ZAJĘTY(d BABKA DAWAJ RENTĘ "kompilator/runtime/rt.ferdek")
+            I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA normuj_sciezke(d) BABKA DAWAJ RENTĘ "/"
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    O KARWASZ TWARZ "Nie ma runtime (kompilator/runtime/rt.ferdek) - ustaw FERDEK_HOME na katalog Ferdka"
+DO WIDZENIA PANU
+
+CYCU PRZYNIEŚ NO dom
+TO NIE SĄ TANIE RZECZY ""
+
+RYM CYM CYM Program -> asembler (wyjscie.s); bez sam_asm także binarka. Wynik "" albo komunikat błędu.
+ALE WIE PAN JA ZASADNICZO kompiluj
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO wejscie, wyjscie, sam_asm
+    CYCU PRZYNIEŚ NO asm
+    TO NIE SĄ TANIE RZECZY ""
+    HELENA MUSZĘ CI COŚ POWIEDZIEĆ
+        O KURDE MAM POMYSŁA dom A PROSZĘ BARDZO W MORDĘ JEŻA znajdz_dom() NO I GITARA
+        O KURDE MAM POMYSŁA zaladowane A PROSZĘ BARDZO W MORDĘ JEŻA OTWÓRZ SZAFKĘ() NO I GITARA
+        CYCU PRZYNIEŚ NO deklaracje
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA NOWA_LISTA()
+        NO JAK NIE JAK TAK tryb_debug
+            RYM CYM CYM debugger dołączony przed programem (jego zmienne gotowe przed pierwszym hakiem)
+            O KURDE MAM POMYSŁA katalog_debugera A PROSZĘ BARDZO dom BABKA DAWAJ RENTĘ "kompilator/" NO I GITARA
+            O KURDE MAM POMYSŁA zaladowane[dom BABKA DAWAJ RENTĘ "kompilator/narzedzia/debuger.ferdek"] A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+            W MORDĘ JEŻA dolacz(dom BABKA DAWAJ RENTĘ "kompilator/narzedzia/debuger.ferdek", deklaracje)
+        DO CHAŁUPY ALE JUŻ
+        O KURDE MAM POMYSŁA zaladowane[wejscie] A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+        W MORDĘ JEŻA dolacz(wejscie, deklaracje)
+        CYCU PRZYNIEŚ NO sciezka_rt
+        TO NIE SĄ TANIE RZECZY dom BABKA DAWAJ RENTĘ "kompilator/runtime/rt.ferdek"
+        O KURDE MAM POMYSŁA asm A PROSZĘ BARDZO W MORDĘ JEŻA GENERUJ_ARM64(W MORDĘ JEŻA TYPY(["Program", W MORDĘ JEŻA JAKO_TABLICA(deklaracje)]), wejscie, W MORDĘ JEŻA RUNTIME_ARM64(), W MORDĘ JEŻA wczytaj(sciezka_rt), sciezka_rt) NO I GITARA
+    HELENA MAM ZAWAŁ blad
+        I JA INFORMUJĘ ŻE WYCHODZĘ "" BABKA DAWAJ RENTĘ blad
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK sam_asm TO PANU SIĘ CHCE WTEDY KIEDY MNIE "sprawdz"
+        I JA INFORMUJĘ ŻE WYCHODZĘ ""
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK linux ALBO JUTRO U ADWOKATA tylko_x86
+        O KURDE MAM POMYSŁA asm A PROSZĘ BARDZO W MORDĘ JEŻA TLUMACZ_X86(asm) NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    RYM CYM CYM sam asembler (-S, --x86-64-linux): dokładnie do pliku wyjście; binarka: asembler i plik .o tylko
+    RYM CYM CYM w katalogu tymczasowym - obok programu powstaje sama binarka
+    CYCU PRZYNIEŚ NO plik_s
+    TO NIE SĄ TANIE RZECZY wyjscie
+    NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE sam_asm
+        O KURDE MAM POMYSŁA plik_s A PROSZĘ BARDZO W MORDĘ JEŻA WYTRZEP KANAPĘ(W MORDĘ JEŻA SYSTEM("mktemp -d \"${TMPDIR:-/tmp}/ferdek_c.XXXXXX\"")) BABKA DAWAJ RENTĘ "/program.s" NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO f_s
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWORZ(plik_s, "wb")
+    W MORDĘ JEŻA PISZ(f_s, asm)
+    W MORDĘ JEŻA ZAMKNIJ(f_s)
+    NO JAK NIE JAK TAK sam_asm
+        I JA INFORMUJĘ ŻE WYCHODZĘ ""
+    DO CHAŁUPY ALE JUŻ
+    RYM CYM CYM as i ld z systemu (na Linuksie cc); wynik "OK" albo komunikaty narzędzi
+    CYCU PRZYNIEŚ NO s, o, b, tmp
+    TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA cudzyslow(plik_s), W MORDĘ JEŻA cudzyslow(plik_s BABKA DAWAJ RENTĘ ".o"), W MORDĘ JEŻA cudzyslow(wyjscie), W MORDĘ JEŻA cudzyslow(W MORDĘ JEŻA katalog(plik_s))]
+    CYCU PRZYNIEŚ NO wynik
+    TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK linux A PROSZĘ BARDZO W MORDĘ JEŻA SYSTEM(POWIEM PANU TAK "cc -no-pie -o {b} {s} -lm 2>&1 && echo OK") A DUPA TAM W MORDĘ JEŻA SYSTEM(POWIEM PANU TAK "as -arch arm64 -o {o} {s} 2>&1 && ld -arch arm64 -o {b} {o} -lSystem -syslibroot \"$(xcrun --show-sdk-path)\" -e _main 2>&1 && echo OK")
+    W MORDĘ JEŻA SYSTEM("rm -rf " BABKA DAWAJ RENTĘ tmp)
+    NO JAK NIE JAK TAK W MORDĘ JEŻA ZACZYNA SIĘ OD(wynik, "OK")
+        I JA INFORMUJĘ ŻE WYCHODZĘ ""
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ wynik
+DO WIDZENIA PANU
+
+RYM CYM CYM Kod wyjścia polecenia powłoki (stdin/stdout programu zostają terminala)
+ALE WIE PAN JA ZASADNICZO odpal
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO komenda
+    W MORDĘ JEŻA R_C32("fflush", 0)
+    I JA INFORMUJĘ ŻE WYCHODZĘ (W MORDĘ JEŻA R_C32("system", komenda) MUSZĘ DO SRACZA 256) WSZYSTKO MUSI BYĆ 255
+DO WIDZENIA PANU
+
+
+ALE WIE PAN JA ZASADNICZO zapisz_plik
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO sciezka, tresc
+    CYCU PRZYNIEŚ NO f
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWORZ(sciezka, "wb")
+    W MORDĘ JEŻA PISZ(f, tresc)
+    W MORDĘ JEŻA ZAMKNIJ(f)
+DO WIDZENIA PANU
+
+RYM CYM CYM ferdek nowy nazwa: szkielet projektu - program, moduł z funkcją, test BABKI, README
+
+ALE WIE PAN JA ZASADNICZO czytaj_caly
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO sciezka
+    NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA CZY KIBEL ZAJĘTY(sciezka)
+        I JA INFORMUJĘ ŻE WYCHODZĘ ""
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO f
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWORZ(sciezka, "rb")
+    CYCU PRZYNIEŚ NO t
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA KANAPA Z BAJTÓW(W MORDĘ JEŻA CZYTAJ(f, 100000000))
+    W MORDĘ JEŻA ZAMKNIJ(f)
+    I JA INFORMUJĘ ŻE WYCHODZĘ t
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO ile_linii
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO t
+    CYCU PRZYNIEŚ NO n
+    TO NIE SĄ TANIE RZECZY 0
+    KRĘCI CEMENT BETONIARA c Z W MORDĘ JEŻA BAJTY Z KANAPY(t)
+        NO JAK NIE JAK TAK c TO PANU SIĘ CHCE WTEDY KIEDY MNIE 10
+            DOLEJ 1 DO n
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ n
+DO WIDZENIA PANU
+
+RYM CYM CYM Bajty tekstu od pozycji od (bajtowo)
+ALE WIE PAN JA ZASADNICZO od_bajtu
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO t, od
+    CYCU PRZYNIEŚ NO b
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA BAJTY Z KANAPY(t)
+    NO JAK NIE JAK TAK od JA JESTEM PONAD TO W MORDĘ JEŻA ILE NA WERSALCE(b)
+        I JA INFORMUJĘ ŻE WYCHODZĘ ""
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA KANAPA Z BAJTÓW(W MORDĘ JEŻA WYTNIJ Z WERSALKI(b, od, W MORDĘ JEŻA ILE NA WERSALCE(b)))
+DO WIDZENIA PANU
+
+RYM CYM CYM "... (ścieżka, linia N)" na końcu komunikatu -> [komunikat bez miejsca, N] (N = 0, gdy nie ma)
+
+MOJA NOGA JUŻ TUTAJ NIE POSTANIE
