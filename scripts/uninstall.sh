@@ -35,7 +35,7 @@ for location in "${LOCATIONS[@]}"; do
         
         # Sprawdzamy czy możemy usunąć bez krzyku
         if [ -w "$(dirname "$location")" ]; then
-            rm "$location"
+            rm "$location"; rm -rf "$(dirname "$location")/../share/ferdek"
             echo -e "${GREEN}Ferdek:${NC} 'Wypad z baru! Usunięto: $location'"
             echo -e "${CYAN}Boczek:${NC} 'Panie Ferdku! Panie Ferdku! A mogę ja wziąć ten plik na pamiątkę?'"
             echo -e "${GREEN}Ferdek:${NC} 'Wypierdzielaj Pan mnie z tym plikiem!'"

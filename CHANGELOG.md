@@ -177,6 +177,7 @@
 - `ferdek0/` is a native compiler (macOS ARM64, Linux x86-64) written in Ferdek that builds itself from
   the seed in `ferdek0/ziarno/`. Its binary is the whole `ferdek` command: run, `-c`, `--check`, `--fmt`,
   `test`, `nowy`, `--repl`, `--lsp`, `--debug` and `--dap`, without OCaml or a C compiler.
+- `BAJTY Z KANAPY` returns plain numbers (`DŁUGI`), not `BAJCIK` values.
 
 ### Compiler to C
 - Fix: with the garbage collector, a compiled program could lose a live array or map and stop with

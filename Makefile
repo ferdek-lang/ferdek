@@ -1,15 +1,12 @@
-# Makefile dla języka Ferdek
-# Updated to use dune build system
+# Makefile dla języka Ferdek - komenda ferdek to ferdek0 (kompilator w Ferdku) zbudowany z ziarna
 
 FERDEK_ROOT = $(shell pwd)
 
 all: build
 
-# Build using dune (handles C stubs, graphics, etc.)
-build:
-	dune build
+build: ferdek0-bootstrap
 	@mkdir -p .build
-	@ln -sf ../_build/default/src/ferdek.exe .build/ferdek 2>/dev/null || true
+	@ln -sf ../_build/ferdek0/f2 .build/ferdek
 
 # .build/ferdek is created by build; kept as a name for the README
 link: build
@@ -34,7 +31,7 @@ clean:
 distclean: clean
 	rm -f *.conflicts
 
-FERDEK = _build/default/src/ferdek.exe
+FERDEK = _build/ferdek0/f2
 
 # ponytail: test_klatka pominięty - wymaga internetu (make test-network)
 STDLIB_TESTS = $(filter-out %test_klatka,$(basename $(wildcard tests/integration/stdlib/*.ferdek))) stdlib/KLAMOTY/BABKA/przyklad_testow
@@ -122,11 +119,13 @@ ferdek0-bootstrap:
 	$(F0)/z0 -c ferdek0/ferdek0.ferdek -o $(F0)/f1 && $(F0)/f1 -c ferdek0/ferdek0.ferdek -o $(F0)/f2 && \
 	cmp $(F0)/f1.s $(F0)/f2.s && echo "--- ferdek0: bootstrap z ziarna OK (f1 = f2)" && \
 	{ cmp -s $(F0)/f2.s $$z || { echo "--- ferdek0: ziarno nieaktualne - make ferdek0-ziarno"; exit 1; }; }
-# Nowe ziarna po zmianach w ferdek0 (na macOS ARM64). Przez interpreter, bo stare ziarno może nie znać tego,
-# czego używa nowy kod; ziarno x86-64 to ferdek0 przetłumaczony przez siebie (--x86-64-linux).
-ferdek0-ziarno: build
+# Nowe ziarna po zmianach w ferdek0 (na macOS ARM64); ziarno x86-64 to ferdek0 przetłumaczony przez siebie.
+# Gdy nowy kod używa czegoś, czego stare ziarno nie zna: FERDEK0_STARY=<binarka pośrednia>.
+FERDEK0_STARY ?= $(F0)/z0
+ferdek0-ziarno:
 	@[ "$(F0_SYS)" = Darwin-arm64 ] || { echo "--- ferdek0-ziarno: tylko na macOS ARM64"; exit 1; }; mkdir -p $(F0) && \
-	$(FERDEK) ferdek0/ferdek0.ferdek -c ferdek0/ferdek0.ferdek -o $(F0)/f0 && \
+	{ [ -x $(F0)/z0 ] || { as -arch arm64 -o $(F0)/z0.o ferdek0/ziarno/ferdek0.s && ld -arch arm64 -lSystem -syslibroot "$$(xcrun --show-sdk-path)" -e _main -o $(F0)/z0 $(F0)/z0.o; }; } && \
+	$(FERDEK0_STARY) -c ferdek0/ferdek0.ferdek -o $(F0)/f0 && \
 	$(F0)/f0 -c ferdek0/ferdek0.ferdek -o $(F0)/f1 && $(F0)/f1 -c ferdek0/ferdek0.ferdek -o $(F0)/f2 && \
 	cmp $(F0)/f1.s $(F0)/f2.s && cp $(F0)/f2.s ferdek0/ziarno/ferdek0.s && \
 	$(F0)/f2 --x86-64-linux ferdek0/ferdek0.ferdek $(F0)/x86 && cp $(F0)/x86.s ferdek0/ziarno/ferdek0_x86_64.s && \
