@@ -178,6 +178,9 @@
   the seed in `kompilator/ziarno/`. Its binary is the whole `ferdek` command: run, `-c`, `--check`, `--fmt`,
   `test`, `nowy`, `--repl`, `--lsp`, `--debug` and `--dap`, without OCaml or a C compiler.
 - `BAJTY Z KANAPY` returns plain numbers (`DŁUGI`), not `BAJCIK` values.
+- A function name may be several words on one line (`ALE WIE PAN JA ZASADNICZO EDZIO GET`,
+  `W MORDĘ JEŻA EDZIO GET(url)`), so packages can name functions like the built-ins. A typo in a built-in
+  name of several words is reported as an unknown function with a hint.
 - BABKA moved out of the standard library into its own package, [babka](https://github.com/ferdek-lang/babka)
   (groups, cases, hooks, more assertions, a report of every failure); `ferdek nowy` lists it in `Cycufile`,
   `ferdek test -n fragment` runs only matching cases. Importing the old `BABKA` explains the move.

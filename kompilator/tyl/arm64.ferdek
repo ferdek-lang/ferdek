@@ -769,7 +769,8 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO nazwa, argumenty, linia
         I JA INFORMUJĘ ŻE WYCHODZĘ
     DO CHAŁUPY ALE JUŻ
     NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA CZY W SZAFCE(funkcje_programu, nazwa)
-        O KARWASZ TWARZ POWIEM PANU TAK "ferdek jeszcze nie zna funkcji {nazwa} ({plik_programu}, linia {linia})"
+        RYM CYM CYM literówka we wbudowanej nazwie z kilku słów (ILE MIEJSCA NA KANAPE) - podpowiedź jak przy błędzie składni
+        O KARWASZ TWARZ POWIEM PANU TAK "ferdek jeszcze nie zna funkcji {nazwa} ({plik_programu}, linia {linia})." BABKA DAWAJ RENTĘ W MORDĘ JEŻA literowka("W MORDĘ JEŻA " BABKA DAWAJ RENTĘ nazwa BABKA DAWAJ RENTĘ "(")
     DO CHAŁUPY ALE JUŻ
     CYCU PRZYNIEŚ NO f
     TO NIE SĄ TANIE RZECZY funkcje_programu[nazwa]

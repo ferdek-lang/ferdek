@@ -55,7 +55,7 @@ run_ferdek = @fail=0; for t in $(1); do \
 	done; [ $$fail -eq 0 ] || { echo "Padło testów: $$fail"; exit 1; }
 
 # Programy, które test-kompilator kompiluje do binarki i porównuje z tests/expected (bez linii "Piwo dla Pana")
-PROGRAMY_TESTOWE = \
+PROGRAMY_TESTOWE = tests/integration/features/nazwy_wielowyrazowe \
 	examples/advanced_features examples/arrays2d examples/bitwise examples/bubble_sort \
 	examples/classes examples/enums examples/fizzbuzz examples/framebuffer \
 	examples/function_pointers examples/hello examples/io examples/lodowka \

@@ -317,12 +317,26 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO e
     I JA INFORMUJĘ ŻE WYCHODZĘ e
 DO WIDZENIA PANU
 
+RYM CYM CYM Nazwa funkcji z kilku słów w jednej linii (EDZIO GET, babka sprawdza) - jedna nazwa ze spacjami;
+RYM CYM CYM tak pakiety mają nazwy w stylu wbudowanych, bez dopisywania słów do leksera
+ALE WIE PAN JA ZASADNICZO nazwa_funkcji
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    CYCU PRZYNIEŚ NO l
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA linia()
+    CYCU PRZYNIEŚ NO nazwa
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA oczekuj("IDENTIFIER")
+    CHLUŚNIEM BO UŚNIEM W MORDĘ JEŻA teraz() TO PANU SIĘ CHCE WTEDY KIEDY MNIE "IDENTIFIER" PIWO I TELEWIZOR W MORDĘ JEŻA linia() TO PANU SIĘ CHCE WTEDY KIEDY MNIE l
+        O KURDE MAM POMYSŁA nazwa A PROSZĘ BARDZO nazwa BABKA DAWAJ RENTĘ " " BABKA DAWAJ RENTĘ W MORDĘ JEŻA bierz()[1] NO I GITARA
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ nazwa
+DO WIDZENIA PANU
+
 RYM CYM CYM Wywołanie: W MORDĘ JEŻA nazwa(argumenty) albo bez nawiasów
 ALE WIE PAN JA ZASADNICZO wywolanie
 NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
     W MORDĘ JEŻA oczekuj("FUNC_CALL")
     CYCU PRZYNIEŚ NO nazwa
-    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA oczekuj("IDENTIFIER")
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA nazwa_funkcji()
     NO JAK NIE JAK TAK W MORDĘ JEŻA jesli("LPAREN")
         I JA INFORMUJĘ ŻE WYCHODZĘ ["FunctionCall", nazwa, W MORDĘ JEŻA lista_wyrazen("RPAREN")]
     DO CHAŁUPY ALE JUŻ
@@ -800,7 +814,7 @@ NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
     CYCU PRZYNIEŚ NO l
     TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA linia()
     CYCU PRZYNIEŚ NO nazwa
-    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA oczekuj("IDENTIFIER")
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA nazwa_funkcji()
     CYCU PRZYNIEŚ NO zwraca, typ_wyniku
     TO NIE SĄ TANIE RZECZY [GÓWNO PRAWDA, W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM]
     NO JAK NIE JAK TAK W MORDĘ JEŻA jesli("FUNC_RETURNS")
