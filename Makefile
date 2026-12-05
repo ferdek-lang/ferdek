@@ -231,9 +231,9 @@ test-input: build
 test-patterns: build
 	python3 scripts/test_patterns.py 300 2026 $(FERDEK)
 
-# ferdek cycu: zależności z lokalnego repozytorium gita (wersje, zamek, aktualizacja, import)
+# Import pakietu z .cycu/ (tam instaluje je cycu): pakiet/pakiet.ferdek i pakiet/moduł
 test-cycu: build
-	@sh tests/cycu/test_cycu.sh $(FERDEK)
+	@cd tests/cycu && $(FERDEK_ROOT)/$(FERDEK) main.ferdek | diff -u main.out - && echo "--- import z .cycu: OK"
 
 test-lsp: build
 	python3 scripts/test_lsp.py $(FERDEK)

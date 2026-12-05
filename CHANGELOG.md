@@ -178,8 +178,8 @@
   the seed in `ferdek0/ziarno/`. Its binary is the whole `ferdek` command: run, `-c`, `--check`, `--fmt`,
   `test`, `nowy`, `--repl`, `--lsp`, `--debug` and `--dap`, without OCaml or a C compiler.
 - `BAJTY Z KANAPY` returns plain numbers (`DŁUGI`), not `BAJCIK` values.
-- `ferdek cycu` installs dependencies listed in `Cycufile` from git repositories (default: the
-  `ferdek-lang` GitHub organization) into `.cycu/`, with exact commits pinned in `Cycufile.lock`.
+- Imports find packages installed by [Cycu](https://github.com/ferdek-lang/cycu), the package manager,
+  in `.cycu/` (`.cycu/name/name.ferdek`, or `name/module`) before the standard library.
 - Windows (`OKNO_OTWORZ`, `EKRAN_ODŚWIEŻ`, `ZDARZENIE_CZEKAJ`...) talk the X11 protocol over the local
   socket themselves - no libX11 needed, only a running X server (XQuartz on macOS).
 
