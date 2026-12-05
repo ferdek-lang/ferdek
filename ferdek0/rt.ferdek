@@ -3326,14 +3326,315 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO a
 DO WIDZENIA PANU
 
 RYM CYM CYM ============ okno (OKNO_OTWORZ, PIKSEL_MALUJ, ...) ============
-RYM CYM CYM ponytail: obraz tylko w pamięci (piksele, paleta), bez okna X11 na ekranie - BUFOR_RAMKI_POBIERZ widzi
-RYM CYM CYM narysowane piksele, ZDARZENIE_CZEKAJ nie ma zdarzeń. Prawdziwe okno: Xlib przez dlopen, gdy będzie trzeba.
+RYM CYM CYM Obraz w pamięci (rt_okno_stan: szerokość, wysokość, piksele - indeksy palety) i, gdy jest serwer X,
+RYM CYM CYM prawdziwe okno: protokół X11 wprost po gnieździe Unix (bez libX11). Piksel programu to kwadrat
+RYM CYM CYM rt_x_skala x rt_x_skala na ekranie, jak w dawnym graphics_x11.c.
+RYM CYM CYM ponytail: tylko gniazdo lokalne (bez TCP), serwer z 32 bitami na piksel (głębia 24, jak XQuartz i Xvfb).
 ALE WIE PAN JA ZASADNICZO rt_okno
 NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
     NO JAK NIE JAK TAK rt_okno_stan TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
         W MORDĘ JEŻA R_BLAD("Okno nie jest otwarte (OKNO_OTWORZ)")
     DO CHAŁUPY ALE JUŻ
     I JA INFORMUJĘ ŻE WYCHODZĘ rt_okno_stan
+DO WIDZENIA PANU
+
+RYM CYM CYM ---- bajty żądań X11 (little endian) ----
+ALE WIE PAN JA ZASADNICZO rt_x_16
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO l, v
+    AFERA JEST l W MORDĘ JEŻA POŁÓŻ NA WERSALCE(l, v WSZYSTKO MUSI BYĆ 255)
+    AFERA JEST l W MORDĘ JEŻA POŁÓŻ NA WERSALCE(l, (v MUSZĘ DO SRACZA 256) WSZYSTKO MUSI BYĆ 255)
+    I JA INFORMUJĘ ŻE WYCHODZĘ l
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO rt_x_32
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO l, v
+    AFERA JEST l W MORDĘ JEŻA rt_x_16(l, v WSZYSTKO MUSI BYĆ 65535)
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA rt_x_16(l, (v MUSZĘ DO SRACZA 65536) WSZYSTKO MUSI BYĆ 65535)
+DO WIDZENIA PANU
+
+RYM CYM CYM bajty tekstu dopełnione zerami do wielokrotności 4
+ALE WIE PAN JA ZASADNICZO rt_x_tekst
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO l, b
+    KRĘCI CEMENT BETONIARA c Z b
+        AFERA JEST l W MORDĘ JEŻA POŁÓŻ NA WERSALCE(l, c)
+    A ROBIĆ NI MA KOMU
+    CHLUŚNIEM BO UŚNIEM W MORDĘ JEŻA ILE NA WERSALCE(l) PROSZĘ MNIE NATYCHMIAST OPUŚCIĆ 4 PAN TU NIE MIESZKASZ 0
+        AFERA JEST l W MORDĘ JEŻA POŁÓŻ NA WERSALCE(l, 0)
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ l
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO rt_x_slowo
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO t, i
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA R_BAJT(t, i) BABKA DAWAJ RENTĘ 256 ROZDUPCĘ BANK W MORDĘ JEŻA R_BAJT(t, i BABKA DAWAJ RENTĘ 1) BABKA DAWAJ RENTĘ 65536 ROZDUPCĘ BANK (W MORDĘ JEŻA R_BAJT(t, i BABKA DAWAJ RENTĘ 2) BABKA DAWAJ RENTĘ 256 ROZDUPCĘ BANK W MORDĘ JEŻA R_BAJT(t, i BABKA DAWAJ RENTĘ 3))
+DO WIDZENIA PANU
+
+RYM CYM CYM Całe t (pierwsze n bajtów) do gniazda; reszta po częściowym zapisie od nowa
+ALE WIE PAN JA ZASADNICZO rt_x_pisz
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO fd, t, n
+    CHLUŚNIEM BO UŚNIEM n GRUBA ŚWINIA 0
+        CYCU PRZYNIEŚ NO k
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA R_C32("write", fd, t, n)
+        NO JAK NIE JAK TAK k ŁYSA PAŁA 1
+            W MORDĘ JEŻA R_BLAD("Serwer X zerwał połączenie")
+        DO CHAŁUPY ALE JUŻ
+        NO JAK NIE JAK TAK k ŁYSA PAŁA n
+            CYCU PRZYNIEŚ NO r
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA R_NOWY_TEKST(n PASZOŁ WON k)
+            W MORDĘ JEŻA R_KOPIUJ(r, 0, t, k, n PASZOŁ WON k)
+            O KURDE MAM POMYSŁA t A PROSZĘ BARDZO r NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+        ULEJ k Z n
+    A ROBIĆ NI MA KOMU
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO rt_x_wyslij
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO l
+    W MORDĘ JEŻA rt_x_pisz(rt_x[0], W MORDĘ JEŻA rt_bajty_tekst(l, W MORDĘ JEŻA ILE NA WERSALCE(l)), W MORDĘ JEŻA ILE NA WERSALCE(l))
+DO WIDZENIA PANU
+
+RYM CYM CYM Dokładnie n bajtów z gniazda (czeka)
+ALE WIE PAN JA ZASADNICZO rt_x_czytaj
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO fd, n
+    CYCU PRZYNIEŚ NO w, tmp, ma
+    TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA R_NOWY_TEKST(n), W MORDĘ JEŻA R_NOWY_TEKST(n), 0]
+    CHLUŚNIEM BO UŚNIEM ma ŁYSA PAŁA n
+        CYCU PRZYNIEŚ NO k
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA R_C32("read", fd, tmp, n PASZOŁ WON ma)
+        NO JAK NIE JAK TAK k ŁYSA PAŁA 1
+            W MORDĘ JEŻA R_BLAD("Serwer X zerwał połączenie")
+        DO CHAŁUPY ALE JUŻ
+        W MORDĘ JEŻA R_KOPIUJ(w, ma, tmp, 0, k)
+        DOLEJ k DO ma
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ w
+DO WIDZENIA PANU
+
+RYM CYM CYM DISPLAY -> [ścieżka gniazda, numer ekranu jako tekst] albo null (np. ekran po TCP)
+ALE WIE PAN JA ZASADNICZO rt_x_ekran
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    CYCU PRZYNIEŚ NO d
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA rt_sasiad("DISPLAY")
+    NO JAK NIE JAK TAK d TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO nr
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ZNAJDŹ NA KANAPIE(d, ":\\d+")
+    NO JAK NIE JAK TAK nr TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+    DO CHAŁUPY ALE JUŻ
+    O KURDE MAM POMYSŁA nr A PROSZĘ BARDZO W MORDĘ JEŻA ZAMIEŃ NA KANAPIE(nr, ":", "") NO I GITARA
+    RYM CYM CYM XQuartz: DISPLAY to sama ścieżka gniazda (/private/tmp/com.apple.launchd.../org.xquartz:0)
+    NO JAK NIE JAK TAK W MORDĘ JEŻA ZACZYNA SIĘ OD(d, "/")
+        I JA INFORMUJĘ ŻE WYCHODZĘ [d, nr]
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE (W MORDĘ JEŻA ZACZYNA SIĘ OD(d, ":") ALBO JUTRO U ADWOKATA W MORDĘ JEŻA ZACZYNA SIĘ OD(d, "unix:"))
+        I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ ["/tmp/.X11-unix/X" BABKA DAWAJ RENTĘ nr, nr]
+DO WIDZENIA PANU
+
+RYM CYM CYM Ciasteczko MIT-MAGIC-COOKIE-1 dla ekranu nr z ~/.Xauthority (albo $XAUTHORITY): bajty albo []
+RYM CYM CYM ponytail: bierze pierwszy wpis z tym numerem ekranu, nazwy komputera nie sprawdza
+ALE WIE PAN JA ZASADNICZO rt_x_ciasteczko
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO nr
+    CYCU PRZYNIEŚ NO f
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA rt_sasiad("XAUTHORITY")
+    NO JAK NIE JAK TAK f TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        O KURDE MAM POMYSŁA f A PROSZĘ BARDZO W MORDĘ JEŻA rt_sasiad("HOME") BABKA DAWAJ RENTĘ "/.Xauthority" NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA CZY KIBEL ZAJĘTY(f)
+        I JA INFORMUJĘ ŻE WYCHODZĘ []
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO h
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWORZ(f, "rb")
+    CYCU PRZYNIEŚ NO b
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA CZYTAJ(h, 1000000)
+    W MORDĘ JEŻA ZAMKNIJ(h)
+    CYCU PRZYNIEŚ NO i, n
+    TO NIE SĄ TANIE RZECZY [0, W MORDĘ JEŻA ILE NA WERSALCE(b)]
+    CHLUŚNIEM BO UŚNIEM i BABKA DAWAJ RENTĘ 4 ŁYSA PAŁA n
+        RYM CYM CYM rodzina (2), potem adres, numer, nazwa, dane - każde: długość (2, big endian) i bajty
+        DOLEJ 2 DO i
+        CYCU PRZYNIEŚ NO pola
+        TO NIE SĄ TANIE RZECZY []
+        KRĘCI CEMENT BETONIARA k OD 1 DO 4
+            NO JAK NIE JAK TAK i BABKA DAWAJ RENTĘ 2 GRUBA ŚWINIA n
+                I JA INFORMUJĘ ŻE WYCHODZĘ []
+            DO CHAŁUPY ALE JUŻ
+            CYCU PRZYNIEŚ NO dl
+            TO NIE SĄ TANIE RZECZY b[i] ROZDUPCĘ BANK 256 BABKA DAWAJ RENTĘ b[i BABKA DAWAJ RENTĘ 1]
+            DOLEJ 2 DO i
+            NO JAK NIE JAK TAK i BABKA DAWAJ RENTĘ dl GRUBA ŚWINIA n
+                I JA INFORMUJĘ ŻE WYCHODZĘ []
+            DO CHAŁUPY ALE JUŻ
+            AFERA JEST pola W MORDĘ JEŻA POŁÓŻ NA WERSALCE(pola, W MORDĘ JEŻA WYTNIJ Z WERSALKI(b, i, i BABKA DAWAJ RENTĘ dl))
+            DOLEJ dl DO i
+        A ROBIĆ NI MA KOMU
+        NO JAK NIE JAK TAK W MORDĘ JEŻA KANAPA Z BAJTÓW(pola[1]) TO PANU SIĘ CHCE WTEDY KIEDY MNIE nr PIWO I TELEWIZOR W MORDĘ JEŻA KANAPA Z BAJTÓW(pola[2]) TO PANU SIĘ CHCE WTEDY KIEDY MNIE "MIT-MAGIC-COOKIE-1"
+            I JA INFORMUJĘ ŻE WYCHODZĘ pola[3]
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ []
+DO WIDZENIA PANU
+
+RYM CYM CYM Połączenie z serwerem X i okno w*s x h*s. Wynik: rt_x = [gniazdo, okno, gc, keysymy, skala,
+RYM CYM CYM szerokość, wysokość, największe żądanie w bajtach, bufor obrazu] albo null (z komunikatem jak dawniej)
+ALE WIE PAN JA ZASADNICZO rt_x_otworz
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO w, h, tytul
+    CYCU PRZYNIEŚ NO e
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA rt_x_ekran()
+    CYCU PRZYNIEŚ NO fd
+    TO NIE SĄ TANIE RZECZY -1
+    NO JAK NIE JAK TAK e PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        O KURDE MAM POMYSŁA fd A PROSZĘ BARDZO W MORDĘ JEŻA R_C32("socket", 1, 1, 0) NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK fd JA JESTEM PONAD TO 0
+        RYM CYM CYM sockaddr_un: macOS [długość, rodzina, ścieżka...] (106), Linux [rodzina 2 bajty, ścieżka...] (110)
+        CYCU PRZYNIEŚ NO a, sciezka
+        TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA R_NOWY_TEKST(110), W MORDĘ JEŻA BAJTY Z KANAPY(e[0])]
+        KRĘCI CEMENT BETONIARA i OD 0 DO 109
+            W MORDĘ JEŻA R_USTAW_BAJT(a, i, 0)
+        A ROBIĆ NI MA KOMU
+        CYCU PRZYNIEŚ NO rozmiar
+        TO NIE SĄ TANIE RZECZY 110
+        NO JAK NIE JAK TAK W MORDĘ JEŻA rt_na_linuksie()
+            W MORDĘ JEŻA R_USTAW_BAJT(a, 0, 1)
+        A DUPA TAM
+            O KURDE MAM POMYSŁA rozmiar A PROSZĘ BARDZO 106 NO I GITARA
+            W MORDĘ JEŻA R_USTAW_BAJT(a, 0, 106)
+            W MORDĘ JEŻA R_USTAW_BAJT(a, 1, 1)
+        DO CHAŁUPY ALE JUŻ
+        KRĘCI CEMENT BETONIARA i, c Z sciezka
+            NO JAK NIE JAK TAK i ŁYSA PAŁA rozmiar PASZOŁ WON 3
+                W MORDĘ JEŻA R_USTAW_BAJT(a, i BABKA DAWAJ RENTĘ 2, c)
+            DO CHAŁUPY ALE JUŻ
+        A ROBIĆ NI MA KOMU
+        NO JAK NIE JAK TAK W MORDĘ JEŻA R_C32("connect", fd, a, rozmiar) PAN TU NIE MIESZKASZ 0
+            W MORDĘ JEŻA R_C32("close", fd)
+            O KURDE MAM POMYSŁA fd A PROSZĘ BARDZO -1 NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK fd ŁYSA PAŁA 0
+        W MORDĘ JEŻA R_C32("fflush", 0)
+        W MORDĘ JEŻA rt_stderr("Nie można otworzyć X11 display! Czy XQuartz działa?\n")
+        I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+    DO CHAŁUPY ALE JUŻ
+    RYM CYM CYM powitanie: 'l' (little endian), protokół 11.0, nazwa i dane autoryzacji
+    CYCU PRZYNIEŚ NO ciastko, nazwa, l
+    TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA rt_x_ciasteczko(e[1]), [], [108, 0]]
+    NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(ciastko) GRUBA ŚWINIA 0
+        O KURDE MAM POMYSŁA nazwa A PROSZĘ BARDZO W MORDĘ JEŻA BAJTY Z KANAPY("MIT-MAGIC-COOKIE-1") NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    AFERA JEST l W MORDĘ JEŻA rt_x_16(l, 11)
+    AFERA JEST l W MORDĘ JEŻA rt_x_16(l, 0)
+    AFERA JEST l W MORDĘ JEŻA rt_x_16(l, W MORDĘ JEŻA ILE NA WERSALCE(nazwa))
+    AFERA JEST l W MORDĘ JEŻA rt_x_16(l, W MORDĘ JEŻA ILE NA WERSALCE(ciastko))
+    AFERA JEST l W MORDĘ JEŻA rt_x_16(l, 0)
+    AFERA JEST l W MORDĘ JEŻA rt_x_tekst(l, nazwa)
+    AFERA JEST l W MORDĘ JEŻA rt_x_tekst(l, ciastko)
+    O KURDE MAM POMYSŁA rt_x A PROSZĘ BARDZO [fd] NO I GITARA
+    W MORDĘ JEŻA rt_x_wyslij(l)
+    CYCU PRZYNIEŚ NO g
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA rt_x_czytaj(fd, 8)
+    CYCU PRZYNIEŚ NO r
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA rt_x_czytaj(fd, (W MORDĘ JEŻA R_BAJT(g, 6) BABKA DAWAJ RENTĘ 256 ROZDUPCĘ BANK W MORDĘ JEŻA R_BAJT(g, 7)) ROZDUPCĘ BANK 4)
+    NO JAK NIE JAK TAK W MORDĘ JEŻA R_BAJT(g, 0) PAN TU NIE MIESZKASZ 1
+        W MORDĘ JEŻA R_C32("close", fd)
+        O KURDE MAM POMYSŁA rt_x A PROSZĘ BARDZO W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM NO I GITARA
+        W MORDĘ JEŻA R_C32("fflush", 0)
+        W MORDĘ JEŻA rt_stderr("Serwer X nie wpuścił (autoryzacja)\n")
+        I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+    DO CHAŁUPY ALE JUŻ
+    RYM CYM CYM odpowiedź bez 8 bajtów nagłówka: baza identyfikatorów @4, długość nazwy dostawcy @16,
+    RYM CYM CYM największe żądanie @18, liczba formatów @21, keycody @26/27, nazwa @32; potem formaty i pierwszy ekran
+    CYCU PRZYNIEŚ NO baza, dl_dostawcy, max_zad, formaty, kmin, kmax
+    TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA rt_x_slowo(r, 4), W MORDĘ JEŻA R_BAJT(r, 16) BABKA DAWAJ RENTĘ 256 ROZDUPCĘ BANK W MORDĘ JEŻA R_BAJT(r, 17), W MORDĘ JEŻA R_BAJT(r, 18) BABKA DAWAJ RENTĘ 256 ROZDUPCĘ BANK W MORDĘ JEŻA R_BAJT(r, 19), W MORDĘ JEŻA R_BAJT(r, 21), W MORDĘ JEŻA R_BAJT(r, 26), W MORDĘ JEŻA R_BAJT(r, 27)]
+    CYCU PRZYNIEŚ NO ekr
+    TO NIE SĄ TANIE RZECZY 32 BABKA DAWAJ RENTĘ (dl_dostawcy BABKA DAWAJ RENTĘ 3) MUSZĘ DO SRACZA 4 ROZDUPCĘ BANK 4 BABKA DAWAJ RENTĘ formaty ROZDUPCĘ BANK 8
+    CYCU PRZYNIEŚ NO korzen, czarny
+    TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA rt_x_slowo(r, ekr), W MORDĘ JEŻA rt_x_slowo(r, ekr BABKA DAWAJ RENTĘ 12)]
+    CYCU PRZYNIEŚ NO s, okno, gc
+    TO NIE SĄ TANIE RZECZY [rt_x_skala, baza COKOLWIEK MOŻE BYĆ 1, baza COKOLWIEK MOŻE BYĆ 2]
+    RYM CYM CYM CreateWindow: tło czarne, zdarzenia: klawisze, przycisk myszy, odsłonięcie
+    O KURDE MAM POMYSŁA l A PROSZĘ BARDZO [1, 0] NO I GITARA
+    AFERA JEST l W MORDĘ JEŻA rt_x_16(l, 10)
+    AFERA JEST l W MORDĘ JEŻA rt_x_32(l, okno)
+    AFERA JEST l W MORDĘ JEŻA rt_x_32(l, korzen)
+    AFERA JEST l W MORDĘ JEŻA rt_x_32(l, 0)
+    AFERA JEST l W MORDĘ JEŻA rt_x_16(l, w ROZDUPCĘ BANK s)
+    AFERA JEST l W MORDĘ JEŻA rt_x_16(l, h ROZDUPCĘ BANK s)
+    AFERA JEST l W MORDĘ JEŻA rt_x_16(l, 0)
+    AFERA JEST l W MORDĘ JEŻA rt_x_16(l, 1)
+    AFERA JEST l W MORDĘ JEŻA rt_x_32(l, 0)
+    AFERA JEST l W MORDĘ JEŻA rt_x_32(l, 2 COKOLWIEK MOŻE BYĆ 2048)
+    AFERA JEST l W MORDĘ JEŻA rt_x_32(l, czarny)
+    AFERA JEST l W MORDĘ JEŻA rt_x_32(l, 1 COKOLWIEK MOŻE BYĆ 2 COKOLWIEK MOŻE BYĆ 4 COKOLWIEK MOŻE BYĆ 32768)
+    RYM CYM CYM ChangeProperty WM_NAME (39) typu STRING (31): tytuł okna
+    CYCU PRZYNIEŚ NO tb
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA BAJTY Z KANAPY("" BABKA DAWAJ RENTĘ tytul)
+    AFERA JEST l W MORDĘ JEŻA POŁÓŻ NA WERSALCE(l, 18)
+    AFERA JEST l W MORDĘ JEŻA POŁÓŻ NA WERSALCE(l, 0)
+    AFERA JEST l W MORDĘ JEŻA rt_x_16(l, 6 BABKA DAWAJ RENTĘ (W MORDĘ JEŻA ILE NA WERSALCE(tb) BABKA DAWAJ RENTĘ 3) MUSZĘ DO SRACZA 4)
+    AFERA JEST l W MORDĘ JEŻA rt_x_32(l, okno)
+    AFERA JEST l W MORDĘ JEŻA rt_x_32(l, 39)
+    AFERA JEST l W MORDĘ JEŻA rt_x_32(l, 31)
+    AFERA JEST l W MORDĘ JEŻA rt_x_32(l, 8)
+    AFERA JEST l W MORDĘ JEŻA rt_x_32(l, W MORDĘ JEŻA ILE NA WERSALCE(tb))
+    AFERA JEST l W MORDĘ JEŻA rt_x_tekst(l, tb)
+    RYM CYM CYM CreateGC, MapWindow, GetKeyboardMapping
+    AFERA JEST l W MORDĘ JEŻA POŁÓŻ NA WERSALCE(l, 55)
+    AFERA JEST l W MORDĘ JEŻA POŁÓŻ NA WERSALCE(l, 0)
+    AFERA JEST l W MORDĘ JEŻA rt_x_16(l, 4)
+    AFERA JEST l W MORDĘ JEŻA rt_x_32(l, gc)
+    AFERA JEST l W MORDĘ JEŻA rt_x_32(l, okno)
+    AFERA JEST l W MORDĘ JEŻA rt_x_32(l, 0)
+    AFERA JEST l W MORDĘ JEŻA POŁÓŻ NA WERSALCE(l, 8)
+    AFERA JEST l W MORDĘ JEŻA POŁÓŻ NA WERSALCE(l, 0)
+    AFERA JEST l W MORDĘ JEŻA rt_x_16(l, 2)
+    AFERA JEST l W MORDĘ JEŻA rt_x_32(l, okno)
+    CYCU PRZYNIEŚ NO ile
+    TO NIE SĄ TANIE RZECZY kmax PASZOŁ WON kmin BABKA DAWAJ RENTĘ 1
+    AFERA JEST l W MORDĘ JEŻA POŁÓŻ NA WERSALCE(l, 101)
+    AFERA JEST l W MORDĘ JEŻA POŁÓŻ NA WERSALCE(l, 0)
+    AFERA JEST l W MORDĘ JEŻA rt_x_16(l, 2)
+    AFERA JEST l W MORDĘ JEŻA POŁÓŻ NA WERSALCE(l, kmin)
+    AFERA JEST l W MORDĘ JEŻA POŁÓŻ NA WERSALCE(l, ile)
+    AFERA JEST l W MORDĘ JEŻA rt_x_16(l, 0)
+    W MORDĘ JEŻA rt_x_wyslij(l)
+    RYM CYM CYM odpowiedź na GetKeyboardMapping (zdarzenia przed nią pomijamy - okno dopiero się pokazuje)
+    CYCU PRZYNIEŚ NO o
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA rt_x_czytaj(fd, 32)
+    CHLUŚNIEM BO UŚNIEM W MORDĘ JEŻA R_BAJT(o, 0) PAN TU NIE MIESZKASZ 1
+        O KURDE MAM POMYSŁA o A PROSZĘ BARDZO W MORDĘ JEŻA rt_x_czytaj(fd, 32) NO I GITARA
+    A ROBIĆ NI MA KOMU
+    CYCU PRZYNIEŚ NO na_kod
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA R_BAJT(o, 1)
+    CYCU PRZYNIEŚ NO m
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA rt_x_czytaj(fd, W MORDĘ JEŻA rt_x_slowo(o, 4) ROZDUPCĘ BANK 4)
+    CYCU PRZYNIEŚ NO klawisze
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA R_NOWY(2, 256)
+    KRĘCI CEMENT BETONIARA k OD 0 DO 255
+        O KURDE MAM POMYSŁA klawisze[k] A PROSZĘ BARDZO 0 NO I GITARA
+    A ROBIĆ NI MA KOMU
+    KRĘCI CEMENT BETONIARA k OD 0 DO ile PASZOŁ WON 1
+        O KURDE MAM POMYSŁA klawisze[kmin BABKA DAWAJ RENTĘ k] A PROSZĘ BARDZO W MORDĘ JEŻA rt_x_slowo(m, k ROZDUPCĘ BANK na_kod ROZDUPCĘ BANK 4) NO I GITARA
+    A ROBIĆ NI MA KOMU
+    O KURDE MAM POMYSŁA rt_x A PROSZĘ BARDZO [fd, okno, gc, klawisze, s, w, h, max_zad ROZDUPCĘ BANK 4, W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM] NO I GITARA
+    I JA INFORMUJĘ ŻE WYCHODZĘ rt_x
+DO WIDZENIA PANU
+
+RYM CYM CYM Na stderr (bez formatowania)
+ALE WIE PAN JA ZASADNICZO rt_stderr
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO t
+    W MORDĘ JEŻA R_C32("write", 2, t, W MORDĘ JEŻA R_DLUGOSC_BAJTOW(t))
 DO WIDZENIA PANU
 
 ALE WIE PAN JA ZASADNICZO rt_okno_otworz
@@ -3350,11 +3651,30 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO w, h, tytul
         O KURDE MAM POMYSŁA px[i] A PROSZĘ BARDZO 0 NO I GITARA
     A ROBIĆ NI MA KOMU
     O KURDE MAM POMYSŁA rt_okno_stan A PROSZĘ BARDZO [a, b, px] NO I GITARA
+    RYM CYM CYM domyślna paleta: odcienie szarości (jak dawniej), [r, g, b] na kolor
+    O KURDE MAM POMYSŁA rt_x_paleta A PROSZĘ BARDZO W MORDĘ JEŻA R_NOWY(2, 256) NO I GITARA
+    KRĘCI CEMENT BETONIARA i OD 0 DO 255
+        O KURDE MAM POMYSŁA rt_x_paleta[i] A PROSZĘ BARDZO [i, i, i] NO I GITARA
+    A ROBIĆ NI MA KOMU
+    NO JAK NIE JAK TAK rt_x_skala TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        O KURDE MAM POMYSŁA rt_x_skala A PROSZĘ BARDZO 4 NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK W MORDĘ JEŻA rt_x_otworz(a, b, tytul) TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        I JA INFORMUJĘ ŻE WYCHODZĘ 0
+    DO CHAŁUPY ALE JUŻ
+    PANIE SENSACJA REWELACJA "X11 window opened: " BABKA DAWAJ RENTĘ a BABKA DAWAJ RENTĘ "x" BABKA DAWAJ RENTĘ b BABKA DAWAJ RENTĘ " '" BABKA DAWAJ RENTĘ tytul BABKA DAWAJ RENTĘ "'"
     I JA INFORMUJĘ ŻE WYCHODZĘ 1
 DO WIDZENIA PANU
 
 ALE WIE PAN JA ZASADNICZO rt_okno_zamknij
 NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    NO JAK NIE JAK TAK rt_x PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        RYM CYM CYM DestroyWindow, potem rozłączenie
+        W MORDĘ JEŻA rt_x_wyslij(W MORDĘ JEŻA rt_x_32([4, 0, 2, 0], rt_x[1]))
+        W MORDĘ JEŻA R_C32("close", rt_x[0])
+        O KURDE MAM POMYSŁA rt_x A PROSZĘ BARDZO W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM NO I GITARA
+        PANIE SENSACJA REWELACJA "X11 window closed"
+    DO CHAŁUPY ALE JUŻ
     O KURDE MAM POMYSŁA rt_okno_stan A PROSZĘ BARDZO W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM NO I GITARA
     I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
 DO WIDZENIA PANU
@@ -3364,6 +3684,11 @@ NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
 NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO p
     NO JAK NIE JAK TAK W MORDĘ JEŻA R_RODZAJ(p) PAN TU NIE MIESZKASZ 2 ALBO JUTRO U ADWOKATA W MORDĘ JEŻA ILE NA WERSALCE(p) PAN TU NIE MIESZKASZ 768
         W MORDĘ JEŻA R_BLAD("PALETA_USTAW: paleta musi mieć 768 bajtów (256 kolorów RGB)")
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK rt_x_paleta PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        KRĘCI CEMENT BETONIARA i OD 0 DO 255
+            O KURDE MAM POMYSŁA rt_x_paleta[i] A PROSZĘ BARDZO [W MORDĘ JEŻA rt_calkowita(p[i ROZDUPCĘ BANK 3]) WSZYSTKO MUSI BYĆ 255, W MORDĘ JEŻA rt_calkowita(p[i ROZDUPCĘ BANK 3 BABKA DAWAJ RENTĘ 1]) WSZYSTKO MUSI BYĆ 255, W MORDĘ JEŻA rt_calkowita(p[i ROZDUPCĘ BANK 3 BABKA DAWAJ RENTĘ 2]) WSZYSTKO MUSI BYĆ 255] NO I GITARA
+        A ROBIĆ NI MA KOMU
     DO CHAŁUPY ALE JUŻ
     I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
 DO WIDZENIA PANU
@@ -3379,9 +3704,76 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO x, y, c
     I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
 DO WIDZENIA PANU
 
+RYM CYM CYM Obraz na ekran: PutImage (ZPixmap, 32 bity na piksel BGRX) paskami wierszy, żeby każde żądanie
+RYM CYM CYM zmieściło się w limicie serwera. Wiersz ekranu budowany raz, potem kopiowany s-1 razy.
 ALE WIE PAN JA ZASADNICZO rt_ekran_odswiez
 NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
-    W MORDĘ JEŻA rt_okno()
+    CYCU PRZYNIEŚ NO o
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA rt_okno()
+    NO JAK NIE JAK TAK rt_x TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO w, h, s, px, pal
+    TO NIE SĄ TANIE RZECZY [o[0], o[1], rt_x[4], o[2], rt_x_paleta]
+    CYCU PRZYNIEŚ NO wiersz
+    TO NIE SĄ TANIE RZECZY w ROZDUPCĘ BANK s ROZDUPCĘ BANK 4
+    CYCU PRZYNIEŚ NO na_pasek
+    TO NIE SĄ TANIE RZECZY (rt_x[7] PASZOŁ WON 24) MUSZĘ DO SRACZA (wiersz ROZDUPCĘ BANK s)
+    NO JAK NIE JAK TAK na_pasek ŁYSA PAŁA 1
+        O KURDE MAM POMYSŁA na_pasek A PROSZĘ BARDZO 1 NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK na_pasek GRUBA ŚWINIA h
+        O KURDE MAM POMYSŁA na_pasek A PROSZĘ BARDZO h NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK rt_x[8] TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        O KURDE MAM POMYSŁA rt_x[8] A PROSZĘ BARDZO W MORDĘ JEŻA R_NOWY_TEKST(24 BABKA DAWAJ RENTĘ na_pasek ROZDUPCĘ BANK s ROZDUPCĘ BANK wiersz) NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO buf, y0
+    TO NIE SĄ TANIE RZECZY [rt_x[8], 0]
+    CHLUŚNIEM BO UŚNIEM y0 ŁYSA PAŁA h
+        CYCU PRZYNIEŚ NO n
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA NAJMNIEJSZY NA WERSALCE([na_pasek, h PASZOŁ WON y0])
+        CYCU PRZYNIEŚ NO dane
+        TO NIE SĄ TANIE RZECZY n ROZDUPCĘ BANK s ROZDUPCĘ BANK wiersz
+        CYCU PRZYNIEŚ NO nag
+        TO NIE SĄ TANIE RZECZY [72, 2]
+        AFERA JEST nag W MORDĘ JEŻA rt_x_16(nag, 6 BABKA DAWAJ RENTĘ dane MUSZĘ DO SRACZA 4)
+        AFERA JEST nag W MORDĘ JEŻA rt_x_32(nag, rt_x[1])
+        AFERA JEST nag W MORDĘ JEŻA rt_x_32(nag, rt_x[2])
+        AFERA JEST nag W MORDĘ JEŻA rt_x_16(nag, w ROZDUPCĘ BANK s)
+        AFERA JEST nag W MORDĘ JEŻA rt_x_16(nag, n ROZDUPCĘ BANK s)
+        AFERA JEST nag W MORDĘ JEŻA rt_x_16(nag, 0)
+        AFERA JEST nag W MORDĘ JEŻA rt_x_16(nag, y0 ROZDUPCĘ BANK s)
+        AFERA JEST nag W MORDĘ JEŻA POŁÓŻ NA WERSALCE(nag, 0)
+        AFERA JEST nag W MORDĘ JEŻA POŁÓŻ NA WERSALCE(nag, 24)
+        AFERA JEST nag W MORDĘ JEŻA rt_x_16(nag, 0)
+        KRĘCI CEMENT BETONIARA i, v Z nag
+            W MORDĘ JEŻA R_USTAW_BAJT(buf, i, v)
+        A ROBIĆ NI MA KOMU
+        CYCU PRZYNIEŚ NO p
+        TO NIE SĄ TANIE RZECZY 24
+        KRĘCI CEMENT BETONIARA y OD y0 DO y0 BABKA DAWAJ RENTĘ n PASZOŁ WON 1
+            CYCU PRZYNIEŚ NO start, z
+            TO NIE SĄ TANIE RZECZY [p, y ROZDUPCĘ BANK w]
+            KRĘCI CEMENT BETONIARA x OD 0 DO w PASZOŁ WON 1
+                CYCU PRZYNIEŚ NO k
+                TO NIE SĄ TANIE RZECZY pal[px[z BABKA DAWAJ RENTĘ x]]
+                KRĘCI CEMENT BETONIARA j OD 1 DO s
+                    W MORDĘ JEŻA R_USTAW_BAJT(buf, p, k[2])
+                    W MORDĘ JEŻA R_USTAW_BAJT(buf, p BABKA DAWAJ RENTĘ 1, k[1])
+                    W MORDĘ JEŻA R_USTAW_BAJT(buf, p BABKA DAWAJ RENTĘ 2, k[0])
+                    W MORDĘ JEŻA R_USTAW_BAJT(buf, p BABKA DAWAJ RENTĘ 3, 0)
+                    DOLEJ 4 DO p
+                A ROBIĆ NI MA KOMU
+            A ROBIĆ NI MA KOMU
+            KRĘCI CEMENT BETONIARA j OD 2 DO s
+                W MORDĘ JEŻA R_KOPIUJ(buf, p, buf, start, wiersz)
+                DOLEJ wiersz DO p
+            A ROBIĆ NI MA KOMU
+        A ROBIĆ NI MA KOMU
+        W MORDĘ JEŻA rt_x_pisz(rt_x[0], buf, p)
+        DOLEJ n DO y0
+    A ROBIĆ NI MA KOMU
     I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
 DO WIDZENIA PANU
 
@@ -3407,9 +3799,39 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO x, y
     I JA INFORMUJĘ ŻE WYCHODZĘ 0
 DO WIDZENIA PANU
 
+RYM CYM CYM [rodzaj, klawisz, x, y]: 1 wciśnięty, 2 puszczony (keysym), 3 przycisk myszy (x, y w pikselach
+RYM CYM CYM programu); [0, 0, 0, 0] gdy nic nie czeka. Nie blokuje: recv z MSG_DONTWAIT.
 ALE WIE PAN JA ZASADNICZO rt_zdarzenie
 NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
-    I JA INFORMUJĘ ŻE WYCHODZĘ [0, 0, 0, 0]
+    NO JAK NIE JAK TAK rt_x TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        I JA INFORMUJĘ ŻE WYCHODZĘ [0, 0, 0, 0]
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO fd, flaga
+    TO NIE SĄ TANIE RZECZY [rt_x[0], NO JAK NIE JAK TAK W MORDĘ JEŻA rt_na_linuksie() A PROSZĘ BARDZO 64 A DUPA TAM 128]
+    CHLUŚNIEM BO UŚNIEM A ŻEBYŚ PAN WIEDZIAŁ
+        CYCU PRZYNIEŚ NO e
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA R_NOWY_TEKST(32)
+        CYCU PRZYNIEŚ NO k
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA R_C32("recv", fd, e, 32, flaga)
+        NO JAK NIE JAK TAK k ŁYSA PAŁA 1
+            I JA INFORMUJĘ ŻE WYCHODZĘ [0, 0, 0, 0]
+        DO CHAŁUPY ALE JUŻ
+        NO JAK NIE JAK TAK k ŁYSA PAŁA 32
+            W MORDĘ JEŻA R_KOPIUJ(e, k, W MORDĘ JEŻA rt_x_czytaj(fd, 32 PASZOŁ WON k), 0, 32 PASZOŁ WON k)
+        DO CHAŁUPY ALE JUŻ
+        CYCU PRZYNIEŚ NO typ, szczegol
+        TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA R_BAJT(e, 0) WSZYSTKO MUSI BYĆ 127, W MORDĘ JEŻA R_BAJT(e, 1)]
+        NO JAK NIE JAK TAK typ TO PANU SIĘ CHCE WTEDY KIEDY MNIE 1
+            RYM CYM CYM odpowiedź z dodatkowymi danymi - pomijamy
+            W MORDĘ JEŻA rt_x_czytaj(fd, W MORDĘ JEŻA rt_x_slowo(e, 4) ROZDUPCĘ BANK 4)
+        AAA TO ZMIENIA POSTAĆ RZECZY typ TO PANU SIĘ CHCE WTEDY KIEDY MNIE 2 ALBO JUTRO U ADWOKATA typ TO PANU SIĘ CHCE WTEDY KIEDY MNIE 3
+            I JA INFORMUJĘ ŻE WYCHODZĘ [typ PASZOŁ WON 1, rt_x[3][szczegol], 0, 0]
+        AAA TO ZMIENIA POSTAĆ RZECZY typ TO PANU SIĘ CHCE WTEDY KIEDY MNIE 4
+            CYCU PRZYNIEŚ NO s
+            TO NIE SĄ TANIE RZECZY rt_x[4]
+            I JA INFORMUJĘ ŻE WYCHODZĘ [3, szczegol, (W MORDĘ JEŻA R_BAJT(e, 24) BABKA DAWAJ RENTĘ 256 ROZDUPCĘ BANK W MORDĘ JEŻA R_BAJT(e, 25)) MUSZĘ DO SRACZA s, (W MORDĘ JEŻA R_BAJT(e, 26) BABKA DAWAJ RENTĘ 256 ROZDUPCĘ BANK W MORDĘ JEŻA R_BAJT(e, 27)) MUSZĘ DO SRACZA s]
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
 DO WIDZENIA PANU
 
 RYM CYM CYM ============ gniazdka UDP (GNIAZDKO_*) przez libc; stałe i sockaddr różne na macOS i Linuksie ============

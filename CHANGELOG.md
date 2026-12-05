@@ -178,6 +178,8 @@
   the seed in `ferdek0/ziarno/`. Its binary is the whole `ferdek` command: run, `-c`, `--check`, `--fmt`,
   `test`, `nowy`, `--repl`, `--lsp`, `--debug` and `--dap`, without OCaml or a C compiler.
 - `BAJTY Z KANAPY` returns plain numbers (`DŁUGI`), not `BAJCIK` values.
+- Windows (`OKNO_OTWORZ`, `EKRAN_ODŚWIEŻ`, `ZDARZENIE_CZEKAJ`...) talk the X11 protocol over the local
+  socket themselves - no libX11 needed, only a running X server (XQuartz on macOS).
 
 ### Compiler to C
 - Fix: with the garbage collector, a compiled program could lose a live array or map and stop with

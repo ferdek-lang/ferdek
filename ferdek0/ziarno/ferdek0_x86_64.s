@@ -668439,13 +668439,3096 @@ L24068:
     add rsp, 16
     jmp qword ptr [rip+Rx30]
 .p2align 2
-_f_rt_okno_otworz:
+_f_rt_x_16:
     add rsp, -16
     mov qword ptr [rsp], rbp
     mov rcx, qword ptr [rip+Rx30]
     mov qword ptr [rsp+8], rcx
     mov rbp, rsp
-    sub rsp, 368
+    sub rsp, 304
+    mov rcx, 0
+    mov qword ptr [rbp+-8], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-16], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-24], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-32], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-40], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-48], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-56], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-64], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-72], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-80], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-88], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-96], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-104], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-112], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-120], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-128], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-136], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-144], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-152], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-160], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-168], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-176], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-184], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-192], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-200], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-208], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-216], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-224], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-232], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-240], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-248], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-256], rcx
+    mov rsi, rbp
+    sub rsi, 264
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 272
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 280
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 288
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov qword ptr [rbp+-8], rax
+    mov qword ptr [rbp+-16], rbx
+    mov rcx, qword ptr [rip+Rx8]
+    mov qword ptr [rbp+-24], rcx
+    mov qword ptr [rbp+-32], r8
+    mov rsi, qword ptr [rbp+-8]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-16]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 511
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jc L24071
+    lea rsi, [rip+Ltekst1076]
+    mov r12, rsi
+    lea rcx, [rip+.Lx26911]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_bity
+.Lx26911:
+    jmp L24072
+L24071:
+    mov rsi, rax
+    and rsi, rbx
+    mov rax, rsi
+L24072:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx26912]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_poloz
+.Lx26912:
+    mov qword ptr [rbp+-8], rax
+    mov rsi, qword ptr [rbp+-8]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-16]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 513
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24073
+    cmp rbx, 1
+    jne L24075
+    lea rsi, [rip+Ltekst1931]
+    mov rax, rsi
+    lea rcx, [rip+.Lx26913]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_blad_tu
+.Lx26913:
+L24075:
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sar rsi, 1
+    mov r9, rsi
+    mov qword ptr [rip+Rtmp], rax
+    mov rsi, r9
+    mov rax, r8
+    cqo
+    idiv rsi
+    mov rsi, rax
+    mov rax, qword ptr [rip+Rtmp]
+    mov r10, rsi
+    mov rsi, r10
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    or rsi, 1
+    mov rax, rsi
+    jmp L24074
+L24073:
+    mov rsi, 3
+    mov r12, rsi
+    lea rcx, [rip+.Lx26914]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx26914:
+L24074:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 511
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jc L24076
+    lea rsi, [rip+Ltekst1076]
+    mov r12, rsi
+    lea rcx, [rip+.Lx26915]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_bity
+.Lx26915:
+    jmp L24077
+L24076:
+    mov rsi, rax
+    and rsi, rbx
+    mov rax, rsi
+L24077:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx26916]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_poloz
+.Lx26916:
+    mov qword ptr [rbp+-8], rax
+    mov rsi, qword ptr [rbp+-8]
+    mov rax, rsi
+    mov rsp, rbp
+    mov rsi, qword ptr [rsp+0]
+    mov rbp, rsi
+    mov rsi, qword ptr [rsp+0+8]
+    mov qword ptr [rip+Rx30], rsi
+    add rsp, 16
+    jmp qword ptr [rip+Rx30]
+    mov rsi, 0
+    mov rax, rsi
+    mov rsp, rbp
+    mov rsi, qword ptr [rsp+0]
+    mov rbp, rsi
+    mov rsi, qword ptr [rsp+0+8]
+    mov qword ptr [rip+Rx30], rsi
+    add rsp, 16
+    jmp qword ptr [rip+Rx30]
+.p2align 2
+_f_rt_x_32:
+    add rsp, -16
+    mov qword ptr [rsp], rbp
+    mov rcx, qword ptr [rip+Rx30]
+    mov qword ptr [rsp+8], rcx
+    mov rbp, rsp
+    sub rsp, 304
+    mov rcx, 0
+    mov qword ptr [rbp+-8], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-16], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-24], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-32], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-40], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-48], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-56], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-64], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-72], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-80], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-88], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-96], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-104], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-112], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-120], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-128], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-136], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-144], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-152], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-160], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-168], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-176], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-184], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-192], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-200], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-208], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-216], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-224], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-232], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-240], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-248], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-256], rcx
+    mov rsi, rbp
+    sub rsi, 264
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 272
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 280
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 288
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov qword ptr [rbp+-8], rax
+    mov qword ptr [rbp+-16], rbx
+    mov rcx, qword ptr [rip+Rx8]
+    mov qword ptr [rbp+-24], rcx
+    mov qword ptr [rbp+-32], r8
+    mov rsi, qword ptr [rbp+-8]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-16]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 65535
+    mov rax, rsi
+    mov rsi, rax
+    mov rcx, 1
+    shl rcx, 16
+    mov rdi, 65535
+    shl rdi, 16
+    not rdi
+    and rsi, rdi
+    or rsi, rcx
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jc L24078
+    lea rsi, [rip+Ltekst1076]
+    mov r12, rsi
+    lea rcx, [rip+.Lx26917]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_bity
+.Lx26917:
+    jmp L24079
+L24078:
+    mov rsi, rax
+    and rsi, rbx
+    mov rax, rsi
+L24079:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx26918]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_16
+.Lx26918:
+    mov qword ptr [rbp+-8], rax
+    mov rsi, qword ptr [rbp+-8]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-16]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    mov rcx, 2
+    shl rcx, 16
+    mov rdi, 65535
+    shl rdi, 16
+    not rdi
+    and rsi, rdi
+    or rsi, rcx
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24080
+    cmp rbx, 1
+    jne L24082
+    lea rsi, [rip+Ltekst1931]
+    mov rax, rsi
+    lea rcx, [rip+.Lx26919]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_blad_tu
+.Lx26919:
+L24082:
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sar rsi, 1
+    mov r9, rsi
+    mov qword ptr [rip+Rtmp], rax
+    mov rsi, r9
+    mov rax, r8
+    cqo
+    idiv rsi
+    mov rsi, rax
+    mov rax, qword ptr [rip+Rtmp]
+    mov r10, rsi
+    mov rsi, r10
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    or rsi, 1
+    mov rax, rsi
+    jmp L24081
+L24080:
+    mov rsi, 3
+    mov r12, rsi
+    lea rcx, [rip+.Lx26920]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx26920:
+L24081:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 65535
+    mov rax, rsi
+    mov rsi, rax
+    mov rcx, 1
+    shl rcx, 16
+    mov rdi, 65535
+    shl rdi, 16
+    not rdi
+    and rsi, rdi
+    or rsi, rcx
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jc L24083
+    lea rsi, [rip+Ltekst1076]
+    mov r12, rsi
+    lea rcx, [rip+.Lx26921]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_bity
+.Lx26921:
+    jmp L24084
+L24083:
+    mov rsi, rax
+    and rsi, rbx
+    mov rax, rsi
+L24084:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx26922]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_16
+.Lx26922:
+    mov rsp, rbp
+    mov rsi, qword ptr [rsp+0]
+    mov rbp, rsi
+    mov rsi, qword ptr [rsp+0+8]
+    mov qword ptr [rip+Rx30], rsi
+    add rsp, 16
+    jmp qword ptr [rip+Rx30]
+    mov rsi, 0
+    mov rax, rsi
+    mov rsp, rbp
+    mov rsi, qword ptr [rsp+0]
+    mov rbp, rsi
+    mov rsi, qword ptr [rsp+0+8]
+    mov qword ptr [rip+Rx30], rsi
+    add rsp, 16
+    jmp qword ptr [rip+Rx30]
+.p2align 2
+_f_rt_x_tekst:
+    add rsp, -16
+    mov qword ptr [rsp], rbp
+    mov rcx, qword ptr [rip+Rx30]
+    mov qword ptr [rsp+8], rcx
+    mov rbp, rsp
+    sub rsp, 336
+    mov rcx, 0
+    mov qword ptr [rbp+-8], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-16], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-24], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-32], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-40], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-48], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-56], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-64], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-72], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-80], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-88], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-96], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-104], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-112], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-120], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-128], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-136], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-144], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-152], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-160], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-168], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-176], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-184], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-192], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-200], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-208], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-216], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-224], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-232], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-240], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-248], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-256], rcx
+    mov rsi, rbp
+    sub rsi, 264
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 272
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 280
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 288
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 296
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 304
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 312
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov qword ptr [rbp+-8], rax
+    mov qword ptr [rbp+-16], rbx
+    mov rcx, qword ptr [rip+Rx8]
+    mov qword ptr [rbp+-24], rcx
+    mov qword ptr [rbp+-32], r8
+    mov rsi, qword ptr [rbp+-16]
+    mov rax, rsi
+    lea rcx, [rip+.Lx26923]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_do_petli
+.Lx26923:
+    mov qword ptr [rbp+-48], rax
+    mov rsi, 1
+    mov rax, rsi
+    mov qword ptr [rbp+-56], rax
+L24085:
+    mov rsi, qword ptr [rbp+-48]
+    mov rax, rsi
+    lea rcx, [rip+.Lx26924]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dlugosc
+.Lx26924:
+    mov rbx, rax
+    mov rsi, qword ptr [rbp+-56]
+    mov rax, rsi
+    cmp rax, rbx
+    jge L24087
+    mov rbx, rax
+    mov rsi, qword ptr [rbp+-48]
+    mov rax, rsi
+    lea rcx, [rip+.Lx26925]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx26925:
+    mov qword ptr [rbp+-40], rax
+    mov rsi, qword ptr [rbp+-8]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-40]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx26926]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_poloz
+.Lx26926:
+    mov qword ptr [rbp+-8], rax
+L24086:
+    mov rsi, qword ptr [rbp+-56]
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    mov qword ptr [rbp+-56], rax
+    jmp L24085
+L24087:
+L24088:
+    mov rsi, qword ptr [rbp+-8]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx26927]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dlugosc
+.Lx26927:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 9
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24090
+    cmp rbx, 1
+    jne L24092
+    lea rsi, [rip+Ltekst1933]
+    mov rax, rsi
+    lea rcx, [rip+.Lx26928]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_blad_tu
+.Lx26928:
+L24092:
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sar rsi, 1
+    mov r9, rsi
+    mov qword ptr [rip+Rtmp], rax
+    mov rsi, r9
+    mov rax, r8
+    cqo
+    idiv rsi
+    mov rsi, rax
+    mov rax, qword ptr [rip+Rtmp]
+    mov r10, rsi
+    mov rsi, r10
+    imul rsi, r9
+    mov rdi, r8
+    sub rdi, rsi
+    mov r10, rdi
+    mov rsi, r10
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    or rsi, 1
+    mov rax, rsi
+    jmp L24091
+L24090:
+    mov rsi, 4
+    mov r12, rsi
+    lea rcx, [rip+.Lx26929]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx26929:
+L24091:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24093
+    cmp rax, rbx
+    setne cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    jmp L24094
+L24093:
+    mov rsi, 1
+    mov r12, rsi
+    lea rcx, [rip+.Lx26930]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_porownaj
+.Lx26930:
+    cmp rax, 0
+    setne cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+L24094:
+    lea rcx, [rip+.Lx26931]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx26931:
+    cmp rax, 0
+    je L24089
+    mov rsi, qword ptr [rbp+-8]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx26932]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_poloz
+.Lx26932:
+    mov qword ptr [rbp+-8], rax
+    jmp L24088
+L24089:
+    mov rsi, qword ptr [rbp+-8]
+    mov rax, rsi
+    mov rsp, rbp
+    mov rsi, qword ptr [rsp+0]
+    mov rbp, rsi
+    mov rsi, qword ptr [rsp+0+8]
+    mov qword ptr [rip+Rx30], rsi
+    add rsp, 16
+    jmp qword ptr [rip+Rx30]
+    mov rsi, 0
+    mov rax, rsi
+    mov rsp, rbp
+    mov rsi, qword ptr [rsp+0]
+    mov rbp, rsi
+    mov rsi, qword ptr [rsp+0+8]
+    mov qword ptr [rip+Rx30], rsi
+    add rsp, 16
+    jmp qword ptr [rip+Rx30]
+.p2align 2
+_f_rt_x_slowo:
+    add rsp, -16
+    mov qword ptr [rsp], rbp
+    mov rcx, qword ptr [rip+Rx30]
+    mov qword ptr [rsp+8], rcx
+    mov rbp, rsp
+    sub rsp, 304
+    mov rcx, 0
+    mov qword ptr [rbp+-8], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-16], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-24], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-32], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-40], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-48], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-56], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-64], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-72], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-80], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-88], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-96], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-104], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-112], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-120], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-128], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-136], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-144], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-152], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-160], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-168], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-176], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-184], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-192], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-200], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-208], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-216], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-224], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-232], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-240], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-248], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-256], rcx
+    mov rsi, rbp
+    sub rsi, 264
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 272
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 280
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 288
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov qword ptr [rbp+-8], rax
+    mov qword ptr [rbp+-16], rbx
+    mov rcx, qword ptr [rip+Rx8]
+    mov qword ptr [rbp+-24], rcx
+    mov qword ptr [rbp+-32], r8
+    mov rsi, qword ptr [rbp+-8]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-16]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx26933]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_BAJT
+.Lx26933:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 513
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-8]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-16]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24095
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24096
+L24095:
+    lea rcx, [rip+.Lx26934]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx26934:
+L24096:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx26935]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_BAJT
+.Lx26935:
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24097
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sub rsi, 1
+    mov r9, rsi
+    mov rsi, r8
+    imul rsi, r9
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24098
+L24097:
+    mov rsi, 2
+    mov r12, rsi
+    lea rcx, [rip+.Lx26936]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx26936:
+L24098:
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24099
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24100
+L24099:
+    lea rcx, [rip+.Lx26937]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx26937:
+L24100:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    mov rcx, 2
+    shl rcx, 16
+    mov rdi, 65535
+    shl rdi, 16
+    not rdi
+    and rsi, rdi
+    or rsi, rcx
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-8]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-16]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 5
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24101
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24102
+L24101:
+    lea rcx, [rip+.Lx26938]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx26938:
+L24102:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx26939]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_BAJT
+.Lx26939:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 513
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-8]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-16]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 7
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24103
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24104
+L24103:
+    lea rcx, [rip+.Lx26940]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx26940:
+L24104:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx26941]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_BAJT
+.Lx26941:
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24105
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sub rsi, 1
+    mov r9, rsi
+    mov rsi, r8
+    imul rsi, r9
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24106
+L24105:
+    mov rsi, 2
+    mov r12, rsi
+    lea rcx, [rip+.Lx26942]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx26942:
+L24106:
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24107
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24108
+L24107:
+    lea rcx, [rip+.Lx26943]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx26943:
+L24108:
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24109
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sub rsi, 1
+    mov r9, rsi
+    mov rsi, r8
+    imul rsi, r9
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24110
+L24109:
+    mov rsi, 2
+    mov r12, rsi
+    lea rcx, [rip+.Lx26944]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx26944:
+L24110:
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24111
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24112
+L24111:
+    lea rcx, [rip+.Lx26945]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx26945:
+L24112:
+    mov rsp, rbp
+    mov rsi, qword ptr [rsp+0]
+    mov rbp, rsi
+    mov rsi, qword ptr [rsp+0+8]
+    mov qword ptr [rip+Rx30], rsi
+    add rsp, 16
+    jmp qword ptr [rip+Rx30]
+    mov rsi, 0
+    mov rax, rsi
+    mov rsp, rbp
+    mov rsi, qword ptr [rsp+0]
+    mov rbp, rsi
+    mov rsi, qword ptr [rsp+0+8]
+    mov qword ptr [rip+Rx30], rsi
+    add rsp, 16
+    jmp qword ptr [rip+Rx30]
+.p2align 2
+_f_rt_x_pisz:
+    add rsp, -16
+    mov qword ptr [rsp], rbp
+    mov rcx, qword ptr [rip+Rx30]
+    mov qword ptr [rsp+8], rcx
+    mov rbp, rsp
+    sub rsp, 336
+    mov rcx, 0
+    mov qword ptr [rbp+-8], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-16], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-24], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-32], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-40], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-48], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-56], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-64], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-72], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-80], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-88], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-96], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-104], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-112], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-120], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-128], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-136], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-144], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-152], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-160], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-168], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-176], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-184], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-192], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-200], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-208], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-216], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-224], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-232], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-240], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-248], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-256], rcx
+    mov rsi, rbp
+    sub rsi, 264
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 272
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 280
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 288
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 296
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 304
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 312
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov qword ptr [rbp+-8], rax
+    mov qword ptr [rbp+-16], rbx
+    mov qword ptr [rbp+-24], r12
+    mov rcx, qword ptr [rip+Rx8]
+    mov qword ptr [rbp+-32], rcx
+    mov qword ptr [rbp+-40], r8
+L24113:
+    mov rsi, qword ptr [rbp+-24]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24115
+    cmp rax, rbx
+    setg cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    jmp L24116
+L24115:
+    mov rsi, 0
+    mov r12, rsi
+    lea rcx, [rip+.Lx26946]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_porownaj
+.Lx26946:
+    cmp rax, 0
+    setg cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+L24116:
+    lea rcx, [rip+.Lx26947]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx26947:
+    cmp rax, 0
+    je L24114
+    mov rsi, qword ptr [rbp+-8]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-16]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-24]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov r12, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    bt rax, 0
+    jc L24117
+    cmp rax, 4
+    mov rsi, rax
+    mov rcx, 0
+    cmovbe rsi, rcx
+    mov rax, rsi
+    cmp rax, 0
+    je L24118
+    mov rsi, rax
+    add rsi, 8
+    mov rax, rsi
+    jmp L24118
+L24117:
+    mov rsi, rax
+    sar rsi, 1
+    mov rax, rsi
+L24118:
+    bt rbx, 0
+    jc L24119
+    cmp rbx, 4
+    mov rsi, rbx
+    mov rcx, 0
+    cmovbe rsi, rcx
+    mov rbx, rsi
+    cmp rbx, 0
+    je L24120
+    mov rsi, rbx
+    add rsi, 8
+    mov rbx, rsi
+    jmp L24120
+L24119:
+    mov rsi, rbx
+    sar rsi, 1
+    mov rbx, rsi
+L24120:
+    bt r12, 0
+    jc L24121
+    cmp r12, 4
+    mov rsi, r12
+    mov rcx, 0
+    cmovbe rsi, rcx
+    mov r12, rsi
+    cmp r12, 0
+    je L24122
+    mov rsi, r12
+    add rsi, 8
+    mov r12, rsi
+    jmp L24122
+L24121:
+    mov rsi, r12
+    sar rsi, 1
+    mov r12, rsi
+L24122:
+    mov rdi, rax
+    mov rsi, rbx
+    mov rdx, r12
+    mov rcx, r13
+    mov r8, r14
+    mov r9, r15
+    call write
+    mov rsi, rax
+    movsxd rsi, esi
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    or rsi, 1
+    mov rax, rsi
+    mov qword ptr [rbp+-48], rax
+    mov rsi, qword ptr [rbp+-48]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24125
+    cmp rax, rbx
+    setl cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    jmp L24126
+L24125:
+    mov rsi, 0
+    mov r12, rsi
+    lea rcx, [rip+.Lx26948]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_porownaj
+.Lx26948:
+    cmp rax, 0
+    setl cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+L24126:
+    lea rcx, [rip+.Lx26949]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx26949:
+    cmp rax, 0
+    je L24123
+    lea rsi, [rip+Ltekst8871]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx26950]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_blad_tu
+.Lx26950:
+    jmp L24124
+L24123:
+L24124:
+    mov rsi, qword ptr [rbp+-48]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-24]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24129
+    cmp rax, rbx
+    setl cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    jmp L24130
+L24129:
+    mov rsi, 0
+    mov r12, rsi
+    lea rcx, [rip+.Lx26951]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_porownaj
+.Lx26951:
+    cmp rax, 0
+    setl cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+L24130:
+    lea rcx, [rip+.Lx26952]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx26952:
+    cmp rax, 0
+    je L24127
+    mov rsi, qword ptr [rbp+-24]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-48]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24131
+    mov rsi, rax
+    sub rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24132
+L24131:
+    mov rsi, 1
+    mov r12, rsi
+    lea rcx, [rip+.Lx26953]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx26953:
+L24132:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx26954]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_NOWY_TEKST
+.Lx26954:
+    mov qword ptr [rbp+-56], rax
+    mov rsi, qword ptr [rbp+-56]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-16]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-48]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-24]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-48]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24133
+    mov rsi, rax
+    sub rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24134
+L24133:
+    mov rsi, 1
+    mov r12, rsi
+    lea rcx, [rip+.Lx26955]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx26955:
+L24134:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov r14, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov r13, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov r12, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx26956]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_KOPIUJ
+.Lx26956:
+    mov rsi, qword ptr [rbp+-56]
+    mov rax, rsi
+    mov qword ptr [rbp+-16], rax
+    jmp L24128
+L24127:
+L24128:
+    mov rsi, qword ptr [rbp+-24]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-48]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24135
+    mov rsi, rax
+    sub rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24136
+L24135:
+    mov rsi, 1
+    mov r12, rsi
+    lea rcx, [rip+.Lx26957]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx26957:
+L24136:
+    mov qword ptr [rbp+-24], rax
+    jmp L24113
+L24114:
+    mov rsi, 0
+    mov rax, rsi
+    mov rsp, rbp
+    mov rsi, qword ptr [rsp+0]
+    mov rbp, rsi
+    mov rsi, qword ptr [rsp+0+8]
+    mov qword ptr [rip+Rx30], rsi
+    add rsp, 16
+    jmp qword ptr [rip+Rx30]
+.p2align 2
+_f_rt_x_wyslij:
+    add rsp, -16
+    mov qword ptr [rsp], rbp
+    mov rcx, qword ptr [rip+Rx30]
+    mov qword ptr [rsp+8], rcx
+    mov rbp, rsp
+    sub rsp, 304
+    mov rcx, 0
+    mov qword ptr [rbp+-8], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-16], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-24], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-32], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-40], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-48], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-56], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-64], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-72], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-80], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-88], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-96], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-104], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-112], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-120], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-128], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-136], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-144], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-152], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-160], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-168], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-176], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-184], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-192], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-200], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-208], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-216], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-224], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-232], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-240], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-248], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-256], rcx
+    mov rsi, rbp
+    sub rsi, 264
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 272
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 280
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov qword ptr [rbp+-8], rax
+    mov rcx, qword ptr [rip+Rx8]
+    mov qword ptr [rbp+-16], rcx
+    mov qword ptr [rbp+-24], r8
+    lea rsi, [rip+_g_rt_x]
+    mov r8, rsi
+    mov rsi, qword ptr [r8+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx26958]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx26958:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-8]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-8]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx26959]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dlugosc
+.Lx26959:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx26960]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_bajty_tekst
+.Lx26960:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-8]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx26961]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dlugosc
+.Lx26961:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov r12, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 3
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx26962]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_pisz
+.Lx26962:
+    mov rsi, 0
+    mov rax, rsi
+    mov rsp, rbp
+    mov rsi, qword ptr [rsp+0]
+    mov rbp, rsi
+    mov rsi, qword ptr [rsp+0+8]
+    mov qword ptr [rip+Rx30], rsi
+    add rsp, 16
+    jmp qword ptr [rip+Rx30]
+.p2align 2
+_f_rt_x_czytaj:
+    add rsp, -16
+    mov qword ptr [rsp], rbp
+    mov rcx, qword ptr [rip+Rx30]
+    mov qword ptr [rsp+8], rcx
+    mov rbp, rsp
+    sub rsp, 352
+    mov rcx, 0
+    mov qword ptr [rbp+-8], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-16], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-24], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-32], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-40], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-48], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-56], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-64], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-72], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-80], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-88], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-96], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-104], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-112], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-120], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-128], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-136], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-144], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-152], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-160], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-168], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-176], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-184], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-192], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-200], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-208], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-216], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-224], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-232], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-240], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-248], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-256], rcx
+    mov rsi, rbp
+    sub rsi, 264
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 272
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 280
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 288
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 296
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 304
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 312
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 320
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 328
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov qword ptr [rbp+-8], rax
+    mov qword ptr [rbp+-16], rbx
+    mov rcx, qword ptr [rip+Rx8]
+    mov qword ptr [rbp+-24], rcx
+    mov qword ptr [rbp+-32], r8
+    mov rsi, 4
+    mov rax, rsi
+    lea rcx, [rip+.Lx26963]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx26963:
+    cmp rax, 0
+    je L24137
+    mov rsi, qword ptr [rbp+-16]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx26964]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_NOWY_TEKST
+.Lx26964:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-16]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx26965]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_NOWY_TEKST
+.Lx26965:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    lea rcx, [rip+.Lx26966]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_nowa_tablica
+.Lx26966:
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+24], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+16], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+8], rbx
+    mov qword ptr [rbp+-40], rax
+    mov rsi, qword ptr [rbp+-40]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx26967]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx26967:
+    mov qword ptr [rbp+-48], rax
+    mov rsi, qword ptr [rbp+-40]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx26968]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx26968:
+    mov qword ptr [rbp+-56], rax
+    mov rsi, qword ptr [rbp+-40]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 5
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx26969]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx26969:
+    mov qword ptr [rbp+-64], rax
+    jmp L24138
+L24137:
+L24138:
+L24139:
+    mov rsi, qword ptr [rbp+-64]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-16]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24141
+    cmp rax, rbx
+    setl cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    jmp L24142
+L24141:
+    mov rsi, 0
+    mov r12, rsi
+    lea rcx, [rip+.Lx26970]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_porownaj
+.Lx26970:
+    cmp rax, 0
+    setl cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+L24142:
+    lea rcx, [rip+.Lx26971]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx26971:
+    cmp rax, 0
+    je L24140
+    mov rsi, qword ptr [rbp+-8]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-56]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-16]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-64]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24143
+    mov rsi, rax
+    sub rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24144
+L24143:
+    mov rsi, 1
+    mov r12, rsi
+    lea rcx, [rip+.Lx26972]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx26972:
+L24144:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov r12, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    bt rax, 0
+    jc L24145
+    cmp rax, 4
+    mov rsi, rax
+    mov rcx, 0
+    cmovbe rsi, rcx
+    mov rax, rsi
+    cmp rax, 0
+    je L24146
+    mov rsi, rax
+    add rsi, 8
+    mov rax, rsi
+    jmp L24146
+L24145:
+    mov rsi, rax
+    sar rsi, 1
+    mov rax, rsi
+L24146:
+    bt rbx, 0
+    jc L24147
+    cmp rbx, 4
+    mov rsi, rbx
+    mov rcx, 0
+    cmovbe rsi, rcx
+    mov rbx, rsi
+    cmp rbx, 0
+    je L24148
+    mov rsi, rbx
+    add rsi, 8
+    mov rbx, rsi
+    jmp L24148
+L24147:
+    mov rsi, rbx
+    sar rsi, 1
+    mov rbx, rsi
+L24148:
+    bt r12, 0
+    jc L24149
+    cmp r12, 4
+    mov rsi, r12
+    mov rcx, 0
+    cmovbe rsi, rcx
+    mov r12, rsi
+    cmp r12, 0
+    je L24150
+    mov rsi, r12
+    add rsi, 8
+    mov r12, rsi
+    jmp L24150
+L24149:
+    mov rsi, r12
+    sar rsi, 1
+    mov r12, rsi
+L24150:
+    mov rdi, rax
+    mov rsi, rbx
+    mov rdx, r12
+    mov rcx, r13
+    mov r8, r14
+    mov r9, r15
+    call read
+    mov rsi, rax
+    movsxd rsi, esi
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    or rsi, 1
+    mov rax, rsi
+    mov qword ptr [rbp+-72], rax
+    mov rsi, qword ptr [rbp+-72]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24153
+    cmp rax, rbx
+    setl cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    jmp L24154
+L24153:
+    mov rsi, 0
+    mov r12, rsi
+    lea rcx, [rip+.Lx26973]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_porownaj
+.Lx26973:
+    cmp rax, 0
+    setl cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+L24154:
+    lea rcx, [rip+.Lx26974]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx26974:
+    cmp rax, 0
+    je L24151
+    lea rsi, [rip+Ltekst8871]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx26975]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_blad_tu
+.Lx26975:
+    jmp L24152
+L24151:
+L24152:
+    mov rsi, qword ptr [rbp+-48]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-64]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-56]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-72]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov r14, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov r13, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov r12, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx26976]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_KOPIUJ
+.Lx26976:
+    mov rsi, qword ptr [rbp+-64]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-72]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24155
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24156
+L24155:
+    lea rcx, [rip+.Lx26977]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx26977:
+L24156:
+    mov qword ptr [rbp+-64], rax
+    jmp L24139
+L24140:
+    mov rsi, qword ptr [rbp+-48]
+    mov rax, rsi
+    mov rsp, rbp
+    mov rsi, qword ptr [rsp+0]
+    mov rbp, rsi
+    mov rsi, qword ptr [rsp+0+8]
+    mov qword ptr [rip+Rx30], rsi
+    add rsp, 16
+    jmp qword ptr [rip+Rx30]
+    mov rsi, 0
+    mov rax, rsi
+    mov rsp, rbp
+    mov rsi, qword ptr [rsp+0]
+    mov rbp, rsi
+    mov rsi, qword ptr [rsp+0+8]
+    mov qword ptr [rip+Rx30], rsi
+    add rsp, 16
+    jmp qword ptr [rip+Rx30]
+.p2align 2
+_f_rt_x_ekran:
+    add rsp, -16
+    mov qword ptr [rsp], rbp
+    mov rcx, qword ptr [rip+Rx30]
+    mov qword ptr [rsp+8], rcx
+    mov rbp, rsp
+    sub rsp, 304
+    mov rcx, 0
+    mov qword ptr [rbp+-8], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-16], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-24], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-32], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-40], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-48], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-56], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-64], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-72], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-80], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-88], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-96], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-104], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-112], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-120], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-128], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-136], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-144], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-152], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-160], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-168], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-176], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-184], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-192], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-200], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-208], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-216], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-224], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-232], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-240], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-248], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-256], rcx
+    mov rsi, rbp
+    sub rsi, 264
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 272
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 280
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 288
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rcx, qword ptr [rip+Rx8]
+    mov qword ptr [rbp+-8], rcx
+    mov qword ptr [rbp+-16], r8
+    lea rsi, [rip+Ltekst8872]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 1
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx26978]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_sasiad
+.Lx26978:
+    mov qword ptr [rbp+-24], rax
+    mov rsi, qword ptr [rbp+-24]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 0
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24159
+    cmp rax, rbx
+    sete cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    jmp L24160
+L24159:
+    mov rsi, 1
+    mov r12, rsi
+    lea rcx, [rip+.Lx26979]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_porownaj
+.Lx26979:
+    cmp rax, 0
+    sete cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+L24160:
+    lea rcx, [rip+.Lx26980]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx26980:
+    cmp rax, 0
+    je L24157
+    mov rsi, 0
+    mov rax, rsi
+    mov rsp, rbp
+    mov rsi, qword ptr [rsp+0]
+    mov rbp, rsi
+    mov rsi, qword ptr [rsp+0+8]
+    mov qword ptr [rip+Rx30], rsi
+    add rsp, 16
+    jmp qword ptr [rip+Rx30]
+    jmp L24158
+L24157:
+L24158:
+    mov rsi, qword ptr [rbp+-24]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    lea rsi, [rip+Ltekst8873]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx26981]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_znajdz
+.Lx26981:
+    mov qword ptr [rbp+-32], rax
+    mov rsi, qword ptr [rbp+-32]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 0
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24163
+    cmp rax, rbx
+    sete cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    jmp L24164
+L24163:
+    mov rsi, 1
+    mov r12, rsi
+    lea rcx, [rip+.Lx26982]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_porownaj
+.Lx26982:
+    cmp rax, 0
+    sete cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+L24164:
+    lea rcx, [rip+.Lx26983]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx26983:
+    cmp rax, 0
+    je L24161
+    mov rsi, 0
+    mov rax, rsi
+    mov rsp, rbp
+    mov rsi, qword ptr [rsp+0]
+    mov rbp, rsi
+    mov rsi, qword ptr [rsp+0+8]
+    mov qword ptr [rip+Rx30], rsi
+    add rsp, 16
+    jmp qword ptr [rip+Rx30]
+    jmp L24162
+L24161:
+L24162:
+    mov rsi, qword ptr [rbp+-32]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    lea rsi, [rip+Ltekst1920]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    lea rsi, [rip+Ltekst0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov r12, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx26984]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_zamien
+.Lx26984:
+    mov qword ptr [rbp+-32], rax
+    mov rsi, qword ptr [rbp+-24]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    lea rsi, [rip+Ltekst932]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx26985]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_zaczyna
+.Lx26985:
+    lea rcx, [rip+.Lx26986]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx26986:
+    cmp rax, 0
+    je L24165
+    mov rsi, qword ptr [rbp+-24]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-32]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 2
+    mov rax, rsi
+    lea rcx, [rip+.Lx26987]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_nowa_tablica
+.Lx26987:
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+16], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+8], rbx
+    mov rsp, rbp
+    mov rsi, qword ptr [rsp+0]
+    mov rbp, rsi
+    mov rsi, qword ptr [rsp+0+8]
+    mov qword ptr [rip+Rx30], rsi
+    add rsp, 16
+    jmp qword ptr [rip+Rx30]
+    jmp L24166
+L24165:
+L24166:
+    mov rsi, qword ptr [rbp+-24]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    lea rsi, [rip+Ltekst1920]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx26988]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_zaczyna
+.Lx26988:
+    lea rcx, [rip+.Lx26989]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx26989:
+    cmp rax, 0
+    jne L24169
+    mov rsi, qword ptr [rbp+-24]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    lea rsi, [rip+Ltekst8874]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx26990]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_zaczyna
+.Lx26990:
+    lea rcx, [rip+.Lx26991]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx26991:
+L24169:
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    lea rcx, [rip+.Lx26992]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx26992:
+    mov rsi, rax
+    xor rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    lea rcx, [rip+.Lx26993]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx26993:
+    cmp rax, 0
+    je L24167
+    mov rsi, 0
+    mov rax, rsi
+    mov rsp, rbp
+    mov rsi, qword ptr [rsp+0]
+    mov rbp, rsi
+    mov rsi, qword ptr [rsp+0+8]
+    mov qword ptr [rip+Rx30], rsi
+    add rsp, 16
+    jmp qword ptr [rip+Rx30]
+    jmp L24168
+L24167:
+L24168:
+    lea rsi, [rip+Ltekst8875]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-32]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24170
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24171
+L24170:
+    lea rcx, [rip+.Lx26994]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx26994:
+L24171:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-32]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 2
+    mov rax, rsi
+    lea rcx, [rip+.Lx26995]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_nowa_tablica
+.Lx26995:
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+16], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+8], rbx
+    mov rsp, rbp
+    mov rsi, qword ptr [rsp+0]
+    mov rbp, rsi
+    mov rsi, qword ptr [rsp+0+8]
+    mov qword ptr [rip+Rx30], rsi
+    add rsp, 16
+    jmp qword ptr [rip+Rx30]
+    mov rsi, 0
+    mov rax, rsi
+    mov rsp, rbp
+    mov rsi, qword ptr [rsp+0]
+    mov rbp, rsi
+    mov rsi, qword ptr [rsp+0+8]
+    mov qword ptr [rip+Rx30], rsi
+    add rsp, 16
+    jmp qword ptr [rip+Rx30]
+.p2align 2
+_f_rt_x_ciasteczko:
+    add rsp, -16
+    mov qword ptr [rsp], rbp
+    mov rcx, qword ptr [rip+Rx30]
+    mov qword ptr [rsp+8], rcx
+    mov rbp, rsp
+    sub rsp, 384
     mov rcx, 0
     mov qword ptr [rbp+-8], rcx
     mov rcx, 0
@@ -668582,6 +671665,6545 @@ _f_rt_okno_otworz:
     mov rdx, qword ptr [rip+Rx16]
     mov rcx, 0
     mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 360
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 368
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov qword ptr [rbp+-8], rax
+    mov rcx, qword ptr [rip+Rx8]
+    mov qword ptr [rbp+-16], rcx
+    mov qword ptr [rbp+-24], r8
+    lea rsi, [rip+Ltekst8876]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 1
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx26996]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_sasiad
+.Lx26996:
+    mov qword ptr [rbp+-32], rax
+    mov rsi, qword ptr [rbp+-32]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 0
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24174
+    cmp rax, rbx
+    sete cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    jmp L24175
+L24174:
+    mov rsi, 1
+    mov r12, rsi
+    lea rcx, [rip+.Lx26997]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_porownaj
+.Lx26997:
+    cmp rax, 0
+    sete cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+L24175:
+    lea rcx, [rip+.Lx26998]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx26998:
+    cmp rax, 0
+    je L24172
+    lea rsi, [rip+Ltekst8877]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 1
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx26999]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_sasiad
+.Lx26999:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    lea rsi, [rip+Ltekst8878]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24176
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24177
+L24176:
+    lea rcx, [rip+.Lx27000]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27000:
+L24177:
+    mov qword ptr [rbp+-32], rax
+    jmp L24173
+L24172:
+L24173:
+    mov rsi, qword ptr [rbp+-32]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27001]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_istnieje
+.Lx27001:
+    lea rcx, [rip+.Lx27002]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27002:
+    mov rsi, rax
+    xor rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    lea rcx, [rip+.Lx27003]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27003:
+    cmp rax, 0
+    je L24178
+    mov rsi, 0
+    mov rax, rsi
+    lea rcx, [rip+.Lx27004]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_nowa_tablica
+.Lx27004:
+    mov rsp, rbp
+    mov rsi, qword ptr [rsp+0]
+    mov rbp, rsi
+    mov rsi, qword ptr [rsp+0+8]
+    mov qword ptr [rip+Rx30], rsi
+    add rsp, 16
+    jmp qword ptr [rip+Rx30]
+    jmp L24179
+L24178:
+L24179:
+    mov rsi, qword ptr [rbp+-32]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    lea rsi, [rip+Ltekst6127]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27005]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_otworz
+.Lx27005:
+    mov qword ptr [rbp+-40], rax
+    mov rsi, qword ptr [rbp+-40]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 33921
+    mov rax, rsi
+    mov rsi, rax
+    mov rcx, 30
+    shl rcx, 16
+    mov rdi, 65535
+    shl rdi, 16
+    not rdi
+    and rsi, rdi
+    or rsi, rcx
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27006]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_czytaj
+.Lx27006:
+    mov qword ptr [rbp+-48], rax
+    mov rsi, qword ptr [rbp+-40]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27007]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_zamknij
+.Lx27007:
+    mov rsi, 4
+    mov rax, rsi
+    lea rcx, [rip+.Lx27008]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27008:
+    cmp rax, 0
+    je L24180
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-48]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27009]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dlugosc
+.Lx27009:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 2
+    mov rax, rsi
+    lea rcx, [rip+.Lx27010]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_nowa_tablica
+.Lx27010:
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+16], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+8], rbx
+    mov qword ptr [rbp+-56], rax
+    mov rsi, qword ptr [rbp+-56]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27011]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27011:
+    mov qword ptr [rbp+-64], rax
+    mov rsi, qword ptr [rbp+-56]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27012]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27012:
+    mov qword ptr [rbp+-72], rax
+    jmp L24181
+L24180:
+L24181:
+L24182:
+    mov rsi, qword ptr [rbp+-64]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 9
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24184
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24185
+L24184:
+    lea rcx, [rip+.Lx27013]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27013:
+L24185:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-72]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24186
+    cmp rax, rbx
+    setl cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    jmp L24187
+L24186:
+    mov rsi, 0
+    mov r12, rsi
+    lea rcx, [rip+.Lx27014]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_porownaj
+.Lx27014:
+    cmp rax, 0
+    setl cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+L24187:
+    lea rcx, [rip+.Lx27015]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27015:
+    cmp rax, 0
+    je L24183
+    mov rsi, qword ptr [rbp+-64]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 5
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24188
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24189
+L24188:
+    lea rcx, [rip+.Lx27016]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27016:
+L24189:
+    mov qword ptr [rbp+-64], rax
+    mov rsi, 0
+    mov rax, rsi
+    lea rcx, [rip+.Lx27017]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_nowa_tablica
+.Lx27017:
+    mov qword ptr [rbp+-80], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov qword ptr [rbp+-88], rax
+    mov rsi, 9
+    mov rax, rsi
+    mov qword ptr [rbp+-104], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov qword ptr [rbp+-112], rax
+L24190:
+    mov rsi, qword ptr [rbp+-88]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rbp+-104]
+    mov rax, rsi
+    mov r12, rax
+    mov rsi, qword ptr [rbp+-112]
+    mov rax, rsi
+    cmp rax, 1
+    jg L24193
+    cmp rbx, r12
+    jl L24192
+    jmp L24191L
+L24193:
+    cmp rbx, r12
+    jg L24192
+L24191L:
+    mov rsi, qword ptr [rbp+-64]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 5
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24196
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24197
+L24196:
+    lea rcx, [rip+.Lx27018]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27018:
+L24197:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-72]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24198
+    cmp rax, rbx
+    setg cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    jmp L24199
+L24198:
+    mov rsi, 0
+    mov r12, rsi
+    lea rcx, [rip+.Lx27019]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_porownaj
+.Lx27019:
+    cmp rax, 0
+    setg cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+L24199:
+    lea rcx, [rip+.Lx27020]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27020:
+    cmp rax, 0
+    je L24194
+    mov rsi, 0
+    mov rax, rsi
+    lea rcx, [rip+.Lx27021]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_nowa_tablica
+.Lx27021:
+    mov rsp, rbp
+    mov rsi, qword ptr [rsp+0]
+    mov rbp, rsi
+    mov rsi, qword ptr [rsp+0+8]
+    mov qword ptr [rip+Rx30], rsi
+    add rsp, 16
+    jmp qword ptr [rip+Rx30]
+    jmp L24195
+L24194:
+L24195:
+    mov rsi, qword ptr [rbp+-48]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-64]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27022]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27022:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 513
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24200
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sub rsi, 1
+    mov r9, rsi
+    mov rsi, r8
+    imul rsi, r9
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24201
+L24200:
+    mov rsi, 2
+    mov r12, rsi
+    lea rcx, [rip+.Lx27023]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27023:
+L24201:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-48]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-64]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24202
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24203
+L24202:
+    lea rcx, [rip+.Lx27024]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27024:
+L24203:
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27025]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27025:
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24204
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24205
+L24204:
+    lea rcx, [rip+.Lx27026]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27026:
+L24205:
+    mov qword ptr [rbp+-96], rax
+    mov rsi, qword ptr [rbp+-64]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 5
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24206
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24207
+L24206:
+    lea rcx, [rip+.Lx27027]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27027:
+L24207:
+    mov qword ptr [rbp+-64], rax
+    mov rsi, qword ptr [rbp+-64]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-96]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24210
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24211
+L24210:
+    lea rcx, [rip+.Lx27028]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27028:
+L24211:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-72]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24212
+    cmp rax, rbx
+    setg cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    jmp L24213
+L24212:
+    mov rsi, 0
+    mov r12, rsi
+    lea rcx, [rip+.Lx27029]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_porownaj
+.Lx27029:
+    cmp rax, 0
+    setg cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+L24213:
+    lea rcx, [rip+.Lx27030]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27030:
+    cmp rax, 0
+    je L24208
+    mov rsi, 0
+    mov rax, rsi
+    lea rcx, [rip+.Lx27031]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_nowa_tablica
+.Lx27031:
+    mov rsp, rbp
+    mov rsi, qword ptr [rsp+0]
+    mov rbp, rsi
+    mov rsi, qword ptr [rsp+0+8]
+    mov qword ptr [rip+Rx30], rsi
+    add rsp, 16
+    jmp qword ptr [rip+Rx30]
+    jmp L24209
+L24208:
+L24209:
+    mov rsi, qword ptr [rbp+-80]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-48]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-64]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-64]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-96]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24214
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24215
+L24214:
+    lea rcx, [rip+.Lx27032]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27032:
+L24215:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov r12, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27033]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_wytnij
+.Lx27033:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27034]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_poloz
+.Lx27034:
+    mov qword ptr [rbp+-80], rax
+    mov rsi, qword ptr [rbp+-64]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-96]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24216
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24217
+L24216:
+    lea rcx, [rip+.Lx27035]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27035:
+L24217:
+    mov qword ptr [rbp+-64], rax
+L24191:
+    mov rsi, qword ptr [rbp+-88]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rbp+-112]
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    mov qword ptr [rbp+-88], rax
+    jmp L24190
+L24192:
+    mov rsi, qword ptr [rbp+-80]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27036]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27036:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27037]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_z_bajtow
+.Lx27037:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-8]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24221
+    cmp rax, rbx
+    sete cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    jmp L24222
+L24221:
+    mov rsi, 1
+    mov r12, rsi
+    lea rcx, [rip+.Lx27038]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_porownaj
+.Lx27038:
+    cmp rax, 0
+    sete cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+L24222:
+    lea rcx, [rip+.Lx27039]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27039:
+    cmp rax, 0
+    je L24220
+    mov rsi, qword ptr [rbp+-80]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 5
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27040]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27040:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27041]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_z_bajtow
+.Lx27041:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    lea rsi, [rip+Ltekst8879]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24223
+    cmp rax, rbx
+    sete cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    jmp L24224
+L24223:
+    mov rsi, 1
+    mov r12, rsi
+    lea rcx, [rip+.Lx27042]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_porownaj
+.Lx27042:
+    cmp rax, 0
+    sete cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+L24224:
+    lea rcx, [rip+.Lx27043]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27043:
+L24220:
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    lea rcx, [rip+.Lx27044]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27044:
+    cmp rax, 0
+    je L24218
+    mov rsi, qword ptr [rbp+-80]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 7
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27045]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27045:
+    mov rsp, rbp
+    mov rsi, qword ptr [rsp+0]
+    mov rbp, rsi
+    mov rsi, qword ptr [rsp+0+8]
+    mov qword ptr [rip+Rx30], rsi
+    add rsp, 16
+    jmp qword ptr [rip+Rx30]
+    jmp L24219
+L24218:
+L24219:
+    jmp L24182
+L24183:
+    mov rsi, 0
+    mov rax, rsi
+    lea rcx, [rip+.Lx27046]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_nowa_tablica
+.Lx27046:
+    mov rsp, rbp
+    mov rsi, qword ptr [rsp+0]
+    mov rbp, rsi
+    mov rsi, qword ptr [rsp+0+8]
+    mov qword ptr [rip+Rx30], rsi
+    add rsp, 16
+    jmp qword ptr [rip+Rx30]
+    mov rsi, 0
+    mov rax, rsi
+    mov rsp, rbp
+    mov rsi, qword ptr [rsp+0]
+    mov rbp, rsi
+    mov rsi, qword ptr [rsp+0+8]
+    mov qword ptr [rip+Rx30], rsi
+    add rsp, 16
+    jmp qword ptr [rip+Rx30]
+.p2align 2
+_f_rt_x_otworz:
+    add rsp, -16
+    mov qword ptr [rsp], rbp
+    mov rcx, qword ptr [rip+Rx30]
+    mov qword ptr [rsp+8], rcx
+    mov rbp, rsp
+    sub rsp, 672
+    mov rcx, 0
+    mov qword ptr [rbp+-8], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-16], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-24], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-32], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-40], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-48], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-56], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-64], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-72], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-80], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-88], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-96], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-104], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-112], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-120], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-128], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-136], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-144], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-152], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-160], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-168], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-176], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-184], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-192], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-200], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-208], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-216], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-224], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-232], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-240], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-248], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-256], rcx
+    mov rsi, rbp
+    sub rsi, 264
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 272
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 280
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 288
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 296
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 304
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 312
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 320
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 328
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 336
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 344
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 352
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 360
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 368
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 376
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 384
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 392
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 400
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 408
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 416
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 424
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 432
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 440
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 448
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 456
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 464
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 472
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 480
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 488
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 496
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 504
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 512
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 520
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 528
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 536
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 544
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 552
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 560
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 568
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 576
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 584
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 592
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 600
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 608
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 616
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 624
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 632
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 640
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 648
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 656
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov qword ptr [rbp+-8], rax
+    mov qword ptr [rbp+-16], rbx
+    mov qword ptr [rbp+-24], r12
+    mov rcx, qword ptr [rip+Rx8]
+    mov qword ptr [rbp+-32], rcx
+    mov qword ptr [rbp+-40], r8
+    mov rsi, 0
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27047]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_ekran
+.Lx27047:
+    mov qword ptr [rbp+-48], rax
+    mov rsi, 65535
+    mov rax, rsi
+    mov rsi, rax
+    mov rcx, 65535
+    shl rcx, 16
+    mov rdi, 65535
+    shl rdi, 16
+    not rdi
+    and rsi, rdi
+    or rsi, rcx
+    mov rax, rsi
+    mov rsi, rax
+    mov rcx, 65535
+    shl rcx, 32
+    mov rdi, 65535
+    shl rdi, 32
+    not rdi
+    and rsi, rdi
+    or rsi, rcx
+    mov rax, rsi
+    mov rsi, rax
+    mov rcx, 65535
+    shl rcx, 48
+    mov rdi, 65535
+    shl rdi, 48
+    not rdi
+    and rsi, rdi
+    or rsi, rcx
+    mov rax, rsi
+    mov qword ptr [rbp+-56], rax
+    mov rsi, qword ptr [rbp+-48]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 0
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24227
+    cmp rax, rbx
+    setne cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    jmp L24228
+L24227:
+    mov rsi, 1
+    mov r12, rsi
+    lea rcx, [rip+.Lx27048]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_porownaj
+.Lx27048:
+    cmp rax, 0
+    setne cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+L24228:
+    lea rcx, [rip+.Lx27049]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27049:
+    cmp rax, 0
+    je L24225
+    mov rsi, 3
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov r12, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    bt rax, 0
+    jc L24229
+    cmp rax, 4
+    mov rsi, rax
+    mov rcx, 0
+    cmovbe rsi, rcx
+    mov rax, rsi
+    cmp rax, 0
+    je L24230
+    mov rsi, rax
+    add rsi, 8
+    mov rax, rsi
+    jmp L24230
+L24229:
+    mov rsi, rax
+    sar rsi, 1
+    mov rax, rsi
+L24230:
+    bt rbx, 0
+    jc L24231
+    cmp rbx, 4
+    mov rsi, rbx
+    mov rcx, 0
+    cmovbe rsi, rcx
+    mov rbx, rsi
+    cmp rbx, 0
+    je L24232
+    mov rsi, rbx
+    add rsi, 8
+    mov rbx, rsi
+    jmp L24232
+L24231:
+    mov rsi, rbx
+    sar rsi, 1
+    mov rbx, rsi
+L24232:
+    bt r12, 0
+    jc L24233
+    cmp r12, 4
+    mov rsi, r12
+    mov rcx, 0
+    cmovbe rsi, rcx
+    mov r12, rsi
+    cmp r12, 0
+    je L24234
+    mov rsi, r12
+    add rsi, 8
+    mov r12, rsi
+    jmp L24234
+L24233:
+    mov rsi, r12
+    sar rsi, 1
+    mov r12, rsi
+L24234:
+    mov rdi, rax
+    mov rsi, rbx
+    mov rdx, r12
+    mov rcx, r13
+    mov r8, r14
+    mov r9, r15
+    call socket
+    mov rsi, rax
+    movsxd rsi, esi
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    or rsi, 1
+    mov rax, rsi
+    mov qword ptr [rbp+-56], rax
+    jmp L24226
+L24225:
+L24226:
+    mov rsi, qword ptr [rbp+-56]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24237
+    cmp rax, rbx
+    setge cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    jmp L24238
+L24237:
+    mov rsi, 0
+    mov r12, rsi
+    lea rcx, [rip+.Lx27050]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_porownaj
+.Lx27050:
+    cmp rax, 0
+    setge cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+L24238:
+    lea rcx, [rip+.Lx27051]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27051:
+    cmp rax, 0
+    je L24235
+    mov rsi, 4
+    mov rax, rsi
+    lea rcx, [rip+.Lx27052]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27052:
+    cmp rax, 0
+    je L24239
+    mov rsi, 221
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27053]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_NOWY_TEKST
+.Lx27053:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-48]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27054]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27054:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27055]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_bajty
+.Lx27055:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 2
+    mov rax, rsi
+    lea rcx, [rip+.Lx27056]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_nowa_tablica
+.Lx27056:
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+16], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+8], rbx
+    mov qword ptr [rbp+-64], rax
+    mov rsi, qword ptr [rbp+-64]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27057]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27057:
+    mov qword ptr [rbp+-72], rax
+    mov rsi, qword ptr [rbp+-64]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27058]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27058:
+    mov qword ptr [rbp+-80], rax
+    jmp L24240
+L24239:
+L24240:
+    mov rsi, 1
+    mov rax, rsi
+    mov qword ptr [rbp+-88], rax
+    mov rsi, 219
+    mov rax, rsi
+    mov rsi, rbp
+    sub rsi, 344
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov qword ptr [rdx+0], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rsi, rbp
+    sub rsi, 352
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov qword ptr [rdx+0], rax
+L24241:
+    mov rsi, qword ptr [rbp+-88]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, rbp
+    sub rsi, 344
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    mov r12, rax
+    mov rsi, rbp
+    sub rsi, 352
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    cmp rax, 1
+    jg L24244
+    cmp rbx, r12
+    jl L24243
+    jmp L24242L
+L24244:
+    cmp rbx, r12
+    jg L24243
+L24242L:
+    mov rsi, qword ptr [rbp+-72]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-88]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov r12, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27059]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_USTAW_BAJT
+.Lx27059:
+L24242:
+    mov rsi, qword ptr [rbp+-88]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, rbp
+    sub rsi, 352
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    mov qword ptr [rbp+-88], rax
+    jmp L24241
+L24243:
+    mov rsi, 221
+    mov rax, rsi
+    mov qword ptr [rbp+-96], rax
+    mov rsi, 0
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27060]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_na_linuksie
+.Lx27060:
+    lea rcx, [rip+.Lx27061]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27061:
+    cmp rax, 0
+    je L24245
+    mov rsi, qword ptr [rbp+-72]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov r12, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27062]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_USTAW_BAJT
+.Lx27062:
+    jmp L24246
+L24245:
+    mov rsi, 213
+    mov rax, rsi
+    mov qword ptr [rbp+-96], rax
+    mov rsi, qword ptr [rbp+-72]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 213
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov r12, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27063]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_USTAW_BAJT
+.Lx27063:
+    mov rsi, qword ptr [rbp+-72]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov r12, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27064]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_USTAW_BAJT
+.Lx27064:
+L24246:
+    mov rsi, 4
+    mov rax, rsi
+    lea rcx, [rip+.Lx27065]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27065:
+    cmp rax, 0
+    je L24247
+    mov rsi, qword ptr [rbp+-80]
+    mov rax, rsi
+    mov qword ptr [rbp+-104], rax
+    mov rsi, qword ptr [rbp+-104]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27066]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_szufladki
+.Lx27066:
+    lea rcx, [rip+.Lx27067]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_do_petli
+.Lx27067:
+    mov rsi, rbp
+    sub rsi, 360
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov qword ptr [rdx+0], rax
+    mov rsi, 1
+    mov rax, rsi
+    mov rsi, rbp
+    sub rsi, 368
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov qword ptr [rdx+0], rax
+L24249:
+    mov rsi, rbp
+    sub rsi, 360
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    lea rcx, [rip+.Lx27068]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dlugosc
+.Lx27068:
+    mov rbx, rax
+    mov rsi, rbp
+    sub rsi, 368
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    cmp rax, rbx
+    jge L24251
+    mov rbx, rax
+    mov rsi, rbp
+    sub rsi, 360
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    lea rcx, [rip+.Lx27069]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27069:
+    mov qword ptr [rbp+-88], rax
+    mov rsi, qword ptr [rbp+-104]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-88]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27070]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27070:
+    mov qword ptr [rbp+-112], rax
+    mov rsi, qword ptr [rbp+-88]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-96]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 7
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24254
+    mov rsi, rax
+    sub rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24255
+L24254:
+    mov rsi, 1
+    mov r12, rsi
+    lea rcx, [rip+.Lx27071]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27071:
+L24255:
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24256
+    cmp rax, rbx
+    setl cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    jmp L24257
+L24256:
+    mov rsi, 0
+    mov r12, rsi
+    lea rcx, [rip+.Lx27072]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_porownaj
+.Lx27072:
+    cmp rax, 0
+    setl cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+L24257:
+    lea rcx, [rip+.Lx27073]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27073:
+    cmp rax, 0
+    je L24252
+    mov rsi, qword ptr [rbp+-72]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-88]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 5
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24258
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24259
+L24258:
+    lea rcx, [rip+.Lx27074]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27074:
+L24259:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-112]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov r12, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27075]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_USTAW_BAJT
+.Lx27075:
+    jmp L24253
+L24252:
+L24253:
+L24250:
+    mov rsi, rbp
+    sub rsi, 368
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    mov rsi, rbp
+    sub rsi, 368
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov qword ptr [rdx+0], rax
+    jmp L24249
+L24251:
+    jmp L24248
+L24247:
+L24248:
+    mov rsi, qword ptr [rbp+-56]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-72]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-96]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov r12, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    bt rax, 0
+    jc L24262
+    cmp rax, 4
+    mov rsi, rax
+    mov rcx, 0
+    cmovbe rsi, rcx
+    mov rax, rsi
+    cmp rax, 0
+    je L24263
+    mov rsi, rax
+    add rsi, 8
+    mov rax, rsi
+    jmp L24263
+L24262:
+    mov rsi, rax
+    sar rsi, 1
+    mov rax, rsi
+L24263:
+    bt rbx, 0
+    jc L24264
+    cmp rbx, 4
+    mov rsi, rbx
+    mov rcx, 0
+    cmovbe rsi, rcx
+    mov rbx, rsi
+    cmp rbx, 0
+    je L24265
+    mov rsi, rbx
+    add rsi, 8
+    mov rbx, rsi
+    jmp L24265
+L24264:
+    mov rsi, rbx
+    sar rsi, 1
+    mov rbx, rsi
+L24265:
+    bt r12, 0
+    jc L24266
+    cmp r12, 4
+    mov rsi, r12
+    mov rcx, 0
+    cmovbe rsi, rcx
+    mov r12, rsi
+    cmp r12, 0
+    je L24267
+    mov rsi, r12
+    add rsi, 8
+    mov r12, rsi
+    jmp L24267
+L24266:
+    mov rsi, r12
+    sar rsi, 1
+    mov r12, rsi
+L24267:
+    mov rdi, rax
+    mov rsi, rbx
+    mov rdx, r12
+    mov rcx, r13
+    mov r8, r14
+    mov r9, r15
+    call connect
+    mov rsi, rax
+    movsxd rsi, esi
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    or rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24268
+    cmp rax, rbx
+    setne cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    jmp L24269
+L24268:
+    mov rsi, 1
+    mov r12, rsi
+    lea rcx, [rip+.Lx27076]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_porownaj
+.Lx27076:
+    cmp rax, 0
+    setne cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+L24269:
+    lea rcx, [rip+.Lx27077]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27077:
+    cmp rax, 0
+    je L24260
+    mov rsi, qword ptr [rbp+-56]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    bt rax, 0
+    jc L24270
+    cmp rax, 4
+    mov rsi, rax
+    mov rcx, 0
+    cmovbe rsi, rcx
+    mov rax, rsi
+    cmp rax, 0
+    je L24271
+    mov rsi, rax
+    add rsi, 8
+    mov rax, rsi
+    jmp L24271
+L24270:
+    mov rsi, rax
+    sar rsi, 1
+    mov rax, rsi
+L24271:
+    mov rdi, rax
+    mov rsi, rbx
+    mov rdx, r12
+    mov rcx, r13
+    mov r8, r14
+    mov r9, r15
+    call close
+    mov rsi, rax
+    movsxd rsi, esi
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    or rsi, 1
+    mov rax, rsi
+    mov rsi, 65535
+    mov rax, rsi
+    mov rsi, rax
+    mov rcx, 65535
+    shl rcx, 16
+    mov rdi, 65535
+    shl rdi, 16
+    not rdi
+    and rsi, rdi
+    or rsi, rcx
+    mov rax, rsi
+    mov rsi, rax
+    mov rcx, 65535
+    shl rcx, 32
+    mov rdi, 65535
+    shl rdi, 32
+    not rdi
+    and rsi, rdi
+    or rsi, rcx
+    mov rax, rsi
+    mov rsi, rax
+    mov rcx, 65535
+    shl rcx, 48
+    mov rdi, 65535
+    shl rdi, 48
+    not rdi
+    and rsi, rdi
+    or rsi, rcx
+    mov rax, rsi
+    mov qword ptr [rbp+-56], rax
+    jmp L24261
+L24260:
+L24261:
+    jmp L24236
+L24235:
+L24236:
+    mov rsi, qword ptr [rbp+-56]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24274
+    cmp rax, rbx
+    setl cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    jmp L24275
+L24274:
+    mov rsi, 0
+    mov r12, rsi
+    lea rcx, [rip+.Lx27078]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_porownaj
+.Lx27078:
+    cmp rax, 0
+    setl cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+L24275:
+    lea rcx, [rip+.Lx27079]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27079:
+    cmp rax, 0
+    je L24272
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    bt rax, 0
+    jc L24276
+    cmp rax, 4
+    mov rsi, rax
+    mov rcx, 0
+    cmovbe rsi, rcx
+    mov rax, rsi
+    cmp rax, 0
+    je L24277
+    mov rsi, rax
+    add rsi, 8
+    mov rax, rsi
+    jmp L24277
+L24276:
+    mov rsi, rax
+    sar rsi, 1
+    mov rax, rsi
+L24277:
+    mov rdi, rax
+    mov rsi, rbx
+    mov rdx, r12
+    mov rcx, r13
+    mov r8, r14
+    mov r9, r15
+    call fflush
+    mov rsi, rax
+    movsxd rsi, esi
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    or rsi, 1
+    mov rax, rsi
+    lea rsi, [rip+Ltekst8880]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 1
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27080]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_stderr
+.Lx27080:
+    mov rsi, 0
+    mov rax, rsi
+    mov rsp, rbp
+    mov rsi, qword ptr [rsp+0]
+    mov rbp, rsi
+    mov rsi, qword ptr [rsp+0+8]
+    mov qword ptr [rip+Rx30], rsi
+    add rsp, 16
+    jmp qword ptr [rip+Rx30]
+    jmp L24273
+L24272:
+L24273:
+    mov rsi, 4
+    mov rax, rsi
+    lea rcx, [rip+.Lx27081]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27081:
+    cmp rax, 0
+    je L24278
+    mov rsi, qword ptr [rbp+-48]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27082]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27082:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 1
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27083]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_ciasteczko
+.Lx27083:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 0
+    mov rax, rsi
+    lea rcx, [rip+.Lx27084]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_nowa_tablica
+.Lx27084:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 217
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 2
+    mov rax, rsi
+    lea rcx, [rip+.Lx27085]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_nowa_tablica
+.Lx27085:
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+16], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+8], rbx
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    lea rcx, [rip+.Lx27086]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_nowa_tablica
+.Lx27086:
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+24], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+16], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+8], rbx
+    mov qword ptr [rbp+-120], rax
+    mov rsi, qword ptr [rbp+-120]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27087]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27087:
+    mov qword ptr [rbp+-128], rax
+    mov rsi, qword ptr [rbp+-120]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27088]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27088:
+    mov qword ptr [rbp+-136], rax
+    mov rsi, qword ptr [rbp+-120]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 5
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27089]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27089:
+    mov qword ptr [rbp+-144], rax
+    jmp L24279
+L24278:
+L24279:
+    mov rsi, qword ptr [rbp+-128]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27090]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dlugosc
+.Lx27090:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24282
+    cmp rax, rbx
+    setg cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    jmp L24283
+L24282:
+    mov rsi, 0
+    mov r12, rsi
+    lea rcx, [rip+.Lx27091]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_porownaj
+.Lx27091:
+    cmp rax, 0
+    setg cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+L24283:
+    lea rcx, [rip+.Lx27092]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27092:
+    cmp rax, 0
+    je L24280
+    lea rsi, [rip+Ltekst8879]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27093]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_bajty
+.Lx27093:
+    mov qword ptr [rbp+-136], rax
+    jmp L24281
+L24280:
+L24281:
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 23
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27094]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_16
+.Lx27094:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27095]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_16
+.Lx27095:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-136]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27096]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dlugosc
+.Lx27096:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27097]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_16
+.Lx27097:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-128]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27098]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dlugosc
+.Lx27098:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27099]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_16
+.Lx27099:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27100]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_16
+.Lx27100:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-136]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27101]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_tekst
+.Lx27101:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-128]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27102]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_tekst
+.Lx27102:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-56]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    lea rcx, [rip+.Lx27103]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_nowa_tablica
+.Lx27103:
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+8], rbx
+    lea rsi, [rip+_g_rt_x]
+    mov r8, rsi
+    mov qword ptr [r8+0], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 1
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27104]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_wyslij
+.Lx27104:
+    mov rsi, qword ptr [rbp+-56]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 17
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27105]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_czytaj
+.Lx27105:
+    mov qword ptr [rbp+-152], rax
+    mov rsi, qword ptr [rbp+-56]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-152]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 13
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27106]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_BAJT
+.Lx27106:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 513
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-152]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 15
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27107]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_BAJT
+.Lx27107:
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24284
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sub rsi, 1
+    mov r9, rsi
+    mov rsi, r8
+    imul rsi, r9
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24285
+L24284:
+    mov rsi, 2
+    mov r12, rsi
+    lea rcx, [rip+.Lx27108]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27108:
+L24285:
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24286
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24287
+L24286:
+    lea rcx, [rip+.Lx27109]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27109:
+L24287:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 9
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24288
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sub rsi, 1
+    mov r9, rsi
+    mov rsi, r8
+    imul rsi, r9
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24289
+L24288:
+    mov rsi, 2
+    mov r12, rsi
+    lea rcx, [rip+.Lx27110]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27110:
+L24289:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27111]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_czytaj
+.Lx27111:
+    mov qword ptr [rbp+-160], rax
+    mov rsi, qword ptr [rbp+-152]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27112]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_BAJT
+.Lx27112:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24292
+    cmp rax, rbx
+    setne cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    jmp L24293
+L24292:
+    mov rsi, 1
+    mov r12, rsi
+    lea rcx, [rip+.Lx27113]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_porownaj
+.Lx27113:
+    cmp rax, 0
+    setne cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+L24293:
+    lea rcx, [rip+.Lx27114]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27114:
+    cmp rax, 0
+    je L24290
+    mov rsi, qword ptr [rbp+-56]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    bt rax, 0
+    jc L24294
+    cmp rax, 4
+    mov rsi, rax
+    mov rcx, 0
+    cmovbe rsi, rcx
+    mov rax, rsi
+    cmp rax, 0
+    je L24295
+    mov rsi, rax
+    add rsi, 8
+    mov rax, rsi
+    jmp L24295
+L24294:
+    mov rsi, rax
+    sar rsi, 1
+    mov rax, rsi
+L24295:
+    mov rdi, rax
+    mov rsi, rbx
+    mov rdx, r12
+    mov rcx, r13
+    mov r8, r14
+    mov r9, r15
+    call close
+    mov rsi, rax
+    movsxd rsi, esi
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    or rsi, 1
+    mov rax, rsi
+    mov rsi, 0
+    mov rax, rsi
+    lea rsi, [rip+_g_rt_x]
+    mov r8, rsi
+    mov qword ptr [r8+0], rax
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    bt rax, 0
+    jc L24296
+    cmp rax, 4
+    mov rsi, rax
+    mov rcx, 0
+    cmovbe rsi, rcx
+    mov rax, rsi
+    cmp rax, 0
+    je L24297
+    mov rsi, rax
+    add rsi, 8
+    mov rax, rsi
+    jmp L24297
+L24296:
+    mov rsi, rax
+    sar rsi, 1
+    mov rax, rsi
+L24297:
+    mov rdi, rax
+    mov rsi, rbx
+    mov rdx, r12
+    mov rcx, r13
+    mov r8, r14
+    mov r9, r15
+    call fflush
+    mov rsi, rax
+    movsxd rsi, esi
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    or rsi, 1
+    mov rax, rsi
+    lea rsi, [rip+Ltekst8881]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 1
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27115]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_stderr
+.Lx27115:
+    mov rsi, 0
+    mov rax, rsi
+    mov rsp, rbp
+    mov rsi, qword ptr [rsp+0]
+    mov rbp, rsi
+    mov rsi, qword ptr [rsp+0+8]
+    mov qword ptr [rip+Rx30], rsi
+    add rsp, 16
+    jmp qword ptr [rip+Rx30]
+    jmp L24291
+L24290:
+L24291:
+    mov rsi, 4
+    mov rax, rsi
+    lea rcx, [rip+.Lx27116]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27116:
+    cmp rax, 0
+    je L24298
+    mov rsi, qword ptr [rbp+-160]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 9
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27117]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_slowo
+.Lx27117:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-160]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 33
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27118]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_BAJT
+.Lx27118:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 513
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-160]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 35
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27119]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_BAJT
+.Lx27119:
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24300
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sub rsi, 1
+    mov r9, rsi
+    mov rsi, r8
+    imul rsi, r9
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24301
+L24300:
+    mov rsi, 2
+    mov r12, rsi
+    lea rcx, [rip+.Lx27120]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27120:
+L24301:
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24302
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24303
+L24302:
+    lea rcx, [rip+.Lx27121]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27121:
+L24303:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-160]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 37
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27122]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_BAJT
+.Lx27122:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 513
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-160]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 39
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27123]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_BAJT
+.Lx27123:
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24304
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sub rsi, 1
+    mov r9, rsi
+    mov rsi, r8
+    imul rsi, r9
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24305
+L24304:
+    mov rsi, 2
+    mov r12, rsi
+    lea rcx, [rip+.Lx27124]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27124:
+L24305:
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24306
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24307
+L24306:
+    lea rcx, [rip+.Lx27125]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27125:
+L24307:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-160]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 43
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27126]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_BAJT
+.Lx27126:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-160]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 53
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27127]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_BAJT
+.Lx27127:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-160]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 55
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27128]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_BAJT
+.Lx27128:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 6
+    mov rax, rsi
+    lea rcx, [rip+.Lx27129]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_nowa_tablica
+.Lx27129:
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+48], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+40], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+32], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+24], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+16], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+8], rbx
+    mov qword ptr [rbp+-168], rax
+    mov rsi, qword ptr [rbp+-168]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27130]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27130:
+    mov qword ptr [rbp+-176], rax
+    mov rsi, qword ptr [rbp+-168]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27131]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27131:
+    mov qword ptr [rbp+-184], rax
+    mov rsi, qword ptr [rbp+-168]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 5
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27132]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27132:
+    mov qword ptr [rbp+-192], rax
+    mov rsi, qword ptr [rbp+-168]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 7
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27133]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27133:
+    mov qword ptr [rbp+-200], rax
+    mov rsi, qword ptr [rbp+-168]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 9
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27134]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27134:
+    mov qword ptr [rbp+-208], rax
+    mov rsi, qword ptr [rbp+-168]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 11
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27135]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27135:
+    mov qword ptr [rbp+-216], rax
+    jmp L24299
+L24298:
+L24299:
+    mov rsi, 65
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-184]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 7
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24308
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24309
+L24308:
+    lea rcx, [rip+.Lx27136]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27136:
+L24309:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 9
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24310
+    cmp rbx, 1
+    jne L24312
+    lea rsi, [rip+Ltekst1931]
+    mov rax, rsi
+    lea rcx, [rip+.Lx27137]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_blad_tu
+.Lx27137:
+L24312:
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sar rsi, 1
+    mov r9, rsi
+    mov qword ptr [rip+Rtmp], rax
+    mov rsi, r9
+    mov rax, r8
+    cqo
+    idiv rsi
+    mov rsi, rax
+    mov rax, qword ptr [rip+Rtmp]
+    mov r10, rsi
+    mov rsi, r10
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    or rsi, 1
+    mov rax, rsi
+    jmp L24311
+L24310:
+    mov rsi, 3
+    mov r12, rsi
+    lea rcx, [rip+.Lx27138]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27138:
+L24311:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 9
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24313
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sub rsi, 1
+    mov r9, rsi
+    mov rsi, r8
+    imul rsi, r9
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24314
+L24313:
+    mov rsi, 2
+    mov r12, rsi
+    lea rcx, [rip+.Lx27139]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27139:
+L24314:
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24315
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24316
+L24315:
+    lea rcx, [rip+.Lx27140]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27140:
+L24316:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-200]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 17
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24317
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sub rsi, 1
+    mov r9, rsi
+    mov rsi, r8
+    imul rsi, r9
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24318
+L24317:
+    mov rsi, 2
+    mov r12, rsi
+    lea rcx, [rip+.Lx27141]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27141:
+L24318:
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24319
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24320
+L24319:
+    lea rcx, [rip+.Lx27142]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27142:
+L24320:
+    mov qword ptr [rbp+-224], rax
+    mov rsi, 4
+    mov rax, rsi
+    lea rcx, [rip+.Lx27143]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27143:
+    cmp rax, 0
+    je L24321
+    mov rsi, qword ptr [rbp+-160]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-224]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27144]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_slowo
+.Lx27144:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-160]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-224]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 25
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24323
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24324
+L24323:
+    lea rcx, [rip+.Lx27145]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27145:
+L24324:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27146]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_slowo
+.Lx27146:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 2
+    mov rax, rsi
+    lea rcx, [rip+.Lx27147]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_nowa_tablica
+.Lx27147:
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+16], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+8], rbx
+    mov qword ptr [rbp+-232], rax
+    mov rsi, qword ptr [rbp+-232]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27148]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27148:
+    mov qword ptr [rbp+-240], rax
+    mov rsi, qword ptr [rbp+-232]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27149]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27149:
+    mov qword ptr [rbp+-248], rax
+    jmp L24322
+L24321:
+L24322:
+    mov rsi, 4
+    mov rax, rsi
+    lea rcx, [rip+.Lx27150]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27150:
+    cmp rax, 0
+    je L24325
+    lea rsi, [rip+_g_rt_x_skala]
+    mov r8, rsi
+    mov rsi, qword ptr [r8+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-176]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jc L24327
+    lea rsi, [rip+Ltekst1078]
+    mov r12, rsi
+    lea rcx, [rip+.Lx27151]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_bity
+.Lx27151:
+    jmp L24328
+L24327:
+    mov rsi, rax
+    or rsi, rbx
+    mov rax, rsi
+L24328:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-176]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 5
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jc L24329
+    lea rsi, [rip+Ltekst1078]
+    mov r12, rsi
+    lea rcx, [rip+.Lx27152]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_bity
+.Lx27152:
+    jmp L24330
+L24329:
+    mov rsi, rax
+    or rsi, rbx
+    mov rax, rsi
+L24330:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    lea rcx, [rip+.Lx27153]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_nowa_tablica
+.Lx27153:
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+24], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+16], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+8], rbx
+    mov qword ptr [rbp+-256], rax
+    mov rsi, qword ptr [rbp+-256]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27154]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27154:
+    mov rsi, rbp
+    sub rsi, 264
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov qword ptr [rdx+0], rax
+    mov rsi, qword ptr [rbp+-256]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27155]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27155:
+    mov rsi, rbp
+    sub rsi, 272
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov qword ptr [rdx+0], rax
+    mov rsi, qword ptr [rbp+-256]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 5
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27156]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27156:
+    mov rsi, rbp
+    sub rsi, 280
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov qword ptr [rdx+0], rax
+    jmp L24326
+L24325:
+L24326:
+    mov rsi, 3
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 2
+    mov rax, rsi
+    lea rcx, [rip+.Lx27157]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_nowa_tablica
+.Lx27157:
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+16], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+8], rbx
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 21
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27158]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_16
+.Lx27158:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, rbp
+    sub rsi, 272
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27159]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_32
+.Lx27159:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-240]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27160]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_32
+.Lx27160:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27161]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_32
+.Lx27161:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-8]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, rbp
+    sub rsi, 264
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24331
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sub rsi, 1
+    mov r9, rsi
+    mov rsi, r8
+    imul rsi, r9
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24332
+L24331:
+    mov rsi, 2
+    mov r12, rsi
+    lea rcx, [rip+.Lx27162]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27162:
+L24332:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27163]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_16
+.Lx27163:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-16]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, rbp
+    sub rsi, 264
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24333
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sub rsi, 1
+    mov r9, rsi
+    mov rsi, r8
+    imul rsi, r9
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24334
+L24333:
+    mov rsi, 2
+    mov r12, rsi
+    lea rcx, [rip+.Lx27164]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27164:
+L24334:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27165]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_16
+.Lx27165:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27166]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_16
+.Lx27166:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27167]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_16
+.Lx27167:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27168]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_32
+.Lx27168:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 5
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 4097
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jc L24335
+    lea rsi, [rip+Ltekst1078]
+    mov r12, rsi
+    lea rcx, [rip+.Lx27169]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_bity
+.Lx27169:
+    jmp L24336
+L24335:
+    mov rsi, rax
+    or rsi, rbx
+    mov rax, rsi
+L24336:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27170]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_32
+.Lx27170:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-248]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27171]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_32
+.Lx27171:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 5
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jc L24337
+    lea rsi, [rip+Ltekst1078]
+    mov r12, rsi
+    lea rcx, [rip+.Lx27172]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_bity
+.Lx27172:
+    jmp L24338
+L24337:
+    mov rsi, rax
+    or rsi, rbx
+    mov rax, rsi
+L24338:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 9
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jc L24339
+    lea rsi, [rip+Ltekst1078]
+    mov r12, rsi
+    lea rcx, [rip+.Lx27173]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_bity
+.Lx27173:
+    jmp L24340
+L24339:
+    mov rsi, rax
+    or rsi, rbx
+    mov rax, rsi
+L24340:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    mov rcx, 1
+    shl rcx, 16
+    mov rdi, 65535
+    shl rdi, 16
+    not rdi
+    and rsi, rdi
+    or rsi, rcx
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jc L24341
+    lea rsi, [rip+Ltekst1078]
+    mov r12, rsi
+    lea rcx, [rip+.Lx27174]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_bity
+.Lx27174:
+    jmp L24342
+L24341:
+    mov rsi, rax
+    or rsi, rbx
+    mov rax, rsi
+L24342:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27175]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_32
+.Lx27175:
+    mov qword ptr [rbp+-144], rax
+    lea rsi, [rip+Ltekst0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-24]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24343
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24344
+L24343:
+    lea rcx, [rip+.Lx27176]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27176:
+L24344:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27177]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_bajty
+.Lx27177:
+    mov rsi, rbp
+    sub rsi, 288
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov qword ptr [rdx+0], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 37
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27178]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_poloz
+.Lx27178:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27179]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_poloz
+.Lx27179:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 13
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, rbp
+    sub rsi, 288
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27180]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dlugosc
+.Lx27180:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 7
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24345
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24346
+L24345:
+    lea rcx, [rip+.Lx27181]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27181:
+L24346:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 9
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24347
+    cmp rbx, 1
+    jne L24349
+    lea rsi, [rip+Ltekst1931]
+    mov rax, rsi
+    lea rcx, [rip+.Lx27182]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_blad_tu
+.Lx27182:
+L24349:
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sar rsi, 1
+    mov r9, rsi
+    mov qword ptr [rip+Rtmp], rax
+    mov rsi, r9
+    mov rax, r8
+    cqo
+    idiv rsi
+    mov rsi, rax
+    mov rax, qword ptr [rip+Rtmp]
+    mov r10, rsi
+    mov rsi, r10
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    or rsi, 1
+    mov rax, rsi
+    jmp L24348
+L24347:
+    mov rsi, 3
+    mov r12, rsi
+    lea rcx, [rip+.Lx27183]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27183:
+L24348:
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24350
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24351
+L24350:
+    lea rcx, [rip+.Lx27184]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27184:
+L24351:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27185]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_16
+.Lx27185:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, rbp
+    sub rsi, 272
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27186]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_32
+.Lx27186:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 79
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27187]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_32
+.Lx27187:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 63
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27188]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_32
+.Lx27188:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 17
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27189]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_32
+.Lx27189:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, rbp
+    sub rsi, 288
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27190]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dlugosc
+.Lx27190:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27191]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_32
+.Lx27191:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, rbp
+    sub rsi, 288
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27192]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_tekst
+.Lx27192:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 111
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27193]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_poloz
+.Lx27193:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27194]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_poloz
+.Lx27194:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 9
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27195]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_16
+.Lx27195:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, rbp
+    sub rsi, 280
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27196]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_32
+.Lx27196:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, rbp
+    sub rsi, 272
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27197]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_32
+.Lx27197:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27198]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_32
+.Lx27198:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 17
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27199]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_poloz
+.Lx27199:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27200]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_poloz
+.Lx27200:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 5
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27201]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_16
+.Lx27201:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, rbp
+    sub rsi, 272
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27202]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_32
+.Lx27202:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-216]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-208]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24352
+    mov rsi, rax
+    sub rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24353
+L24352:
+    mov rsi, 1
+    mov r12, rsi
+    lea rcx, [rip+.Lx27203]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27203:
+L24353:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24354
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24355
+L24354:
+    lea rcx, [rip+.Lx27204]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27204:
+L24355:
+    mov rsi, rbp
+    sub rsi, 296
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov qword ptr [rdx+0], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 203
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27205]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_poloz
+.Lx27205:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27206]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_poloz
+.Lx27206:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 5
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27207]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_16
+.Lx27207:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-208]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27208]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_poloz
+.Lx27208:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, rbp
+    sub rsi, 296
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27209]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_poloz
+.Lx27209:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27210]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_16
+.Lx27210:
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 1
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27211]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_wyslij
+.Lx27211:
+    mov rsi, qword ptr [rbp+-56]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 65
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27212]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_czytaj
+.Lx27212:
+    mov rsi, rbp
+    sub rsi, 304
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov qword ptr [rdx+0], rax
+L24356:
+    mov rsi, rbp
+    sub rsi, 304
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27213]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_BAJT
+.Lx27213:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24358
+    cmp rax, rbx
+    setne cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    jmp L24359
+L24358:
+    mov rsi, 1
+    mov r12, rsi
+    lea rcx, [rip+.Lx27214]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_porownaj
+.Lx27214:
+    cmp rax, 0
+    setne cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+L24359:
+    lea rcx, [rip+.Lx27215]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27215:
+    cmp rax, 0
+    je L24357
+    mov rsi, qword ptr [rbp+-56]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 65
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27216]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_czytaj
+.Lx27216:
+    mov rsi, rbp
+    sub rsi, 304
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov qword ptr [rdx+0], rax
+    jmp L24356
+L24357:
+    mov rsi, rbp
+    sub rsi, 304
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27217]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_BAJT
+.Lx27217:
+    mov rsi, rbp
+    sub rsi, 312
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov qword ptr [rdx+0], rax
+    mov rsi, qword ptr [rbp+-56]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, rbp
+    sub rsi, 304
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 9
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27218]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_slowo
+.Lx27218:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 9
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24360
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sub rsi, 1
+    mov r9, rsi
+    mov rsi, r8
+    imul rsi, r9
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24361
+L24360:
+    mov rsi, 2
+    mov r12, rsi
+    lea rcx, [rip+.Lx27219]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27219:
+L24361:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27220]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_czytaj
+.Lx27220:
+    mov rsi, rbp
+    sub rsi, 320
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov qword ptr [rdx+0], rax
+    mov rsi, 5
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 513
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27221]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_NOWY
+.Lx27221:
+    mov rsi, rbp
+    sub rsi, 328
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov qword ptr [rdx+0], rax
+    mov rsi, 1
+    mov rax, rsi
+    mov rsi, rbp
+    sub rsi, 336
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov qword ptr [rdx+0], rax
+    mov rsi, 511
+    mov rax, rsi
+    mov rsi, rbp
+    sub rsi, 376
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov qword ptr [rdx+0], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rsi, rbp
+    sub rsi, 384
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov qword ptr [rdx+0], rax
+L24362:
+    mov rsi, rbp
+    sub rsi, 336
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, rbp
+    sub rsi, 376
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    mov r12, rax
+    mov rsi, rbp
+    sub rsi, 384
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    cmp rax, 1
+    jg L24365
+    cmp rbx, r12
+    jl L24364
+    jmp L24363L
+L24365:
+    cmp rbx, r12
+    jg L24364
+L24363L:
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, rbp
+    sub rsi, 328
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, rbp
+    sub rsi, 336
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov r12, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27222]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_ustaw
+.Lx27222:
+L24363:
+    mov rsi, rbp
+    sub rsi, 336
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, rbp
+    sub rsi, 384
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    mov rsi, rbp
+    sub rsi, 336
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov qword ptr [rdx+0], rax
+    jmp L24362
+L24364:
+    mov rsi, 1
+    mov rax, rsi
+    mov rsi, rbp
+    sub rsi, 336
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov qword ptr [rdx+0], rax
+    mov rsi, rbp
+    sub rsi, 296
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24366
+    mov rsi, rax
+    sub rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24367
+L24366:
+    mov rsi, 1
+    mov r12, rsi
+    lea rcx, [rip+.Lx27223]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27223:
+L24367:
+    mov rsi, rbp
+    sub rsi, 392
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov qword ptr [rdx+0], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rsi, rbp
+    sub rsi, 400
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov qword ptr [rdx+0], rax
+L24368:
+    mov rsi, rbp
+    sub rsi, 336
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, rbp
+    sub rsi, 392
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    mov r12, rax
+    mov rsi, rbp
+    sub rsi, 400
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    cmp rax, 1
+    jg L24371
+    cmp rbx, r12
+    jl L24370
+    jmp L24369L
+L24371:
+    cmp rbx, r12
+    jg L24370
+L24369L:
+    mov rsi, rbp
+    sub rsi, 320
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, rbp
+    sub rsi, 336
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, rbp
+    sub rsi, 312
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24372
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sub rsi, 1
+    mov r9, rsi
+    mov rsi, r8
+    imul rsi, r9
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24373
+L24372:
+    mov rsi, 2
+    mov r12, rsi
+    lea rcx, [rip+.Lx27224]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27224:
+L24373:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 9
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24374
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sub rsi, 1
+    mov r9, rsi
+    mov rsi, r8
+    imul rsi, r9
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24375
+L24374:
+    mov rsi, 2
+    mov r12, rsi
+    lea rcx, [rip+.Lx27225]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27225:
+L24375:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27226]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_slowo
+.Lx27226:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, rbp
+    sub rsi, 328
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-208]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, rbp
+    sub rsi, 336
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24376
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24377
+L24376:
+    lea rcx, [rip+.Lx27227]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27227:
+L24377:
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov r12, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27228]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_ustaw
+.Lx27228:
+L24369:
+    mov rsi, rbp
+    sub rsi, 336
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, rbp
+    sub rsi, 400
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    mov rsi, rbp
+    sub rsi, 336
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov qword ptr [rdx+0], rax
+    jmp L24368
+L24370:
+    mov rsi, qword ptr [rbp+-56]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, rbp
+    sub rsi, 272
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, rbp
+    sub rsi, 280
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, rbp
+    sub rsi, 328
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, rbp
+    sub rsi, 264
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-8]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-16]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-192]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 9
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24378
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sub rsi, 1
+    mov r9, rsi
+    mov rsi, r8
+    imul rsi, r9
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24379
+L24378:
+    mov rsi, 2
+    mov r12, rsi
+    lea rcx, [rip+.Lx27229]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27229:
+L24379:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 0
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 9
+    mov rax, rsi
+    lea rcx, [rip+.Lx27230]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_nowa_tablica
+.Lx27230:
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+72], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+64], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+56], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+48], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+40], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+32], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+24], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+16], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+8], rbx
+    lea rsi, [rip+_g_rt_x]
+    mov r8, rsi
+    mov qword ptr [r8+0], rax
+    lea rsi, [rip+_g_rt_x]
+    mov r8, rsi
+    mov rsi, qword ptr [r8+0]
+    mov rax, rsi
+    mov rsp, rbp
+    mov rsi, qword ptr [rsp+0]
+    mov rbp, rsi
+    mov rsi, qword ptr [rsp+0+8]
+    mov qword ptr [rip+Rx30], rsi
+    add rsp, 16
+    jmp qword ptr [rip+Rx30]
+    mov rsi, 0
+    mov rax, rsi
+    mov rsp, rbp
+    mov rsi, qword ptr [rsp+0]
+    mov rbp, rsi
+    mov rsi, qword ptr [rsp+0+8]
+    mov qword ptr [rip+Rx30], rsi
+    add rsp, 16
+    jmp qword ptr [rip+Rx30]
+.p2align 2
+_f_rt_stderr:
+    add rsp, -16
+    mov qword ptr [rsp], rbp
+    mov rcx, qword ptr [rip+Rx30]
+    mov qword ptr [rsp+8], rcx
+    mov rbp, rsp
+    sub rsp, 304
+    mov rcx, 0
+    mov qword ptr [rbp+-8], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-16], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-24], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-32], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-40], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-48], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-56], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-64], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-72], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-80], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-88], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-96], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-104], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-112], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-120], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-128], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-136], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-144], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-152], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-160], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-168], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-176], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-184], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-192], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-200], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-208], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-216], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-224], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-232], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-240], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-248], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-256], rcx
+    mov rsi, rbp
+    sub rsi, 264
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 272
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 280
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov qword ptr [rbp+-8], rax
+    mov rcx, qword ptr [rip+Rx8]
+    mov qword ptr [rbp+-16], rcx
+    mov qword ptr [rbp+-24], r8
+    mov rsi, 5
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-8]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-8]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27231]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_DLUGOSC_BAJTOW
+.Lx27231:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov r12, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    bt rax, 0
+    jc L24380
+    cmp rax, 4
+    mov rsi, rax
+    mov rcx, 0
+    cmovbe rsi, rcx
+    mov rax, rsi
+    cmp rax, 0
+    je L24381
+    mov rsi, rax
+    add rsi, 8
+    mov rax, rsi
+    jmp L24381
+L24380:
+    mov rsi, rax
+    sar rsi, 1
+    mov rax, rsi
+L24381:
+    bt rbx, 0
+    jc L24382
+    cmp rbx, 4
+    mov rsi, rbx
+    mov rcx, 0
+    cmovbe rsi, rcx
+    mov rbx, rsi
+    cmp rbx, 0
+    je L24383
+    mov rsi, rbx
+    add rsi, 8
+    mov rbx, rsi
+    jmp L24383
+L24382:
+    mov rsi, rbx
+    sar rsi, 1
+    mov rbx, rsi
+L24383:
+    bt r12, 0
+    jc L24384
+    cmp r12, 4
+    mov rsi, r12
+    mov rcx, 0
+    cmovbe rsi, rcx
+    mov r12, rsi
+    cmp r12, 0
+    je L24385
+    mov rsi, r12
+    add rsi, 8
+    mov r12, rsi
+    jmp L24385
+L24384:
+    mov rsi, r12
+    sar rsi, 1
+    mov r12, rsi
+L24385:
+    mov rdi, rax
+    mov rsi, rbx
+    mov rdx, r12
+    mov rcx, r13
+    mov r8, r14
+    mov r9, r15
+    call write
+    mov rsi, rax
+    movsxd rsi, esi
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    or rsi, 1
+    mov rax, rsi
+    mov rsi, 0
+    mov rax, rsi
+    mov rsp, rbp
+    mov rsi, qword ptr [rsp+0]
+    mov rbp, rsi
+    mov rsi, qword ptr [rsp+0+8]
+    mov qword ptr [rip+Rx30], rsi
+    add rsp, 16
+    jmp qword ptr [rip+Rx30]
+.p2align 2
+_f_rt_okno_otworz:
+    add rsp, -16
+    mov qword ptr [rsp], rbp
+    mov rcx, qword ptr [rip+Rx30]
+    mov qword ptr [rsp+8], rcx
+    mov rbp, rsp
+    sub rsp, 384
+    mov rcx, 0
+    mov qword ptr [rbp+-8], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-16], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-24], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-32], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-40], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-48], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-56], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-64], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-72], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-80], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-88], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-96], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-104], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-112], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-120], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-128], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-136], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-144], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-152], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-160], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-168], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-176], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-184], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-192], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-200], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-208], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-216], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-224], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-232], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-240], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-248], rcx
+    mov rcx, 0
+    mov qword ptr [rbp+-256], rcx
+    mov rsi, rbp
+    sub rsi, 264
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 272
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 280
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 288
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 296
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 304
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 312
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 320
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 328
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 336
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 344
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 352
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 360
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 368
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
     mov qword ptr [rbp+-8], rax
     mov qword ptr [rbp+-16], rbx
     mov qword ptr [rbp+-24], r12
@@ -668590,12 +678212,12 @@ _f_rt_okno_otworz:
     mov qword ptr [rbp+-40], r8
     mov rsi, 4
     mov rax, rsi
-    lea rcx, [rip+.Lx26911]
+    lea rcx, [rip+.Lx27232]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx26911:
+.Lx27232:
     cmp rax, 0
-    je L24071
+    je L24386
     mov rsi, qword ptr [rbp+-8]
     mov rax, rsi
     add rsp, -16
@@ -668605,10 +678227,10 @@ _f_rt_okno_otworz:
     add rsp, 16
     mov rsi, 1
     mov qword ptr [rip+Rx8], rsi
-    lea rcx, [rip+.Lx26912]
+    lea rcx, [rip+.Lx27233]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_calkowita
-.Lx26912:
+.Lx27233:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rbp+-16]
@@ -668620,18 +678242,18 @@ _f_rt_okno_otworz:
     add rsp, 16
     mov rsi, 1
     mov qword ptr [rip+Rx8], rsi
-    lea rcx, [rip+.Lx26913]
+    lea rcx, [rip+.Lx27234]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_calkowita
-.Lx26913:
+.Lx27234:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, 2
     mov rax, rsi
-    lea rcx, [rip+.Lx26914]
+    lea rcx, [rip+.Lx27235]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_nowa_tablica
-.Lx26914:
+.Lx27235:
     mov rsi, qword ptr [rsp+0]
     mov rbx, rsi
     add rsp, 16
@@ -668651,10 +678273,10 @@ _f_rt_okno_otworz:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx26915]
+    lea rcx, [rip+.Lx27236]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_indeks
-.Lx26915:
+.Lx27236:
     mov qword ptr [rbp+-56], rax
     mov rsi, qword ptr [rbp+-48]
     mov rax, rsi
@@ -668666,14 +678288,14 @@ _f_rt_okno_otworz:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx26916]
+    lea rcx, [rip+.Lx27237]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_indeks
-.Lx26916:
+.Lx27237:
     mov qword ptr [rbp+-64], rax
-    jmp L24072
-L24071:
-L24072:
+    jmp L24387
+L24386:
+L24387:
     mov rsi, qword ptr [rbp+-56]
     mov rax, rsi
     add rsp, -16
@@ -668688,7 +678310,7 @@ L24072:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24076
+    jnc L24391
     cmp rax, rbx
     setl cl
     movzx esi, cl
@@ -668699,14 +678321,14 @@ L24072:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-    jmp L24077
-L24076:
+    jmp L24392
+L24391:
     mov rsi, 0
     mov r12, rsi
-    lea rcx, [rip+.Lx26917]
+    lea rcx, [rip+.Lx27238]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_porownaj
-.Lx26917:
+.Lx27238:
     cmp rax, 0
     setl cl
     movzx esi, cl
@@ -668717,13 +678339,13 @@ L24076:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-L24077:
-    lea rcx, [rip+.Lx26918]
+L24392:
+    lea rcx, [rip+.Lx27239]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx26918:
+.Lx27239:
     cmp rax, 0
-    jne L24075
+    jne L24390
     mov rsi, qword ptr [rbp+-64]
     mov rax, rsi
     add rsp, -16
@@ -668738,7 +678360,7 @@ L24077:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24078
+    jnc L24393
     cmp rax, rbx
     setl cl
     movzx esi, cl
@@ -668749,14 +678371,14 @@ L24077:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-    jmp L24079
-L24078:
+    jmp L24394
+L24393:
     mov rsi, 0
     mov r12, rsi
-    lea rcx, [rip+.Lx26919]
+    lea rcx, [rip+.Lx27240]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_porownaj
-.Lx26919:
+.Lx27240:
     cmp rax, 0
     setl cl
     movzx esi, cl
@@ -668767,38 +678389,38 @@ L24078:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-L24079:
-    lea rcx, [rip+.Lx26920]
+L24394:
+    lea rcx, [rip+.Lx27241]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx26920:
-L24075:
+.Lx27241:
+L24390:
     mov rsi, rax
     shl rsi, 1
     mov rax, rsi
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-    lea rcx, [rip+.Lx26921]
+    lea rcx, [rip+.Lx27242]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx26921:
+.Lx27242:
     cmp rax, 0
-    je L24073
-    lea rsi, [rip+Ltekst8871]
+    je L24388
+    lea rsi, [rip+Ltekst8882]
     mov rax, rsi
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx26922]
+    lea rcx, [rip+.Lx27243]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_blad_tu
-.Lx26922:
-    jmp L24074
-L24073:
-L24074:
+.Lx27243:
+    jmp L24389
+L24388:
+L24389:
     mov rsi, 5
     mov rax, rsi
     add rsp, -16
@@ -668817,7 +678439,7 @@ L24074:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24080
+    jnc L24395
     mov rsi, rax
     sar rsi, 1
     mov r8, rsi
@@ -668830,15 +678452,15 @@ L24074:
     mov rsi, rax
     add rsi, 1
     mov rax, rsi
-    jmp L24081
-L24080:
+    jmp L24396
+L24395:
     mov rsi, 2
     mov r12, rsi
-    lea rcx, [rip+.Lx26923]
+    lea rcx, [rip+.Lx27244]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_liczbowo
-.Lx26923:
-L24081:
+.Lx27244:
+L24396:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rsp+0]
@@ -668847,10 +678469,10 @@ L24081:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx26924]
+    lea rcx, [rip+.Lx27245]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_R_NOWY
-.Lx26924:
+.Lx27245:
     mov qword ptr [rbp+-72], rax
     mov rsi, 1
     mov rax, rsi
@@ -668869,7 +678491,7 @@ L24081:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24082
+    jnc L24397
     mov rsi, rax
     sar rsi, 1
     mov r8, rsi
@@ -668882,15 +678504,15 @@ L24081:
     mov rsi, rax
     add rsi, 1
     mov rax, rsi
-    jmp L24083
-L24082:
+    jmp L24398
+L24397:
     mov rsi, 2
     mov r12, rsi
-    lea rcx, [rip+.Lx26925]
+    lea rcx, [rip+.Lx27246]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_liczbowo
-.Lx26925:
-L24083:
+.Lx27246:
+L24398:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, 3
@@ -668903,27 +678525,27 @@ L24083:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24084
+    jnc L24399
     mov rsi, rax
     sub rsi, rbx
     mov rax, rsi
     mov rsi, rax
     add rsi, 1
     mov rax, rsi
-    jmp L24085
-L24084:
+    jmp L24400
+L24399:
     mov rsi, 1
     mov r12, rsi
-    lea rcx, [rip+.Lx26926]
+    lea rcx, [rip+.Lx27247]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_liczbowo
-.Lx26926:
-L24085:
+.Lx27247:
+L24400:
     mov qword ptr [rbp+-88], rax
     mov rsi, 3
     mov rax, rsi
     mov qword ptr [rbp+-96], rax
-L24086:
+L24401:
     mov rsi, qword ptr [rbp+-80]
     mov rax, rsi
     mov rbx, rax
@@ -668933,14 +678555,14 @@ L24086:
     mov rsi, qword ptr [rbp+-96]
     mov rax, rsi
     cmp rax, 1
-    jg L24089
+    jg L24404
     cmp rbx, r12
-    jl L24088
-    jmp L24087L
-L24089:
+    jl L24403
+    jmp L24402L
+L24404:
     cmp rbx, r12
-    jg L24088
-L24087L:
+    jg L24403
+L24402L:
     mov rsi, 1
     mov rax, rsi
     add rsp, -16
@@ -668958,11 +678580,11 @@ L24087L:
     mov rsi, qword ptr [rsp+0]
     mov r12, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx26927]
+    lea rcx, [rip+.Lx27248]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_ustaw
-.Lx26927:
-L24087:
+.Lx27248:
+L24402:
     mov rsi, qword ptr [rbp+-80]
     mov rax, rsi
     mov rbx, rax
@@ -668975,8 +678597,8 @@ L24087:
     sub rsi, 1
     mov rax, rsi
     mov qword ptr [rbp+-80], rax
-    jmp L24086
-L24088:
+    jmp L24401
+L24403:
     mov rsi, qword ptr [rbp+-56]
     mov rax, rsi
     add rsp, -16
@@ -668991,10 +678613,10 @@ L24088:
     mov qword ptr [rsp], rax
     mov rsi, 3
     mov rax, rsi
-    lea rcx, [rip+.Lx26928]
+    lea rcx, [rip+.Lx27249]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_nowa_tablica
-.Lx26928:
+.Lx27249:
     mov rsi, qword ptr [rsp+0]
     mov rbx, rsi
     add rsp, 16
@@ -669010,6 +678632,433 @@ L24088:
     lea rsi, [rip+_g_rt_okno_stan]
     mov r8, rsi
     mov qword ptr [r8+0], rax
+    mov rsi, 5
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 513
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27250]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_NOWY
+.Lx27250:
+    lea rsi, [rip+_g_rt_x_paleta]
+    mov r8, rsi
+    mov qword ptr [r8+0], rax
+    mov rsi, 1
+    mov rax, rsi
+    mov qword ptr [rbp+-80], rax
+    mov rsi, 511
+    mov rax, rsi
+    mov qword ptr [rbp+-104], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov qword ptr [rbp+-112], rax
+L24405:
+    mov rsi, qword ptr [rbp+-80]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rbp+-104]
+    mov rax, rsi
+    mov r12, rax
+    mov rsi, qword ptr [rbp+-112]
+    mov rax, rsi
+    cmp rax, 1
+    jg L24408
+    cmp rbx, r12
+    jl L24407
+    jmp L24406L
+L24408:
+    cmp rbx, r12
+    jg L24407
+L24406L:
+    mov rsi, qword ptr [rbp+-80]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-80]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-80]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    lea rcx, [rip+.Lx27251]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_nowa_tablica
+.Lx27251:
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+24], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+16], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+8], rbx
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    lea rsi, [rip+_g_rt_x_paleta]
+    mov r8, rsi
+    mov rsi, qword ptr [r8+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-80]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov r12, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27252]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_ustaw
+.Lx27252:
+L24406:
+    mov rsi, qword ptr [rbp+-80]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rbp+-112]
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    mov qword ptr [rbp+-80], rax
+    jmp L24405
+L24407:
+    lea rsi, [rip+_g_rt_x_skala]
+    mov r8, rsi
+    mov rsi, qword ptr [r8+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 0
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24411
+    cmp rax, rbx
+    sete cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    jmp L24412
+L24411:
+    mov rsi, 1
+    mov r12, rsi
+    lea rcx, [rip+.Lx27253]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_porownaj
+.Lx27253:
+    cmp rax, 0
+    sete cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+L24412:
+    lea rcx, [rip+.Lx27254]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27254:
+    cmp rax, 0
+    je L24409
+    mov rsi, 9
+    mov rax, rsi
+    lea rsi, [rip+_g_rt_x_skala]
+    mov r8, rsi
+    mov qword ptr [r8+0], rax
+    jmp L24410
+L24409:
+L24410:
+    mov rsi, qword ptr [rbp+-56]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-64]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-24]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov r12, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 3
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27255]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_otworz
+.Lx27255:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 0
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24415
+    cmp rax, rbx
+    sete cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    jmp L24416
+L24415:
+    mov rsi, 1
+    mov r12, rsi
+    lea rcx, [rip+.Lx27256]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_porownaj
+.Lx27256:
+    cmp rax, 0
+    sete cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+L24416:
+    lea rcx, [rip+.Lx27257]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27257:
+    cmp rax, 0
+    je L24413
+    mov rsi, 1
+    mov rax, rsi
+    mov rsp, rbp
+    mov rsi, qword ptr [rsp+0]
+    mov rbp, rsi
+    mov rsi, qword ptr [rsp+0+8]
+    mov qword ptr [rip+Rx30], rsi
+    add rsp, 16
+    jmp qword ptr [rip+Rx30]
+    jmp L24414
+L24413:
+L24414:
+    lea rsi, [rip+Ltekst8883]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-56]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24417
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24418
+L24417:
+    lea rcx, [rip+.Lx27258]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27258:
+L24418:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    lea rsi, [rip+Ltekst2608]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24419
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24420
+L24419:
+    lea rcx, [rip+.Lx27259]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27259:
+L24420:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-64]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24421
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24422
+L24421:
+    lea rcx, [rip+.Lx27260]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27260:
+L24422:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    lea rsi, [rip+Ltekst8884]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24423
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24424
+L24423:
+    lea rcx, [rip+.Lx27261]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27261:
+L24424:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-24]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24425
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24426
+L24425:
+    lea rcx, [rip+.Lx27262]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27262:
+L24426:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    lea rsi, [rip+Ltekst7550]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24427
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24428
+L24427:
+    lea rcx, [rip+.Lx27263]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27263:
+L24428:
+    lea rcx, [rip+.Lx27264]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_wypisz
+.Lx27264:
+    lea rcx, [rip+.Lx27265]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_nowa_linia
+.Lx27265:
     mov rsi, 3
     mov rax, rsi
     mov rsp, rbp
@@ -669115,6 +679164,212 @@ _f_rt_okno_zamknij:
     mov rcx, qword ptr [rip+Rx8]
     mov qword ptr [rbp+-8], rcx
     mov qword ptr [rbp+-16], r8
+    lea rsi, [rip+_g_rt_x]
+    mov r8, rsi
+    mov rsi, qword ptr [r8+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 0
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24431
+    cmp rax, rbx
+    setne cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    jmp L24432
+L24431:
+    mov rsi, 1
+    mov r12, rsi
+    lea rcx, [rip+.Lx27266]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_porownaj
+.Lx27266:
+    cmp rax, 0
+    setne cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+L24432:
+    lea rcx, [rip+.Lx27267]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27267:
+    cmp rax, 0
+    je L24429
+    mov rsi, 9
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 5
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 4
+    mov rax, rsi
+    lea rcx, [rip+.Lx27268]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_nowa_tablica
+.Lx27268:
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+32], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+24], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+16], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+8], rbx
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    lea rsi, [rip+_g_rt_x]
+    mov r8, rsi
+    mov rsi, qword ptr [r8+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27269]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27269:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27270]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_32
+.Lx27270:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 1
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27271]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_wyslij
+.Lx27271:
+    lea rsi, [rip+_g_rt_x]
+    mov r8, rsi
+    mov rsi, qword ptr [r8+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27272]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27272:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    bt rax, 0
+    jc L24433
+    cmp rax, 4
+    mov rsi, rax
+    mov rcx, 0
+    cmovbe rsi, rcx
+    mov rax, rsi
+    cmp rax, 0
+    je L24434
+    mov rsi, rax
+    add rsi, 8
+    mov rax, rsi
+    jmp L24434
+L24433:
+    mov rsi, rax
+    sar rsi, 1
+    mov rax, rsi
+L24434:
+    mov rdi, rax
+    mov rsi, rbx
+    mov rdx, r12
+    mov rcx, r13
+    mov r8, r14
+    mov r9, r15
+    call close
+    mov rsi, rax
+    movsxd rsi, esi
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    or rsi, 1
+    mov rax, rsi
+    mov rsi, 0
+    mov rax, rsi
+    lea rsi, [rip+_g_rt_x]
+    mov r8, rsi
+    mov qword ptr [r8+0], rax
+    lea rsi, [rip+Ltekst8885]
+    mov rax, rsi
+    lea rcx, [rip+.Lx27273]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_wypisz
+.Lx27273:
+    lea rcx, [rip+.Lx27274]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_nowa_linia
+.Lx27274:
+    jmp L24430
+L24429:
+L24430:
     mov rsi, 0
     mov rax, rsi
     lea rsi, [rip+_g_rt_okno_stan]
@@ -669145,7 +679400,7 @@ _f_rt_paleta_ustaw:
     mov rcx, qword ptr [rip+Rx30]
     mov qword ptr [rsp+8], rcx
     mov rbp, rsp
-    sub rsp, 304
+    sub rsp, 320
     mov rcx, 0
     mov qword ptr [rbp+-8], rcx
     mov rcx, 0
@@ -669228,6 +679483,24 @@ _f_rt_paleta_ustaw:
     mov rdx, qword ptr [rip+Rx16]
     mov rcx, 0
     mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 288
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 296
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 304
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
     mov qword ptr [rbp+-8], rax
     mov rcx, qword ptr [rip+Rx8]
     mov qword ptr [rbp+-16], rcx
@@ -669239,10 +679512,10 @@ _f_rt_paleta_ustaw:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx26929]
+    lea rcx, [rip+.Lx27275]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_R_RODZAJ
-.Lx26929:
+.Lx27275:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, 5
@@ -669255,7 +679528,7 @@ _f_rt_paleta_ustaw:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24093
+    jnc L24438
     cmp rax, rbx
     setne cl
     movzx esi, cl
@@ -669266,14 +679539,14 @@ _f_rt_paleta_ustaw:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-    jmp L24094
-L24093:
+    jmp L24439
+L24438:
     mov rsi, 1
     mov r12, rsi
-    lea rcx, [rip+.Lx26930]
+    lea rcx, [rip+.Lx27276]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_porownaj
-.Lx26930:
+.Lx27276:
     cmp rax, 0
     setne cl
     movzx esi, cl
@@ -669284,13 +679557,13 @@ L24093:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-L24094:
-    lea rcx, [rip+.Lx26931]
+L24439:
+    lea rcx, [rip+.Lx27277]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx26931:
+.Lx27277:
     cmp rax, 0
-    jne L24092
+    jne L24437
     mov rsi, qword ptr [rbp+-8]
     mov rax, rsi
     add rsp, -16
@@ -669298,10 +679571,10 @@ L24094:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx26932]
+    lea rcx, [rip+.Lx27278]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_dlugosc
-.Lx26932:
+.Lx27278:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, 1537
@@ -669314,7 +679587,7 @@ L24094:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24095
+    jnc L24440
     cmp rax, rbx
     setne cl
     movzx esi, cl
@@ -669325,14 +679598,14 @@ L24094:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-    jmp L24096
-L24095:
+    jmp L24441
+L24440:
     mov rsi, 1
     mov r12, rsi
-    lea rcx, [rip+.Lx26933]
+    lea rcx, [rip+.Lx27279]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_porownaj
-.Lx26933:
+.Lx27279:
     cmp rax, 0
     setne cl
     movzx esi, cl
@@ -669343,38 +679616,484 @@ L24095:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-L24096:
-    lea rcx, [rip+.Lx26934]
+L24441:
+    lea rcx, [rip+.Lx27280]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx26934:
-L24092:
+.Lx27280:
+L24437:
     mov rsi, rax
     shl rsi, 1
     mov rax, rsi
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-    lea rcx, [rip+.Lx26935]
+    lea rcx, [rip+.Lx27281]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx26935:
+.Lx27281:
     cmp rax, 0
-    je L24090
-    lea rsi, [rip+Ltekst8872]
+    je L24435
+    lea rsi, [rip+Ltekst8886]
     mov rax, rsi
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx26936]
+    lea rcx, [rip+.Lx27282]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_blad_tu
-.Lx26936:
-    jmp L24091
-L24090:
-L24091:
+.Lx27282:
+    jmp L24436
+L24435:
+L24436:
+    lea rsi, [rip+_g_rt_x_paleta]
+    mov r8, rsi
+    mov rsi, qword ptr [r8+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 0
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24444
+    cmp rax, rbx
+    setne cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    jmp L24445
+L24444:
+    mov rsi, 1
+    mov r12, rsi
+    lea rcx, [rip+.Lx27283]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_porownaj
+.Lx27283:
+    cmp rax, 0
+    setne cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+L24445:
+    lea rcx, [rip+.Lx27284]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27284:
+    cmp rax, 0
+    je L24442
+    mov rsi, 1
+    mov rax, rsi
+    mov qword ptr [rbp+-32], rax
+    mov rsi, 511
+    mov rax, rsi
+    mov qword ptr [rbp+-40], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov qword ptr [rbp+-48], rax
+L24446:
+    mov rsi, qword ptr [rbp+-32]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rbp+-40]
+    mov rax, rsi
+    mov r12, rax
+    mov rsi, qword ptr [rbp+-48]
+    mov rax, rsi
+    cmp rax, 1
+    jg L24449
+    cmp rbx, r12
+    jl L24448
+    jmp L24447L
+L24449:
+    cmp rbx, r12
+    jg L24448
+L24447L:
+    mov rsi, qword ptr [rbp+-8]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-32]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 7
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24450
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sub rsi, 1
+    mov r9, rsi
+    mov rsi, r8
+    imul rsi, r9
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24451
+L24450:
+    mov rsi, 2
+    mov r12, rsi
+    lea rcx, [rip+.Lx27285]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27285:
+L24451:
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27286]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27286:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 1
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27287]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_calkowita
+.Lx27287:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 511
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jc L24452
+    lea rsi, [rip+Ltekst1076]
+    mov r12, rsi
+    lea rcx, [rip+.Lx27288]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_bity
+.Lx27288:
+    jmp L24453
+L24452:
+    mov rsi, rax
+    and rsi, rbx
+    mov rax, rsi
+L24453:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-8]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-32]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 7
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24454
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sub rsi, 1
+    mov r9, rsi
+    mov rsi, r8
+    imul rsi, r9
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24455
+L24454:
+    mov rsi, 2
+    mov r12, rsi
+    lea rcx, [rip+.Lx27289]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27289:
+L24455:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24456
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24457
+L24456:
+    lea rcx, [rip+.Lx27290]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27290:
+L24457:
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27291]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27291:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 1
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27292]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_calkowita
+.Lx27292:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 511
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jc L24458
+    lea rsi, [rip+Ltekst1076]
+    mov r12, rsi
+    lea rcx, [rip+.Lx27293]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_bity
+.Lx27293:
+    jmp L24459
+L24458:
+    mov rsi, rax
+    and rsi, rbx
+    mov rax, rsi
+L24459:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-8]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-32]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 7
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24460
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sub rsi, 1
+    mov r9, rsi
+    mov rsi, r8
+    imul rsi, r9
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24461
+L24460:
+    mov rsi, 2
+    mov r12, rsi
+    lea rcx, [rip+.Lx27294]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27294:
+L24461:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 5
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24462
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24463
+L24462:
+    lea rcx, [rip+.Lx27295]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27295:
+L24463:
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27296]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27296:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 1
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27297]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_calkowita
+.Lx27297:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 511
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jc L24464
+    lea rsi, [rip+Ltekst1076]
+    mov r12, rsi
+    lea rcx, [rip+.Lx27298]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_bity
+.Lx27298:
+    jmp L24465
+L24464:
+    mov rsi, rax
+    and rsi, rbx
+    mov rax, rsi
+L24465:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    lea rcx, [rip+.Lx27299]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_nowa_tablica
+.Lx27299:
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+24], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+16], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+8], rbx
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    lea rsi, [rip+_g_rt_x_paleta]
+    mov r8, rsi
+    mov rsi, qword ptr [r8+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-32]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov r12, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27300]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_ustaw
+.Lx27300:
+L24447:
+    mov rsi, qword ptr [rbp+-32]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rbp+-48]
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    mov qword ptr [rbp+-32], rax
+    jmp L24446
+L24448:
+    jmp L24443
+L24442:
+L24443:
     mov rsi, 0
     mov rax, rsi
     mov rsp, rbp
@@ -669527,18 +680246,18 @@ _f_rt_piksel_maluj:
     mov qword ptr [rbp+-40], r8
     mov rsi, 4
     mov rax, rsi
-    lea rcx, [rip+.Lx26937]
+    lea rcx, [rip+.Lx27301]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx26937:
+.Lx27301:
     cmp rax, 0
-    je L24097
+    je L24466
     mov rsi, 0
     mov qword ptr [rip+Rx8], rsi
-    lea rcx, [rip+.Lx26938]
+    lea rcx, [rip+.Lx27302]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_okno
-.Lx26938:
+.Lx27302:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rbp+-8]
@@ -669550,10 +680269,10 @@ _f_rt_piksel_maluj:
     add rsp, 16
     mov rsi, 1
     mov qword ptr [rip+Rx8], rsi
-    lea rcx, [rip+.Lx26939]
+    lea rcx, [rip+.Lx27303]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_calkowita
-.Lx26939:
+.Lx27303:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rbp+-16]
@@ -669565,18 +680284,18 @@ _f_rt_piksel_maluj:
     add rsp, 16
     mov rsi, 1
     mov qword ptr [rip+Rx8], rsi
-    lea rcx, [rip+.Lx26940]
+    lea rcx, [rip+.Lx27304]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_calkowita
-.Lx26940:
+.Lx27304:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, 3
     mov rax, rsi
-    lea rcx, [rip+.Lx26941]
+    lea rcx, [rip+.Lx27305]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_nowa_tablica
-.Lx26941:
+.Lx27305:
     mov rsi, qword ptr [rsp+0]
     mov rbx, rsi
     add rsp, 16
@@ -669600,10 +680319,10 @@ _f_rt_piksel_maluj:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx26942]
+    lea rcx, [rip+.Lx27306]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_indeks
-.Lx26942:
+.Lx27306:
     mov qword ptr [rbp+-56], rax
     mov rsi, qword ptr [rbp+-48]
     mov rax, rsi
@@ -669615,10 +680334,10 @@ _f_rt_piksel_maluj:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx26943]
+    lea rcx, [rip+.Lx27307]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_indeks
-.Lx26943:
+.Lx27307:
     mov qword ptr [rbp+-64], rax
     mov rsi, qword ptr [rbp+-48]
     mov rax, rsi
@@ -669630,14 +680349,14 @@ _f_rt_piksel_maluj:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx26944]
+    lea rcx, [rip+.Lx27308]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_indeks
-.Lx26944:
+.Lx27308:
     mov qword ptr [rbp+-72], rax
-    jmp L24098
-L24097:
-L24098:
+    jmp L24467
+L24466:
+L24467:
     mov rsi, qword ptr [rbp+-64]
     mov rax, rsi
     add rsp, -16
@@ -669652,7 +680371,7 @@ L24098:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24104
+    jnc L24473
     cmp rax, rbx
     setge cl
     movzx esi, cl
@@ -669663,14 +680382,14 @@ L24098:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-    jmp L24105
-L24104:
+    jmp L24474
+L24473:
     mov rsi, 0
     mov r12, rsi
-    lea rcx, [rip+.Lx26945]
+    lea rcx, [rip+.Lx27309]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_porownaj
-.Lx26945:
+.Lx27309:
     cmp rax, 0
     setge cl
     movzx esi, cl
@@ -669681,13 +680400,13 @@ L24104:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-L24105:
-    lea rcx, [rip+.Lx26946]
+L24474:
+    lea rcx, [rip+.Lx27310]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx26946:
+.Lx27310:
     cmp rax, 0
-    je L24103
+    je L24472
     mov rsi, qword ptr [rbp+-64]
     mov rax, rsi
     add rsp, -16
@@ -669702,10 +680421,10 @@ L24105:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx26947]
+    lea rcx, [rip+.Lx27311]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_indeks
-.Lx26947:
+.Lx27311:
     mov rbx, rax
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
@@ -669714,7 +680433,7 @@ L24105:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24106
+    jnc L24475
     cmp rax, rbx
     setl cl
     movzx esi, cl
@@ -669725,14 +680444,14 @@ L24105:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-    jmp L24107
-L24106:
+    jmp L24476
+L24475:
     mov rsi, 0
     mov r12, rsi
-    lea rcx, [rip+.Lx26948]
+    lea rcx, [rip+.Lx27312]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_porownaj
-.Lx26948:
+.Lx27312:
     cmp rax, 0
     setl cl
     movzx esi, cl
@@ -669743,24 +680462,24 @@ L24106:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-L24107:
-    lea rcx, [rip+.Lx26949]
+L24476:
+    lea rcx, [rip+.Lx27313]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx26949:
-L24103:
+.Lx27313:
+L24472:
     mov rsi, rax
     shl rsi, 1
     mov rax, rsi
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-    lea rcx, [rip+.Lx26950]
+    lea rcx, [rip+.Lx27314]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx26950:
+.Lx27314:
     cmp rax, 0
-    je L24102
+    je L24471
     mov rsi, qword ptr [rbp+-72]
     mov rax, rsi
     add rsp, -16
@@ -669775,7 +680494,7 @@ L24103:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24108
+    jnc L24477
     cmp rax, rbx
     setge cl
     movzx esi, cl
@@ -669786,14 +680505,14 @@ L24103:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-    jmp L24109
-L24108:
+    jmp L24478
+L24477:
     mov rsi, 0
     mov r12, rsi
-    lea rcx, [rip+.Lx26951]
+    lea rcx, [rip+.Lx27315]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_porownaj
-.Lx26951:
+.Lx27315:
     cmp rax, 0
     setge cl
     movzx esi, cl
@@ -669804,24 +680523,24 @@ L24108:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-L24109:
-    lea rcx, [rip+.Lx26952]
+L24478:
+    lea rcx, [rip+.Lx27316]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx26952:
-L24102:
+.Lx27316:
+L24471:
     mov rsi, rax
     shl rsi, 1
     mov rax, rsi
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-    lea rcx, [rip+.Lx26953]
+    lea rcx, [rip+.Lx27317]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx26953:
+.Lx27317:
     cmp rax, 0
-    je L24101
+    je L24470
     mov rsi, qword ptr [rbp+-72]
     mov rax, rsi
     add rsp, -16
@@ -669836,10 +680555,10 @@ L24102:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx26954]
+    lea rcx, [rip+.Lx27318]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_indeks
-.Lx26954:
+.Lx27318:
     mov rbx, rax
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
@@ -669848,7 +680567,7 @@ L24102:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24110
+    jnc L24479
     cmp rax, rbx
     setl cl
     movzx esi, cl
@@ -669859,14 +680578,14 @@ L24102:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-    jmp L24111
-L24110:
+    jmp L24480
+L24479:
     mov rsi, 0
     mov r12, rsi
-    lea rcx, [rip+.Lx26955]
+    lea rcx, [rip+.Lx27319]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_porownaj
-.Lx26955:
+.Lx27319:
     cmp rax, 0
     setl cl
     movzx esi, cl
@@ -669877,24 +680596,24 @@ L24110:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-L24111:
-    lea rcx, [rip+.Lx26956]
+L24480:
+    lea rcx, [rip+.Lx27320]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx26956:
-L24101:
+.Lx27320:
+L24470:
     mov rsi, rax
     shl rsi, 1
     mov rax, rsi
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-    lea rcx, [rip+.Lx26957]
+    lea rcx, [rip+.Lx27321]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx26957:
+.Lx27321:
     cmp rax, 0
-    je L24099
+    je L24468
     mov rsi, qword ptr [rbp+-24]
     mov rax, rsi
     add rsp, -16
@@ -669904,10 +680623,10 @@ L24101:
     add rsp, 16
     mov rsi, 1
     mov qword ptr [rip+Rx8], rsi
-    lea rcx, [rip+.Lx26958]
+    lea rcx, [rip+.Lx27322]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_calkowita
-.Lx26958:
+.Lx27322:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, 511
@@ -669920,19 +680639,19 @@ L24101:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jc L24112
+    jc L24481
     lea rsi, [rip+Ltekst1076]
     mov r12, rsi
-    lea rcx, [rip+.Lx26959]
+    lea rcx, [rip+.Lx27323]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_bity
-.Lx26959:
-    jmp L24113
-L24112:
+.Lx27323:
+    jmp L24482
+L24481:
     mov rsi, rax
     and rsi, rbx
     mov rax, rsi
-L24113:
+L24482:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rbp+-56]
@@ -669945,10 +680664,10 @@ L24113:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx26960]
+    lea rcx, [rip+.Lx27324]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_indeks
-.Lx26960:
+.Lx27324:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rbp+-72]
@@ -669965,10 +680684,10 @@ L24113:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx26961]
+    lea rcx, [rip+.Lx27325]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_indeks
-.Lx26961:
+.Lx27325:
     mov rbx, rax
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
@@ -669977,7 +680696,7 @@ L24113:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24114
+    jnc L24483
     mov rsi, rax
     sar rsi, 1
     mov r8, rsi
@@ -669990,15 +680709,15 @@ L24113:
     mov rsi, rax
     add rsi, 1
     mov rax, rsi
-    jmp L24115
-L24114:
+    jmp L24484
+L24483:
     mov rsi, 2
     mov r12, rsi
-    lea rcx, [rip+.Lx26962]
+    lea rcx, [rip+.Lx27326]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_liczbowo
-.Lx26962:
-L24115:
+.Lx27326:
+L24484:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rbp+-64]
@@ -670011,20 +680730,20 @@ L24115:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24116
+    jnc L24485
     mov rsi, rax
     add rsi, rbx
     mov rax, rsi
     mov rsi, rax
     sub rsi, 1
     mov rax, rsi
-    jmp L24117
-L24116:
-    lea rcx, [rip+.Lx26963]
+    jmp L24486
+L24485:
+    lea rcx, [rip+.Lx27327]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_dodaj
-.Lx26963:
-L24117:
+.Lx27327:
+L24486:
     mov rbx, rax
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
@@ -670032,13 +680751,13 @@ L24117:
     mov rsi, qword ptr [rsp+0]
     mov r12, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx26964]
+    lea rcx, [rip+.Lx27328]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_ustaw
-.Lx26964:
-    jmp L24100
-L24099:
-L24100:
+.Lx27328:
+    jmp L24469
+L24468:
+L24469:
     mov rsi, 0
     mov rax, rsi
     mov rsp, rbp
@@ -670064,7 +680783,7 @@ _f_rt_ekran_odswiez:
     mov rcx, qword ptr [rip+Rx30]
     mov qword ptr [rsp+8], rcx
     mov rbp, rsp
-    sub rsp, 288
+    sub rsp, 576
     mov rcx, 0
     mov qword ptr [rbp+-8], rcx
     mov rcx, 0
@@ -670141,15 +680860,2632 @@ _f_rt_ekran_odswiez:
     mov rdx, qword ptr [rip+Rx16]
     mov rcx, 0
     mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 280
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 288
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 296
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 304
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 312
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 320
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 328
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 336
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 344
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 352
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 360
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 368
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 376
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 384
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 392
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 400
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 408
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 416
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 424
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 432
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 440
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 448
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 456
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 464
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 472
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 480
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 488
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 496
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 504
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 512
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 520
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 528
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 536
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 544
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 552
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 560
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
     mov rcx, qword ptr [rip+Rx8]
     mov qword ptr [rbp+-8], rcx
     mov qword ptr [rbp+-16], r8
     mov rsi, 0
     mov qword ptr [rip+Rx8], rsi
-    lea rcx, [rip+.Lx26965]
+    lea rcx, [rip+.Lx27329]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_okno
-.Lx26965:
+.Lx27329:
+    mov qword ptr [rbp+-24], rax
+    lea rsi, [rip+_g_rt_x]
+    mov r8, rsi
+    mov rsi, qword ptr [r8+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 0
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24489
+    cmp rax, rbx
+    sete cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    jmp L24490
+L24489:
+    mov rsi, 1
+    mov r12, rsi
+    lea rcx, [rip+.Lx27330]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_porownaj
+.Lx27330:
+    cmp rax, 0
+    sete cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+L24490:
+    lea rcx, [rip+.Lx27331]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27331:
+    cmp rax, 0
+    je L24487
+    mov rsi, 0
+    mov rax, rsi
+    mov rsp, rbp
+    mov rsi, qword ptr [rsp+0]
+    mov rbp, rsi
+    mov rsi, qword ptr [rsp+0+8]
+    mov qword ptr [rip+Rx30], rsi
+    add rsp, 16
+    jmp qword ptr [rip+Rx30]
+    jmp L24488
+L24487:
+L24488:
+    mov rsi, 4
+    mov rax, rsi
+    lea rcx, [rip+.Lx27332]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27332:
+    cmp rax, 0
+    je L24491
+    mov rsi, qword ptr [rbp+-24]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27333]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27333:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-24]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27334]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27334:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    lea rsi, [rip+_g_rt_x]
+    mov r8, rsi
+    mov rsi, qword ptr [r8+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 9
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27335]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27335:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-24]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 5
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27336]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27336:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    lea rsi, [rip+_g_rt_x_paleta]
+    mov r8, rsi
+    mov rsi, qword ptr [r8+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 5
+    mov rax, rsi
+    lea rcx, [rip+.Lx27337]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_nowa_tablica
+.Lx27337:
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+40], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+32], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+24], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+16], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+8], rbx
+    mov qword ptr [rbp+-32], rax
+    mov rsi, qword ptr [rbp+-32]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27338]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27338:
+    mov qword ptr [rbp+-40], rax
+    mov rsi, qword ptr [rbp+-32]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27339]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27339:
+    mov qword ptr [rbp+-48], rax
+    mov rsi, qword ptr [rbp+-32]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 5
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27340]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27340:
+    mov qword ptr [rbp+-56], rax
+    mov rsi, qword ptr [rbp+-32]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 7
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27341]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27341:
+    mov qword ptr [rbp+-64], rax
+    mov rsi, qword ptr [rbp+-32]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 9
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27342]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27342:
+    mov qword ptr [rbp+-72], rax
+    jmp L24492
+L24491:
+L24492:
+    mov rsi, qword ptr [rbp+-40]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-56]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24493
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sub rsi, 1
+    mov r9, rsi
+    mov rsi, r8
+    imul rsi, r9
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24494
+L24493:
+    mov rsi, 2
+    mov r12, rsi
+    lea rcx, [rip+.Lx27343]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27343:
+L24494:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 9
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24495
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sub rsi, 1
+    mov r9, rsi
+    mov rsi, r8
+    imul rsi, r9
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24496
+L24495:
+    mov rsi, 2
+    mov r12, rsi
+    lea rcx, [rip+.Lx27344]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27344:
+L24496:
+    mov qword ptr [rbp+-80], rax
+    lea rsi, [rip+_g_rt_x]
+    mov r8, rsi
+    mov rsi, qword ptr [r8+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 15
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27345]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27345:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 49
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24497
+    mov rsi, rax
+    sub rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24498
+L24497:
+    mov rsi, 1
+    mov r12, rsi
+    lea rcx, [rip+.Lx27346]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27346:
+L24498:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-80]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-56]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24499
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sub rsi, 1
+    mov r9, rsi
+    mov rsi, r8
+    imul rsi, r9
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24500
+L24499:
+    mov rsi, 2
+    mov r12, rsi
+    lea rcx, [rip+.Lx27347]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27347:
+L24500:
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24501
+    cmp rbx, 1
+    jne L24503
+    lea rsi, [rip+Ltekst1931]
+    mov rax, rsi
+    lea rcx, [rip+.Lx27348]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_blad_tu
+.Lx27348:
+L24503:
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sar rsi, 1
+    mov r9, rsi
+    mov qword ptr [rip+Rtmp], rax
+    mov rsi, r9
+    mov rax, r8
+    cqo
+    idiv rsi
+    mov rsi, rax
+    mov rax, qword ptr [rip+Rtmp]
+    mov r10, rsi
+    mov rsi, r10
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    or rsi, 1
+    mov rax, rsi
+    jmp L24502
+L24501:
+    mov rsi, 3
+    mov r12, rsi
+    lea rcx, [rip+.Lx27349]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27349:
+L24502:
+    mov qword ptr [rbp+-88], rax
+    mov rsi, qword ptr [rbp+-88]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24506
+    cmp rax, rbx
+    setl cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    jmp L24507
+L24506:
+    mov rsi, 0
+    mov r12, rsi
+    lea rcx, [rip+.Lx27350]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_porownaj
+.Lx27350:
+    cmp rax, 0
+    setl cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+L24507:
+    lea rcx, [rip+.Lx27351]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27351:
+    cmp rax, 0
+    je L24504
+    mov rsi, 3
+    mov rax, rsi
+    mov qword ptr [rbp+-88], rax
+    jmp L24505
+L24504:
+L24505:
+    mov rsi, qword ptr [rbp+-88]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-48]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24510
+    cmp rax, rbx
+    setg cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    jmp L24511
+L24510:
+    mov rsi, 0
+    mov r12, rsi
+    lea rcx, [rip+.Lx27352]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_porownaj
+.Lx27352:
+    cmp rax, 0
+    setg cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+L24511:
+    lea rcx, [rip+.Lx27353]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27353:
+    cmp rax, 0
+    je L24508
+    mov rsi, qword ptr [rbp+-48]
+    mov rax, rsi
+    mov qword ptr [rbp+-88], rax
+    jmp L24509
+L24508:
+L24509:
+    lea rsi, [rip+_g_rt_x]
+    mov r8, rsi
+    mov rsi, qword ptr [r8+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 17
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27354]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27354:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 0
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24514
+    cmp rax, rbx
+    sete cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    jmp L24515
+L24514:
+    mov rsi, 1
+    mov r12, rsi
+    lea rcx, [rip+.Lx27355]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_porownaj
+.Lx27355:
+    cmp rax, 0
+    sete cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+L24515:
+    lea rcx, [rip+.Lx27356]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27356:
+    cmp rax, 0
+    je L24512
+    mov rsi, 49
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-88]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-56]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24516
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sub rsi, 1
+    mov r9, rsi
+    mov rsi, r8
+    imul rsi, r9
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24517
+L24516:
+    mov rsi, 2
+    mov r12, rsi
+    lea rcx, [rip+.Lx27357]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27357:
+L24517:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-80]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24518
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sub rsi, 1
+    mov r9, rsi
+    mov rsi, r8
+    imul rsi, r9
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24519
+L24518:
+    mov rsi, 2
+    mov r12, rsi
+    lea rcx, [rip+.Lx27358]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27358:
+L24519:
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24520
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24521
+L24520:
+    lea rcx, [rip+.Lx27359]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27359:
+L24521:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27360]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_NOWY_TEKST
+.Lx27360:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    lea rsi, [rip+_g_rt_x]
+    mov r8, rsi
+    mov rsi, qword ptr [r8+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 17
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov r12, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27361]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_ustaw
+.Lx27361:
+    jmp L24513
+L24512:
+L24513:
+    mov rsi, 4
+    mov rax, rsi
+    lea rcx, [rip+.Lx27362]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27362:
+    cmp rax, 0
+    je L24522
+    lea rsi, [rip+_g_rt_x]
+    mov r8, rsi
+    mov rsi, qword ptr [r8+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 17
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27363]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27363:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 2
+    mov rax, rsi
+    lea rcx, [rip+.Lx27364]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_nowa_tablica
+.Lx27364:
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+16], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+8], rbx
+    mov qword ptr [rbp+-96], rax
+    mov rsi, qword ptr [rbp+-96]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27365]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27365:
+    mov qword ptr [rbp+-104], rax
+    mov rsi, qword ptr [rbp+-96]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27366]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27366:
+    mov qword ptr [rbp+-112], rax
+    jmp L24523
+L24522:
+L24523:
+L24524:
+    mov rsi, qword ptr [rbp+-112]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-48]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24526
+    cmp rax, rbx
+    setl cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    jmp L24527
+L24526:
+    mov rsi, 0
+    mov r12, rsi
+    lea rcx, [rip+.Lx27367]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_porownaj
+.Lx27367:
+    cmp rax, 0
+    setl cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+L24527:
+    lea rcx, [rip+.Lx27368]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27368:
+    cmp rax, 0
+    je L24525
+    mov rsi, qword ptr [rbp+-88]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-48]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-112]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24528
+    mov rsi, rax
+    sub rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24529
+L24528:
+    mov rsi, 1
+    mov r12, rsi
+    lea rcx, [rip+.Lx27369]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27369:
+L24529:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 2
+    mov rax, rsi
+    lea rcx, [rip+.Lx27370]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_nowa_tablica
+.Lx27370:
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+16], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+8], rbx
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27371]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_najmniejszy
+.Lx27371:
+    mov qword ptr [rbp+-120], rax
+    mov rsi, qword ptr [rbp+-120]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-56]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24530
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sub rsi, 1
+    mov r9, rsi
+    mov rsi, r8
+    imul rsi, r9
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24531
+L24530:
+    mov rsi, 2
+    mov r12, rsi
+    lea rcx, [rip+.Lx27372]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27372:
+L24531:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-80]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24532
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sub rsi, 1
+    mov r9, rsi
+    mov rsi, r8
+    imul rsi, r9
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24533
+L24532:
+    mov rsi, 2
+    mov r12, rsi
+    lea rcx, [rip+.Lx27373]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27373:
+L24533:
+    mov qword ptr [rbp+-128], rax
+    mov rsi, 145
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 5
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 2
+    mov rax, rsi
+    lea rcx, [rip+.Lx27374]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_nowa_tablica
+.Lx27374:
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+16], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+8], rbx
+    mov qword ptr [rbp+-136], rax
+    mov rsi, qword ptr [rbp+-136]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 13
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-128]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 9
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24534
+    cmp rbx, 1
+    jne L24536
+    lea rsi, [rip+Ltekst1931]
+    mov rax, rsi
+    lea rcx, [rip+.Lx27375]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_blad_tu
+.Lx27375:
+L24536:
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sar rsi, 1
+    mov r9, rsi
+    mov qword ptr [rip+Rtmp], rax
+    mov rsi, r9
+    mov rax, r8
+    cqo
+    idiv rsi
+    mov rsi, rax
+    mov rax, qword ptr [rip+Rtmp]
+    mov r10, rsi
+    mov rsi, r10
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    or rsi, 1
+    mov rax, rsi
+    jmp L24535
+L24534:
+    mov rsi, 3
+    mov r12, rsi
+    lea rcx, [rip+.Lx27376]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27376:
+L24535:
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24537
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24538
+L24537:
+    lea rcx, [rip+.Lx27377]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27377:
+L24538:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27378]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_16
+.Lx27378:
+    mov qword ptr [rbp+-136], rax
+    mov rsi, qword ptr [rbp+-136]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    lea rsi, [rip+_g_rt_x]
+    mov r8, rsi
+    mov rsi, qword ptr [r8+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27379]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27379:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27380]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_32
+.Lx27380:
+    mov qword ptr [rbp+-136], rax
+    mov rsi, qword ptr [rbp+-136]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    lea rsi, [rip+_g_rt_x]
+    mov r8, rsi
+    mov rsi, qword ptr [r8+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 5
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27381]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27381:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27382]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_32
+.Lx27382:
+    mov qword ptr [rbp+-136], rax
+    mov rsi, qword ptr [rbp+-136]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-40]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-56]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24539
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sub rsi, 1
+    mov r9, rsi
+    mov rsi, r8
+    imul rsi, r9
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24540
+L24539:
+    mov rsi, 2
+    mov r12, rsi
+    lea rcx, [rip+.Lx27383]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27383:
+L24540:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27384]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_16
+.Lx27384:
+    mov qword ptr [rbp+-136], rax
+    mov rsi, qword ptr [rbp+-136]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-120]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-56]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24541
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sub rsi, 1
+    mov r9, rsi
+    mov rsi, r8
+    imul rsi, r9
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24542
+L24541:
+    mov rsi, 2
+    mov r12, rsi
+    lea rcx, [rip+.Lx27385]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27385:
+L24542:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27386]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_16
+.Lx27386:
+    mov qword ptr [rbp+-136], rax
+    mov rsi, qword ptr [rbp+-136]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27387]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_16
+.Lx27387:
+    mov qword ptr [rbp+-136], rax
+    mov rsi, qword ptr [rbp+-136]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-112]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-56]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24543
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sub rsi, 1
+    mov r9, rsi
+    mov rsi, r8
+    imul rsi, r9
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24544
+L24543:
+    mov rsi, 2
+    mov r12, rsi
+    lea rcx, [rip+.Lx27388]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27388:
+L24544:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27389]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_16
+.Lx27389:
+    mov qword ptr [rbp+-136], rax
+    mov rsi, qword ptr [rbp+-136]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27390]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_poloz
+.Lx27390:
+    mov qword ptr [rbp+-136], rax
+    mov rsi, qword ptr [rbp+-136]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 49
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27391]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_poloz
+.Lx27391:
+    mov qword ptr [rbp+-136], rax
+    mov rsi, qword ptr [rbp+-136]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27392]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_16
+.Lx27392:
+    mov qword ptr [rbp+-136], rax
+    mov rsi, 4
+    mov rax, rsi
+    lea rcx, [rip+.Lx27393]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27393:
+    cmp rax, 0
+    je L24545
+    mov rsi, qword ptr [rbp+-136]
+    mov rax, rsi
+    mov qword ptr [rbp+-144], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27394]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_szufladki
+.Lx27394:
+    lea rcx, [rip+.Lx27395]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_do_petli
+.Lx27395:
+    mov qword ptr [rbp+-232], rax
+    mov rsi, 1
+    mov rax, rsi
+    mov qword ptr [rbp+-240], rax
+L24547:
+    mov rsi, qword ptr [rbp+-232]
+    mov rax, rsi
+    lea rcx, [rip+.Lx27396]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dlugosc
+.Lx27396:
+    mov rbx, rax
+    mov rsi, qword ptr [rbp+-240]
+    mov rax, rsi
+    cmp rax, rbx
+    jge L24549
+    mov rbx, rax
+    mov rsi, qword ptr [rbp+-232]
+    mov rax, rsi
+    lea rcx, [rip+.Lx27397]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27397:
+    mov qword ptr [rbp+-152], rax
+    mov rsi, qword ptr [rbp+-144]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-152]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27398]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27398:
+    mov qword ptr [rbp+-160], rax
+    mov rsi, qword ptr [rbp+-104]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-152]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-160]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov r12, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27399]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_USTAW_BAJT
+.Lx27399:
+L24548:
+    mov rsi, qword ptr [rbp+-240]
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    mov qword ptr [rbp+-240], rax
+    jmp L24547
+L24549:
+    jmp L24546
+L24545:
+L24546:
+    mov rsi, 49
+    mov rax, rsi
+    mov qword ptr [rbp+-168], rax
+    mov rsi, qword ptr [rbp+-112]
+    mov rax, rsi
+    mov qword ptr [rbp+-176], rax
+    mov rsi, qword ptr [rbp+-112]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-120]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24550
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24551
+L24550:
+    lea rcx, [rip+.Lx27400]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27400:
+L24551:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24552
+    mov rsi, rax
+    sub rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24553
+L24552:
+    mov rsi, 1
+    mov r12, rsi
+    lea rcx, [rip+.Lx27401]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27401:
+L24553:
+    mov qword ptr [rbp+-248], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov qword ptr [rbp+-256], rax
+L24554:
+    mov rsi, qword ptr [rbp+-176]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rbp+-248]
+    mov rax, rsi
+    mov r12, rax
+    mov rsi, qword ptr [rbp+-256]
+    mov rax, rsi
+    cmp rax, 1
+    jg L24557
+    cmp rbx, r12
+    jl L24556
+    jmp L24555L
+L24557:
+    cmp rbx, r12
+    jg L24556
+L24555L:
+    mov rsi, 4
+    mov rax, rsi
+    lea rcx, [rip+.Lx27402]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27402:
+    cmp rax, 0
+    je L24558
+    mov rsi, qword ptr [rbp+-168]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-176]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-40]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24560
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sub rsi, 1
+    mov r9, rsi
+    mov rsi, r8
+    imul rsi, r9
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24561
+L24560:
+    mov rsi, 2
+    mov r12, rsi
+    lea rcx, [rip+.Lx27403]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27403:
+L24561:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 2
+    mov rax, rsi
+    lea rcx, [rip+.Lx27404]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_nowa_tablica
+.Lx27404:
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+16], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+8], rbx
+    mov qword ptr [rbp+-184], rax
+    mov rsi, qword ptr [rbp+-184]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27405]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27405:
+    mov qword ptr [rbp+-192], rax
+    mov rsi, qword ptr [rbp+-184]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27406]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27406:
+    mov qword ptr [rbp+-200], rax
+    jmp L24559
+L24558:
+L24559:
+    mov rsi, 1
+    mov rax, rsi
+    mov qword ptr [rbp+-208], rax
+    mov rsi, qword ptr [rbp+-40]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24562
+    mov rsi, rax
+    sub rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24563
+L24562:
+    mov rsi, 1
+    mov r12, rsi
+    lea rcx, [rip+.Lx27407]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27407:
+L24563:
+    mov rsi, rbp
+    sub rsi, 264
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov qword ptr [rdx+0], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rsi, rbp
+    sub rsi, 272
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov qword ptr [rdx+0], rax
+L24564:
+    mov rsi, qword ptr [rbp+-208]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, rbp
+    sub rsi, 264
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    mov r12, rax
+    mov rsi, rbp
+    sub rsi, 272
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    cmp rax, 1
+    jg L24567
+    cmp rbx, r12
+    jl L24566
+    jmp L24565L
+L24567:
+    cmp rbx, r12
+    jg L24566
+L24565L:
+    mov rsi, qword ptr [rbp+-72]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-64]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-200]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-208]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24568
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24569
+L24568:
+    lea rcx, [rip+.Lx27408]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27408:
+L24569:
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27409]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27409:
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27410]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27410:
+    mov qword ptr [rbp+-216], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov qword ptr [rbp+-224], rax
+    mov rsi, qword ptr [rbp+-56]
+    mov rax, rsi
+    mov rsi, rbp
+    sub rsi, 280
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov qword ptr [rdx+0], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rsi, rbp
+    sub rsi, 288
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov qword ptr [rdx+0], rax
+L24570:
+    mov rsi, qword ptr [rbp+-224]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, rbp
+    sub rsi, 280
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    mov r12, rax
+    mov rsi, rbp
+    sub rsi, 288
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    cmp rax, 1
+    jg L24573
+    cmp rbx, r12
+    jl L24572
+    jmp L24571L
+L24573:
+    cmp rbx, r12
+    jg L24572
+L24571L:
+    mov rsi, qword ptr [rbp+-104]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-168]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-216]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 5
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27411]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27411:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov r12, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27412]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_USTAW_BAJT
+.Lx27412:
+    mov rsi, qword ptr [rbp+-104]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-168]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24574
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24575
+L24574:
+    lea rcx, [rip+.Lx27413]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27413:
+L24575:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-216]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27414]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27414:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov r12, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27415]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_USTAW_BAJT
+.Lx27415:
+    mov rsi, qword ptr [rbp+-104]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-168]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 5
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24576
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24577
+L24576:
+    lea rcx, [rip+.Lx27416]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27416:
+L24577:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-216]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27417]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27417:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov r12, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27418]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_USTAW_BAJT
+.Lx27418:
+    mov rsi, qword ptr [rbp+-104]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-168]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 7
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24578
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24579
+L24578:
+    lea rcx, [rip+.Lx27419]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27419:
+L24579:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov r12, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27420]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_USTAW_BAJT
+.Lx27420:
+    mov rsi, qword ptr [rbp+-168]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 9
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24580
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24581
+L24580:
+    lea rcx, [rip+.Lx27421]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27421:
+L24581:
+    mov qword ptr [rbp+-168], rax
+L24571:
+    mov rsi, qword ptr [rbp+-224]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, rbp
+    sub rsi, 288
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    mov qword ptr [rbp+-224], rax
+    jmp L24570
+L24572:
+L24565:
+    mov rsi, qword ptr [rbp+-208]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, rbp
+    sub rsi, 272
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    mov qword ptr [rbp+-208], rax
+    jmp L24564
+L24566:
+    mov rsi, 5
+    mov rax, rsi
+    mov qword ptr [rbp+-224], rax
+    mov rsi, qword ptr [rbp+-56]
+    mov rax, rsi
+    mov rsi, rbp
+    sub rsi, 296
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov qword ptr [rdx+0], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rsi, rbp
+    sub rsi, 304
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov qword ptr [rdx+0], rax
+L24582:
+    mov rsi, qword ptr [rbp+-224]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, rbp
+    sub rsi, 296
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    mov r12, rax
+    mov rsi, rbp
+    sub rsi, 304
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    cmp rax, 1
+    jg L24585
+    cmp rbx, r12
+    jl L24584
+    jmp L24583L
+L24585:
+    cmp rbx, r12
+    jg L24584
+L24583L:
+    mov rsi, qword ptr [rbp+-104]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-168]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-104]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-192]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-80]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov r14, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov r13, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov r12, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27422]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_KOPIUJ
+.Lx27422:
+    mov rsi, qword ptr [rbp+-168]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-80]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24586
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24587
+L24586:
+    lea rcx, [rip+.Lx27423]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27423:
+L24587:
+    mov qword ptr [rbp+-168], rax
+L24583:
+    mov rsi, qword ptr [rbp+-224]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, rbp
+    sub rsi, 304
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rsi, qword ptr [rdx+0]
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    mov qword ptr [rbp+-224], rax
+    jmp L24582
+L24584:
+L24555:
+    mov rsi, qword ptr [rbp+-176]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rbp+-256]
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    mov qword ptr [rbp+-176], rax
+    jmp L24554
+L24556:
+    lea rsi, [rip+_g_rt_x]
+    mov r8, rsi
+    mov rsi, qword ptr [r8+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27424]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27424:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-104]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-168]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov r12, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 3
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27425]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_pisz
+.Lx27425:
+    mov rsi, qword ptr [rbp+-112]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-120]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24588
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24589
+L24588:
+    lea rcx, [rip+.Lx27426]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27426:
+L24589:
+    mov qword ptr [rbp+-112], rax
+    jmp L24524
+L24525:
     mov rsi, 0
     mov rax, rsi
     mov rsp, rbp
@@ -670300,18 +683636,18 @@ _f_rt_ekran_czysc:
     mov qword ptr [rbp+-24], r8
     mov rsi, 4
     mov rax, rsi
-    lea rcx, [rip+.Lx26966]
+    lea rcx, [rip+.Lx27427]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx26966:
+.Lx27427:
     cmp rax, 0
-    je L24118
+    je L24590
     mov rsi, 0
     mov qword ptr [rip+Rx8], rsi
-    lea rcx, [rip+.Lx26967]
+    lea rcx, [rip+.Lx27428]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_okno
-.Lx26967:
+.Lx27428:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rbp+-8]
@@ -670323,10 +683659,10 @@ _f_rt_ekran_czysc:
     add rsp, 16
     mov rsi, 1
     mov qword ptr [rip+Rx8], rsi
-    lea rcx, [rip+.Lx26968]
+    lea rcx, [rip+.Lx27429]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_calkowita
-.Lx26968:
+.Lx27429:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, 511
@@ -670339,27 +683675,27 @@ _f_rt_ekran_czysc:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jc L24120
+    jc L24592
     lea rsi, [rip+Ltekst1076]
     mov r12, rsi
-    lea rcx, [rip+.Lx26969]
+    lea rcx, [rip+.Lx27430]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_bity
-.Lx26969:
-    jmp L24121
-L24120:
+.Lx27430:
+    jmp L24593
+L24592:
     mov rsi, rax
     and rsi, rbx
     mov rax, rsi
-L24121:
+L24593:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, 2
     mov rax, rsi
-    lea rcx, [rip+.Lx26970]
+    lea rcx, [rip+.Lx27431]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_nowa_tablica
-.Lx26970:
+.Lx27431:
     mov rsi, qword ptr [rsp+0]
     mov rbx, rsi
     add rsp, 16
@@ -670379,10 +683715,10 @@ L24121:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx26971]
+    lea rcx, [rip+.Lx27432]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_indeks
-.Lx26971:
+.Lx27432:
     mov qword ptr [rbp+-40], rax
     mov rsi, qword ptr [rbp+-32]
     mov rax, rsi
@@ -670394,14 +683730,14 @@ L24121:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx26972]
+    lea rcx, [rip+.Lx27433]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_indeks
-.Lx26972:
+.Lx27433:
     mov qword ptr [rbp+-48], rax
-    jmp L24119
-L24118:
-L24119:
+    jmp L24591
+L24590:
+L24591:
     mov rsi, 1
     mov rax, rsi
     mov qword ptr [rbp+-56], rax
@@ -670415,19 +683751,19 @@ L24119:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx26973]
+    lea rcx, [rip+.Lx27434]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_indeks
-.Lx26973:
+.Lx27434:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx26974]
+    lea rcx, [rip+.Lx27435]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_dlugosc
-.Lx26974:
+.Lx27435:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, 3
@@ -670440,27 +683776,27 @@ L24119:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24122
+    jnc L24594
     mov rsi, rax
     sub rsi, rbx
     mov rax, rsi
     mov rsi, rax
     add rsi, 1
     mov rax, rsi
-    jmp L24123
-L24122:
+    jmp L24595
+L24594:
     mov rsi, 1
     mov r12, rsi
-    lea rcx, [rip+.Lx26975]
+    lea rcx, [rip+.Lx27436]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_liczbowo
-.Lx26975:
-L24123:
+.Lx27436:
+L24595:
     mov qword ptr [rbp+-64], rax
     mov rsi, 3
     mov rax, rsi
     mov qword ptr [rbp+-72], rax
-L24124:
+L24596:
     mov rsi, qword ptr [rbp+-56]
     mov rax, rsi
     mov rbx, rax
@@ -670470,14 +683806,14 @@ L24124:
     mov rsi, qword ptr [rbp+-72]
     mov rax, rsi
     cmp rax, 1
-    jg L24127
+    jg L24599
     cmp rbx, r12
-    jl L24126
-    jmp L24125L
-L24127:
+    jl L24598
+    jmp L24597L
+L24599:
     cmp rbx, r12
-    jg L24126
-L24125L:
+    jg L24598
+L24597L:
     mov rsi, qword ptr [rbp+-48]
     mov rax, rsi
     add rsp, -16
@@ -670492,10 +683828,10 @@ L24125L:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx26976]
+    lea rcx, [rip+.Lx27437]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_indeks
-.Lx26976:
+.Lx27437:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rbp+-56]
@@ -670507,11 +683843,11 @@ L24125L:
     mov rsi, qword ptr [rsp+0]
     mov r12, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx26977]
+    lea rcx, [rip+.Lx27438]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_ustaw
-.Lx26977:
-L24125:
+.Lx27438:
+L24597:
     mov rsi, qword ptr [rbp+-56]
     mov rax, rsi
     mov rbx, rax
@@ -670524,8 +683860,8 @@ L24125:
     sub rsi, 1
     mov rax, rsi
     mov qword ptr [rbp+-56], rax
-    jmp L24124
-L24126:
+    jmp L24596
+L24598:
     mov rsi, 0
     mov rax, rsi
     mov rsp, rbp
@@ -670671,18 +684007,18 @@ _f_rt_bufor_ramki:
     mov qword ptr [rbp+-32], r8
     mov rsi, 4
     mov rax, rsi
-    lea rcx, [rip+.Lx26978]
+    lea rcx, [rip+.Lx27439]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx26978:
+.Lx27439:
     cmp rax, 0
-    je L24128
+    je L24600
     mov rsi, 0
     mov qword ptr [rip+Rx8], rsi
-    lea rcx, [rip+.Lx26979]
+    lea rcx, [rip+.Lx27440]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_okno
-.Lx26979:
+.Lx27440:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rbp+-8]
@@ -670694,10 +684030,10 @@ _f_rt_bufor_ramki:
     add rsp, 16
     mov rsi, 1
     mov qword ptr [rip+Rx8], rsi
-    lea rcx, [rip+.Lx26980]
+    lea rcx, [rip+.Lx27441]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_calkowita
-.Lx26980:
+.Lx27441:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rbp+-16]
@@ -670709,18 +684045,18 @@ _f_rt_bufor_ramki:
     add rsp, 16
     mov rsi, 1
     mov qword ptr [rip+Rx8], rsi
-    lea rcx, [rip+.Lx26981]
+    lea rcx, [rip+.Lx27442]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_calkowita
-.Lx26981:
+.Lx27442:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, 3
     mov rax, rsi
-    lea rcx, [rip+.Lx26982]
+    lea rcx, [rip+.Lx27443]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_nowa_tablica
-.Lx26982:
+.Lx27443:
     mov rsi, qword ptr [rsp+0]
     mov rbx, rsi
     add rsp, 16
@@ -670744,10 +684080,10 @@ _f_rt_bufor_ramki:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx26983]
+    lea rcx, [rip+.Lx27444]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_indeks
-.Lx26983:
+.Lx27444:
     mov qword ptr [rbp+-48], rax
     mov rsi, qword ptr [rbp+-40]
     mov rax, rsi
@@ -670759,10 +684095,10 @@ _f_rt_bufor_ramki:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx26984]
+    lea rcx, [rip+.Lx27445]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_indeks
-.Lx26984:
+.Lx27445:
     mov qword ptr [rbp+-56], rax
     mov rsi, qword ptr [rbp+-40]
     mov rax, rsi
@@ -670774,14 +684110,14 @@ _f_rt_bufor_ramki:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx26985]
+    lea rcx, [rip+.Lx27446]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_indeks
-.Lx26985:
+.Lx27446:
     mov qword ptr [rbp+-64], rax
-    jmp L24129
-L24128:
-L24129:
+    jmp L24601
+L24600:
+L24601:
     mov rsi, qword ptr [rbp+-56]
     mov rax, rsi
     add rsp, -16
@@ -670796,7 +684132,7 @@ L24129:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24135
+    jnc L24607
     cmp rax, rbx
     setge cl
     movzx esi, cl
@@ -670807,14 +684143,14 @@ L24129:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-    jmp L24136
-L24135:
+    jmp L24608
+L24607:
     mov rsi, 0
     mov r12, rsi
-    lea rcx, [rip+.Lx26986]
+    lea rcx, [rip+.Lx27447]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_porownaj
-.Lx26986:
+.Lx27447:
     cmp rax, 0
     setge cl
     movzx esi, cl
@@ -670825,13 +684161,13 @@ L24135:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-L24136:
-    lea rcx, [rip+.Lx26987]
+L24608:
+    lea rcx, [rip+.Lx27448]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx26987:
+.Lx27448:
     cmp rax, 0
-    je L24134
+    je L24606
     mov rsi, qword ptr [rbp+-56]
     mov rax, rsi
     add rsp, -16
@@ -670846,10 +684182,10 @@ L24136:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx26988]
+    lea rcx, [rip+.Lx27449]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_indeks
-.Lx26988:
+.Lx27449:
     mov rbx, rax
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
@@ -670858,7 +684194,7 @@ L24136:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24137
+    jnc L24609
     cmp rax, rbx
     setl cl
     movzx esi, cl
@@ -670869,14 +684205,14 @@ L24136:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-    jmp L24138
-L24137:
+    jmp L24610
+L24609:
     mov rsi, 0
     mov r12, rsi
-    lea rcx, [rip+.Lx26989]
+    lea rcx, [rip+.Lx27450]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_porownaj
-.Lx26989:
+.Lx27450:
     cmp rax, 0
     setl cl
     movzx esi, cl
@@ -670887,24 +684223,24 @@ L24137:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-L24138:
-    lea rcx, [rip+.Lx26990]
+L24610:
+    lea rcx, [rip+.Lx27451]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx26990:
-L24134:
+.Lx27451:
+L24606:
     mov rsi, rax
     shl rsi, 1
     mov rax, rsi
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-    lea rcx, [rip+.Lx26991]
+    lea rcx, [rip+.Lx27452]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx26991:
+.Lx27452:
     cmp rax, 0
-    je L24133
+    je L24605
     mov rsi, qword ptr [rbp+-64]
     mov rax, rsi
     add rsp, -16
@@ -670919,7 +684255,7 @@ L24134:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24139
+    jnc L24611
     cmp rax, rbx
     setge cl
     movzx esi, cl
@@ -670930,14 +684266,14 @@ L24134:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-    jmp L24140
-L24139:
+    jmp L24612
+L24611:
     mov rsi, 0
     mov r12, rsi
-    lea rcx, [rip+.Lx26992]
+    lea rcx, [rip+.Lx27453]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_porownaj
-.Lx26992:
+.Lx27453:
     cmp rax, 0
     setge cl
     movzx esi, cl
@@ -670948,24 +684284,24 @@ L24139:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-L24140:
-    lea rcx, [rip+.Lx26993]
+L24612:
+    lea rcx, [rip+.Lx27454]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx26993:
-L24133:
+.Lx27454:
+L24605:
     mov rsi, rax
     shl rsi, 1
     mov rax, rsi
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-    lea rcx, [rip+.Lx26994]
+    lea rcx, [rip+.Lx27455]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx26994:
+.Lx27455:
     cmp rax, 0
-    je L24132
+    je L24604
     mov rsi, qword ptr [rbp+-64]
     mov rax, rsi
     add rsp, -16
@@ -670980,10 +684316,10 @@ L24133:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx26995]
+    lea rcx, [rip+.Lx27456]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_indeks
-.Lx26995:
+.Lx27456:
     mov rbx, rax
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
@@ -670992,7 +684328,7 @@ L24133:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24141
+    jnc L24613
     cmp rax, rbx
     setl cl
     movzx esi, cl
@@ -671003,14 +684339,14 @@ L24133:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-    jmp L24142
-L24141:
+    jmp L24614
+L24613:
     mov rsi, 0
     mov r12, rsi
-    lea rcx, [rip+.Lx26996]
+    lea rcx, [rip+.Lx27457]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_porownaj
-.Lx26996:
+.Lx27457:
     cmp rax, 0
     setl cl
     movzx esi, cl
@@ -671021,24 +684357,24 @@ L24141:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-L24142:
-    lea rcx, [rip+.Lx26997]
+L24614:
+    lea rcx, [rip+.Lx27458]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx26997:
-L24132:
+.Lx27458:
+L24604:
     mov rsi, rax
     shl rsi, 1
     mov rax, rsi
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-    lea rcx, [rip+.Lx26998]
+    lea rcx, [rip+.Lx27459]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx26998:
+.Lx27459:
     cmp rax, 0
-    je L24130
+    je L24602
     mov rsi, qword ptr [rbp+-48]
     mov rax, rsi
     add rsp, -16
@@ -671049,10 +684385,10 @@ L24132:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx26999]
+    lea rcx, [rip+.Lx27460]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_indeks
-.Lx26999:
+.Lx27460:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rbp+-64]
@@ -671069,10 +684405,10 @@ L24132:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27000]
+    lea rcx, [rip+.Lx27461]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_indeks
-.Lx27000:
+.Lx27461:
     mov rbx, rax
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
@@ -671081,7 +684417,7 @@ L24132:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24143
+    jnc L24615
     mov rsi, rax
     sar rsi, 1
     mov r8, rsi
@@ -671094,15 +684430,15 @@ L24132:
     mov rsi, rax
     add rsi, 1
     mov rax, rsi
-    jmp L24144
-L24143:
+    jmp L24616
+L24615:
     mov rsi, 2
     mov r12, rsi
-    lea rcx, [rip+.Lx27001]
+    lea rcx, [rip+.Lx27462]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_liczbowo
-.Lx27001:
-L24144:
+.Lx27462:
+L24616:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rbp+-56]
@@ -671115,28 +684451,28 @@ L24144:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24145
+    jnc L24617
     mov rsi, rax
     add rsi, rbx
     mov rax, rsi
     mov rsi, rax
     sub rsi, 1
     mov rax, rsi
-    jmp L24146
-L24145:
-    lea rcx, [rip+.Lx27002]
+    jmp L24618
+L24617:
+    lea rcx, [rip+.Lx27463]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_dodaj
-.Lx27002:
-L24146:
+.Lx27463:
+L24618:
     mov rbx, rax
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27003]
+    lea rcx, [rip+.Lx27464]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_indeks
-.Lx27003:
+.Lx27464:
     mov rsp, rbp
     mov rsi, qword ptr [rsp+0]
     mov rbp, rsi
@@ -671144,9 +684480,9 @@ L24146:
     mov qword ptr [rip+Rx30], rsi
     add rsp, 16
     jmp qword ptr [rip+Rx30]
-    jmp L24131
-L24130:
-L24131:
+    jmp L24603
+L24602:
+L24603:
     mov rsi, 1
     mov rax, rsi
     mov rsp, rbp
@@ -671172,7 +684508,7 @@ _f_rt_zdarzenie:
     mov rcx, qword ptr [rip+Rx30]
     mov qword ptr [rsp+8], rcx
     mov rbp, rsp
-    sub rsp, 288
+    sub rsp, 368
     mov rcx, 0
     mov qword ptr [rbp+-8], rcx
     mov rcx, 0
@@ -671249,9 +684585,115 @@ _f_rt_zdarzenie:
     mov rdx, qword ptr [rip+Rx16]
     mov rcx, 0
     mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 280
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 288
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 296
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 304
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 312
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 320
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 328
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 336
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
+    mov rsi, rbp
+    sub rsi, 344
+    mov qword ptr [rip+Rx16], rsi
+    mov rdx, qword ptr [rip+Rx16]
+    mov rcx, 0
+    mov qword ptr [rdx+0], rcx
     mov rcx, qword ptr [rip+Rx8]
     mov qword ptr [rbp+-8], rcx
     mov qword ptr [rbp+-16], r8
+    lea rsi, [rip+_g_rt_x]
+    mov r8, rsi
+    mov rsi, qword ptr [r8+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 0
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24621
+    cmp rax, rbx
+    sete cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    jmp L24622
+L24621:
+    mov rsi, 1
+    mov r12, rsi
+    lea rcx, [rip+.Lx27465]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_porownaj
+.Lx27465:
+    cmp rax, 0
+    sete cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+L24622:
+    lea rcx, [rip+.Lx27466]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27466:
+    cmp rax, 0
+    je L24619
     mov rsi, 1
     mov rax, rsi
     add rsp, -16
@@ -671270,10 +684712,10 @@ _f_rt_zdarzenie:
     mov qword ptr [rsp], rax
     mov rsi, 4
     mov rax, rsi
-    lea rcx, [rip+.Lx27004]
+    lea rcx, [rip+.Lx27467]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_nowa_tablica
-.Lx27004:
+.Lx27467:
     mov rsi, qword ptr [rsp+0]
     mov rbx, rsi
     add rsp, 16
@@ -671297,6 +684739,1368 @@ _f_rt_zdarzenie:
     mov qword ptr [rip+Rx30], rsi
     add rsp, 16
     jmp qword ptr [rip+Rx30]
+    jmp L24620
+L24619:
+L24620:
+    mov rsi, 4
+    mov rax, rsi
+    lea rcx, [rip+.Lx27468]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27468:
+    cmp rax, 0
+    je L24623
+    lea rsi, [rip+_g_rt_x]
+    mov r8, rsi
+    mov rsi, qword ptr [r8+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27469]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27469:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 0
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27470]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_na_linuksie
+.Lx27470:
+    lea rcx, [rip+.Lx27471]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27471:
+    cmp rax, 0
+    je L24625
+    mov rsi, 129
+    mov rax, rsi
+    jmp L24626
+L24625:
+    mov rsi, 257
+    mov rax, rsi
+L24626:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 2
+    mov rax, rsi
+    lea rcx, [rip+.Lx27472]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_nowa_tablica
+.Lx27472:
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+16], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+8], rbx
+    mov qword ptr [rbp+-24], rax
+    mov rsi, qword ptr [rbp+-24]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27473]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27473:
+    mov qword ptr [rbp+-32], rax
+    mov rsi, qword ptr [rbp+-24]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27474]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27474:
+    mov qword ptr [rbp+-40], rax
+    jmp L24624
+L24623:
+L24624:
+L24627:
+    mov rsi, 4
+    mov rax, rsi
+    lea rcx, [rip+.Lx27475]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27475:
+    cmp rax, 0
+    je L24628
+    mov rsi, 65
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27476]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_NOWY_TEKST
+.Lx27476:
+    mov qword ptr [rbp+-48], rax
+    mov rsi, qword ptr [rbp+-32]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-48]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 65
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-40]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov r13, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov r12, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    bt rax, 0
+    jc L24629
+    cmp rax, 4
+    mov rsi, rax
+    mov rcx, 0
+    cmovbe rsi, rcx
+    mov rax, rsi
+    cmp rax, 0
+    je L24630
+    mov rsi, rax
+    add rsi, 8
+    mov rax, rsi
+    jmp L24630
+L24629:
+    mov rsi, rax
+    sar rsi, 1
+    mov rax, rsi
+L24630:
+    bt rbx, 0
+    jc L24631
+    cmp rbx, 4
+    mov rsi, rbx
+    mov rcx, 0
+    cmovbe rsi, rcx
+    mov rbx, rsi
+    cmp rbx, 0
+    je L24632
+    mov rsi, rbx
+    add rsi, 8
+    mov rbx, rsi
+    jmp L24632
+L24631:
+    mov rsi, rbx
+    sar rsi, 1
+    mov rbx, rsi
+L24632:
+    bt r12, 0
+    jc L24633
+    cmp r12, 4
+    mov rsi, r12
+    mov rcx, 0
+    cmovbe rsi, rcx
+    mov r12, rsi
+    cmp r12, 0
+    je L24634
+    mov rsi, r12
+    add rsi, 8
+    mov r12, rsi
+    jmp L24634
+L24633:
+    mov rsi, r12
+    sar rsi, 1
+    mov r12, rsi
+L24634:
+    bt r13, 0
+    jc L24635
+    cmp r13, 4
+    mov rsi, r13
+    mov rcx, 0
+    cmovbe rsi, rcx
+    mov r13, rsi
+    cmp r13, 0
+    je L24636
+    mov rsi, r13
+    add rsi, 8
+    mov r13, rsi
+    jmp L24636
+L24635:
+    mov rsi, r13
+    sar rsi, 1
+    mov r13, rsi
+L24636:
+    mov rdi, rax
+    mov rsi, rbx
+    mov rdx, r12
+    mov rcx, r13
+    mov r8, r14
+    mov r9, r15
+    call recv
+    mov rsi, rax
+    movsxd rsi, esi
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    or rsi, 1
+    mov rax, rsi
+    mov qword ptr [rbp+-56], rax
+    mov rsi, qword ptr [rbp+-56]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24639
+    cmp rax, rbx
+    setl cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    jmp L24640
+L24639:
+    mov rsi, 0
+    mov r12, rsi
+    lea rcx, [rip+.Lx27477]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_porownaj
+.Lx27477:
+    cmp rax, 0
+    setl cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+L24640:
+    lea rcx, [rip+.Lx27478]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27478:
+    cmp rax, 0
+    je L24637
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 4
+    mov rax, rsi
+    lea rcx, [rip+.Lx27479]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_nowa_tablica
+.Lx27479:
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+32], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+24], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+16], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+8], rbx
+    mov rsp, rbp
+    mov rsi, qword ptr [rsp+0]
+    mov rbp, rsi
+    mov rsi, qword ptr [rsp+0+8]
+    mov qword ptr [rip+Rx30], rsi
+    add rsp, 16
+    jmp qword ptr [rip+Rx30]
+    jmp L24638
+L24637:
+L24638:
+    mov rsi, qword ptr [rbp+-56]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 65
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24643
+    cmp rax, rbx
+    setl cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    jmp L24644
+L24643:
+    mov rsi, 0
+    mov r12, rsi
+    lea rcx, [rip+.Lx27480]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_porownaj
+.Lx27480:
+    cmp rax, 0
+    setl cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+L24644:
+    lea rcx, [rip+.Lx27481]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27481:
+    cmp rax, 0
+    je L24641
+    mov rsi, qword ptr [rbp+-48]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-56]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-32]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 65
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-56]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24645
+    mov rsi, rax
+    sub rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24646
+L24645:
+    mov rsi, 1
+    mov r12, rsi
+    lea rcx, [rip+.Lx27482]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27482:
+L24646:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27483]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_czytaj
+.Lx27483:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 65
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-56]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24647
+    mov rsi, rax
+    sub rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24648
+L24647:
+    mov rsi, 1
+    mov r12, rsi
+    lea rcx, [rip+.Lx27484]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27484:
+L24648:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov r14, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov r13, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov r12, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27485]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_KOPIUJ
+.Lx27485:
+    jmp L24642
+L24641:
+L24642:
+    mov rsi, 4
+    mov rax, rsi
+    lea rcx, [rip+.Lx27486]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27486:
+    cmp rax, 0
+    je L24649
+    mov rsi, qword ptr [rbp+-48]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27487]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_BAJT
+.Lx27487:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 255
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jc L24651
+    lea rsi, [rip+Ltekst1076]
+    mov r12, rsi
+    lea rcx, [rip+.Lx27488]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_bity
+.Lx27488:
+    jmp L24652
+L24651:
+    mov rsi, rax
+    and rsi, rbx
+    mov rax, rsi
+L24652:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-48]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27489]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_BAJT
+.Lx27489:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 2
+    mov rax, rsi
+    lea rcx, [rip+.Lx27490]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_nowa_tablica
+.Lx27490:
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+16], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+8], rbx
+    mov qword ptr [rbp+-64], rax
+    mov rsi, qword ptr [rbp+-64]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27491]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27491:
+    mov qword ptr [rbp+-72], rax
+    mov rsi, qword ptr [rbp+-64]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27492]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27492:
+    mov qword ptr [rbp+-80], rax
+    jmp L24650
+L24649:
+L24650:
+    mov rsi, qword ptr [rbp+-72]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24655
+    cmp rax, rbx
+    sete cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    jmp L24656
+L24655:
+    mov rsi, 1
+    mov r12, rsi
+    lea rcx, [rip+.Lx27493]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_porownaj
+.Lx27493:
+    cmp rax, 0
+    sete cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+L24656:
+    lea rcx, [rip+.Lx27494]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27494:
+    cmp rax, 0
+    je L24653
+    mov rsi, qword ptr [rbp+-32]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-48]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 9
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27495]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_slowo
+.Lx27495:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 9
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24657
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sub rsi, 1
+    mov r9, rsi
+    mov rsi, r8
+    imul rsi, r9
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24658
+L24657:
+    mov rsi, 2
+    mov r12, rsi
+    lea rcx, [rip+.Lx27496]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27496:
+L24658:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, 2
+    mov qword ptr [rip+Rx8], rsi
+    lea rcx, [rip+.Lx27497]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _f_rt_x_czytaj
+.Lx27497:
+    jmp L24654
+L24653:
+    mov rsi, qword ptr [rbp+-72]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 5
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24662
+    cmp rax, rbx
+    sete cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    jmp L24663
+L24662:
+    mov rsi, 1
+    mov r12, rsi
+    lea rcx, [rip+.Lx27498]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_porownaj
+.Lx27498:
+    cmp rax, 0
+    sete cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+L24663:
+    lea rcx, [rip+.Lx27499]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27499:
+    cmp rax, 0
+    jne L24661
+    mov rsi, qword ptr [rbp+-72]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 7
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24664
+    cmp rax, rbx
+    sete cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    jmp L24665
+L24664:
+    mov rsi, 1
+    mov r12, rsi
+    lea rcx, [rip+.Lx27500]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_porownaj
+.Lx27500:
+    cmp rax, 0
+    sete cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+L24665:
+    lea rcx, [rip+.Lx27501]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27501:
+L24661:
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    lea rcx, [rip+.Lx27502]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27502:
+    cmp rax, 0
+    je L24659
+    mov rsi, qword ptr [rbp+-72]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 3
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24666
+    mov rsi, rax
+    sub rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24667
+L24666:
+    mov rsi, 1
+    mov r12, rsi
+    lea rcx, [rip+.Lx27503]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27503:
+L24667:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    lea rsi, [rip+_g_rt_x]
+    mov r8, rsi
+    mov rsi, qword ptr [r8+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 7
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27504]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27504:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-80]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27505]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27505:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 1
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 4
+    mov rax, rsi
+    lea rcx, [rip+.Lx27506]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_nowa_tablica
+.Lx27506:
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+32], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+24], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+16], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+8], rbx
+    mov rsp, rbp
+    mov rsi, qword ptr [rsp+0]
+    mov rbp, rsi
+    mov rsi, qword ptr [rsp+0+8]
+    mov qword ptr [rip+Rx30], rsi
+    add rsp, 16
+    jmp qword ptr [rip+Rx30]
+    jmp L24660
+L24659:
+    mov rsi, qword ptr [rbp+-72]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 9
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24670
+    cmp rax, rbx
+    sete cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+    jmp L24671
+L24670:
+    mov rsi, 1
+    mov r12, rsi
+    lea rcx, [rip+.Lx27507]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_porownaj
+.Lx27507:
+    cmp rax, 0
+    sete cl
+    movzx esi, cl
+    mov rax, rsi
+    mov rsi, rax
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 2
+    mov rax, rsi
+L24671:
+    lea rcx, [rip+.Lx27508]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_prawda
+.Lx27508:
+    cmp rax, 0
+    je L24668
+    lea rsi, [rip+_g_rt_x]
+    mov r8, rsi
+    mov rsi, qword ptr [r8+0]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 9
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27509]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_indeks
+.Lx27509:
+    mov qword ptr [rbp+-88], rax
+    mov rsi, 7
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-80]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-48]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 49
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27510]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_BAJT
+.Lx27510:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 513
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-48]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 51
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27511]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_BAJT
+.Lx27511:
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24672
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sub rsi, 1
+    mov r9, rsi
+    mov rsi, r8
+    imul rsi, r9
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24673
+L24672:
+    mov rsi, 2
+    mov r12, rsi
+    lea rcx, [rip+.Lx27512]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27512:
+L24673:
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24674
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24675
+L24674:
+    lea rcx, [rip+.Lx27513]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27513:
+L24675:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-88]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24676
+    cmp rbx, 1
+    jne L24678
+    lea rsi, [rip+Ltekst1931]
+    mov rax, rsi
+    lea rcx, [rip+.Lx27514]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_blad_tu
+.Lx27514:
+L24678:
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sar rsi, 1
+    mov r9, rsi
+    mov qword ptr [rip+Rtmp], rax
+    mov rsi, r9
+    mov rax, r8
+    cqo
+    idiv rsi
+    mov rsi, rax
+    mov rax, qword ptr [rip+Rtmp]
+    mov r10, rsi
+    mov rsi, r10
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    or rsi, 1
+    mov rax, rsi
+    jmp L24677
+L24676:
+    mov rsi, 3
+    mov r12, rsi
+    lea rcx, [rip+.Lx27515]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27515:
+L24677:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-48]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 53
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27516]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_BAJT
+.Lx27516:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 513
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-48]
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 55
+    mov rax, rsi
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    lea rcx, [rip+.Lx27517]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_R_BAJT
+.Lx27517:
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24679
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sub rsi, 1
+    mov r9, rsi
+    mov rsi, r8
+    imul rsi, r9
+    mov rax, rsi
+    mov rsi, rax
+    add rsi, 1
+    mov rax, rsi
+    jmp L24680
+L24679:
+    mov rsi, 2
+    mov r12, rsi
+    lea rcx, [rip+.Lx27518]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27518:
+L24680:
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24681
+    mov rsi, rax
+    add rsi, rbx
+    mov rax, rsi
+    mov rsi, rax
+    sub rsi, 1
+    mov rax, rsi
+    jmp L24682
+L24681:
+    lea rcx, [rip+.Lx27519]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_dodaj
+.Lx27519:
+L24682:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, qword ptr [rbp+-88]
+    mov rax, rsi
+    mov rbx, rax
+    mov rsi, qword ptr [rsp+0]
+    mov rax, rsi
+    add rsp, 16
+    mov rsi, rax
+    and rsi, rbx
+    mov r8, rsi
+    bt r8, 0
+    jnc L24683
+    cmp rbx, 1
+    jne L24685
+    lea rsi, [rip+Ltekst1931]
+    mov rax, rsi
+    lea rcx, [rip+.Lx27520]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_blad_tu
+.Lx27520:
+L24685:
+    mov rsi, rax
+    sar rsi, 1
+    mov r8, rsi
+    mov rsi, rbx
+    sar rsi, 1
+    mov r9, rsi
+    mov qword ptr [rip+Rtmp], rax
+    mov rsi, r9
+    mov rax, r8
+    cqo
+    idiv rsi
+    mov rsi, rax
+    mov rax, qword ptr [rip+Rtmp]
+    mov r10, rsi
+    mov rsi, r10
+    shl rsi, 1
+    mov rax, rsi
+    mov rsi, rax
+    or rsi, 1
+    mov rax, rsi
+    jmp L24684
+L24683:
+    mov rsi, 3
+    mov r12, rsi
+    lea rcx, [rip+.Lx27521]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_liczbowo
+.Lx27521:
+L24684:
+    add rsp, -16
+    mov qword ptr [rsp], rax
+    mov rsi, 4
+    mov rax, rsi
+    lea rcx, [rip+.Lx27522]
+    mov qword ptr [rip+Rx30], rcx
+    jmp _r_nowa_tablica
+.Lx27522:
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+32], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+24], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+16], rbx
+    mov rsi, qword ptr [rsp+0]
+    mov rbx, rsi
+    add rsp, 16
+    mov qword ptr [rax+8], rbx
+    mov rsp, rbp
+    mov rsi, qword ptr [rsp+0]
+    mov rbp, rsi
+    mov rsi, qword ptr [rsp+0+8]
+    mov qword ptr [rip+Rx30], rsi
+    add rsp, 16
+    jmp qword ptr [rip+Rx30]
+    jmp L24669
+L24668:
+L24669:
+L24660:
+L24654:
+    jmp L24627
+L24628:
     mov rsi, 0
     mov rax, rsi
     mov rsp, rbp
@@ -671393,7 +686197,7 @@ _f_rt_na_linuksie:
     mov rcx, qword ptr [rip+Rx8]
     mov qword ptr [rbp+-8], rcx
     mov qword ptr [rbp+-16], r8
-    lea rsi, [rip+Ltekst8873]
+    lea rsi, [rip+Ltekst8887]
     mov rax, rsi
     add rsp, -16
     mov qword ptr [rsp], rax
@@ -671408,41 +686212,41 @@ _f_rt_na_linuksie:
     mov rax, rsi
     add rsp, 16
     bt rax, 0
-    jc L24147
+    jc L24686
     cmp rax, 4
     mov rsi, rax
     mov rcx, 0
     cmovbe rsi, rcx
     mov rax, rsi
     cmp rax, 0
-    je L24148
+    je L24687
     mov rsi, rax
     add rsi, 8
     mov rax, rsi
-    jmp L24148
-L24147:
+    jmp L24687
+L24686:
     mov rsi, rax
     sar rsi, 1
     mov rax, rsi
-L24148:
+L24687:
     bt rbx, 0
-    jc L24149
+    jc L24688
     cmp rbx, 4
     mov rsi, rbx
     mov rcx, 0
     cmovbe rsi, rcx
     mov rbx, rsi
     cmp rbx, 0
-    je L24150
+    je L24689
     mov rsi, rbx
     add rsi, 8
     mov rbx, rsi
-    jmp L24150
-L24149:
+    jmp L24689
+L24688:
     mov rsi, rbx
     sar rsi, 1
     mov rbx, rsi
-L24150:
+L24689:
     mov rdi, rax
     mov rsi, rbx
     mov rdx, r12
@@ -671471,7 +686275,7 @@ L24150:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24151
+    jnc L24690
     cmp rax, rbx
     sete cl
     movzx esi, cl
@@ -671482,14 +686286,14 @@ L24150:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-    jmp L24152
-L24151:
+    jmp L24691
+L24690:
     mov rsi, 1
     mov r12, rsi
-    lea rcx, [rip+.Lx27005]
+    lea rcx, [rip+.Lx27523]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_porownaj
-.Lx27005:
+.Lx27523:
     cmp rax, 0
     sete cl
     movzx esi, cl
@@ -671500,7 +686304,7 @@ L24151:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-L24152:
+L24691:
     mov rsp, rbp
     mov rsi, qword ptr [rsp+0]
     mov rbp, rsi
@@ -671691,10 +686495,10 @@ _f_rt_adres_ip:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27006]
+    lea rcx, [rip+.Lx27524]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_R_NOWY_TEKST
-.Lx27006:
+.Lx27524:
     mov qword ptr [rbp+-40], rax
     mov rsi, 1
     mov rax, rsi
@@ -671705,7 +686509,7 @@ _f_rt_adres_ip:
     mov rsi, 3
     mov rax, rsi
     mov qword ptr [rbp+-104], rax
-L24153:
+L24692:
     mov rsi, qword ptr [rbp+-48]
     mov rax, rsi
     mov rbx, rax
@@ -671715,14 +686519,14 @@ L24153:
     mov rsi, qword ptr [rbp+-104]
     mov rax, rsi
     cmp rax, 1
-    jg L24156
+    jg L24695
     cmp rbx, r12
-    jl L24155
-    jmp L24154L
-L24156:
+    jl L24694
+    jmp L24693L
+L24695:
     cmp rbx, r12
-    jg L24155
-L24154L:
+    jg L24694
+L24693L:
     mov rsi, qword ptr [rbp+-40]
     mov rax, rsi
     add rsp, -16
@@ -671744,11 +686548,11 @@ L24154L:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27007]
+    lea rcx, [rip+.Lx27525]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_R_USTAW_BAJT
-.Lx27007:
-L24154:
+.Lx27525:
+L24693:
     mov rsi, qword ptr [rbp+-48]
     mov rax, rsi
     mov rbx, rax
@@ -671761,20 +686565,20 @@ L24154:
     sub rsi, 1
     mov rax, rsi
     mov qword ptr [rbp+-48], rax
-    jmp L24153
-L24155:
+    jmp L24692
+L24694:
     mov rsi, 0
     mov qword ptr [rip+Rx8], rsi
-    lea rcx, [rip+.Lx27008]
+    lea rcx, [rip+.Lx27526]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_na_linuksie
-.Lx27008:
-    lea rcx, [rip+.Lx27009]
+.Lx27526:
+    lea rcx, [rip+.Lx27527]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx27009:
+.Lx27527:
     cmp rax, 0
-    je L24157
+    je L24696
     mov rsi, qword ptr [rbp+-40]
     mov rax, rsi
     add rsp, -16
@@ -671796,12 +686600,12 @@ L24155:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27010]
+    lea rcx, [rip+.Lx27528]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_R_USTAW_BAJT
-.Lx27010:
-    jmp L24158
-L24157:
+.Lx27528:
+    jmp L24697
+L24696:
     mov rsi, qword ptr [rbp+-40]
     mov rax, rsi
     add rsp, -16
@@ -671823,10 +686627,10 @@ L24157:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27011]
+    lea rcx, [rip+.Lx27529]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_R_USTAW_BAJT
-.Lx27011:
+.Lx27529:
     mov rsi, qword ptr [rbp+-40]
     mov rax, rsi
     add rsp, -16
@@ -671848,11 +686652,11 @@ L24157:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27012]
+    lea rcx, [rip+.Lx27530]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_R_USTAW_BAJT
-.Lx27012:
-L24158:
+.Lx27530:
+L24697:
     mov rsi, qword ptr [rbp+-40]
     mov rax, rsi
     add rsp, -16
@@ -671875,16 +686679,16 @@ L24158:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24159
+    jnc L24698
     cmp rbx, 1
-    jne L24161
+    jne L24700
     lea rsi, [rip+Ltekst1931]
     mov rax, rsi
-    lea rcx, [rip+.Lx27013]
+    lea rcx, [rip+.Lx27531]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_blad_tu
-.Lx27013:
-L24161:
+.Lx27531:
+L24700:
     mov rsi, rax
     sar rsi, 1
     mov r8, rsi
@@ -671905,15 +686709,15 @@ L24161:
     mov rsi, rax
     or rsi, 1
     mov rax, rsi
-    jmp L24160
-L24159:
+    jmp L24699
+L24698:
     mov rsi, 3
     mov r12, rsi
-    lea rcx, [rip+.Lx27014]
+    lea rcx, [rip+.Lx27532]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_liczbowo
-.Lx27014:
-L24160:
+.Lx27532:
+L24699:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, 511
@@ -671926,19 +686730,19 @@ L24160:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jc L24162
+    jc L24701
     lea rsi, [rip+Ltekst1076]
     mov r12, rsi
-    lea rcx, [rip+.Lx27015]
+    lea rcx, [rip+.Lx27533]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_bity
-.Lx27015:
-    jmp L24163
-L24162:
+.Lx27533:
+    jmp L24702
+L24701:
     mov rsi, rax
     and rsi, rbx
     mov rax, rsi
-L24163:
+L24702:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rsp+0]
@@ -671950,10 +686754,10 @@ L24163:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27016]
+    lea rcx, [rip+.Lx27534]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_R_USTAW_BAJT
-.Lx27016:
+.Lx27534:
     mov rsi, qword ptr [rbp+-40]
     mov rax, rsi
     add rsp, -16
@@ -671976,19 +686780,19 @@ L24163:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jc L24164
+    jc L24703
     lea rsi, [rip+Ltekst1076]
     mov r12, rsi
-    lea rcx, [rip+.Lx27017]
+    lea rcx, [rip+.Lx27535]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_bity
-.Lx27017:
-    jmp L24165
-L24164:
+.Lx27535:
+    jmp L24704
+L24703:
     mov rsi, rax
     and rsi, rbx
     mov rax, rsi
-L24165:
+L24704:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rsp+0]
@@ -672000,10 +686804,10 @@ L24165:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27018]
+    lea rcx, [rip+.Lx27536]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_R_USTAW_BAJT
-.Lx27018:
+.Lx27536:
     mov rsi, qword ptr [rbp+-8]
     mov rax, rsi
     add rsp, -16
@@ -672018,7 +686822,7 @@ L24165:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24168
+    jnc L24707
     cmp rax, rbx
     setne cl
     movzx esi, cl
@@ -672029,14 +686833,14 @@ L24165:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-    jmp L24169
-L24168:
+    jmp L24708
+L24707:
     mov rsi, 1
     mov r12, rsi
-    lea rcx, [rip+.Lx27019]
+    lea rcx, [rip+.Lx27537]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_porownaj
-.Lx27019:
+.Lx27537:
     cmp rax, 0
     setne cl
     movzx esi, cl
@@ -672047,21 +686851,21 @@ L24168:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-L24169:
-    lea rcx, [rip+.Lx27020]
+L24708:
+    lea rcx, [rip+.Lx27538]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx27020:
+.Lx27538:
     cmp rax, 0
-    je L24166
+    je L24705
     mov rsi, 4
     mov rax, rsi
-    lea rcx, [rip+.Lx27021]
+    lea rcx, [rip+.Lx27539]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx27021:
+.Lx27539:
     cmp rax, 0
-    je L24170
+    je L24709
     lea rsi, [rip+Ltekst0]
     mov rax, rsi
     add rsp, -16
@@ -672076,20 +686880,20 @@ L24169:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24172
+    jnc L24711
     mov rsi, rax
     add rsi, rbx
     mov rax, rsi
     mov rsi, rax
     sub rsi, 1
     mov rax, rsi
-    jmp L24173
-L24172:
-    lea rcx, [rip+.Lx27022]
+    jmp L24712
+L24711:
+    lea rcx, [rip+.Lx27540]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_dodaj
-.Lx27022:
-L24173:
+.Lx27540:
+L24712:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rsp+0]
@@ -672097,10 +686901,10 @@ L24173:
     add rsp, 16
     mov rsi, 1
     mov qword ptr [rip+Rx8], rsi
-    lea rcx, [rip+.Lx27023]
+    lea rcx, [rip+.Lx27541]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_bajty
-.Lx27023:
+.Lx27541:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, 1
@@ -672113,10 +686917,10 @@ L24173:
     mov qword ptr [rsp], rax
     mov rsi, 3
     mov rax, rsi
-    lea rcx, [rip+.Lx27024]
+    lea rcx, [rip+.Lx27542]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_nowa_tablica
-.Lx27024:
+.Lx27542:
     mov rsi, qword ptr [rsp+0]
     mov rbx, rsi
     add rsp, 16
@@ -672140,10 +686944,10 @@ L24173:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27025]
+    lea rcx, [rip+.Lx27543]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_indeks
-.Lx27025:
+.Lx27543:
     mov qword ptr [rbp+-64], rax
     mov rsi, qword ptr [rbp+-56]
     mov rax, rsi
@@ -672155,10 +686959,10 @@ L24173:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27026]
+    lea rcx, [rip+.Lx27544]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_indeks
-.Lx27026:
+.Lx27544:
     mov qword ptr [rbp+-72], rax
     mov rsi, qword ptr [rbp+-56]
     mov rax, rsi
@@ -672170,43 +686974,43 @@ L24173:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27027]
+    lea rcx, [rip+.Lx27545]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_indeks
-.Lx27027:
+.Lx27545:
     mov qword ptr [rbp+-80], rax
-    jmp L24171
-L24170:
-L24171:
+    jmp L24710
+L24709:
+L24710:
     mov rsi, qword ptr [rbp+-64]
     mov rax, rsi
-    lea rcx, [rip+.Lx27028]
+    lea rcx, [rip+.Lx27546]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_do_petli
-.Lx27028:
+.Lx27546:
     mov qword ptr [rbp+-112], rax
     mov rsi, 1
     mov rax, rsi
     mov qword ptr [rbp+-120], rax
-L24174:
+L24713:
     mov rsi, qword ptr [rbp+-112]
     mov rax, rsi
-    lea rcx, [rip+.Lx27029]
+    lea rcx, [rip+.Lx27547]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_dlugosc
-.Lx27029:
+.Lx27547:
     mov rbx, rax
     mov rsi, qword ptr [rbp+-120]
     mov rax, rsi
     cmp rax, rbx
-    jge L24176
+    jge L24715
     mov rbx, rax
     mov rsi, qword ptr [rbp+-112]
     mov rax, rsi
-    lea rcx, [rip+.Lx27030]
+    lea rcx, [rip+.Lx27548]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_indeks
-.Lx27030:
+.Lx27548:
     mov qword ptr [rbp+-88], rax
     mov rsi, qword ptr [rbp+-88]
     mov rax, rsi
@@ -672222,7 +687026,7 @@ L24174:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24179
+    jnc L24718
     cmp rax, rbx
     sete cl
     movzx esi, cl
@@ -672233,14 +687037,14 @@ L24174:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-    jmp L24180
-L24179:
+    jmp L24719
+L24718:
     mov rsi, 1
     mov r12, rsi
-    lea rcx, [rip+.Lx27031]
+    lea rcx, [rip+.Lx27549]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_porownaj
-.Lx27031:
+.Lx27549:
     cmp rax, 0
     sete cl
     movzx esi, cl
@@ -672251,13 +687055,13 @@ L24179:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-L24180:
-    lea rcx, [rip+.Lx27032]
+L24719:
+    lea rcx, [rip+.Lx27550]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx27032:
+.Lx27550:
     cmp rax, 0
-    je L24177
+    je L24716
     mov rsi, qword ptr [rbp+-40]
     mov rax, rsi
     add rsp, -16
@@ -672279,10 +687083,10 @@ L24180:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27033]
+    lea rcx, [rip+.Lx27551]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_R_USTAW_BAJT
-.Lx27033:
+.Lx27551:
     mov rsi, qword ptr [rbp+-80]
     mov rax, rsi
     add rsp, -16
@@ -672297,26 +687101,26 @@ L24180:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24181
+    jnc L24720
     mov rsi, rax
     add rsi, rbx
     mov rax, rsi
     mov rsi, rax
     sub rsi, 1
     mov rax, rsi
-    jmp L24182
-L24181:
-    lea rcx, [rip+.Lx27034]
+    jmp L24721
+L24720:
+    lea rcx, [rip+.Lx27552]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_dodaj
-.Lx27034:
-L24182:
+.Lx27552:
+L24721:
     mov qword ptr [rbp+-80], rax
     mov rsi, 1
     mov rax, rsi
     mov qword ptr [rbp+-72], rax
-    jmp L24178
-L24177:
+    jmp L24717
+L24716:
     mov rsi, qword ptr [rbp+-88]
     mov rax, rsi
     add rsp, -16
@@ -672331,7 +687135,7 @@ L24177:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24186
+    jnc L24725
     cmp rax, rbx
     setge cl
     movzx esi, cl
@@ -672342,14 +687146,14 @@ L24177:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-    jmp L24187
-L24186:
+    jmp L24726
+L24725:
     mov rsi, 0
     mov r12, rsi
-    lea rcx, [rip+.Lx27035]
+    lea rcx, [rip+.Lx27553]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_porownaj
-.Lx27035:
+.Lx27553:
     cmp rax, 0
     setge cl
     movzx esi, cl
@@ -672360,13 +687164,13 @@ L24186:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-L24187:
-    lea rcx, [rip+.Lx27036]
+L24726:
+    lea rcx, [rip+.Lx27554]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx27036:
+.Lx27554:
     cmp rax, 0
-    je L24185
+    je L24724
     mov rsi, qword ptr [rbp+-88]
     mov rax, rsi
     add rsp, -16
@@ -672381,7 +687185,7 @@ L24187:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24188
+    jnc L24727
     cmp rax, rbx
     setl cl
     movzx esi, cl
@@ -672392,14 +687196,14 @@ L24187:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-    jmp L24189
-L24188:
+    jmp L24728
+L24727:
     mov rsi, 0
     mov r12, rsi
-    lea rcx, [rip+.Lx27037]
+    lea rcx, [rip+.Lx27555]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_porownaj
-.Lx27037:
+.Lx27555:
     cmp rax, 0
     setl cl
     movzx esi, cl
@@ -672410,24 +687214,24 @@ L24188:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-L24189:
-    lea rcx, [rip+.Lx27038]
+L24728:
+    lea rcx, [rip+.Lx27556]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx27038:
-L24185:
+.Lx27556:
+L24724:
     mov rsi, rax
     shl rsi, 1
     mov rax, rsi
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-    lea rcx, [rip+.Lx27039]
+    lea rcx, [rip+.Lx27557]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx27039:
+.Lx27557:
     cmp rax, 0
-    je L24183
+    je L24722
     mov rsi, qword ptr [rbp+-72]
     mov rax, rsi
     add rsp, -16
@@ -672442,7 +687246,7 @@ L24185:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24190
+    jnc L24729
     mov rsi, rax
     sar rsi, 1
     mov r8, rsi
@@ -672455,15 +687259,15 @@ L24185:
     mov rsi, rax
     add rsi, 1
     mov rax, rsi
-    jmp L24191
-L24190:
+    jmp L24730
+L24729:
     mov rsi, 2
     mov r12, rsi
-    lea rcx, [rip+.Lx27040]
+    lea rcx, [rip+.Lx27558]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_liczbowo
-.Lx27040:
-L24191:
+.Lx27558:
+L24730:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rbp+-88]
@@ -672476,20 +687280,20 @@ L24191:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24192
+    jnc L24731
     mov rsi, rax
     add rsi, rbx
     mov rax, rsi
     mov rsi, rax
     sub rsi, 1
     mov rax, rsi
-    jmp L24193
-L24192:
-    lea rcx, [rip+.Lx27041]
+    jmp L24732
+L24731:
+    lea rcx, [rip+.Lx27559]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_dodaj
-.Lx27041:
-L24193:
+.Lx27559:
+L24732:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, 97
@@ -672502,26 +687306,26 @@ L24193:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24194
+    jnc L24733
     mov rsi, rax
     sub rsi, rbx
     mov rax, rsi
     mov rsi, rax
     add rsi, 1
     mov rax, rsi
-    jmp L24195
-L24194:
+    jmp L24734
+L24733:
     mov rsi, 1
     mov r12, rsi
-    lea rcx, [rip+.Lx27042]
+    lea rcx, [rip+.Lx27560]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_liczbowo
-.Lx27042:
-L24195:
+.Lx27560:
+L24734:
     mov qword ptr [rbp+-72], rax
-    jmp L24184
-L24183:
-    lea rsi, [rip+Ltekst8874]
+    jmp L24723
+L24722:
+    lea rsi, [rip+Ltekst8888]
     mov rax, rsi
     add rsp, -16
     mov qword ptr [rsp], rax
@@ -672535,40 +687339,40 @@ L24183:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24196
+    jnc L24735
     mov rsi, rax
     add rsi, rbx
     mov rax, rsi
     mov rsi, rax
     sub rsi, 1
     mov rax, rsi
-    jmp L24197
-L24196:
-    lea rcx, [rip+.Lx27043]
+    jmp L24736
+L24735:
+    lea rcx, [rip+.Lx27561]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_dodaj
-.Lx27043:
-L24197:
+.Lx27561:
+L24736:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27044]
+    lea rcx, [rip+.Lx27562]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_blad_tu
-.Lx27044:
-L24184:
-L24178:
-L24175:
+.Lx27562:
+L24723:
+L24717:
+L24714:
     mov rsi, qword ptr [rbp+-120]
     mov rax, rsi
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
     mov qword ptr [rbp+-120], rax
-    jmp L24174
-L24176:
+    jmp L24713
+L24715:
     mov rsi, qword ptr [rbp+-80]
     mov rax, rsi
     add rsp, -16
@@ -672583,7 +687387,7 @@ L24176:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24200
+    jnc L24739
     cmp rax, rbx
     setne cl
     movzx esi, cl
@@ -672594,14 +687398,14 @@ L24176:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-    jmp L24201
-L24200:
+    jmp L24740
+L24739:
     mov rsi, 1
     mov r12, rsi
-    lea rcx, [rip+.Lx27045]
+    lea rcx, [rip+.Lx27563]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_porownaj
-.Lx27045:
+.Lx27563:
     cmp rax, 0
     setne cl
     movzx esi, cl
@@ -672612,14 +687416,14 @@ L24200:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-L24201:
-    lea rcx, [rip+.Lx27046]
+L24740:
+    lea rcx, [rip+.Lx27564]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx27046:
+.Lx27564:
     cmp rax, 0
-    je L24198
-    lea rsi, [rip+Ltekst8874]
+    je L24737
+    lea rsi, [rip+Ltekst8888]
     mov rax, rsi
     add rsp, -16
     mov qword ptr [rsp], rax
@@ -672633,32 +687437,32 @@ L24201:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24202
+    jnc L24741
     mov rsi, rax
     add rsi, rbx
     mov rax, rsi
     mov rsi, rax
     sub rsi, 1
     mov rax, rsi
-    jmp L24203
-L24202:
-    lea rcx, [rip+.Lx27047]
+    jmp L24742
+L24741:
+    lea rcx, [rip+.Lx27565]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_dodaj
-.Lx27047:
-L24203:
+.Lx27565:
+L24742:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27048]
+    lea rcx, [rip+.Lx27566]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_blad_tu
-.Lx27048:
-    jmp L24199
-L24198:
-L24199:
+.Lx27566:
+    jmp L24738
+L24737:
+L24738:
     mov rsi, qword ptr [rbp+-40]
     mov rax, rsi
     add rsp, -16
@@ -672680,13 +687484,13 @@ L24199:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27049]
+    lea rcx, [rip+.Lx27567]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_R_USTAW_BAJT
-.Lx27049:
-    jmp L24167
-L24166:
-L24167:
+.Lx27567:
+    jmp L24706
+L24705:
+L24706:
     mov rsi, qword ptr [rbp+-40]
     mov rax, rsi
     mov rsp, rbp
@@ -672831,12 +687635,12 @@ _f_rt_gniazdko_otworz:
     mov qword ptr [rbp+-24], r8
     mov rsi, 4
     mov rax, rsi
-    lea rcx, [rip+.Lx27050]
+    lea rcx, [rip+.Lx27568]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx27050:
+.Lx27568:
     cmp rax, 0
-    je L24204
+    je L24743
     mov rsi, qword ptr [rbp+-8]
     mov rax, rsi
     add rsp, -16
@@ -672846,26 +687650,26 @@ _f_rt_gniazdko_otworz:
     add rsp, 16
     mov rsi, 1
     mov qword ptr [rip+Rx8], rsi
-    lea rcx, [rip+.Lx27051]
+    lea rcx, [rip+.Lx27569]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_calkowita
-.Lx27051:
+.Lx27569:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, 0
     mov qword ptr [rip+Rx8], rsi
-    lea rcx, [rip+.Lx27052]
+    lea rcx, [rip+.Lx27570]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_na_linuksie
-.Lx27052:
+.Lx27570:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, 2
     mov rax, rsi
-    lea rcx, [rip+.Lx27053]
+    lea rcx, [rip+.Lx27571]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_nowa_tablica
-.Lx27053:
+.Lx27571:
     mov rsi, qword ptr [rsp+0]
     mov rbx, rsi
     add rsp, 16
@@ -672885,10 +687689,10 @@ _f_rt_gniazdko_otworz:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27054]
+    lea rcx, [rip+.Lx27572]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_indeks
-.Lx27054:
+.Lx27572:
     mov qword ptr [rbp+-40], rax
     mov rsi, qword ptr [rbp+-32]
     mov rax, rsi
@@ -672900,14 +687704,14 @@ _f_rt_gniazdko_otworz:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27055]
+    lea rcx, [rip+.Lx27573]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_indeks
-.Lx27055:
+.Lx27573:
     mov qword ptr [rbp+-48], rax
-    jmp L24205
-L24204:
-L24205:
+    jmp L24744
+L24743:
+L24744:
     mov rsi, 5
     mov rax, rsi
     add rsp, -16
@@ -672930,59 +687734,59 @@ L24205:
     mov rax, rsi
     add rsp, 16
     bt rax, 0
-    jc L24206
+    jc L24745
     cmp rax, 4
     mov rsi, rax
     mov rcx, 0
     cmovbe rsi, rcx
     mov rax, rsi
     cmp rax, 0
-    je L24207
+    je L24746
     mov rsi, rax
     add rsi, 8
     mov rax, rsi
-    jmp L24207
-L24206:
+    jmp L24746
+L24745:
     mov rsi, rax
     sar rsi, 1
     mov rax, rsi
-L24207:
+L24746:
     bt rbx, 0
-    jc L24208
+    jc L24747
     cmp rbx, 4
     mov rsi, rbx
     mov rcx, 0
     cmovbe rsi, rcx
     mov rbx, rsi
     cmp rbx, 0
-    je L24209
+    je L24748
     mov rsi, rbx
     add rsi, 8
     mov rbx, rsi
-    jmp L24209
-L24208:
+    jmp L24748
+L24747:
     mov rsi, rbx
     sar rsi, 1
     mov rbx, rsi
-L24209:
+L24748:
     bt r12, 0
-    jc L24210
+    jc L24749
     cmp r12, 4
     mov rsi, r12
     mov rcx, 0
     cmovbe rsi, rcx
     mov r12, rsi
     cmp r12, 0
-    je L24211
+    je L24750
     mov rsi, r12
     add rsi, 8
     mov r12, rsi
-    jmp L24211
-L24210:
+    jmp L24750
+L24749:
     mov rsi, r12
     sar rsi, 1
     mov r12, rsi
-L24211:
+L24750:
     mov rdi, rax
     mov rsi, rbx
     mov rdx, r12
@@ -673014,7 +687818,7 @@ L24211:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24214
+    jnc L24753
     cmp rax, rbx
     setl cl
     movzx esi, cl
@@ -673025,14 +687829,14 @@ L24211:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-    jmp L24215
-L24214:
+    jmp L24754
+L24753:
     mov rsi, 0
     mov r12, rsi
-    lea rcx, [rip+.Lx27056]
+    lea rcx, [rip+.Lx27574]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_porownaj
-.Lx27056:
+.Lx27574:
     cmp rax, 0
     setl cl
     movzx esi, cl
@@ -673043,27 +687847,27 @@ L24214:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-L24215:
-    lea rcx, [rip+.Lx27057]
+L24754:
+    lea rcx, [rip+.Lx27575]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx27057:
+.Lx27575:
     cmp rax, 0
-    je L24212
-    lea rsi, [rip+Ltekst8875]
+    je L24751
+    lea rsi, [rip+Ltekst8889]
     mov rax, rsi
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27058]
+    lea rcx, [rip+.Lx27576]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_blad_tu
-.Lx27058:
-    jmp L24213
-L24212:
-L24213:
+.Lx27576:
+    jmp L24752
+L24751:
+L24752:
     mov rsi, 9
     mov rax, rsi
     add rsp, -16
@@ -673071,10 +687875,10 @@ L24213:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27059]
+    lea rcx, [rip+.Lx27577]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_R_NOWY_TEKST
-.Lx27059:
+.Lx27577:
     mov qword ptr [rbp+-64], rax
     mov rsi, qword ptr [rbp+-64]
     mov rax, rsi
@@ -673097,26 +687901,26 @@ L24213:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27060]
+    lea rcx, [rip+.Lx27578]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_R_USTAW_BAJT
-.Lx27060:
+.Lx27578:
     mov rsi, qword ptr [rbp+-56]
     mov rax, rsi
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rbp+-48]
     mov rax, rsi
-    lea rcx, [rip+.Lx27061]
+    lea rcx, [rip+.Lx27579]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx27061:
+.Lx27579:
     cmp rax, 0
-    je L24216
+    je L24755
     mov rsi, 3
     mov rax, rsi
-    jmp L24217
-L24216:
+    jmp L24756
+L24755:
     mov rsi, 65535
     mov rax, rsi
     mov rsi, rax
@@ -673128,24 +687932,24 @@ L24216:
     and rsi, rdi
     or rsi, rcx
     mov rax, rsi
-L24217:
+L24756:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rbp+-48]
     mov rax, rsi
-    lea rcx, [rip+.Lx27062]
+    lea rcx, [rip+.Lx27580]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx27062:
+.Lx27580:
     cmp rax, 0
-    je L24218
+    je L24757
     mov rsi, 5
     mov rax, rsi
-    jmp L24219
-L24218:
+    jmp L24758
+L24757:
     mov rsi, 9
     mov rax, rsi
-L24219:
+L24758:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rbp+-64]
@@ -673172,95 +687976,95 @@ L24219:
     mov rax, rsi
     add rsp, 16
     bt rax, 0
-    jc L24220
+    jc L24759
     cmp rax, 4
     mov rsi, rax
     mov rcx, 0
     cmovbe rsi, rcx
     mov rax, rsi
     cmp rax, 0
-    je L24221
+    je L24760
     mov rsi, rax
     add rsi, 8
     mov rax, rsi
-    jmp L24221
-L24220:
+    jmp L24760
+L24759:
     mov rsi, rax
     sar rsi, 1
     mov rax, rsi
-L24221:
+L24760:
     bt rbx, 0
-    jc L24222
+    jc L24761
     cmp rbx, 4
     mov rsi, rbx
     mov rcx, 0
     cmovbe rsi, rcx
     mov rbx, rsi
     cmp rbx, 0
-    je L24223
+    je L24762
     mov rsi, rbx
     add rsi, 8
     mov rbx, rsi
-    jmp L24223
-L24222:
+    jmp L24762
+L24761:
     mov rsi, rbx
     sar rsi, 1
     mov rbx, rsi
-L24223:
+L24762:
     bt r12, 0
-    jc L24224
+    jc L24763
     cmp r12, 4
     mov rsi, r12
     mov rcx, 0
     cmovbe rsi, rcx
     mov r12, rsi
     cmp r12, 0
-    je L24225
+    je L24764
     mov rsi, r12
     add rsi, 8
     mov r12, rsi
-    jmp L24225
-L24224:
+    jmp L24764
+L24763:
     mov rsi, r12
     sar rsi, 1
     mov r12, rsi
-L24225:
+L24764:
     bt r13, 0
-    jc L24226
+    jc L24765
     cmp r13, 4
     mov rsi, r13
     mov rcx, 0
     cmovbe rsi, rcx
     mov r13, rsi
     cmp r13, 0
-    je L24227
+    je L24766
     mov rsi, r13
     add rsi, 8
     mov r13, rsi
-    jmp L24227
-L24226:
+    jmp L24766
+L24765:
     mov rsi, r13
     sar rsi, 1
     mov r13, rsi
-L24227:
+L24766:
     bt r14, 0
-    jc L24228
+    jc L24767
     cmp r14, 4
     mov rsi, r14
     mov rcx, 0
     cmovbe rsi, rcx
     mov r14, rsi
     cmp r14, 0
-    je L24229
+    je L24768
     mov rsi, r14
     add rsi, 8
     mov r14, rsi
-    jmp L24229
-L24228:
+    jmp L24768
+L24767:
     mov rsi, r14
     sar rsi, 1
     mov r14, rsi
-L24229:
+L24768:
     mov rdi, rax
     mov rsi, rbx
     mov rdx, r12
@@ -673297,10 +688101,10 @@ L24229:
     add rsp, 16
     mov rsi, 2
     mov qword ptr [rip+Rx8], rsi
-    lea rcx, [rip+.Lx27063]
+    lea rcx, [rip+.Lx27581]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_adres_ip
-.Lx27063:
+.Lx27581:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, 33
@@ -673317,59 +688121,59 @@ L24229:
     mov rax, rsi
     add rsp, 16
     bt rax, 0
-    jc L24232
+    jc L24771
     cmp rax, 4
     mov rsi, rax
     mov rcx, 0
     cmovbe rsi, rcx
     mov rax, rsi
     cmp rax, 0
-    je L24233
+    je L24772
     mov rsi, rax
     add rsi, 8
     mov rax, rsi
-    jmp L24233
-L24232:
+    jmp L24772
+L24771:
     mov rsi, rax
     sar rsi, 1
     mov rax, rsi
-L24233:
+L24772:
     bt rbx, 0
-    jc L24234
+    jc L24773
     cmp rbx, 4
     mov rsi, rbx
     mov rcx, 0
     cmovbe rsi, rcx
     mov rbx, rsi
     cmp rbx, 0
-    je L24235
+    je L24774
     mov rsi, rbx
     add rsi, 8
     mov rbx, rsi
-    jmp L24235
-L24234:
+    jmp L24774
+L24773:
     mov rsi, rbx
     sar rsi, 1
     mov rbx, rsi
-L24235:
+L24774:
     bt r12, 0
-    jc L24236
+    jc L24775
     cmp r12, 4
     mov rsi, r12
     mov rcx, 0
     cmovbe rsi, rcx
     mov r12, rsi
     cmp r12, 0
-    je L24237
+    je L24776
     mov rsi, r12
     add rsi, 8
     mov r12, rsi
-    jmp L24237
-L24236:
+    jmp L24776
+L24775:
     mov rsi, r12
     sar rsi, 1
     mov r12, rsi
-L24237:
+L24776:
     mov rdi, rax
     mov rsi, rbx
     mov rdx, r12
@@ -673398,7 +688202,7 @@ L24237:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24238
+    jnc L24777
     cmp rax, rbx
     setne cl
     movzx esi, cl
@@ -673409,14 +688213,14 @@ L24237:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-    jmp L24239
-L24238:
+    jmp L24778
+L24777:
     mov rsi, 1
     mov r12, rsi
-    lea rcx, [rip+.Lx27064]
+    lea rcx, [rip+.Lx27582]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_porownaj
-.Lx27064:
+.Lx27582:
     cmp rax, 0
     setne cl
     movzx esi, cl
@@ -673427,13 +688231,13 @@ L24238:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-L24239:
-    lea rcx, [rip+.Lx27065]
+L24778:
+    lea rcx, [rip+.Lx27583]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx27065:
+.Lx27583:
     cmp rax, 0
-    je L24230
+    je L24769
     mov rsi, qword ptr [rbp+-56]
     mov rax, rsi
     add rsp, -16
@@ -673442,23 +688246,23 @@ L24239:
     mov rax, rsi
     add rsp, 16
     bt rax, 0
-    jc L24240
+    jc L24779
     cmp rax, 4
     mov rsi, rax
     mov rcx, 0
     cmovbe rsi, rcx
     mov rax, rsi
     cmp rax, 0
-    je L24241
+    je L24780
     mov rsi, rax
     add rsi, 8
     mov rax, rsi
-    jmp L24241
-L24240:
+    jmp L24780
+L24779:
     mov rsi, rax
     sar rsi, 1
     mov rax, rsi
-L24241:
+L24780:
     mov rdi, rax
     mov rsi, rbx
     mov rdx, r12
@@ -673475,21 +688279,21 @@ L24241:
     mov rsi, rax
     or rsi, 1
     mov rax, rsi
-    lea rsi, [rip+Ltekst8876]
+    lea rsi, [rip+Ltekst8890]
     mov rax, rsi
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27066]
+    lea rcx, [rip+.Lx27584]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_blad_tu
-.Lx27066:
-    jmp L24231
-L24230:
-L24231:
-    lea rsi, [rip+Ltekst8877]
+.Lx27584:
+    jmp L24770
+L24769:
+L24770:
+    lea rsi, [rip+Ltekst8891]
     mov rax, rsi
     add rsp, -16
     mov qword ptr [rsp], rax
@@ -673503,28 +688307,28 @@ L24231:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24242
+    jnc L24781
     mov rsi, rax
     add rsi, rbx
     mov rax, rsi
     mov rsi, rax
     sub rsi, 1
     mov rax, rsi
-    jmp L24243
-L24242:
-    lea rcx, [rip+.Lx27067]
+    jmp L24782
+L24781:
+    lea rcx, [rip+.Lx27585]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_dodaj
-.Lx27067:
-L24243:
-    lea rcx, [rip+.Lx27068]
+.Lx27585:
+L24782:
+    lea rcx, [rip+.Lx27586]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_wypisz
-.Lx27068:
-    lea rcx, [rip+.Lx27069]
+.Lx27586:
+    lea rcx, [rip+.Lx27587]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_nowa_linia
-.Lx27069:
+.Lx27587:
     mov rsi, qword ptr [rbp+-56]
     mov rax, rsi
     mov rsp, rbp
@@ -673704,10 +688508,10 @@ _f_rt_gniazdko_wyslij:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27070]
+    lea rcx, [rip+.Lx27588]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_R_RODZAJ
-.Lx27070:
+.Lx27588:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, 5
@@ -673720,7 +688524,7 @@ _f_rt_gniazdko_wyslij:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24246
+    jnc L24785
     cmp rax, rbx
     sete cl
     movzx esi, cl
@@ -673731,14 +688535,14 @@ _f_rt_gniazdko_wyslij:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-    jmp L24247
-L24246:
+    jmp L24786
+L24785:
     mov rsi, 1
     mov r12, rsi
-    lea rcx, [rip+.Lx27071]
+    lea rcx, [rip+.Lx27589]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_porownaj
-.Lx27071:
+.Lx27589:
     cmp rax, 0
     sete cl
     movzx esi, cl
@@ -673749,49 +688553,49 @@ L24246:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-L24247:
-    lea rcx, [rip+.Lx27072]
+L24786:
+    lea rcx, [rip+.Lx27590]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx27072:
+.Lx27590:
     cmp rax, 0
-    je L24244
+    je L24783
     mov rsi, 0
     mov qword ptr [rip+Rx8], rsi
-    lea rcx, [rip+.Lx27073]
+    lea rcx, [rip+.Lx27591]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_buf
-.Lx27073:
+.Lx27591:
     mov qword ptr [rbp+-64], rax
     mov rsi, qword ptr [rbp+-32]
     mov rax, rsi
-    lea rcx, [rip+.Lx27074]
+    lea rcx, [rip+.Lx27592]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_do_petli
-.Lx27074:
+.Lx27592:
     mov qword ptr [rbp+-88], rax
     mov rsi, 1
     mov rax, rsi
     mov qword ptr [rbp+-96], rax
-L24248:
+L24787:
     mov rsi, qword ptr [rbp+-88]
     mov rax, rsi
-    lea rcx, [rip+.Lx27075]
+    lea rcx, [rip+.Lx27593]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_dlugosc
-.Lx27075:
+.Lx27593:
     mov rbx, rax
     mov rsi, qword ptr [rbp+-96]
     mov rax, rsi
     cmp rax, rbx
-    jge L24250
+    jge L24789
     mov rbx, rax
     mov rsi, qword ptr [rbp+-88]
     mov rax, rsi
-    lea rcx, [rip+.Lx27076]
+    lea rcx, [rip+.Lx27594]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_indeks
-.Lx27076:
+.Lx27594:
     mov qword ptr [rbp+-72], rax
     mov rsi, qword ptr [rbp+-64]
     mov rax, rsi
@@ -673806,10 +688610,10 @@ L24248:
     add rsp, 16
     mov rsi, 1
     mov qword ptr [rip+Rx8], rsi
-    lea rcx, [rip+.Lx27077]
+    lea rcx, [rip+.Lx27595]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_calkowita
-.Lx27077:
+.Lx27595:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, 511
@@ -673822,19 +688626,19 @@ L24248:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jc L24251
+    jc L24790
     lea rsi, [rip+Ltekst1076]
     mov r12, rsi
-    lea rcx, [rip+.Lx27078]
+    lea rcx, [rip+.Lx27596]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_bity
-.Lx27078:
-    jmp L24252
-L24251:
+.Lx27596:
+    jmp L24791
+L24790:
     mov rsi, rax
     and rsi, rbx
     mov rax, rsi
-L24252:
+L24791:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rsp+0]
@@ -673845,19 +688649,19 @@ L24252:
     add rsp, 16
     mov rsi, 2
     mov qword ptr [rip+Rx8], rsi
-    lea rcx, [rip+.Lx27079]
+    lea rcx, [rip+.Lx27597]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_buf_dodaj
-.Lx27079:
-L24249:
+.Lx27597:
+L24788:
     mov rsi, qword ptr [rbp+-96]
     mov rax, rsi
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
     mov qword ptr [rbp+-96], rax
-    jmp L24248
-L24250:
+    jmp L24787
+L24789:
     mov rsi, qword ptr [rbp+-64]
     mov rax, rsi
     add rsp, -16
@@ -673868,10 +688672,10 @@ L24250:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27080]
+    lea rcx, [rip+.Lx27598]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_indeks
-.Lx27080:
+.Lx27598:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rbp+-64]
@@ -673884,10 +688688,10 @@ L24250:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27081]
+    lea rcx, [rip+.Lx27599]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_indeks
-.Lx27081:
+.Lx27599:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rsp+0]
@@ -673898,13 +688702,13 @@ L24250:
     add rsp, 16
     mov rsi, 2
     mov qword ptr [rip+Rx8], rsi
-    lea rcx, [rip+.Lx27082]
+    lea rcx, [rip+.Lx27600]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_bajty_tekst
-.Lx27082:
+.Lx27600:
     mov qword ptr [rbp+-56], rax
-    jmp L24245
-L24244:
+    jmp L24784
+L24783:
     mov rsi, qword ptr [rbp+-32]
     mov rax, rsi
     add rsp, -16
@@ -673912,10 +688716,10 @@ L24244:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27083]
+    lea rcx, [rip+.Lx27601]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_R_RODZAJ
-.Lx27083:
+.Lx27601:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, 3
@@ -673928,7 +688732,7 @@ L24244:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24255
+    jnc L24794
     cmp rax, rbx
     setne cl
     movzx esi, cl
@@ -673939,14 +688743,14 @@ L24244:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-    jmp L24256
-L24255:
+    jmp L24795
+L24794:
     mov rsi, 1
     mov r12, rsi
-    lea rcx, [rip+.Lx27084]
+    lea rcx, [rip+.Lx27602]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_porownaj
-.Lx27084:
+.Lx27602:
     cmp rax, 0
     setne cl
     movzx esi, cl
@@ -673957,28 +688761,28 @@ L24255:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-L24256:
-    lea rcx, [rip+.Lx27085]
+L24795:
+    lea rcx, [rip+.Lx27603]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx27085:
+.Lx27603:
     cmp rax, 0
-    je L24253
-    lea rsi, [rip+Ltekst8878]
+    je L24792
+    lea rsi, [rip+Ltekst8892]
     mov rax, rsi
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27086]
+    lea rcx, [rip+.Lx27604]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_blad_tu
-.Lx27086:
-    jmp L24254
-L24253:
-L24254:
-L24245:
+.Lx27604:
+    jmp L24793
+L24792:
+L24793:
+L24784:
     mov rsi, qword ptr [rbp+-8]
     mov rax, rsi
     add rsp, -16
@@ -673988,10 +688792,10 @@ L24245:
     add rsp, 16
     mov rsi, 1
     mov qword ptr [rip+Rx8], rsi
-    lea rcx, [rip+.Lx27087]
+    lea rcx, [rip+.Lx27605]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_calkowita
-.Lx27087:
+.Lx27605:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rbp+-56]
@@ -674005,10 +688809,10 @@ L24245:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27088]
+    lea rcx, [rip+.Lx27606]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_R_DLUGOSC_BAJTOW
-.Lx27088:
+.Lx27606:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, 1
@@ -674029,20 +688833,20 @@ L24245:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24257
+    jnc L24796
     mov rsi, rax
     add rsi, rbx
     mov rax, rsi
     mov rsi, rax
     sub rsi, 1
     mov rax, rsi
-    jmp L24258
-L24257:
-    lea rcx, [rip+.Lx27089]
+    jmp L24797
+L24796:
+    lea rcx, [rip+.Lx27607]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_dodaj
-.Lx27089:
-L24258:
+.Lx27607:
+L24797:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rbp+-24]
@@ -674054,10 +688858,10 @@ L24258:
     add rsp, 16
     mov rsi, 1
     mov qword ptr [rip+Rx8], rsi
-    lea rcx, [rip+.Lx27090]
+    lea rcx, [rip+.Lx27608]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_calkowita
-.Lx27090:
+.Lx27608:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rsp+0]
@@ -674068,10 +688872,10 @@ L24258:
     add rsp, 16
     mov rsi, 2
     mov qword ptr [rip+Rx8], rsi
-    lea rcx, [rip+.Lx27091]
+    lea rcx, [rip+.Lx27609]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_adres_ip
-.Lx27091:
+.Lx27609:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, 33
@@ -674097,113 +688901,113 @@ L24258:
     mov rax, rsi
     add rsp, 16
     bt rax, 0
-    jc L24259
+    jc L24798
     cmp rax, 4
     mov rsi, rax
     mov rcx, 0
     cmovbe rsi, rcx
     mov rax, rsi
     cmp rax, 0
-    je L24260
+    je L24799
     mov rsi, rax
     add rsi, 8
     mov rax, rsi
-    jmp L24260
-L24259:
+    jmp L24799
+L24798:
     mov rsi, rax
     sar rsi, 1
     mov rax, rsi
-L24260:
+L24799:
     bt rbx, 0
-    jc L24261
+    jc L24800
     cmp rbx, 4
     mov rsi, rbx
     mov rcx, 0
     cmovbe rsi, rcx
     mov rbx, rsi
     cmp rbx, 0
-    je L24262
+    je L24801
     mov rsi, rbx
     add rsi, 8
     mov rbx, rsi
-    jmp L24262
-L24261:
+    jmp L24801
+L24800:
     mov rsi, rbx
     sar rsi, 1
     mov rbx, rsi
-L24262:
+L24801:
     bt r12, 0
-    jc L24263
+    jc L24802
     cmp r12, 4
     mov rsi, r12
     mov rcx, 0
     cmovbe rsi, rcx
     mov r12, rsi
     cmp r12, 0
-    je L24264
+    je L24803
     mov rsi, r12
     add rsi, 8
     mov r12, rsi
-    jmp L24264
-L24263:
+    jmp L24803
+L24802:
     mov rsi, r12
     sar rsi, 1
     mov r12, rsi
-L24264:
+L24803:
     bt r13, 0
-    jc L24265
+    jc L24804
     cmp r13, 4
     mov rsi, r13
     mov rcx, 0
     cmovbe rsi, rcx
     mov r13, rsi
     cmp r13, 0
-    je L24266
+    je L24805
     mov rsi, r13
     add rsi, 8
     mov r13, rsi
-    jmp L24266
-L24265:
+    jmp L24805
+L24804:
     mov rsi, r13
     sar rsi, 1
     mov r13, rsi
-L24266:
+L24805:
     bt r14, 0
-    jc L24267
+    jc L24806
     cmp r14, 4
     mov rsi, r14
     mov rcx, 0
     cmovbe rsi, rcx
     mov r14, rsi
     cmp r14, 0
-    je L24268
+    je L24807
     mov rsi, r14
     add rsi, 8
     mov r14, rsi
-    jmp L24268
-L24267:
+    jmp L24807
+L24806:
     mov rsi, r14
     sar rsi, 1
     mov r14, rsi
-L24268:
+L24807:
     bt r15, 0
-    jc L24269
+    jc L24808
     cmp r15, 4
     mov rsi, r15
     mov rcx, 0
     cmovbe rsi, rcx
     mov r15, rsi
     cmp r15, 0
-    je L24270
+    je L24809
     mov rsi, r15
     add rsi, 8
     mov r15, rsi
-    jmp L24270
-L24269:
+    jmp L24809
+L24808:
     mov rsi, r15
     sar rsi, 1
     mov r15, rsi
-L24270:
+L24809:
     mov rdi, rax
     mov rsi, rbx
     mov rdx, r12
@@ -674232,7 +689036,7 @@ L24270:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24273
+    jnc L24812
     cmp rax, rbx
     setl cl
     movzx esi, cl
@@ -674243,14 +689047,14 @@ L24270:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-    jmp L24274
-L24273:
+    jmp L24813
+L24812:
     mov rsi, 0
     mov r12, rsi
-    lea rcx, [rip+.Lx27092]
+    lea rcx, [rip+.Lx27610]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_porownaj
-.Lx27092:
+.Lx27610:
     cmp rax, 0
     setl cl
     movzx esi, cl
@@ -674261,27 +689065,27 @@ L24273:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-L24274:
-    lea rcx, [rip+.Lx27093]
+L24813:
+    lea rcx, [rip+.Lx27611]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx27093:
+.Lx27611:
     cmp rax, 0
-    je L24271
-    lea rsi, [rip+Ltekst8879]
+    je L24810
+    lea rsi, [rip+Ltekst8893]
     mov rax, rsi
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27094]
+    lea rcx, [rip+.Lx27612]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_blad_tu
-.Lx27094:
-    jmp L24272
-L24271:
-L24272:
+.Lx27612:
+    jmp L24811
+L24810:
+L24811:
     mov rsi, qword ptr [rbp+-80]
     mov rax, rsi
     mov rsp, rbp
@@ -674445,12 +689249,12 @@ _f_rt_gniazdko_odbierz:
     mov qword ptr [rbp+-32], r8
     mov rsi, 4
     mov rax, rsi
-    lea rcx, [rip+.Lx27095]
+    lea rcx, [rip+.Lx27613]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx27095:
+.Lx27613:
     cmp rax, 0
-    je L24275
+    je L24814
     mov rsi, qword ptr [rbp+-16]
     mov rax, rsi
     add rsp, -16
@@ -674460,10 +689264,10 @@ _f_rt_gniazdko_odbierz:
     add rsp, 16
     mov rsi, 1
     mov qword ptr [rip+Rx8], rsi
-    lea rcx, [rip+.Lx27096]
+    lea rcx, [rip+.Lx27614]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_calkowita
-.Lx27096:
+.Lx27614:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, 0
@@ -674477,10 +689281,10 @@ _f_rt_gniazdko_odbierz:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27097]
+    lea rcx, [rip+.Lx27615]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_R_NOWY_TEKST
-.Lx27097:
+.Lx27615:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, 9
@@ -674490,18 +689294,18 @@ _f_rt_gniazdko_odbierz:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27098]
+    lea rcx, [rip+.Lx27616]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_R_NOWY_TEKST
-.Lx27098:
+.Lx27616:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, 4
     mov rax, rsi
-    lea rcx, [rip+.Lx27099]
+    lea rcx, [rip+.Lx27617]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_nowa_tablica
-.Lx27099:
+.Lx27617:
     mov rsi, qword ptr [rsp+0]
     mov rbx, rsi
     add rsp, 16
@@ -674529,10 +689333,10 @@ _f_rt_gniazdko_odbierz:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27100]
+    lea rcx, [rip+.Lx27618]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_indeks
-.Lx27100:
+.Lx27618:
     mov qword ptr [rbp+-48], rax
     mov rsi, qword ptr [rbp+-40]
     mov rax, rsi
@@ -674544,10 +689348,10 @@ _f_rt_gniazdko_odbierz:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27101]
+    lea rcx, [rip+.Lx27619]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_indeks
-.Lx27101:
+.Lx27619:
     mov qword ptr [rbp+-56], rax
     mov rsi, qword ptr [rbp+-40]
     mov rax, rsi
@@ -674559,10 +689363,10 @@ _f_rt_gniazdko_odbierz:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27102]
+    lea rcx, [rip+.Lx27620]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_indeks
-.Lx27102:
+.Lx27620:
     mov qword ptr [rbp+-64], rax
     mov rsi, qword ptr [rbp+-40]
     mov rax, rsi
@@ -674574,14 +689378,14 @@ _f_rt_gniazdko_odbierz:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27103]
+    lea rcx, [rip+.Lx27621]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_indeks
-.Lx27103:
+.Lx27621:
     mov qword ptr [rbp+-72], rax
-    jmp L24276
-L24275:
-L24276:
+    jmp L24815
+L24814:
+L24815:
     mov rsi, qword ptr [rbp+-48]
     mov rax, rsi
     add rsp, -16
@@ -674589,10 +689393,10 @@ L24276:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27104]
+    lea rcx, [rip+.Lx27622]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_R_NOWY_TEKST
-.Lx27104:
+.Lx27622:
     mov qword ptr [rbp+-56], rax
     mov rsi, qword ptr [rbp+-72]
     mov rax, rsi
@@ -674615,10 +689419,10 @@ L24276:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27105]
+    lea rcx, [rip+.Lx27623]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_R_USTAW_BAJT
-.Lx27105:
+.Lx27623:
     mov rsi, qword ptr [rbp+-8]
     mov rax, rsi
     add rsp, -16
@@ -674628,10 +689432,10 @@ L24276:
     add rsp, 16
     mov rsi, 1
     mov qword ptr [rip+Rx8], rsi
-    lea rcx, [rip+.Lx27106]
+    lea rcx, [rip+.Lx27624]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_calkowita
-.Lx27106:
+.Lx27624:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rbp+-56]
@@ -674644,23 +689448,23 @@ L24276:
     mov qword ptr [rsp], rax
     mov rsi, 0
     mov qword ptr [rip+Rx8], rsi
-    lea rcx, [rip+.Lx27107]
+    lea rcx, [rip+.Lx27625]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_na_linuksie
-.Lx27107:
-    lea rcx, [rip+.Lx27108]
+.Lx27625:
+    lea rcx, [rip+.Lx27626]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx27108:
+.Lx27626:
     cmp rax, 0
-    je L24277
+    je L24816
     mov rsi, 129
     mov rax, rsi
-    jmp L24278
-L24277:
+    jmp L24817
+L24816:
     mov rsi, 257
     mov rax, rsi
-L24278:
+L24817:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rbp+-64]
@@ -674690,113 +689494,113 @@ L24278:
     mov rax, rsi
     add rsp, 16
     bt rax, 0
-    jc L24279
+    jc L24818
     cmp rax, 4
     mov rsi, rax
     mov rcx, 0
     cmovbe rsi, rcx
     mov rax, rsi
     cmp rax, 0
-    je L24280
+    je L24819
     mov rsi, rax
     add rsi, 8
     mov rax, rsi
-    jmp L24280
-L24279:
+    jmp L24819
+L24818:
     mov rsi, rax
     sar rsi, 1
     mov rax, rsi
-L24280:
+L24819:
     bt rbx, 0
-    jc L24281
+    jc L24820
     cmp rbx, 4
     mov rsi, rbx
     mov rcx, 0
     cmovbe rsi, rcx
     mov rbx, rsi
     cmp rbx, 0
-    je L24282
+    je L24821
     mov rsi, rbx
     add rsi, 8
     mov rbx, rsi
-    jmp L24282
-L24281:
+    jmp L24821
+L24820:
     mov rsi, rbx
     sar rsi, 1
     mov rbx, rsi
-L24282:
+L24821:
     bt r12, 0
-    jc L24283
+    jc L24822
     cmp r12, 4
     mov rsi, r12
     mov rcx, 0
     cmovbe rsi, rcx
     mov r12, rsi
     cmp r12, 0
-    je L24284
+    je L24823
     mov rsi, r12
     add rsi, 8
     mov r12, rsi
-    jmp L24284
-L24283:
+    jmp L24823
+L24822:
     mov rsi, r12
     sar rsi, 1
     mov r12, rsi
-L24284:
+L24823:
     bt r13, 0
-    jc L24285
+    jc L24824
     cmp r13, 4
     mov rsi, r13
     mov rcx, 0
     cmovbe rsi, rcx
     mov r13, rsi
     cmp r13, 0
-    je L24286
+    je L24825
     mov rsi, r13
     add rsi, 8
     mov r13, rsi
-    jmp L24286
-L24285:
+    jmp L24825
+L24824:
     mov rsi, r13
     sar rsi, 1
     mov r13, rsi
-L24286:
+L24825:
     bt r14, 0
-    jc L24287
+    jc L24826
     cmp r14, 4
     mov rsi, r14
     mov rcx, 0
     cmovbe rsi, rcx
     mov r14, rsi
     cmp r14, 0
-    je L24288
+    je L24827
     mov rsi, r14
     add rsi, 8
     mov r14, rsi
-    jmp L24288
-L24287:
+    jmp L24827
+L24826:
     mov rsi, r14
     sar rsi, 1
     mov r14, rsi
-L24288:
+L24827:
     bt r15, 0
-    jc L24289
+    jc L24828
     cmp r15, 4
     mov rsi, r15
     mov rcx, 0
     cmovbe rsi, rcx
     mov r15, rsi
     cmp r15, 0
-    je L24290
+    je L24829
     mov rsi, r15
     add rsi, 8
     mov r15, rsi
-    jmp L24290
-L24289:
+    jmp L24829
+L24828:
     mov rsi, r15
     sar rsi, 1
     mov r15, rsi
-L24290:
+L24829:
     mov rdi, rax
     mov rsi, rbx
     mov rdx, r12
@@ -674825,7 +689629,7 @@ L24290:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24293
+    jnc L24832
     cmp rax, rbx
     setl cl
     movzx esi, cl
@@ -674836,14 +689640,14 @@ L24290:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-    jmp L24294
-L24293:
+    jmp L24833
+L24832:
     mov rsi, 0
     mov r12, rsi
-    lea rcx, [rip+.Lx27109]
+    lea rcx, [rip+.Lx27627]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_porownaj
-.Lx27109:
+.Lx27627:
     cmp rax, 0
     setl cl
     movzx esi, cl
@@ -674854,13 +689658,13 @@ L24293:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-L24294:
-    lea rcx, [rip+.Lx27110]
+L24833:
+    lea rcx, [rip+.Lx27628]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx27110:
+.Lx27628:
     cmp rax, 0
-    je L24291
+    je L24830
     mov rsi, 1
     mov rax, rsi
     mov rsp, rbp
@@ -674870,9 +689674,9 @@ L24294:
     mov qword ptr [rip+Rx30], rsi
     add rsp, 16
     jmp qword ptr [rip+Rx30]
-    jmp L24292
-L24291:
-L24292:
+    jmp L24831
+L24830:
+L24831:
     lea rsi, [rip+Ltekst0]
     mov rax, rsi
     add rsp, -16
@@ -674891,10 +689695,10 @@ L24292:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27111]
+    lea rcx, [rip+.Lx27629]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_R_BAJT
-.Lx27111:
+.Lx27629:
     mov rbx, rax
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
@@ -674903,20 +689707,20 @@ L24292:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24295
+    jnc L24834
     mov rsi, rax
     add rsi, rbx
     mov rax, rsi
     mov rsi, rax
     sub rsi, 1
     mov rax, rsi
-    jmp L24296
-L24295:
-    lea rcx, [rip+.Lx27112]
+    jmp L24835
+L24834:
+    lea rcx, [rip+.Lx27630]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_dodaj
-.Lx27112:
-L24296:
+.Lx27630:
+L24835:
     add rsp, -16
     mov qword ptr [rsp], rax
     lea rsi, [rip+Ltekst48]
@@ -674929,20 +689733,20 @@ L24296:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24297
+    jnc L24836
     mov rsi, rax
     add rsi, rbx
     mov rax, rsi
     mov rsi, rax
     sub rsi, 1
     mov rax, rsi
-    jmp L24298
-L24297:
-    lea rcx, [rip+.Lx27113]
+    jmp L24837
+L24836:
+    lea rcx, [rip+.Lx27631]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_dodaj
-.Lx27113:
-L24298:
+.Lx27631:
+L24837:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rbp+-64]
@@ -674959,10 +689763,10 @@ L24298:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27114]
+    lea rcx, [rip+.Lx27632]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_R_BAJT
-.Lx27114:
+.Lx27632:
     mov rbx, rax
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
@@ -674971,20 +689775,20 @@ L24298:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24299
+    jnc L24838
     mov rsi, rax
     add rsi, rbx
     mov rax, rsi
     mov rsi, rax
     sub rsi, 1
     mov rax, rsi
-    jmp L24300
-L24299:
-    lea rcx, [rip+.Lx27115]
+    jmp L24839
+L24838:
+    lea rcx, [rip+.Lx27633]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_dodaj
-.Lx27115:
-L24300:
+.Lx27633:
+L24839:
     add rsp, -16
     mov qword ptr [rsp], rax
     lea rsi, [rip+Ltekst48]
@@ -674997,20 +689801,20 @@ L24300:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24301
+    jnc L24840
     mov rsi, rax
     add rsi, rbx
     mov rax, rsi
     mov rsi, rax
     sub rsi, 1
     mov rax, rsi
-    jmp L24302
-L24301:
-    lea rcx, [rip+.Lx27116]
+    jmp L24841
+L24840:
+    lea rcx, [rip+.Lx27634]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_dodaj
-.Lx27116:
-L24302:
+.Lx27634:
+L24841:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rbp+-64]
@@ -675027,10 +689831,10 @@ L24302:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27117]
+    lea rcx, [rip+.Lx27635]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_R_BAJT
-.Lx27117:
+.Lx27635:
     mov rbx, rax
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
@@ -675039,20 +689843,20 @@ L24302:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24303
+    jnc L24842
     mov rsi, rax
     add rsi, rbx
     mov rax, rsi
     mov rsi, rax
     sub rsi, 1
     mov rax, rsi
-    jmp L24304
-L24303:
-    lea rcx, [rip+.Lx27118]
+    jmp L24843
+L24842:
+    lea rcx, [rip+.Lx27636]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_dodaj
-.Lx27118:
-L24304:
+.Lx27636:
+L24843:
     add rsp, -16
     mov qword ptr [rsp], rax
     lea rsi, [rip+Ltekst48]
@@ -675065,20 +689869,20 @@ L24304:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24305
+    jnc L24844
     mov rsi, rax
     add rsi, rbx
     mov rax, rsi
     mov rsi, rax
     sub rsi, 1
     mov rax, rsi
-    jmp L24306
-L24305:
-    lea rcx, [rip+.Lx27119]
+    jmp L24845
+L24844:
+    lea rcx, [rip+.Lx27637]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_dodaj
-.Lx27119:
-L24306:
+.Lx27637:
+L24845:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rbp+-64]
@@ -675095,10 +689899,10 @@ L24306:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27120]
+    lea rcx, [rip+.Lx27638]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_R_BAJT
-.Lx27120:
+.Lx27638:
     mov rbx, rax
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
@@ -675107,20 +689911,20 @@ L24306:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24307
+    jnc L24846
     mov rsi, rax
     add rsi, rbx
     mov rax, rsi
     mov rsi, rax
     sub rsi, 1
     mov rax, rsi
-    jmp L24308
-L24307:
-    lea rcx, [rip+.Lx27121]
+    jmp L24847
+L24846:
+    lea rcx, [rip+.Lx27639]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_dodaj
-.Lx27121:
-L24308:
+.Lx27639:
+L24847:
     mov qword ptr [rbp+-88], rax
     mov rsi, qword ptr [rbp+-56]
     mov rax, rsi
@@ -675131,10 +689935,10 @@ L24308:
     add rsp, 16
     mov rsi, 1
     mov qword ptr [rip+Rx8], rsi
-    lea rcx, [rip+.Lx27122]
+    lea rcx, [rip+.Lx27640]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_bajty
-.Lx27122:
+.Lx27640:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rbp+-80]
@@ -675149,10 +689953,10 @@ L24308:
     add rsp, 16
     mov rsi, 2
     mov qword ptr [rip+Rx8], rsi
-    lea rcx, [rip+.Lx27123]
+    lea rcx, [rip+.Lx27641]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_bajty_tekst
-.Lx27123:
+.Lx27641:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rbp+-88]
@@ -675173,10 +689977,10 @@ L24308:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27124]
+    lea rcx, [rip+.Lx27642]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_R_BAJT
-.Lx27124:
+.Lx27642:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, 513
@@ -675189,7 +689993,7 @@ L24308:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24309
+    jnc L24848
     mov rsi, rax
     sar rsi, 1
     mov r8, rsi
@@ -675202,15 +690006,15 @@ L24308:
     mov rsi, rax
     add rsi, 1
     mov rax, rsi
-    jmp L24310
-L24309:
+    jmp L24849
+L24848:
     mov rsi, 2
     mov r12, rsi
-    lea rcx, [rip+.Lx27125]
+    lea rcx, [rip+.Lx27643]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_liczbowo
-.Lx27125:
-L24310:
+.Lx27643:
+L24849:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rbp+-64]
@@ -675227,10 +690031,10 @@ L24310:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
-    lea rcx, [rip+.Lx27126]
+    lea rcx, [rip+.Lx27644]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_R_BAJT
-.Lx27126:
+.Lx27644:
     mov rbx, rax
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
@@ -675239,28 +690043,28 @@ L24310:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24311
+    jnc L24850
     mov rsi, rax
     add rsi, rbx
     mov rax, rsi
     mov rsi, rax
     sub rsi, 1
     mov rax, rsi
-    jmp L24312
-L24311:
-    lea rcx, [rip+.Lx27127]
+    jmp L24851
+L24850:
+    lea rcx, [rip+.Lx27645]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_dodaj
-.Lx27127:
-L24312:
+.Lx27645:
+L24851:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, 3
     mov rax, rsi
-    lea rcx, [rip+.Lx27128]
+    lea rcx, [rip+.Lx27646]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_nowa_tablica
-.Lx27128:
+.Lx27646:
     mov rsi, qword ptr [rsp+0]
     mov rbx, rsi
     add rsp, 16
@@ -675392,33 +690196,33 @@ _f_rt_gniazdko_zamknij:
     add rsp, 16
     mov rsi, 1
     mov qword ptr [rip+Rx8], rsi
-    lea rcx, [rip+.Lx27129]
+    lea rcx, [rip+.Lx27647]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_calkowita
-.Lx27129:
+.Lx27647:
     add rsp, -16
     mov qword ptr [rsp], rax
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
     bt rax, 0
-    jc L24313
+    jc L24852
     cmp rax, 4
     mov rsi, rax
     mov rcx, 0
     cmovbe rsi, rcx
     mov rax, rsi
     cmp rax, 0
-    je L24314
+    je L24853
     mov rsi, rax
     add rsi, 8
     mov rax, rsi
-    jmp L24314
-L24313:
+    jmp L24853
+L24852:
     mov rsi, rax
     sar rsi, 1
     mov rax, rsi
-L24314:
+L24853:
     mov rdi, rax
     mov rsi, rbx
     mov rdx, r12
@@ -675435,16 +690239,16 @@ L24314:
     mov rsi, rax
     or rsi, 1
     mov rax, rsi
-    lea rsi, [rip+Ltekst8880]
+    lea rsi, [rip+Ltekst8894]
     mov rax, rsi
-    lea rcx, [rip+.Lx27130]
+    lea rcx, [rip+.Lx27648]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_wypisz
-.Lx27130:
-    lea rcx, [rip+.Lx27131]
+.Lx27648:
+    lea rcx, [rip+.Lx27649]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_nowa_linia
-.Lx27131:
+.Lx27649:
     mov rsi, 0
     mov rax, rsi
     mov rsp, rbp
@@ -675566,7 +690370,7 @@ _f_rt_znak_wejscia:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24317
+    jnc L24856
     cmp rax, rbx
     sete cl
     movzx esi, cl
@@ -675577,14 +690381,14 @@ _f_rt_znak_wejscia:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-    jmp L24318
-L24317:
+    jmp L24857
+L24856:
     mov rsi, 1
     mov r12, rsi
-    lea rcx, [rip+.Lx27132]
+    lea rcx, [rip+.Lx27650]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_porownaj
-.Lx27132:
+.Lx27650:
     cmp rax, 0
     sete cl
     movzx esi, cl
@@ -675595,13 +690399,13 @@ L24317:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-L24318:
-    lea rcx, [rip+.Lx27133]
+L24857:
+    lea rcx, [rip+.Lx27651]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx27133:
+.Lx27651:
     cmp rax, 0
-    je L24315
+    je L24854
     mov rdi, rax
     mov rsi, rbx
     mov rdx, r12
@@ -675625,9 +690429,9 @@ L24318:
     mov qword ptr [rip+Rx30], rsi
     add rsp, 16
     jmp qword ptr [rip+Rx30]
-    jmp L24316
-L24315:
-L24316:
+    jmp L24855
+L24854:
+L24855:
     lea rsi, [rip+_g_rt_wejscie]
     mov r8, rsi
     mov rsi, qword ptr [r8+0]
@@ -675638,23 +690442,23 @@ L24316:
     mov rax, rsi
     add rsp, 16
     bt rax, 0
-    jc L24319
+    jc L24858
     cmp rax, 4
     mov rsi, rax
     mov rcx, 0
     cmovbe rsi, rcx
     mov rax, rsi
     cmp rax, 0
-    je L24320
+    je L24859
     mov rsi, rax
     add rsi, 8
     mov rax, rsi
-    jmp L24320
-L24319:
+    jmp L24859
+L24858:
     mov rsi, rax
     sar rsi, 1
     mov rax, rsi
-L24320:
+L24859:
     mov rdi, rax
     mov rsi, rbx
     mov rdx, r12
@@ -675795,7 +690599,7 @@ _f_rt_wejscie_z_pliku:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24324
+    jnc L24863
     cmp rax, rbx
     sete cl
     movzx esi, cl
@@ -675806,14 +690610,14 @@ _f_rt_wejscie_z_pliku:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-    jmp L24325
-L24324:
+    jmp L24864
+L24863:
     mov rsi, 1
     mov r12, rsi
-    lea rcx, [rip+.Lx27134]
+    lea rcx, [rip+.Lx27652]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_porownaj
-.Lx27134:
+.Lx27652:
     cmp rax, 0
     sete cl
     movzx esi, cl
@@ -675824,13 +690628,13 @@ L24324:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-L24325:
-    lea rcx, [rip+.Lx27135]
+L24864:
+    lea rcx, [rip+.Lx27653]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx27135:
+.Lx27653:
     cmp rax, 0
-    jne L24323
+    jne L24862
     mov rsi, qword ptr [rbp+-8]
     mov rax, rsi
     add rsp, -16
@@ -675845,7 +690649,7 @@ L24325:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24326
+    jnc L24865
     cmp rax, rbx
     sete cl
     movzx esi, cl
@@ -675856,14 +690660,14 @@ L24325:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-    jmp L24327
-L24326:
+    jmp L24866
+L24865:
     mov rsi, 1
     mov r12, rsi
-    lea rcx, [rip+.Lx27136]
+    lea rcx, [rip+.Lx27654]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_porownaj
-.Lx27136:
+.Lx27654:
     cmp rax, 0
     sete cl
     movzx esi, cl
@@ -675874,24 +690678,24 @@ L24326:
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-L24327:
-    lea rcx, [rip+.Lx27137]
+L24866:
+    lea rcx, [rip+.Lx27655]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx27137:
-L24323:
+.Lx27655:
+L24862:
     mov rsi, rax
     shl rsi, 1
     mov rax, rsi
     mov rsi, rax
     add rsi, 2
     mov rax, rsi
-    lea rcx, [rip+.Lx27138]
+    lea rcx, [rip+.Lx27656]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_prawda
-.Lx27138:
+.Lx27656:
     cmp rax, 0
-    je L24321
+    je L24860
     mov rsi, 65535
     mov rax, rsi
     mov rsi, rax
@@ -675924,8 +690728,8 @@ L24323:
     lea rsi, [rip+_g_rt_wejscie]
     mov r8, rsi
     mov qword ptr [r8+0], rax
-    jmp L24322
-L24321:
+    jmp L24861
+L24860:
     lea rsi, [rip+Ltekst0]
     mov rax, rsi
     add rsp, -16
@@ -675940,20 +690744,20 @@ L24321:
     and rsi, rbx
     mov r8, rsi
     bt r8, 0
-    jnc L24328
+    jnc L24867
     mov rsi, rax
     add rsi, rbx
     mov rax, rsi
     mov rsi, rax
     sub rsi, 1
     mov rax, rsi
-    jmp L24329
-L24328:
-    lea rcx, [rip+.Lx27139]
+    jmp L24868
+L24867:
+    lea rcx, [rip+.Lx27657]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_dodaj
-.Lx27139:
-L24329:
+.Lx27657:
+L24868:
     add rsp, -16
     mov qword ptr [rsp], rax
     lea rsi, [rip+Ltekst6127]
@@ -675967,41 +690771,41 @@ L24329:
     mov rax, rsi
     add rsp, 16
     bt rax, 0
-    jc L24330
+    jc L24869
     cmp rax, 4
     mov rsi, rax
     mov rcx, 0
     cmovbe rsi, rcx
     mov rax, rsi
     cmp rax, 0
-    je L24331
+    je L24870
     mov rsi, rax
     add rsi, 8
     mov rax, rsi
-    jmp L24331
-L24330:
+    jmp L24870
+L24869:
     mov rsi, rax
     sar rsi, 1
     mov rax, rsi
-L24331:
+L24870:
     bt rbx, 0
-    jc L24332
+    jc L24871
     cmp rbx, 4
     mov rsi, rbx
     mov rcx, 0
     cmovbe rsi, rcx
     mov rbx, rsi
     cmp rbx, 0
-    je L24333
+    je L24872
     mov rsi, rbx
     add rsi, 8
     mov rbx, rsi
-    jmp L24333
-L24332:
+    jmp L24872
+L24871:
     mov rsi, rbx
     sar rsi, 1
     mov rbx, rsi
-L24333:
+L24872:
     mov rdi, rax
     mov rsi, rbx
     mov rdx, r12
@@ -676018,7 +690822,7 @@ L24333:
     lea rsi, [rip+_g_rt_wejscie]
     mov r8, rsi
     mov qword ptr [r8+0], rax
-L24322:
+L24861:
     mov rsi, 0
     mov rax, rsi
     mov rsp, rbp
@@ -676058,10 +690862,10 @@ _r_przydziel:
     mov r9, rsi
     cmp r9, 0
     jne 1f
-    lea rcx, [rip+.Lx27140]
+    lea rcx, [rip+.Lx27658]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_sterta_start
-.Lx27140:
+.Lx27658:
     mov rsi, qword ptr [rsp+16]
     mov rax, rsi
 1:
@@ -676079,10 +690883,10 @@ _r_przydziel:
     mov r10, rsi
     cmp r9, r10
     jb 2f
-    lea rcx, [rip+.Lx27141]
+    lea rcx, [rip+.Lx27659]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_gc
-.Lx27141:
+.Lx27659:
     mov rsi, qword ptr [rsp+16]
     mov rax, rsi
 2:
@@ -676223,10 +691027,10 @@ _r_sterta_start:
     mov rbp, rsp
     mov rsi, 34359738368
     mov rax, rsi
-    lea rcx, [rip+.Lx27142]
+    lea rcx, [rip+.Lx27660]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_mmap
-.Lx27142:
+.Lx27660:
     lea rsi, [rip+_r_sterta_od]
     mov r8, rsi
     mov qword ptr [r8+0], rax
@@ -676235,19 +691039,19 @@ _r_sterta_start:
     mov qword ptr [r8+0], rax
     mov rsi, 536870912
     mov rax, rsi
-    lea rcx, [rip+.Lx27143]
+    lea rcx, [rip+.Lx27661]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_mmap
-.Lx27143:
+.Lx27661:
     lea rsi, [rip+_r_mapa]
     mov r8, rsi
     mov qword ptr [r8+0], rax
     mov rsi, 1073741824
     mov rax, rsi
-    lea rcx, [rip+.Lx27144]
+    lea rcx, [rip+.Lx27662]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_mmap
-.Lx27144:
+.Lx27662:
     lea rsi, [rip+_r_stos_gc]
     mov r8, rsi
     mov qword ptr [r8+0], rax
@@ -676365,18 +691169,18 @@ _r_gc:
     mov rsi, rbx
     add rsi, 16
     mov rbx, rsi
-    lea rcx, [rip+.Lx27145]
+    lea rcx, [rip+.Lx27663]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_gc_zakres
-.Lx27145:
+.Lx27663:
     lea rsi, [rip+_r_wolne]
     mov rax, rsi
     lea rsi, [rip+_r_dane_do]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27146]
+    lea rcx, [rip+.Lx27664]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_gc_zakres
-.Lx27146:
+.Lx27664:
 1:
     mov rsi, qword ptr [rip+Rx23]
     mov rcx, qword ptr [rip+Rx22]
@@ -676405,10 +691209,10 @@ _r_gc:
     mov rsi, rbx
     sub rsi, 8
     mov rbx, rsi
-    lea rcx, [rip+.Lx27147]
+    lea rcx, [rip+.Lx27665]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_gc_zakres
-.Lx27147:
+.Lx27665:
     jmp 1b
 3:
     lea rsi, [rip+_r_listy]
@@ -676676,10 +691480,10 @@ _r_nowy_tekst:
     mov rsi, rbx
     add rsi, 9
     mov rax, rsi
-    lea rcx, [rip+.Lx27148]
+    lea rcx, [rip+.Lx27666]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_przydziel
-.Lx27148:
+.Lx27666:
     mov rsi, qword ptr [rip+Rx20]
     shl rsi, 8
     mov r8, rsi
@@ -676695,10 +691499,10 @@ _r_nowy_tekst:
     mov rbx, rsi
     mov rsi, qword ptr [rip+Rx20]
     mov r12, rsi
-    lea rcx, [rip+.Lx27149]
+    lea rcx, [rip+.Lx27667]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_kopiuj
-.Lx27149:
+.Lx27667:
     mov rcx, 0
     mov byte ptr [rax+0], cl
     mov rax, r9
@@ -676776,10 +691580,10 @@ _r_liczba_tekst:
     mov rsi, r9
     sub rsi, r10
     mov rbx, rsi
-    lea rcx, [rip+.Lx27150]
+    lea rcx, [rip+.Lx27668]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_nowy_tekst
-.Lx27150:
+.Lx27668:
     mov rsi, qword ptr [rsp+0]
     mov rbp, rsi
     mov rsi, qword ptr [rsp+0+8]
@@ -676937,17 +691741,17 @@ _r_wypisz:
     mov rcx, qword ptr [rip+Rx30]
     mov qword ptr [rsp+8], rcx
     mov rbp, rsp
-    lea rcx, [rip+.Lx27151]
+    lea rcx, [rip+.Lx27669]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_tekst
-.Lx27151:
+.Lx27669:
     mov rbx, rax
     mov rsi, 1
     mov rax, rsi
-    lea rcx, [rip+.Lx27152]
+    lea rcx, [rip+.Lx27670]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_pisz_tekst
-.Lx27152:
+.Lx27670:
     mov rsi, qword ptr [rsp+0]
     mov rbp, rsi
     mov rsi, qword ptr [rsp+0+8]
@@ -676965,10 +691769,10 @@ _r_nowa_linia:
     mov rax, rsi
     lea rsi, [rip+Lr_nl]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27153]
+    lea rcx, [rip+.Lx27671]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_pisz_tekst
-.Lx27153:
+.Lx27671:
     mov rsi, qword ptr [rsp+0]
     mov rbp, rsi
     mov rsi, qword ptr [rsp+0+8]
@@ -677093,17 +691897,17 @@ _r_dodaj:
     mov qword ptr [rsp+32+8], rcx
     mov qword ptr [rip+Rx19], rax
     mov qword ptr [rip+Rx20], rbx
-    lea rcx, [rip+.Lx27154]
+    lea rcx, [rip+.Lx27672]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_czy_tekst
-.Lx27154:
+.Lx27672:
     mov qword ptr [rip+Rx21], rax
     mov rsi, qword ptr [rip+Rx20]
     mov rax, rsi
-    lea rcx, [rip+.Lx27155]
+    lea rcx, [rip+.Lx27673]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_czy_tekst
-.Lx27155:
+.Lx27673:
     mov rsi, qword ptr [rip+Rx21]
     or rsi, rax
     mov qword ptr [rip+Rx21], rsi
@@ -677116,25 +691920,25 @@ _r_dodaj:
     mov rbx, rsi
     mov rsi, 0
     mov r12, rsi
-    lea rcx, [rip+.Lx27156]
+    lea rcx, [rip+.Lx27674]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_liczbowo
-.Lx27156:
+.Lx27674:
     jmp 8f
 2:
     mov rsi, qword ptr [rip+Rx19]
     mov rax, rsi
-    lea rcx, [rip+.Lx27157]
+    lea rcx, [rip+.Lx27675]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_tekst
-.Lx27157:
+.Lx27675:
     mov qword ptr [rip+Rx19], rax
     mov rsi, qword ptr [rip+Rx20]
     mov rax, rsi
-    lea rcx, [rip+.Lx27158]
+    lea rcx, [rip+.Lx27676]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_tekst
-.Lx27158:
+.Lx27676:
     mov qword ptr [rip+Rx20], rax
     mov rdx, qword ptr [rip+Rx19]
     mov rsi, qword ptr [rdx+0]
@@ -677155,10 +691959,10 @@ _r_dodaj:
     mov rsi, rax
     add rsi, 9
     mov rax, rsi
-    lea rcx, [rip+.Lx27159]
+    lea rcx, [rip+.Lx27677]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_przydziel
-.Lx27159:
+.Lx27677:
     mov rsi, qword ptr [rip+Rx21]
     mov rcx, qword ptr [rip+Rx22]
     add rsi, rcx
@@ -677180,19 +691984,19 @@ _r_dodaj:
     mov rbx, rsi
     mov rsi, qword ptr [rip+Rx21]
     mov r12, rsi
-    lea rcx, [rip+.Lx27160]
+    lea rcx, [rip+.Lx27678]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_kopiuj
-.Lx27160:
+.Lx27678:
     mov rsi, qword ptr [rip+Rx20]
     add rsi, 8
     mov rbx, rsi
     mov rsi, qword ptr [rip+Rx22]
     mov r12, rsi
-    lea rcx, [rip+.Lx27161]
+    lea rcx, [rip+.Lx27679]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_kopiuj
-.Lx27161:
+.Lx27679:
     mov rcx, 0
     mov byte ptr [rax+0], cl
     mov rsi, qword ptr [rsp+0]
@@ -677216,10 +692020,10 @@ _r_dodaj:
 9:
     lea rsi, [rip+Lr_nie_liczba]
     mov rax, rsi
-    lea rcx, [rip+.Lx27162]
+    lea rcx, [rip+.Lx27680]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_blad_tu
-.Lx27162:
+.Lx27680:
 .p2align 2
 _r_porownaj:
     add rsp, -48
@@ -677238,17 +692042,17 @@ _r_porownaj:
     mov qword ptr [rip+Rx19], rax
     mov qword ptr [rip+Rx20], rbx
     mov qword ptr [rip+Rx22], r12
-    lea rcx, [rip+.Lx27163]
+    lea rcx, [rip+.Lx27681]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_czy_tekst
-.Lx27163:
+.Lx27681:
     mov qword ptr [rip+Rx21], rax
     mov rsi, qword ptr [rip+Rx20]
     mov rax, rsi
-    lea rcx, [rip+.Lx27164]
+    lea rcx, [rip+.Lx27682]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_czy_tekst
-.Lx27164:
+.Lx27682:
     mov rsi, qword ptr [rip+Rx21]
     and rsi, rax
     mov r8, rsi
@@ -677256,17 +692060,17 @@ _r_porownaj:
     jne 5f
     mov rsi, qword ptr [rip+Rx19]
     mov rax, rsi
-    lea rcx, [rip+.Lx27165]
+    lea rcx, [rip+.Lx27683]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_czy_ulamek
-.Lx27165:
+.Lx27683:
     mov qword ptr [rip+Rx21], rax
     mov rsi, qword ptr [rip+Rx20]
     mov rax, rsi
-    lea rcx, [rip+.Lx27166]
+    lea rcx, [rip+.Lx27684]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_czy_ulamek
-.Lx27166:
+.Lx27684:
     mov rsi, qword ptr [rip+Rx21]
     or rsi, rax
     mov qword ptr [rip+Rx21], rsi
@@ -677275,20 +692079,20 @@ _r_porownaj:
     je 4f
     mov rsi, qword ptr [rip+Rx19]
     mov rax, rsi
-    lea rcx, [rip+.Lx27167]
+    lea rcx, [rip+.Lx27685]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_jako_double
-.Lx27167:
+.Lx27685:
     cmp rbx, 0
     je 3f
     movq rsi, xmm0
     mov qword ptr [rip+Rx21], rsi
     mov rsi, qword ptr [rip+Rx20]
     mov rax, rsi
-    lea rcx, [rip+.Lx27168]
+    lea rcx, [rip+.Lx27686]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_jako_double
-.Lx27168:
+.Lx27686:
     cmp rbx, 0
     je 3f
     mov rsi, qword ptr [rip+Rx21]
@@ -677307,19 +692111,19 @@ _r_porownaj:
 4:
     mov rsi, qword ptr [rip+Rx19]
     mov rax, rsi
-    lea rcx, [rip+.Lx27169]
+    lea rcx, [rip+.Lx27687]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_jako_liczba
-.Lx27169:
+.Lx27687:
     cmp rbx, 0
     je 3f
     mov qword ptr [rip+Rx21], rax
     mov rsi, qword ptr [rip+Rx20]
     mov rax, rsi
-    lea rcx, [rip+.Lx27170]
+    lea rcx, [rip+.Lx27688]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_jako_liczba
-.Lx27170:
+.Lx27688:
     cmp rbx, 0
     je 3f
     mov rsi, qword ptr [rip+Rx21]
@@ -677336,10 +692140,10 @@ _r_porownaj:
     mov rsi, r12
     or rsi, 1
     mov r12, rsi
-    lea rcx, [rip+.Lx27171]
+    lea rcx, [rip+.Lx27689]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_porownaj_wolno
-.Lx27171:
+.Lx27689:
     mov rsi, rax
     sar rsi, 1
     mov rax, rsi
@@ -677420,10 +692224,10 @@ _r_porownaj:
 9:
     lea rsi, [rip+Lr_porownanie]
     mov rax, rsi
-    lea rcx, [rip+.Lx27172]
+    lea rcx, [rip+.Lx27690]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_blad_tu
-.Lx27172:
+.Lx27690:
 .p2align 2
 _r_blad:
     add rsp, -32
@@ -677436,30 +692240,30 @@ _r_blad:
     mov rax, rsi
     lea rsi, [rip+Lr_blad]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27173]
+    lea rcx, [rip+.Lx27691]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_pisz_tekst
-.Lx27173:
+.Lx27691:
     mov rsi, 2
     mov rax, rsi
     mov rsi, qword ptr [rsp+16]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27174]
+    lea rcx, [rip+.Lx27692]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_pisz_tekst
-.Lx27174:
+.Lx27692:
     mov rsi, 2
     mov rax, rsi
     lea rsi, [rip+Lr_nl]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27175]
+    lea rcx, [rip+.Lx27693]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_pisz_tekst
-.Lx27175:
-    lea rcx, [rip+.Lx27176]
+.Lx27693:
+    lea rcx, [rip+.Lx27694]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_kontekst
-.Lx27176:
+.Lx27694:
     mov rsi, 1
     mov rax, rsi
     mov rdi, rax
@@ -677492,48 +692296,48 @@ _r_blad_drukuj:
     mov rax, rsi
     lea rsi, [rip+Lr_blad]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27177]
+    lea rcx, [rip+.Lx27695]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_pisz_tekst
-.Lx27177:
+.Lx27695:
     mov rsi, 2
     mov rax, rsi
     mov rsi, qword ptr [rsp+16]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27178]
+    lea rcx, [rip+.Lx27696]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_pisz_tekst
-.Lx27178:
+.Lx27696:
     mov rsi, 2
     mov rax, rsi
     lea rsi, [rip+Lr_nawias]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27179]
+    lea rcx, [rip+.Lx27697]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_pisz_tekst
-.Lx27179:
+.Lx27697:
     mov rsi, 2
     mov rax, rsi
     lea rsi, [rip+_r_miejsce]
     mov rbx, rsi
     mov rsi, qword ptr [rbx+0]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27180]
+    lea rcx, [rip+.Lx27698]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_pisz_tekst
-.Lx27180:
+.Lx27698:
     mov rsi, 2
     mov rax, rsi
     lea rsi, [rip+Lr_koniec_bledu]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27181]
+    lea rcx, [rip+.Lx27699]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_pisz_tekst
-.Lx27181:
-    lea rcx, [rip+.Lx27182]
+.Lx27699:
+    lea rcx, [rip+.Lx27700]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_kontekst
-.Lx27182:
+.Lx27700:
     mov rsi, 1
     mov rax, rsi
     mov rdi, rax
@@ -677559,10 +692363,10 @@ _r_nowa_tablica:
     mov rsi, rax
     shl rsi, 3
     mov rax, rsi
-    lea rcx, [rip+.Lx27183]
+    lea rcx, [rip+.Lx27701]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_przydziel
-.Lx27183:
+.Lx27701:
     mov rsi, qword ptr [rip+Rx19]
     shl rsi, 8
     mov r8, rsi
@@ -677636,10 +692440,10 @@ _r_dlugosc:
     mov qword ptr [rsp+8], rcx
     mov rbp, rsp
     mov r10, rax
-    lea rcx, [rip+.Lx27184]
+    lea rcx, [rip+.Lx27702]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_rodzaj
-.Lx27184:
+.Lx27702:
     cmp r8, 2
     jne 1f
     mov rax, r9
@@ -677647,10 +692451,10 @@ _r_dlugosc:
 1:
     cmp r8, 1
     jne 9f
-    lea rcx, [rip+.Lx27185]
+    lea rcx, [rip+.Lx27703]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_znaki
-.Lx27185:
+.Lx27703:
 2:
     mov rsi, rax
     shl rsi, 1
@@ -677667,10 +692471,10 @@ _r_dlugosc:
 9:
     lea rsi, [rip+Lr_nie_tablica]
     mov rax, rsi
-    lea rcx, [rip+.Lx27186]
+    lea rcx, [rip+.Lx27704]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_blad_tu
-.Lx27186:
+.Lx27704:
 .p2align 2
 _r_do_petli:
     add rsp, -16
@@ -677678,10 +692482,10 @@ _r_do_petli:
     mov rcx, qword ptr [rip+Rx30]
     mov qword ptr [rsp+8], rcx
     mov rbp, rsp
-    lea rcx, [rip+.Lx27187]
+    lea rcx, [rip+.Lx27705]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_rodzaj
-.Lx27187:
+.Lx27705:
     cmp r8, 3
     jne 2f
     mov rsi, qword ptr [rsp+0]
@@ -677704,10 +692508,10 @@ _r_do_petli:
 3:
     lea rsi, [rip+Lr_nie_kolekcja]
     mov rax, rsi
-    lea rcx, [rip+.Lx27188]
+    lea rcx, [rip+.Lx27706]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_blad_tu
-.Lx27188:
+.Lx27706:
 1:
     mov rsi, qword ptr [rsp+0]
     mov rbp, rsi
@@ -677752,19 +692556,19 @@ _r_indeks:
     mov qword ptr [rsp+32+8], rcx
     mov qword ptr [rip+Rx19], rax
     mov rax, rbx
-    lea rcx, [rip+.Lx27189]
+    lea rcx, [rip+.Lx27707]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_jako_liczba
-.Lx27189:
+.Lx27707:
     cmp rbx, 0
     je 90f
     mov qword ptr [rip+Rx20], rax
     mov rsi, qword ptr [rip+Rx19]
     mov rax, rsi
-    lea rcx, [rip+.Lx27190]
+    lea rcx, [rip+.Lx27708]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_rodzaj
-.Lx27190:
+.Lx27708:
     cmp r8, 2
     jne 10f
     mov rsi, qword ptr [rip+Rx20]
@@ -677790,10 +692594,10 @@ _r_indeks:
 10:
     cmp r8, 1
     jne 91f
-    lea rcx, [rip+.Lx27191]
+    lea rcx, [rip+.Lx27709]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_znaki
-.Lx27191:
+.Lx27709:
     mov rsi, qword ptr [rip+Rx20]
     cmp rsi, 0
     jge 11f
@@ -677858,10 +692662,10 @@ _r_indeks:
     mov rcx, qword ptr [rip+Rx21]
     sub rsi, rcx
     mov rbx, rsi
-    lea rcx, [rip+.Lx27192]
+    lea rcx, [rip+.Lx27710]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_nowy_tekst
-.Lx27192:
+.Lx27710:
 99:
     mov rsi, qword ptr [rsp+32]
     mov qword ptr [rip+Rx21], rsi
@@ -677878,39 +692682,39 @@ _r_indeks:
     add rsp, 48
     jmp qword ptr [rip+Rx30]
 90:
-    lea rcx, [rip+.Lx27193]
+    lea rcx, [rip+.Lx27711]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_czy_ulamek
-.Lx27193:
+.Lx27711:
     cmp rax, 0
     je 91f
     lea rsi, [rip+Lr_przecinek_indeks]
     mov rax, rsi
-    lea rcx, [rip+.Lx27194]
+    lea rcx, [rip+.Lx27712]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_blad_tu
-.Lx27194:
+.Lx27712:
 91:
     lea rsi, [rip+Lr_nie_tablica_tekst]
     mov rax, rsi
-    lea rcx, [rip+.Lx27195]
+    lea rcx, [rip+.Lx27713]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_blad_tu
-.Lx27195:
+.Lx27713:
 92:
     lea rsi, [rip+Lr_poza_tablica]
     mov rax, rsi
-    lea rcx, [rip+.Lx27196]
+    lea rcx, [rip+.Lx27714]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_blad_tu
-.Lx27196:
+.Lx27714:
 93:
     lea rsi, [rip+Lr_poza_tekstem]
     mov rax, rsi
-    lea rcx, [rip+.Lx27197]
+    lea rcx, [rip+.Lx27715]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_blad_tu
-.Lx27197:
+.Lx27715:
 .p2align 2
 _r_ustaw:
     bt rax, 0
@@ -677943,10 +692747,10 @@ _r_ustaw:
     mov qword ptr [rip+Rx19], rbx
     mov qword ptr [rip+Rx20], r12
     mov r10, rax
-    lea rcx, [rip+.Lx27198]
+    lea rcx, [rip+.Lx27716]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_rodzaj
-.Lx27198:
+.Lx27716:
     cmp r8, 1
     je 93f
     mov rsi, qword ptr [rip+Rx19]
@@ -677985,37 +692789,37 @@ _r_ustaw:
 91:
     lea rsi, [rip+Lr_nie_tablica_szafka]
     mov rax, rsi
-    lea rcx, [rip+.Lx27199]
+    lea rcx, [rip+.Lx27717]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_blad_tu
-.Lx27199:
+.Lx27717:
 92:
     lea rsi, [rip+Lr_poza_zakresem]
     mov rax, rsi
     mov rsi, qword ptr [rip+Rx19]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27200]
+    lea rcx, [rip+.Lx27718]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_dodaj
-.Lx27200:
-    lea rcx, [rip+.Lx27201]
+.Lx27718:
+    lea rcx, [rip+.Lx27719]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_blad_tu
-.Lx27201:
+.Lx27719:
 93:
     lea rsi, [rip+Lr_tekst_staly]
     mov rax, rsi
-    lea rcx, [rip+.Lx27202]
+    lea rcx, [rip+.Lx27720]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_blad_tu
-.Lx27202:
+.Lx27720:
 94:
     lea rsi, [rip+Lr_indeks_liczba]
     mov rax, rsi
-    lea rcx, [rip+.Lx27203]
+    lea rcx, [rip+.Lx27721]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_blad_tu
-.Lx27203:
+.Lx27721:
 .p2align 2
 _r_tablica_tekst:
     add rsp, -48
@@ -678053,10 +692857,10 @@ _r_tablica_tekst:
     mov rax, rsi
     lea rsi, [rip+Lr_przecinek]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27204]
+    lea rcx, [rip+.Lx27722]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_dodaj
-.Lx27204:
+.Lx27722:
     mov qword ptr [rip+Rx21], rax
 2:
     mov rsi, qword ptr [rip+Rx19]
@@ -678067,10 +692871,10 @@ _r_tablica_tekst:
     mov rbx, rsi
     mov rsi, qword ptr [rip+Rx21]
     mov rax, rsi
-    lea rcx, [rip+.Lx27205]
+    lea rcx, [rip+.Lx27723]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_dodaj
-.Lx27205:
+.Lx27723:
     mov qword ptr [rip+Rx21], rax
     mov rsi, qword ptr [rip+Rx20]
     add rsi, 1
@@ -678081,10 +692885,10 @@ _r_tablica_tekst:
     mov rax, rsi
     lea rsi, [rip+Lr_pnawias]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27206]
+    lea rcx, [rip+.Lx27724]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_dodaj
-.Lx27206:
+.Lx27724:
     mov rsi, qword ptr [rsp+32]
     mov qword ptr [rip+Rx21], rsi
     mov rsi, qword ptr [rsp+32+8]
@@ -678122,10 +692926,10 @@ _r_R_NOWY:
     mov rsi, rax
     shl rsi, 3
     mov rax, rsi
-    lea rcx, [rip+.Lx27207]
+    lea rcx, [rip+.Lx27725]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_przydziel
-.Lx27207:
+.Lx27725:
     mov rsi, qword ptr [rip+Rx20]
     shl rsi, 8
     mov r8, rsi
@@ -678151,10 +692955,10 @@ _r_R_RODZAJ:
     mov rcx, qword ptr [rip+Rx30]
     mov qword ptr [rsp+8], rcx
     mov rbp, rsp
-    lea rcx, [rip+.Lx27208]
+    lea rcx, [rip+.Lx27726]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_rodzaj
-.Lx27208:
+.Lx27726:
     mov rsi, r8
     shl rsi, 1
     mov rax, rsi
@@ -678251,10 +693055,10 @@ _r_R_NOWY_TEKST:
     mov rsi, qword ptr [rip+Rx19]
     add rsi, 9
     mov rax, rsi
-    lea rcx, [rip+.Lx27209]
+    lea rcx, [rip+.Lx27727]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_przydziel
-.Lx27209:
+.Lx27727:
     mov rsi, qword ptr [rip+Rx19]
     shl rsi, 8
     mov r8, rsi
@@ -678385,21 +693189,21 @@ _r_nie_funkcja:
     je 1f
     lea rsi, [rip+Lr_to_nie_funkcja]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27210]
+    lea rcx, [rip+.Lx27728]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_dodaj
-.Lx27210:
-    lea rcx, [rip+.Lx27211]
+.Lx27728:
+    lea rcx, [rip+.Lx27729]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_blad_tu
-.Lx27211:
+.Lx27729:
 1:
     lea rsi, [rip+Lr_nie_funkcja]
     mov rax, rsi
-    lea rcx, [rip+.Lx27212]
+    lea rcx, [rip+.Lx27730]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_blad_tu
-.Lx27212:
+.Lx27730:
 .p2align 2
 _r_wywolaj_pole:
     bt r8, 0
@@ -678453,10 +693257,10 @@ _r_nowy_z_klasy:
 9:
     lea rsi, [rip+Lr_nie_klasa]
     mov rax, rsi
-    lea rcx, [rip+.Lx27213]
+    lea rcx, [rip+.Lx27731]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_blad_tu
-.Lx27213:
+.Lx27731:
 .p2align 2
 _r_rzuc:
     lea rsi, [rip+_r_obsluga]
@@ -678491,10 +693295,10 @@ _r_rzuc:
     mov rbx, rax
     lea rsi, [rip+Lr_nikt]
     mov rax, rsi
-    lea rcx, [rip+.Lx27214]
+    lea rcx, [rip+.Lx27732]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_dodaj
-.Lx27214:
+.Lx27732:
     jmp _r_blad_drukuj
 .p2align 2
 _r_R_C_TEKST:
@@ -678637,10 +693441,10 @@ _r_nowy_ulamek:
     movsd qword ptr [rsp+16], xmm0
     mov rsi, 16
     mov rax, rsi
-    lea rcx, [rip+.Lx27215]
+    lea rcx, [rip+.Lx27733]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_przydziel
-.Lx27215:
+.Lx27733:
     mov rsi, 264
     mov r8, rsi
     mov qword ptr [rax+0], r8
@@ -678670,17 +693474,17 @@ _r_liczbowo:
     mov qword ptr [rip+Rx19], rax
     mov qword ptr [rip+Rx20], rbx
     mov qword ptr [rip+Rx21], r12
-    lea rcx, [rip+.Lx27216]
+    lea rcx, [rip+.Lx27734]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_czy_ulamek
-.Lx27216:
+.Lx27734:
     mov qword ptr [rip+Rx22], rax
     mov rsi, qword ptr [rip+Rx20]
     mov rax, rsi
-    lea rcx, [rip+.Lx27217]
+    lea rcx, [rip+.Lx27735]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_czy_ulamek
-.Lx27217:
+.Lx27735:
     mov rsi, qword ptr [rip+Rx22]
     or rsi, rax
     mov qword ptr [rip+Rx22], rsi
@@ -678689,19 +693493,19 @@ _r_liczbowo:
     jne 20f
     mov rsi, qword ptr [rip+Rx19]
     mov rax, rsi
-    lea rcx, [rip+.Lx27218]
+    lea rcx, [rip+.Lx27736]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_jako_liczba
-.Lx27218:
+.Lx27736:
     cmp rbx, 0
     je 90f
     mov qword ptr [rip+Rx22], rax
     mov rsi, qword ptr [rip+Rx20]
     mov rax, rsi
-    lea rcx, [rip+.Lx27219]
+    lea rcx, [rip+.Lx27737]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_jako_liczba
-.Lx27219:
+.Lx27737:
     cmp rbx, 0
     je 90f
     mov rsi, qword ptr [rip+Rx21]
@@ -678769,20 +693573,20 @@ _r_liczbowo:
 20:
     mov rsi, qword ptr [rip+Rx19]
     mov rax, rsi
-    lea rcx, [rip+.Lx27220]
+    lea rcx, [rip+.Lx27738]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_jako_double
-.Lx27220:
+.Lx27738:
     cmp rbx, 0
     je 90f
     movq rsi, xmm0
     mov qword ptr [rip+Rx22], rsi
     mov rsi, qword ptr [rip+Rx20]
     mov rax, rsi
-    lea rcx, [rip+.Lx27221]
+    lea rcx, [rip+.Lx27739]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_jako_double
-.Lx27221:
+.Lx27739:
     cmp rbx, 0
     je 90f
     movapd xmm1, xmm0
@@ -678831,10 +693635,10 @@ _r_liczbowo:
     divsd xmm15, xmm1
     movapd xmm0, xmm15
 29:
-    lea rcx, [rip+.Lx27222]
+    lea rcx, [rip+.Lx27740]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_nowy_ulamek
-.Lx27222:
+.Lx27740:
 99:
     mov rsi, qword ptr [rsp+32]
     mov qword ptr [rip+Rx21], rsi
@@ -678878,17 +693682,17 @@ _r_liczbowo:
 91:
     lea rsi, [rip+Lr_dziel_zero]
     mov rax, rsi
-    lea rcx, [rip+.Lx27223]
+    lea rcx, [rip+.Lx27741]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_blad_tu
-.Lx27223:
+.Lx27741:
 92:
     lea rsi, [rip+Lr_reszta_zero]
     mov rax, rsi
-    lea rcx, [rip+.Lx27224]
+    lea rcx, [rip+.Lx27742]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_blad_tu
-.Lx27224:
+.Lx27742:
 .p2align 2
 _r_ulamek_tekst:
     add rsp, -64
@@ -678963,10 +693767,10 @@ _r_ulamek_tekst:
 5:
     mov rax, r8
     mov rbx, r9
-    lea rcx, [rip+.Lx27225]
+    lea rcx, [rip+.Lx27743]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_nowy_tekst
-.Lx27225:
+.Lx27743:
     mov rsi, qword ptr [rsp+0]
     mov rbp, rsi
     mov rsi, qword ptr [rsp+0+8]
@@ -678993,10 +693797,10 @@ _r_R_PRIMO:
     mov qword ptr [rsp+8], rcx
     mov rbp, rsp
     mov qword ptr [rsp+16], rbx
-    lea rcx, [rip+.Lx27226]
+    lea rcx, [rip+.Lx27744]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_jako_double
-.Lx27226:
+.Lx27744:
     mov rsi, qword ptr [rsp+16]
     mov rbx, rsi
     mov rsi, rbx
@@ -679041,10 +693845,10 @@ _r_R_PRIMO:
     mov rbx, rsi
     jmp 1b
 2:
-    lea rcx, [rip+.Lx27227]
+    lea rcx, [rip+.Lx27745]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_nowy_tekst
-.Lx27227:
+.Lx27745:
     mov rsi, qword ptr [rsp+0]
     mov rbp, rsi
     mov rsi, qword ptr [rsp+0+8]
@@ -679062,10 +693866,10 @@ _r_zwiaz:
     mov qword ptr [rsp+16+8], rbx
     mov rsi, 24
     mov rax, rsi
-    lea rcx, [rip+.Lx27228]
+    lea rcx, [rip+.Lx27746]
     mov qword ptr [rip+Rx30], rcx
     jmp _r_przydziel
-.Lx27228:
+.Lx27746:
     mov rsi, 518
     mov r8, rsi
     mov qword ptr [rax+0], r8
@@ -679267,10 +694071,10 @@ _r_debug_globalne:
     mov rcx, qword ptr [rip+Rx30]
     mov qword ptr [rsp+8], rcx
     mov rbp, rsp
-    lea rcx, [rip+.Lx27229]
+    lea rcx, [rip+.Lx27747]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_szafka
-.Lx27229:
+.Lx27747:
     add rsp, -16
     mov qword ptr [rsp], rax
     lea rsi, [rip+_g_FALSZ_W]
@@ -679278,1006 +694082,1006 @@ _r_debug_globalne:
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24334
+    je L24873
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8881]
+    lea rsi, [rip+Ltekst8895]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27230]
+    lea rcx, [rip+.Lx27748]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27230:
-L24334:
+.Lx27748:
+L24873:
     lea rsi, [rip+_g_NULL_W]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24335
+    je L24874
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8882]
+    lea rsi, [rip+Ltekst8896]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27231]
+    lea rcx, [rip+.Lx27749]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27231:
-L24335:
+.Lx27749:
+L24874:
     lea rsi, [rip+_g_PRAWDA_W]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24336
+    je L24875
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8883]
+    lea rsi, [rip+Ltekst8897]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27232]
+    lea rcx, [rip+.Lx27750]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27232:
-L24336:
+.Lx27750:
+L24875:
     lea rsi, [rip+_g_aliasy]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24337
+    je L24876
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8884]
+    lea rsi, [rip+Ltekst8898]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27233]
+    lea rcx, [rip+.Lx27751]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27233:
-L24337:
+.Lx27751:
+L24876:
     lea rsi, [rip+_g_argumenty]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24338
+    je L24877
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8885]
+    lea rsi, [rip+Ltekst8899]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27234]
+    lea rcx, [rip+.Lx27752]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27234:
-L24338:
+.Lx27752:
+L24877:
     lea rsi, [rip+_g_blad]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24339
+    je L24878
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     lea rsi, [rip+Ltekst919]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27235]
+    lea rcx, [rip+.Lx27753]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27235:
-L24339:
+.Lx27753:
+L24878:
     lea rsi, [rip+_g_c_arnosci]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24340
+    je L24879
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8886]
+    lea rsi, [rip+Ltekst8900]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27236]
+    lea rcx, [rip+.Lx27754]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27236:
-L24340:
+.Lx27754:
+L24879:
     lea rsi, [rip+_g_c_funkcje]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24341
+    je L24880
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8887]
+    lea rsi, [rip+Ltekst8901]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27237]
+    lea rcx, [rip+.Lx27755]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27237:
-L24341:
+.Lx27755:
+L24880:
     lea rsi, [rip+_g_c_klasy]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24342
+    je L24881
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8888]
+    lea rsi, [rip+Ltekst8902]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27238]
+    lea rcx, [rip+.Lx27756]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27238:
-L24342:
+.Lx27756:
+L24881:
     lea rsi, [rip+_g_c_linia]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24343
+    je L24882
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8889]
+    lea rsi, [rip+Ltekst8903]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27239]
+    lea rcx, [rip+.Lx27757]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27239:
-L24343:
+.Lx27757:
+L24882:
     lea rsi, [rip+_g_c_plik]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24344
+    je L24883
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8890]
+    lea rsi, [rip+Ltekst8904]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27240]
+    lea rcx, [rip+.Lx27758]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27240:
-L24344:
+.Lx27758:
+L24883:
     lea rsi, [rip+_g_c_problemy]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24345
+    je L24884
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8891]
+    lea rsi, [rip+Ltekst8905]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27241]
+    lea rcx, [rip+.Lx27759]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27241:
-L24345:
+.Lx27759:
+L24884:
     lea rsi, [rip+_g_c_typy]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24346
+    je L24885
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8892]
+    lea rsi, [rip+Ltekst8906]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27242]
+    lea rcx, [rip+.Lx27760]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27242:
-L24346:
+.Lx27760:
+L24885:
     lea rsi, [rip+_g_dane]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24347
+    je L24886
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8893]
+    lea rsi, [rip+Ltekst8907]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27243]
+    lea rcx, [rip+.Lx27761]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27243:
-L24347:
+.Lx27761:
+L24886:
     lea rsi, [rip+_g_deklaracje]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24348
+    je L24887
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8894]
+    lea rsi, [rip+Ltekst8908]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27244]
+    lea rcx, [rip+.Lx27762]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27244:
-L24348:
+.Lx27762:
+L24887:
     lea rsi, [rip+_g_dom]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24349
+    je L24888
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8895]
+    lea rsi, [rip+Ltekst8909]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27245]
+    lea rcx, [rip+.Lx27763]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27245:
-L24349:
+.Lx27763:
+L24888:
     lea rsi, [rip+_g_dynamiczna]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24350
+    je L24889
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8896]
+    lea rsi, [rip+Ltekst8910]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27246]
+    lea rcx, [rip+.Lx27764]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27246:
-L24350:
+.Lx27764:
+L24889:
     lea rsi, [rip+_g_enumy]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24351
+    je L24890
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8897]
+    lea rsi, [rip+Ltekst8911]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27247]
+    lea rcx, [rip+.Lx27765]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27247:
-L24351:
+.Lx27765:
+L24890:
     lea rsi, [rip+_g_funkcje_programu]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24352
+    je L24891
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8898]
+    lea rsi, [rip+Ltekst8912]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27248]
+    lea rcx, [rip+.Lx27766]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27248:
-L24352:
+.Lx27766:
+L24891:
     lea rsi, [rip+_g_globalne]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24353
+    je L24892
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8899]
+    lea rsi, [rip+Ltekst8913]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27249]
+    lea rcx, [rip+.Lx27767]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27249:
-L24353:
+.Lx27767:
+L24892:
     lea rsi, [rip+_g_i]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24354
+    je L24893
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8900]
+    lea rsi, [rip+Ltekst8914]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27250]
+    lea rcx, [rip+.Lx27768]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27250:
-L24354:
+.Lx27768:
+L24893:
     lea rsi, [rip+_g_katalog_debugera]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24355
+    je L24894
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8901]
+    lea rsi, [rip+Ltekst8915]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27251]
+    lea rcx, [rip+.Lx27769]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27251:
-L24355:
+.Lx27769:
+L24894:
     lea rsi, [rip+_g_klasy]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24356
+    je L24895
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8902]
+    lea rsi, [rip+Ltekst8916]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27252]
+    lea rcx, [rip+.Lx27770]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27252:
-L24356:
+.Lx27770:
+L24895:
     lea rsi, [rip+_g_kod]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24357
+    je L24896
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8903]
+    lea rsi, [rip+Ltekst8917]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27253]
+    lea rcx, [rip+.Lx27771]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27253:
-L24357:
+.Lx27771:
+L24896:
     lea rsi, [rip+_g_komenda]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24358
+    je L24897
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8904]
+    lea rsi, [rip+Ltekst8918]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27254]
+    lea rcx, [rip+.Lx27772]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27254:
-L24358:
+.Lx27772:
+L24897:
     lea rsi, [rip+_g_l_dokumenty]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24359
+    je L24898
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8905]
+    lea rsi, [rip+Ltekst8919]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27255]
+    lea rcx, [rip+.Lx27773]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27255:
-L24359:
+.Lx27773:
+L24898:
     lea rsi, [rip+_g_l_kanoniczne]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24360
+    je L24899
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8906]
+    lea rsi, [rip+Ltekst8920]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27256]
+    lea rcx, [rip+.Lx27774]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27256:
-L24360:
+.Lx27774:
+L24899:
     lea rsi, [rip+_g_l_korzen_projektu]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24361
+    je L24900
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8907]
+    lea rsi, [rip+Ltekst8921]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27257]
+    lea rcx, [rip+.Lx27775]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27257:
-L24361:
+.Lx27775:
+L24900:
     lea rsi, [rip+_g_l_opisy]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24362
+    je L24901
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8908]
+    lea rsi, [rip+Ltekst8922]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27258]
+    lea rcx, [rip+.Lx27776]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27258:
-L24362:
+.Lx27776:
+L24901:
     lea rsi, [rip+_g_l_wbudowane]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24363
+    je L24902
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8909]
+    lea rsi, [rip+Ltekst8923]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27259]
+    lea rcx, [rip+.Lx27777]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27259:
-L24363:
+.Lx27777:
+L24902:
     lea rsi, [rip+_g_l_zasiegi]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24364
+    je L24903
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8910]
+    lea rsi, [rip+Ltekst8924]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27260]
+    lea rcx, [rip+.Lx27778]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27260:
-L24364:
+.Lx27778:
+L24903:
     lea rsi, [rip+_g_lambdy]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24365
+    je L24904
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8911]
+    lea rsi, [rip+Ltekst8925]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27261]
+    lea rcx, [rip+.Lx27779]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27261:
-L24365:
+.Lx27779:
+L24904:
     lea rsi, [rip+_g_licznik_etykiet]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24366
+    je L24905
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8912]
+    lea rsi, [rip+Ltekst8926]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27262]
+    lea rcx, [rip+.Lx27780]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27262:
-L24366:
+.Lx27780:
+L24905:
     lea rsi, [rip+_g_linia_instrukcji]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24367
+    je L24906
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8913]
+    lea rsi, [rip+Ltekst8927]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27263]
+    lea rcx, [rip+.Lx27781]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27263:
-L24367:
+.Lx27781:
+L24906:
     lea rsi, [rip+_g_linux]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24368
+    je L24907
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8914]
+    lea rsi, [rip+Ltekst8928]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27264]
+    lea rcx, [rip+.Lx27782]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27264:
-L24368:
+.Lx27782:
+L24907:
     lea rsi, [rip+_g_lokalne]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24369
+    je L24908
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8915]
+    lea rsi, [rip+Ltekst8929]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27265]
+    lea rcx, [rip+.Lx27783]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27265:
-L24369:
+.Lx27783:
+L24908:
     lea rsi, [rip+_g_metoda_pola]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24370
+    je L24909
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8916]
+    lea rsi, [rip+Ltekst8930]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27266]
+    lea rcx, [rip+.Lx27784]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27266:
-L24370:
+.Lx27784:
+L24909:
     lea rsi, [rip+_g_n_arg]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24371
+    je L24910
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8917]
+    lea rsi, [rip+Ltekst8931]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27267]
+    lea rcx, [rip+.Lx27785]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27267:
-L24371:
+.Lx27785:
+L24910:
     lea rsi, [rip+_g_nazwy_funkcji]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24372
+    je L24911
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8918]
+    lea rsi, [rip+Ltekst8932]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27268]
+    lea rcx, [rip+.Lx27786]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27268:
-L24372:
+.Lx27786:
+L24911:
     lea rsi, [rip+_g_petle]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24373
+    je L24912
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8919]
+    lea rsi, [rip+Ltekst8933]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27269]
+    lea rcx, [rip+.Lx27787]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27269:
-L24373:
+.Lx27787:
+L24912:
     lea rsi, [rip+_g_pierwszy]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24374
+    je L24913
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8920]
+    lea rsi, [rip+Ltekst8934]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27270]
+    lea rcx, [rip+.Lx27788]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27270:
-L24374:
+.Lx27788:
+L24913:
     lea rsi, [rip+_g_plik_programu]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24375
+    je L24914
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8921]
+    lea rsi, [rip+Ltekst8935]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27271]
+    lea rcx, [rip+.Lx27789]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27271:
-L24375:
+.Lx27789:
+L24914:
     lea rsi, [rip+_g_plik_zrodlowy]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24376
+    je L24915
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8922]
+    lea rsi, [rip+Ltekst8936]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27272]
+    lea rcx, [rip+.Lx27790]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27272:
-L24376:
+.Lx27790:
+L24915:
     lea rsi, [rip+_g_poz]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24377
+    je L24916
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8923]
+    lea rsi, [rip+Ltekst8937]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27273]
+    lea rcx, [rip+.Lx27791]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27273:
-L24377:
+.Lx27791:
+L24916:
     lea rsi, [rip+_g_problemy]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24378
+    je L24917
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8924]
+    lea rsi, [rip+Ltekst8938]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27274]
+    lea rcx, [rip+.Lx27792]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27274:
-L24378:
+.Lx27792:
+L24917:
     lea rsi, [rip+_g_proby]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24379
+    je L24918
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8925]
+    lea rsi, [rip+Ltekst8939]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27275]
+    lea rcx, [rip+.Lx27793]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27275:
-L24379:
+.Lx27793:
+L24918:
     lea rsi, [rip+_g_przechwycone]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24380
+    je L24919
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8926]
+    lea rsi, [rip+Ltekst8940]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27276]
+    lea rcx, [rip+.Lx27794]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27276:
-L24380:
+.Lx27794:
+L24919:
     lea rsi, [rip+_g_rc]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24381
+    je L24920
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8927]
+    lea rsi, [rip+Ltekst8941]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27277]
+    lea rcx, [rip+.Lx27795]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27277:
-L24381:
+.Lx27795:
+L24920:
     lea rsi, [rip+_g_teksty]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24382
+    je L24921
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8928]
+    lea rsi, [rip+Ltekst8942]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27278]
+    lea rcx, [rip+.Lx27796]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27278:
-L24382:
+.Lx27796:
+L24921:
     lea rsi, [rip+_g_teksty_edytora]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24383
+    je L24922
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8929]
+    lea rsi, [rip+Ltekst8943]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27279]
+    lea rcx, [rip+.Lx27797]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27279:
-L24383:
+.Lx27797:
+L24922:
     lea rsi, [rip+_g_tmp]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24384
+    je L24923
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8930]
+    lea rsi, [rip+Ltekst8944]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27280]
+    lea rcx, [rip+.Lx27798]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27280:
-L24384:
+.Lx27798:
+L24923:
     lea rsi, [rip+_g_tokeny]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24385
+    je L24924
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8931]
+    lea rsi, [rip+Ltekst8945]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27281]
+    lea rcx, [rip+.Lx27799]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27281:
-L24385:
+.Lx27799:
+L24924:
     lea rsi, [rip+_g_tryb_debug]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24386
+    je L24925
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8932]
+    lea rsi, [rip+Ltekst8946]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27282]
+    lea rcx, [rip+.Lx27800]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27282:
-L24386:
+.Lx27800:
+L24925:
     lea rsi, [rip+_g_tylko_x86]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24387
+    je L24926
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8933]
+    lea rsi, [rip+Ltekst8947]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27283]
+    lea rcx, [rip+.Lx27801]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27283:
-L24387:
+.Lx27801:
+L24926:
     lea rsi, [rip+_g_w_runtime]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24388
+    je L24927
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8934]
+    lea rsi, [rip+Ltekst8948]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27284]
+    lea rcx, [rip+.Lx27802]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27284:
-L24388:
+.Lx27802:
+L24927:
     lea rsi, [rip+_g_wartosci_funkcji]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24389
+    je L24928
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8935]
+    lea rsi, [rip+Ltekst8949]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27285]
+    lea rcx, [rip+.Lx27803]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27285:
-L24389:
+.Lx27803:
+L24928:
     lea rsi, [rip+_g_wbudowane]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24390
+    je L24929
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8936]
+    lea rsi, [rip+Ltekst8950]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27286]
+    lea rcx, [rip+.Lx27804]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27286:
-L24390:
+.Lx27804:
+L24929:
     lea rsi, [rip+_g_wej]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24391
+    je L24930
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8937]
+    lea rsi, [rip+Ltekst8951]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27287]
+    lea rcx, [rip+.Lx27805]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27287:
-L24391:
+.Lx27805:
+L24930:
     lea rsi, [rip+_g_wyj]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24392
+    je L24931
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8938]
+    lea rsi, [rip+Ltekst8952]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27288]
+    lea rcx, [rip+.Lx27806]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27288:
-L24392:
+.Lx27806:
+L24931:
     lea rsi, [rip+_g_x]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24393
+    je L24932
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     lea rsi, [rip+Ltekst2608]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27289]
+    lea rcx, [rip+.Lx27807]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27289:
-L24393:
+.Lx27807:
+L24932:
     lea rsi, [rip+_g_x86_float]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24394
+    je L24933
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8939]
+    lea rsi, [rip+Ltekst8953]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27290]
+    lea rcx, [rip+.Lx27808]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27290:
-L24394:
+.Lx27808:
+L24933:
     lea rsi, [rip+_g_x86_funkcja]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24395
+    je L24934
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8940]
+    lea rsi, [rip+Ltekst8954]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27291]
+    lea rcx, [rip+.Lx27809]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27291:
-L24395:
+.Lx27809:
+L24934:
     lea rsi, [rip+_g_x86_licznik]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24396
+    je L24935
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8941]
+    lea rsi, [rip+Ltekst8955]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27292]
+    lea rcx, [rip+.Lx27810]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27292:
-L24396:
+.Lx27810:
+L24935:
     lea rsi, [rip+_g_x86_pamiec]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24397
+    je L24936
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8942]
+    lea rsi, [rip+Ltekst8956]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27293]
+    lea rcx, [rip+.Lx27811]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27293:
-L24397:
+.Lx27811:
+L24936:
     lea rsi, [rip+_g_x86_wyjscie]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24398
+    je L24937
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8943]
+    lea rsi, [rip+Ltekst8957]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27294]
+    lea rcx, [rip+.Lx27812]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27294:
-L24398:
+.Lx27812:
+L24937:
     lea rsi, [rip+_g_zaladowane]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24399
+    je L24938
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8944]
+    lea rsi, [rip+Ltekst8958]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27295]
+    lea rcx, [rip+.Lx27813]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27295:
-L24399:
+.Lx27813:
+L24938:
     lea rsi, [rip+_g_zbieraj_bledy]
     mov r12, rsi
     mov rsi, qword ptr [r12+0]
     mov r12, rsi
     cmp r12, 6
-    je L24400
+    je L24939
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
-    lea rsi, [rip+Ltekst8945]
+    lea rsi, [rip+Ltekst8959]
     mov rbx, rsi
-    lea rcx, [rip+.Lx27296]
+    lea rcx, [rip+.Lx27814]
     mov qword ptr [rip+Rx30], rcx
     jmp _f_rt_wloz
-.Lx27296:
-L24400:
+.Lx27814:
+L24939:
     mov rsi, qword ptr [rsp+0]
     mov rax, rsi
     add rsp, 16
@@ -680539,6 +695343,15 @@ _g_rt_okno_stan:
 .quad 0
 .p2align 3
 _g_rt_wejscie:
+.quad 0
+.p2align 3
+_g_rt_x:
+.quad 0
+.p2align 3
+_g_rt_x_paleta:
+.quad 0
+.p2align 3
+_g_rt_x_skala:
 .quad 0
 .p2align 3
 _g_rt_zasiane:
@@ -716193,302 +731006,358 @@ Ltekst8870:
 .byte 79, 107, 110, 111, 32, 110, 105, 101, 32, 106, 101, 115, 116, 32, 111, 116, 119, 97, 114, 116, 101, 32, 40, 79, 75, 78, 79, 95, 79, 84, 87, 79, 82, 90, 41, 0
 .p2align 3
 Ltekst8871:
+.quad 7425
+.byte 83, 101, 114, 119, 101, 114, 32, 88, 32, 122, 101, 114, 119, 97, 197, 130, 32, 112, 111, 197, 130, 196, 133, 99, 122, 101, 110, 105, 101, 0
+.p2align 3
+Ltekst8872:
+.quad 1793
+.byte 68, 73, 83, 80, 76, 65, 89, 0
+.p2align 3
+Ltekst8873:
+.quad 1025
+.byte 58, 92, 100, 43, 0
+.p2align 3
+Ltekst8874:
+.quad 1281
+.byte 117, 110, 105, 120, 58, 0
+.p2align 3
+Ltekst8875:
+.quad 4097
+.byte 47, 116, 109, 112, 47, 46, 88, 49, 49, 45, 117, 110, 105, 120, 47, 88, 0
+.p2align 3
+Ltekst8876:
+.quad 2561
+.byte 88, 65, 85, 84, 72, 79, 82, 73, 84, 89, 0
+.p2align 3
+Ltekst8877:
+.quad 1025
+.byte 72, 79, 77, 69, 0
+.p2align 3
+Ltekst8878:
+.quad 3073
+.byte 47, 46, 88, 97, 117, 116, 104, 111, 114, 105, 116, 121, 0
+.p2align 3
+Ltekst8879:
+.quad 4609
+.byte 77, 73, 84, 45, 77, 65, 71, 73, 67, 45, 67, 79, 79, 75, 73, 69, 45, 49, 0
+.p2align 3
+Ltekst8880:
+.quad 14081
+.byte 78, 105, 101, 32, 109, 111, 197, 188, 110, 97, 32, 111, 116, 119, 111, 114, 122, 121, 196, 135, 32, 88, 49, 49, 32, 100, 105, 115, 112, 108, 97, 121, 33, 32, 67, 122, 121, 32, 88, 81, 117, 97, 114, 116, 122, 32, 100, 122, 105, 97, 197, 130, 97, 63, 10, 0
+.p2align 3
+Ltekst8881:
+.quad 9473
+.byte 83, 101, 114, 119, 101, 114, 32, 88, 32, 110, 105, 101, 32, 119, 112, 117, 197, 155, 99, 105, 197, 130, 32, 40, 97, 117, 116, 111, 114, 121, 122, 97, 99, 106, 97, 41, 10, 0
+.p2align 3
+Ltekst8882:
 .quad 14849
 .byte 79, 75, 78, 79, 95, 79, 84, 87, 79, 82, 90, 58, 32, 115, 122, 101, 114, 111, 107, 111, 197, 155, 196, 135, 32, 105, 32, 119, 121, 115, 111, 107, 111, 197, 155, 196, 135, 32, 109, 117, 115, 122, 196, 133, 32, 98, 121, 196, 135, 32, 100, 111, 100, 97, 116, 110, 105, 101, 0
 .p2align 3
-Ltekst8872:
+Ltekst8883:
+.quad 4865
+.byte 88, 49, 49, 32, 119, 105, 110, 100, 111, 119, 32, 111, 112, 101, 110, 101, 100, 58, 32, 0
+.p2align 3
+Ltekst8884:
+.quad 513
+.byte 32, 39, 0
+.p2align 3
+Ltekst8885:
+.quad 4353
+.byte 88, 49, 49, 32, 119, 105, 110, 100, 111, 119, 32, 99, 108, 111, 115, 101, 100, 0
+.p2align 3
+Ltekst8886:
 .quad 15873
 .byte 80, 65, 76, 69, 84, 65, 95, 85, 83, 84, 65, 87, 58, 32, 112, 97, 108, 101, 116, 97, 32, 109, 117, 115, 105, 32, 109, 105, 101, 196, 135, 32, 55, 54, 56, 32, 98, 97, 106, 116, 195, 179, 119, 32, 40, 50, 53, 54, 32, 107, 111, 108, 111, 114, 195, 179, 119, 32, 82, 71, 66, 41, 0
 .p2align 3
-Ltekst8873:
+Ltekst8887:
 .quad 2561
 .byte 47, 112, 114, 111, 99, 47, 115, 101, 108, 102, 0
 .p2align 3
-Ltekst8874:
+Ltekst8888:
 .quad 12545
 .byte 71, 78, 73, 65, 90, 68, 75, 79, 95, 87, 89, 83, 76, 73, 74, 58, 32, 105, 110, 101, 116, 95, 97, 100, 100, 114, 95, 111, 102, 95, 115, 116, 114, 105, 110, 103, 58, 32, 122, 197, 130, 121, 32, 97, 100, 114, 101, 115, 32, 0
 .p2align 3
-Ltekst8875:
+Ltekst8889:
 .quad 10241
 .byte 71, 78, 73, 65, 90, 68, 75, 79, 95, 79, 84, 87, 79, 82, 90, 58, 32, 115, 111, 99, 107, 101, 116, 58, 32, 110, 105, 101, 32, 117, 100, 97, 197, 130, 111, 32, 115, 105, 196, 153, 0
 .p2align 3
-Ltekst8876:
+Ltekst8890:
 .quad 11521
 .byte 71, 78, 73, 65, 90, 68, 75, 79, 95, 79, 84, 87, 79, 82, 90, 58, 32, 98, 105, 110, 100, 58, 32, 65, 100, 100, 114, 101, 115, 115, 32, 97, 108, 114, 101, 97, 100, 121, 32, 105, 110, 32, 117, 115, 101, 0
 .p2align 3
-Ltekst8877:
+Ltekst8891:
 .quad 7937
 .byte 71, 110, 105, 97, 122, 100, 107, 111, 32, 85, 68, 80, 32, 111, 116, 119, 97, 114, 116, 101, 32, 110, 97, 32, 112, 111, 114, 99, 105, 101, 32, 0
 .p2align 3
-Ltekst8878:
+Ltekst8892:
 .quad 16129
 .byte 71, 78, 73, 65, 90, 68, 75, 79, 95, 87, 89, 83, 76, 73, 74, 58, 32, 100, 97, 110, 101, 32, 109, 117, 115, 122, 196, 133, 32, 98, 121, 196, 135, 32, 116, 101, 107, 115, 116, 101, 109, 32, 97, 108, 98, 111, 32, 116, 97, 98, 108, 105, 99, 196, 133, 32, 98, 97, 106, 116, 195, 179, 119, 0
 .p2align 3
-Ltekst8879:
+Ltekst8893:
 .quad 10241
 .byte 71, 78, 73, 65, 90, 68, 75, 79, 95, 87, 89, 83, 76, 73, 74, 58, 32, 115, 101, 110, 100, 116, 111, 58, 32, 110, 105, 101, 32, 117, 100, 97, 197, 130, 111, 32, 115, 105, 196, 153, 0
 .p2align 3
-Ltekst8880:
+Ltekst8894:
 .quad 5889
 .byte 71, 110, 105, 97, 122, 100, 107, 111, 32, 85, 68, 80, 32, 122, 97, 109, 107, 110, 105, 196, 153, 116, 101, 0
 .p2align 3
-Ltekst8881:
+Ltekst8895:
 .quad 1793
 .byte 70, 65, 76, 83, 90, 95, 87, 0
 .p2align 3
-Ltekst8882:
+Ltekst8896:
 .quad 1537
 .byte 78, 85, 76, 76, 95, 87, 0
 .p2align 3
-Ltekst8883:
+Ltekst8897:
 .quad 2049
 .byte 80, 82, 65, 87, 68, 65, 95, 87, 0
 .p2align 3
-Ltekst8884:
+Ltekst8898:
 .quad 1537
 .byte 97, 108, 105, 97, 115, 121, 0
 .p2align 3
-Ltekst8885:
+Ltekst8899:
 .quad 2305
 .byte 97, 114, 103, 117, 109, 101, 110, 116, 121, 0
 .p2align 3
-Ltekst8886:
+Ltekst8900:
 .quad 2305
 .byte 99, 95, 97, 114, 110, 111, 115, 99, 105, 0
 .p2align 3
-Ltekst8887:
+Ltekst8901:
 .quad 2305
 .byte 99, 95, 102, 117, 110, 107, 99, 106, 101, 0
 .p2align 3
-Ltekst8888:
+Ltekst8902:
 .quad 1793
 .byte 99, 95, 107, 108, 97, 115, 121, 0
 .p2align 3
-Ltekst8889:
+Ltekst8903:
 .quad 1793
 .byte 99, 95, 108, 105, 110, 105, 97, 0
 .p2align 3
-Ltekst8890:
+Ltekst8904:
 .quad 1537
 .byte 99, 95, 112, 108, 105, 107, 0
 .p2align 3
-Ltekst8891:
+Ltekst8905:
 .quad 2561
 .byte 99, 95, 112, 114, 111, 98, 108, 101, 109, 121, 0
 .p2align 3
-Ltekst8892:
+Ltekst8906:
 .quad 1537
 .byte 99, 95, 116, 121, 112, 121, 0
 .p2align 3
-Ltekst8893:
+Ltekst8907:
 .quad 1025
 .byte 100, 97, 110, 101, 0
 .p2align 3
-Ltekst8894:
+Ltekst8908:
 .quad 2561
 .byte 100, 101, 107, 108, 97, 114, 97, 99, 106, 101, 0
 .p2align 3
-Ltekst8895:
+Ltekst8909:
 .quad 769
 .byte 100, 111, 109, 0
 .p2align 3
-Ltekst8896:
+Ltekst8910:
 .quad 2561
 .byte 100, 121, 110, 97, 109, 105, 99, 122, 110, 97, 0
 .p2align 3
-Ltekst8897:
+Ltekst8911:
 .quad 1281
 .byte 101, 110, 117, 109, 121, 0
 .p2align 3
-Ltekst8898:
+Ltekst8912:
 .quad 4097
 .byte 102, 117, 110, 107, 99, 106, 101, 95, 112, 114, 111, 103, 114, 97, 109, 117, 0
 .p2align 3
-Ltekst8899:
+Ltekst8913:
 .quad 2049
 .byte 103, 108, 111, 98, 97, 108, 110, 101, 0
 .p2align 3
-Ltekst8900:
+Ltekst8914:
 .quad 257
 .byte 105, 0
 .p2align 3
-Ltekst8901:
+Ltekst8915:
 .quad 4097
 .byte 107, 97, 116, 97, 108, 111, 103, 95, 100, 101, 98, 117, 103, 101, 114, 97, 0
 .p2align 3
-Ltekst8902:
+Ltekst8916:
 .quad 1281
 .byte 107, 108, 97, 115, 121, 0
 .p2align 3
-Ltekst8903:
+Ltekst8917:
 .quad 769
 .byte 107, 111, 100, 0
 .p2align 3
-Ltekst8904:
+Ltekst8918:
 .quad 1793
 .byte 107, 111, 109, 101, 110, 100, 97, 0
 .p2align 3
-Ltekst8905:
+Ltekst8919:
 .quad 2817
 .byte 108, 95, 100, 111, 107, 117, 109, 101, 110, 116, 121, 0
 .p2align 3
-Ltekst8906:
+Ltekst8920:
 .quad 3073
 .byte 108, 95, 107, 97, 110, 111, 110, 105, 99, 122, 110, 101, 0
 .p2align 3
-Ltekst8907:
+Ltekst8921:
 .quad 4353
 .byte 108, 95, 107, 111, 114, 122, 101, 110, 95, 112, 114, 111, 106, 101, 107, 116, 117, 0
 .p2align 3
-Ltekst8908:
+Ltekst8922:
 .quad 1793
 .byte 108, 95, 111, 112, 105, 115, 121, 0
 .p2align 3
-Ltekst8909:
+Ltekst8923:
 .quad 2817
 .byte 108, 95, 119, 98, 117, 100, 111, 119, 97, 110, 101, 0
 .p2align 3
-Ltekst8910:
+Ltekst8924:
 .quad 2305
 .byte 108, 95, 122, 97, 115, 105, 101, 103, 105, 0
 .p2align 3
-Ltekst8911:
+Ltekst8925:
 .quad 1537
 .byte 108, 97, 109, 98, 100, 121, 0
 .p2align 3
-Ltekst8912:
+Ltekst8926:
 .quad 3841
 .byte 108, 105, 99, 122, 110, 105, 107, 95, 101, 116, 121, 107, 105, 101, 116, 0
 .p2align 3
-Ltekst8913:
+Ltekst8927:
 .quad 4097
 .byte 108, 105, 110, 105, 97, 95, 105, 110, 115, 116, 114, 117, 107, 99, 106, 105, 0
 .p2align 3
-Ltekst8914:
+Ltekst8928:
 .quad 1281
 .byte 108, 105, 110, 117, 120, 0
 .p2align 3
-Ltekst8915:
+Ltekst8929:
 .quad 1793
 .byte 108, 111, 107, 97, 108, 110, 101, 0
 .p2align 3
-Ltekst8916:
+Ltekst8930:
 .quad 2817
 .byte 109, 101, 116, 111, 100, 97, 95, 112, 111, 108, 97, 0
 .p2align 3
-Ltekst8917:
+Ltekst8931:
 .quad 1281
 .byte 110, 95, 97, 114, 103, 0
 .p2align 3
-Ltekst8918:
+Ltekst8932:
 .quad 3329
 .byte 110, 97, 122, 119, 121, 95, 102, 117, 110, 107, 99, 106, 105, 0
 .p2align 3
-Ltekst8919:
+Ltekst8933:
 .quad 1281
 .byte 112, 101, 116, 108, 101, 0
 .p2align 3
-Ltekst8920:
+Ltekst8934:
 .quad 2049
 .byte 112, 105, 101, 114, 119, 115, 122, 121, 0
 .p2align 3
-Ltekst8921:
+Ltekst8935:
 .quad 3329
 .byte 112, 108, 105, 107, 95, 112, 114, 111, 103, 114, 97, 109, 117, 0
 .p2align 3
-Ltekst8922:
+Ltekst8936:
 .quad 3329
 .byte 112, 108, 105, 107, 95, 122, 114, 111, 100, 108, 111, 119, 121, 0
 .p2align 3
-Ltekst8923:
+Ltekst8937:
 .quad 769
 .byte 112, 111, 122, 0
 .p2align 3
-Ltekst8924:
+Ltekst8938:
 .quad 2049
 .byte 112, 114, 111, 98, 108, 101, 109, 121, 0
 .p2align 3
-Ltekst8925:
+Ltekst8939:
 .quad 1281
 .byte 112, 114, 111, 98, 121, 0
 .p2align 3
-Ltekst8926:
+Ltekst8940:
 .quad 3073
 .byte 112, 114, 122, 101, 99, 104, 119, 121, 99, 111, 110, 101, 0
 .p2align 3
-Ltekst8927:
+Ltekst8941:
 .quad 513
 .byte 114, 99, 0
 .p2align 3
-Ltekst8928:
+Ltekst8942:
 .quad 1537
 .byte 116, 101, 107, 115, 116, 121, 0
 .p2align 3
-Ltekst8929:
+Ltekst8943:
 .quad 3585
 .byte 116, 101, 107, 115, 116, 121, 95, 101, 100, 121, 116, 111, 114, 97, 0
 .p2align 3
-Ltekst8930:
+Ltekst8944:
 .quad 769
 .byte 116, 109, 112, 0
 .p2align 3
-Ltekst8931:
+Ltekst8945:
 .quad 1537
 .byte 116, 111, 107, 101, 110, 121, 0
 .p2align 3
-Ltekst8932:
+Ltekst8946:
 .quad 2561
 .byte 116, 114, 121, 98, 95, 100, 101, 98, 117, 103, 0
 .p2align 3
-Ltekst8933:
+Ltekst8947:
 .quad 2305
 .byte 116, 121, 108, 107, 111, 95, 120, 56, 54, 0
 .p2align 3
-Ltekst8934:
+Ltekst8948:
 .quad 2305
 .byte 119, 95, 114, 117, 110, 116, 105, 109, 101, 0
 .p2align 3
-Ltekst8935:
+Ltekst8949:
 .quad 4097
 .byte 119, 97, 114, 116, 111, 115, 99, 105, 95, 102, 117, 110, 107, 99, 106, 105, 0
 .p2align 3
-Ltekst8936:
+Ltekst8950:
 .quad 2305
 .byte 119, 98, 117, 100, 111, 119, 97, 110, 101, 0
 .p2align 3
-Ltekst8937:
+Ltekst8951:
 .quad 769
 .byte 119, 101, 106, 0
 .p2align 3
-Ltekst8938:
+Ltekst8952:
 .quad 769
 .byte 119, 121, 106, 0
 .p2align 3
-Ltekst8939:
+Ltekst8953:
 .quad 2305
 .byte 120, 56, 54, 95, 102, 108, 111, 97, 116, 0
 .p2align 3
-Ltekst8940:
+Ltekst8954:
 .quad 2817
 .byte 120, 56, 54, 95, 102, 117, 110, 107, 99, 106, 97, 0
 .p2align 3
-Ltekst8941:
+Ltekst8955:
 .quad 2817
 .byte 120, 56, 54, 95, 108, 105, 99, 122, 110, 105, 107, 0
 .p2align 3
-Ltekst8942:
+Ltekst8956:
 .quad 2561
 .byte 120, 56, 54, 95, 112, 97, 109, 105, 101, 99, 0
 .p2align 3
-Ltekst8943:
+Ltekst8957:
 .quad 2817
 .byte 120, 56, 54, 95, 119, 121, 106, 115, 99, 105, 101, 0
 .p2align 3
-Ltekst8944:
+Ltekst8958:
 .quad 2561
 .byte 122, 97, 108, 97, 100, 111, 119, 97, 110, 101, 0
 .p2align 3
-Ltekst8945:
+Ltekst8959:
 .quad 3329
 .byte 122, 98, 105, 101, 114, 97, 106, 95, 98, 108, 101, 100, 121, 0
 .p2align 3

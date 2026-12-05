@@ -377857,10 +377857,1419 @@ L24068:
     ret
 
 .p2align 2
-_f_rt_okno_otworz:
+_f_rt_x_16:
     stp x29, x30, [sp, #-16]!
     mov x29, sp
-    sub sp, sp, #368
+    sub sp, sp, #304
+    stur xzr, [x29, #-8]
+    stur xzr, [x29, #-16]
+    stur xzr, [x29, #-24]
+    stur xzr, [x29, #-32]
+    stur xzr, [x29, #-40]
+    stur xzr, [x29, #-48]
+    stur xzr, [x29, #-56]
+    stur xzr, [x29, #-64]
+    stur xzr, [x29, #-72]
+    stur xzr, [x29, #-80]
+    stur xzr, [x29, #-88]
+    stur xzr, [x29, #-96]
+    stur xzr, [x29, #-104]
+    stur xzr, [x29, #-112]
+    stur xzr, [x29, #-120]
+    stur xzr, [x29, #-128]
+    stur xzr, [x29, #-136]
+    stur xzr, [x29, #-144]
+    stur xzr, [x29, #-152]
+    stur xzr, [x29, #-160]
+    stur xzr, [x29, #-168]
+    stur xzr, [x29, #-176]
+    stur xzr, [x29, #-184]
+    stur xzr, [x29, #-192]
+    stur xzr, [x29, #-200]
+    stur xzr, [x29, #-208]
+    stur xzr, [x29, #-216]
+    stur xzr, [x29, #-224]
+    stur xzr, [x29, #-232]
+    stur xzr, [x29, #-240]
+    stur xzr, [x29, #-248]
+    stur xzr, [x29, #-256]
+    sub x16, x29, #264
+    str xzr, [x16]
+    sub x16, x29, #272
+    str xzr, [x16]
+    sub x16, x29, #280
+    str xzr, [x16]
+    sub x16, x29, #288
+    str xzr, [x16]
+    stur x0, [x29, #-8]
+    stur x1, [x29, #-16]
+    stur x8, [x29, #-24]
+    stur x9, [x29, #-32]
+    ldur x0, [x29, #-8]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-16]
+    str x0, [sp, #-16]!
+    movz x0, #511
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbnz x9, #0, L24071
+    adrp x2, Ltekst1076@PAGE
+    add x2, x2, Ltekst1076@PAGEOFF
+    bl _f_rt_bity
+    b L24072
+L24071:
+    and x0, x0, x1
+L24072:
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _f_rt_poloz
+    stur x0, [x29, #-8]
+    ldur x0, [x29, #-8]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-16]
+    str x0, [sp, #-16]!
+    movz x0, #513
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24073
+    cmp x1, #1
+    b.ne L24075
+    adrp x0, Ltekst1931@PAGE
+    add x0, x0, Ltekst1931@PAGEOFF
+    bl _r_blad_tu
+L24075:
+    asr x9, x0, #1
+    asr x10, x1, #1
+    sdiv x11, x9, x10
+    lsl x0, x11, #1
+    orr x0, x0, #1
+    b L24074
+L24073:
+    mov x2, #3
+    bl _r_liczbowo
+L24074:
+    str x0, [sp, #-16]!
+    movz x0, #511
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbnz x9, #0, L24076
+    adrp x2, Ltekst1076@PAGE
+    add x2, x2, Ltekst1076@PAGEOFF
+    bl _f_rt_bity
+    b L24077
+L24076:
+    and x0, x0, x1
+L24077:
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _f_rt_poloz
+    stur x0, [x29, #-8]
+    ldur x0, [x29, #-8]
+    mov sp, x29
+    ldp x29, x30, [sp], #16
+    ret
+    mov x0, #0
+    mov sp, x29
+    ldp x29, x30, [sp], #16
+    ret
+
+.p2align 2
+_f_rt_x_32:
+    stp x29, x30, [sp, #-16]!
+    mov x29, sp
+    sub sp, sp, #304
+    stur xzr, [x29, #-8]
+    stur xzr, [x29, #-16]
+    stur xzr, [x29, #-24]
+    stur xzr, [x29, #-32]
+    stur xzr, [x29, #-40]
+    stur xzr, [x29, #-48]
+    stur xzr, [x29, #-56]
+    stur xzr, [x29, #-64]
+    stur xzr, [x29, #-72]
+    stur xzr, [x29, #-80]
+    stur xzr, [x29, #-88]
+    stur xzr, [x29, #-96]
+    stur xzr, [x29, #-104]
+    stur xzr, [x29, #-112]
+    stur xzr, [x29, #-120]
+    stur xzr, [x29, #-128]
+    stur xzr, [x29, #-136]
+    stur xzr, [x29, #-144]
+    stur xzr, [x29, #-152]
+    stur xzr, [x29, #-160]
+    stur xzr, [x29, #-168]
+    stur xzr, [x29, #-176]
+    stur xzr, [x29, #-184]
+    stur xzr, [x29, #-192]
+    stur xzr, [x29, #-200]
+    stur xzr, [x29, #-208]
+    stur xzr, [x29, #-216]
+    stur xzr, [x29, #-224]
+    stur xzr, [x29, #-232]
+    stur xzr, [x29, #-240]
+    stur xzr, [x29, #-248]
+    stur xzr, [x29, #-256]
+    sub x16, x29, #264
+    str xzr, [x16]
+    sub x16, x29, #272
+    str xzr, [x16]
+    sub x16, x29, #280
+    str xzr, [x16]
+    sub x16, x29, #288
+    str xzr, [x16]
+    stur x0, [x29, #-8]
+    stur x1, [x29, #-16]
+    stur x8, [x29, #-24]
+    stur x9, [x29, #-32]
+    ldur x0, [x29, #-8]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-16]
+    str x0, [sp, #-16]!
+    movz x0, #65535
+    movk x0, #1, lsl #16
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbnz x9, #0, L24078
+    adrp x2, Ltekst1076@PAGE
+    add x2, x2, Ltekst1076@PAGEOFF
+    bl _f_rt_bity
+    b L24079
+L24078:
+    and x0, x0, x1
+L24079:
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_16
+    stur x0, [x29, #-8]
+    ldur x0, [x29, #-8]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-16]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    movk x0, #2, lsl #16
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24080
+    cmp x1, #1
+    b.ne L24082
+    adrp x0, Ltekst1931@PAGE
+    add x0, x0, Ltekst1931@PAGEOFF
+    bl _r_blad_tu
+L24082:
+    asr x9, x0, #1
+    asr x10, x1, #1
+    sdiv x11, x9, x10
+    lsl x0, x11, #1
+    orr x0, x0, #1
+    b L24081
+L24080:
+    mov x2, #3
+    bl _r_liczbowo
+L24081:
+    str x0, [sp, #-16]!
+    movz x0, #65535
+    movk x0, #1, lsl #16
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbnz x9, #0, L24083
+    adrp x2, Ltekst1076@PAGE
+    add x2, x2, Ltekst1076@PAGEOFF
+    bl _f_rt_bity
+    b L24084
+L24083:
+    and x0, x0, x1
+L24084:
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_16
+    mov sp, x29
+    ldp x29, x30, [sp], #16
+    ret
+    mov x0, #0
+    mov sp, x29
+    ldp x29, x30, [sp], #16
+    ret
+
+.p2align 2
+_f_rt_x_tekst:
+    stp x29, x30, [sp, #-16]!
+    mov x29, sp
+    sub sp, sp, #336
+    stur xzr, [x29, #-8]
+    stur xzr, [x29, #-16]
+    stur xzr, [x29, #-24]
+    stur xzr, [x29, #-32]
+    stur xzr, [x29, #-40]
+    stur xzr, [x29, #-48]
+    stur xzr, [x29, #-56]
+    stur xzr, [x29, #-64]
+    stur xzr, [x29, #-72]
+    stur xzr, [x29, #-80]
+    stur xzr, [x29, #-88]
+    stur xzr, [x29, #-96]
+    stur xzr, [x29, #-104]
+    stur xzr, [x29, #-112]
+    stur xzr, [x29, #-120]
+    stur xzr, [x29, #-128]
+    stur xzr, [x29, #-136]
+    stur xzr, [x29, #-144]
+    stur xzr, [x29, #-152]
+    stur xzr, [x29, #-160]
+    stur xzr, [x29, #-168]
+    stur xzr, [x29, #-176]
+    stur xzr, [x29, #-184]
+    stur xzr, [x29, #-192]
+    stur xzr, [x29, #-200]
+    stur xzr, [x29, #-208]
+    stur xzr, [x29, #-216]
+    stur xzr, [x29, #-224]
+    stur xzr, [x29, #-232]
+    stur xzr, [x29, #-240]
+    stur xzr, [x29, #-248]
+    stur xzr, [x29, #-256]
+    sub x16, x29, #264
+    str xzr, [x16]
+    sub x16, x29, #272
+    str xzr, [x16]
+    sub x16, x29, #280
+    str xzr, [x16]
+    sub x16, x29, #288
+    str xzr, [x16]
+    sub x16, x29, #296
+    str xzr, [x16]
+    sub x16, x29, #304
+    str xzr, [x16]
+    sub x16, x29, #312
+    str xzr, [x16]
+    stur x0, [x29, #-8]
+    stur x1, [x29, #-16]
+    stur x8, [x29, #-24]
+    stur x9, [x29, #-32]
+    ldur x0, [x29, #-16]
+    bl _r_do_petli
+    stur x0, [x29, #-48]
+    mov x0, #1
+    stur x0, [x29, #-56]
+L24085:
+    ldur x0, [x29, #-48]
+    bl _r_dlugosc
+    mov x1, x0
+    ldur x0, [x29, #-56]
+    cmp x0, x1
+    b.ge L24087
+    mov x1, x0
+    ldur x0, [x29, #-48]
+    bl _r_indeks
+    stur x0, [x29, #-40]
+    ldur x0, [x29, #-8]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-40]
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _f_rt_poloz
+    stur x0, [x29, #-8]
+L24086:
+    ldur x0, [x29, #-56]
+    add x0, x0, #2
+    stur x0, [x29, #-56]
+    b L24085
+L24087:
+L24088:
+    ldur x0, [x29, #-8]
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    bl _r_dlugosc
+    str x0, [sp, #-16]!
+    movz x0, #9
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24090
+    cmp x1, #1
+    b.ne L24092
+    adrp x0, Ltekst1933@PAGE
+    add x0, x0, Ltekst1933@PAGEOFF
+    bl _r_blad_tu
+L24092:
+    asr x9, x0, #1
+    asr x10, x1, #1
+    sdiv x11, x9, x10
+    msub x11, x11, x10, x9
+    lsl x0, x11, #1
+    orr x0, x0, #1
+    b L24091
+L24090:
+    mov x2, #4
+    bl _r_liczbowo
+L24091:
+    str x0, [sp, #-16]!
+    movz x0, #1
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24093
+    cmp x0, x1
+    cset x0, ne
+    lsl x0, x0, #1
+    add x0, x0, #2
+    b L24094
+L24093:
+    mov x2, #1
+    bl _r_porownaj
+    cmp x0, #0
+    cset x0, ne
+    lsl x0, x0, #1
+    add x0, x0, #2
+L24094:
+    bl _r_prawda
+    cbz x0, L24089
+    ldur x0, [x29, #-8]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _f_rt_poloz
+    stur x0, [x29, #-8]
+    b L24088
+L24089:
+    ldur x0, [x29, #-8]
+    mov sp, x29
+    ldp x29, x30, [sp], #16
+    ret
+    mov x0, #0
+    mov sp, x29
+    ldp x29, x30, [sp], #16
+    ret
+
+.p2align 2
+_f_rt_x_slowo:
+    stp x29, x30, [sp, #-16]!
+    mov x29, sp
+    sub sp, sp, #304
+    stur xzr, [x29, #-8]
+    stur xzr, [x29, #-16]
+    stur xzr, [x29, #-24]
+    stur xzr, [x29, #-32]
+    stur xzr, [x29, #-40]
+    stur xzr, [x29, #-48]
+    stur xzr, [x29, #-56]
+    stur xzr, [x29, #-64]
+    stur xzr, [x29, #-72]
+    stur xzr, [x29, #-80]
+    stur xzr, [x29, #-88]
+    stur xzr, [x29, #-96]
+    stur xzr, [x29, #-104]
+    stur xzr, [x29, #-112]
+    stur xzr, [x29, #-120]
+    stur xzr, [x29, #-128]
+    stur xzr, [x29, #-136]
+    stur xzr, [x29, #-144]
+    stur xzr, [x29, #-152]
+    stur xzr, [x29, #-160]
+    stur xzr, [x29, #-168]
+    stur xzr, [x29, #-176]
+    stur xzr, [x29, #-184]
+    stur xzr, [x29, #-192]
+    stur xzr, [x29, #-200]
+    stur xzr, [x29, #-208]
+    stur xzr, [x29, #-216]
+    stur xzr, [x29, #-224]
+    stur xzr, [x29, #-232]
+    stur xzr, [x29, #-240]
+    stur xzr, [x29, #-248]
+    stur xzr, [x29, #-256]
+    sub x16, x29, #264
+    str xzr, [x16]
+    sub x16, x29, #272
+    str xzr, [x16]
+    sub x16, x29, #280
+    str xzr, [x16]
+    sub x16, x29, #288
+    str xzr, [x16]
+    stur x0, [x29, #-8]
+    stur x1, [x29, #-16]
+    stur x8, [x29, #-24]
+    stur x9, [x29, #-32]
+    ldur x0, [x29, #-8]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-16]
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _r_R_BAJT
+    str x0, [sp, #-16]!
+    movz x0, #513
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-8]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-16]
+    str x0, [sp, #-16]!
+    movz x0, #3
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24095
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24096
+L24095:
+    bl _r_dodaj
+L24096:
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _r_R_BAJT
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24097
+    asr x9, x0, #1
+    sub x10, x1, #1
+    mul x0, x9, x10
+    add x0, x0, #1
+    b L24098
+L24097:
+    mov x2, #2
+    bl _r_liczbowo
+L24098:
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24099
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24100
+L24099:
+    bl _r_dodaj
+L24100:
+    str x0, [sp, #-16]!
+    movz x0, #1
+    movk x0, #2, lsl #16
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-8]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-16]
+    str x0, [sp, #-16]!
+    movz x0, #5
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24101
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24102
+L24101:
+    bl _r_dodaj
+L24102:
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _r_R_BAJT
+    str x0, [sp, #-16]!
+    movz x0, #513
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-8]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-16]
+    str x0, [sp, #-16]!
+    movz x0, #7
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24103
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24104
+L24103:
+    bl _r_dodaj
+L24104:
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _r_R_BAJT
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24105
+    asr x9, x0, #1
+    sub x10, x1, #1
+    mul x0, x9, x10
+    add x0, x0, #1
+    b L24106
+L24105:
+    mov x2, #2
+    bl _r_liczbowo
+L24106:
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24107
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24108
+L24107:
+    bl _r_dodaj
+L24108:
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24109
+    asr x9, x0, #1
+    sub x10, x1, #1
+    mul x0, x9, x10
+    add x0, x0, #1
+    b L24110
+L24109:
+    mov x2, #2
+    bl _r_liczbowo
+L24110:
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24111
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24112
+L24111:
+    bl _r_dodaj
+L24112:
+    mov sp, x29
+    ldp x29, x30, [sp], #16
+    ret
+    mov x0, #0
+    mov sp, x29
+    ldp x29, x30, [sp], #16
+    ret
+
+.p2align 2
+_f_rt_x_pisz:
+    stp x29, x30, [sp, #-16]!
+    mov x29, sp
+    sub sp, sp, #336
+    stur xzr, [x29, #-8]
+    stur xzr, [x29, #-16]
+    stur xzr, [x29, #-24]
+    stur xzr, [x29, #-32]
+    stur xzr, [x29, #-40]
+    stur xzr, [x29, #-48]
+    stur xzr, [x29, #-56]
+    stur xzr, [x29, #-64]
+    stur xzr, [x29, #-72]
+    stur xzr, [x29, #-80]
+    stur xzr, [x29, #-88]
+    stur xzr, [x29, #-96]
+    stur xzr, [x29, #-104]
+    stur xzr, [x29, #-112]
+    stur xzr, [x29, #-120]
+    stur xzr, [x29, #-128]
+    stur xzr, [x29, #-136]
+    stur xzr, [x29, #-144]
+    stur xzr, [x29, #-152]
+    stur xzr, [x29, #-160]
+    stur xzr, [x29, #-168]
+    stur xzr, [x29, #-176]
+    stur xzr, [x29, #-184]
+    stur xzr, [x29, #-192]
+    stur xzr, [x29, #-200]
+    stur xzr, [x29, #-208]
+    stur xzr, [x29, #-216]
+    stur xzr, [x29, #-224]
+    stur xzr, [x29, #-232]
+    stur xzr, [x29, #-240]
+    stur xzr, [x29, #-248]
+    stur xzr, [x29, #-256]
+    sub x16, x29, #264
+    str xzr, [x16]
+    sub x16, x29, #272
+    str xzr, [x16]
+    sub x16, x29, #280
+    str xzr, [x16]
+    sub x16, x29, #288
+    str xzr, [x16]
+    sub x16, x29, #296
+    str xzr, [x16]
+    sub x16, x29, #304
+    str xzr, [x16]
+    sub x16, x29, #312
+    str xzr, [x16]
+    stur x0, [x29, #-8]
+    stur x1, [x29, #-16]
+    stur x2, [x29, #-24]
+    stur x8, [x29, #-32]
+    stur x9, [x29, #-40]
+L24113:
+    ldur x0, [x29, #-24]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24115
+    cmp x0, x1
+    cset x0, gt
+    lsl x0, x0, #1
+    add x0, x0, #2
+    b L24116
+L24115:
+    mov x2, #0
+    bl _r_porownaj
+    cmp x0, #0
+    cset x0, gt
+    lsl x0, x0, #1
+    add x0, x0, #2
+L24116:
+    bl _r_prawda
+    cbz x0, L24114
+    ldur x0, [x29, #-8]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-16]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-24]
+    str x0, [sp, #-16]!
+    ldr x2, [sp], #16
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    tbnz x0, #0, L24117
+    cmp x0, #4
+    csel x0, xzr, x0, ls
+    cbz x0, L24118
+    add x0, x0, #8
+    b L24118
+L24117:
+    asr x0, x0, #1
+L24118:
+    tbnz x1, #0, L24119
+    cmp x1, #4
+    csel x1, xzr, x1, ls
+    cbz x1, L24120
+    add x1, x1, #8
+    b L24120
+L24119:
+    asr x1, x1, #1
+L24120:
+    tbnz x2, #0, L24121
+    cmp x2, #4
+    csel x2, xzr, x2, ls
+    cbz x2, L24122
+    add x2, x2, #8
+    b L24122
+L24121:
+    asr x2, x2, #1
+L24122:
+    bl _write
+    sxtw x0, w0
+    lsl x0, x0, #1
+    orr x0, x0, #1
+    stur x0, [x29, #-48]
+    ldur x0, [x29, #-48]
+    str x0, [sp, #-16]!
+    movz x0, #3
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24125
+    cmp x0, x1
+    cset x0, lt
+    lsl x0, x0, #1
+    add x0, x0, #2
+    b L24126
+L24125:
+    mov x2, #0
+    bl _r_porownaj
+    cmp x0, #0
+    cset x0, lt
+    lsl x0, x0, #1
+    add x0, x0, #2
+L24126:
+    bl _r_prawda
+    cbz x0, L24123
+    adrp x0, Ltekst8871@PAGE
+    add x0, x0, Ltekst8871@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    bl _r_blad_tu
+    b L24124
+L24123:
+L24124:
+    ldur x0, [x29, #-48]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-24]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24129
+    cmp x0, x1
+    cset x0, lt
+    lsl x0, x0, #1
+    add x0, x0, #2
+    b L24130
+L24129:
+    mov x2, #0
+    bl _r_porownaj
+    cmp x0, #0
+    cset x0, lt
+    lsl x0, x0, #1
+    add x0, x0, #2
+L24130:
+    bl _r_prawda
+    cbz x0, L24127
+    ldur x0, [x29, #-24]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-48]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24131
+    sub x0, x0, x1
+    add x0, x0, #1
+    b L24132
+L24131:
+    mov x2, #1
+    bl _r_liczbowo
+L24132:
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    bl _r_R_NOWY_TEKST
+    stur x0, [x29, #-56]
+    ldur x0, [x29, #-56]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-16]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-48]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-24]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-48]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24133
+    sub x0, x0, x1
+    add x0, x0, #1
+    b L24134
+L24133:
+    mov x2, #1
+    bl _r_liczbowo
+L24134:
+    str x0, [sp, #-16]!
+    ldr x4, [sp], #16
+    ldr x3, [sp], #16
+    ldr x2, [sp], #16
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _r_R_KOPIUJ
+    ldur x0, [x29, #-56]
+    stur x0, [x29, #-16]
+    b L24128
+L24127:
+L24128:
+    ldur x0, [x29, #-24]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-48]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24135
+    sub x0, x0, x1
+    add x0, x0, #1
+    b L24136
+L24135:
+    mov x2, #1
+    bl _r_liczbowo
+L24136:
+    stur x0, [x29, #-24]
+    b L24113
+L24114:
+    mov x0, #0
+    mov sp, x29
+    ldp x29, x30, [sp], #16
+    ret
+
+.p2align 2
+_f_rt_x_wyslij:
+    stp x29, x30, [sp, #-16]!
+    mov x29, sp
+    sub sp, sp, #304
+    stur xzr, [x29, #-8]
+    stur xzr, [x29, #-16]
+    stur xzr, [x29, #-24]
+    stur xzr, [x29, #-32]
+    stur xzr, [x29, #-40]
+    stur xzr, [x29, #-48]
+    stur xzr, [x29, #-56]
+    stur xzr, [x29, #-64]
+    stur xzr, [x29, #-72]
+    stur xzr, [x29, #-80]
+    stur xzr, [x29, #-88]
+    stur xzr, [x29, #-96]
+    stur xzr, [x29, #-104]
+    stur xzr, [x29, #-112]
+    stur xzr, [x29, #-120]
+    stur xzr, [x29, #-128]
+    stur xzr, [x29, #-136]
+    stur xzr, [x29, #-144]
+    stur xzr, [x29, #-152]
+    stur xzr, [x29, #-160]
+    stur xzr, [x29, #-168]
+    stur xzr, [x29, #-176]
+    stur xzr, [x29, #-184]
+    stur xzr, [x29, #-192]
+    stur xzr, [x29, #-200]
+    stur xzr, [x29, #-208]
+    stur xzr, [x29, #-216]
+    stur xzr, [x29, #-224]
+    stur xzr, [x29, #-232]
+    stur xzr, [x29, #-240]
+    stur xzr, [x29, #-248]
+    stur xzr, [x29, #-256]
+    sub x16, x29, #264
+    str xzr, [x16]
+    sub x16, x29, #272
+    str xzr, [x16]
+    sub x16, x29, #280
+    str xzr, [x16]
+    stur x0, [x29, #-8]
+    stur x8, [x29, #-16]
+    stur x9, [x29, #-24]
+    adrp x9, _g_rt_x@PAGE
+    add x9, x9, _g_rt_x@PAGEOFF
+    ldr x0, [x9]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-8]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-8]
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    bl _r_dlugosc
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_bajty_tekst
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-8]
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    bl _r_dlugosc
+    str x0, [sp, #-16]!
+    ldr x2, [sp], #16
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #3
+    bl _f_rt_x_pisz
+    mov x0, #0
+    mov sp, x29
+    ldp x29, x30, [sp], #16
+    ret
+
+.p2align 2
+_f_rt_x_czytaj:
+    stp x29, x30, [sp, #-16]!
+    mov x29, sp
+    sub sp, sp, #352
+    stur xzr, [x29, #-8]
+    stur xzr, [x29, #-16]
+    stur xzr, [x29, #-24]
+    stur xzr, [x29, #-32]
+    stur xzr, [x29, #-40]
+    stur xzr, [x29, #-48]
+    stur xzr, [x29, #-56]
+    stur xzr, [x29, #-64]
+    stur xzr, [x29, #-72]
+    stur xzr, [x29, #-80]
+    stur xzr, [x29, #-88]
+    stur xzr, [x29, #-96]
+    stur xzr, [x29, #-104]
+    stur xzr, [x29, #-112]
+    stur xzr, [x29, #-120]
+    stur xzr, [x29, #-128]
+    stur xzr, [x29, #-136]
+    stur xzr, [x29, #-144]
+    stur xzr, [x29, #-152]
+    stur xzr, [x29, #-160]
+    stur xzr, [x29, #-168]
+    stur xzr, [x29, #-176]
+    stur xzr, [x29, #-184]
+    stur xzr, [x29, #-192]
+    stur xzr, [x29, #-200]
+    stur xzr, [x29, #-208]
+    stur xzr, [x29, #-216]
+    stur xzr, [x29, #-224]
+    stur xzr, [x29, #-232]
+    stur xzr, [x29, #-240]
+    stur xzr, [x29, #-248]
+    stur xzr, [x29, #-256]
+    sub x16, x29, #264
+    str xzr, [x16]
+    sub x16, x29, #272
+    str xzr, [x16]
+    sub x16, x29, #280
+    str xzr, [x16]
+    sub x16, x29, #288
+    str xzr, [x16]
+    sub x16, x29, #296
+    str xzr, [x16]
+    sub x16, x29, #304
+    str xzr, [x16]
+    sub x16, x29, #312
+    str xzr, [x16]
+    sub x16, x29, #320
+    str xzr, [x16]
+    sub x16, x29, #328
+    str xzr, [x16]
+    stur x0, [x29, #-8]
+    stur x1, [x29, #-16]
+    stur x8, [x29, #-24]
+    stur x9, [x29, #-32]
+    mov x0, #4
+    bl _r_prawda
+    cbz x0, L24137
+    ldur x0, [x29, #-16]
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    bl _r_R_NOWY_TEKST
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-16]
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    bl _r_R_NOWY_TEKST
+    str x0, [sp, #-16]!
+    movz x0, #1
+    str x0, [sp, #-16]!
+    mov x0, #3
+    bl _r_nowa_tablica
+    ldr x1, [sp], #16
+    str x1, [x0, #24]
+    ldr x1, [sp], #16
+    str x1, [x0, #16]
+    ldr x1, [sp], #16
+    str x1, [x0, #8]
+    stur x0, [x29, #-40]
+    ldur x0, [x29, #-40]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    stur x0, [x29, #-48]
+    ldur x0, [x29, #-40]
+    str x0, [sp, #-16]!
+    movz x0, #3
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    stur x0, [x29, #-56]
+    ldur x0, [x29, #-40]
+    str x0, [sp, #-16]!
+    movz x0, #5
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    stur x0, [x29, #-64]
+    b L24138
+L24137:
+L24138:
+L24139:
+    ldur x0, [x29, #-64]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-16]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24141
+    cmp x0, x1
+    cset x0, lt
+    lsl x0, x0, #1
+    add x0, x0, #2
+    b L24142
+L24141:
+    mov x2, #0
+    bl _r_porownaj
+    cmp x0, #0
+    cset x0, lt
+    lsl x0, x0, #1
+    add x0, x0, #2
+L24142:
+    bl _r_prawda
+    cbz x0, L24140
+    ldur x0, [x29, #-8]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-56]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-16]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-64]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24143
+    sub x0, x0, x1
+    add x0, x0, #1
+    b L24144
+L24143:
+    mov x2, #1
+    bl _r_liczbowo
+L24144:
+    str x0, [sp, #-16]!
+    ldr x2, [sp], #16
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    tbnz x0, #0, L24145
+    cmp x0, #4
+    csel x0, xzr, x0, ls
+    cbz x0, L24146
+    add x0, x0, #8
+    b L24146
+L24145:
+    asr x0, x0, #1
+L24146:
+    tbnz x1, #0, L24147
+    cmp x1, #4
+    csel x1, xzr, x1, ls
+    cbz x1, L24148
+    add x1, x1, #8
+    b L24148
+L24147:
+    asr x1, x1, #1
+L24148:
+    tbnz x2, #0, L24149
+    cmp x2, #4
+    csel x2, xzr, x2, ls
+    cbz x2, L24150
+    add x2, x2, #8
+    b L24150
+L24149:
+    asr x2, x2, #1
+L24150:
+    bl _read
+    sxtw x0, w0
+    lsl x0, x0, #1
+    orr x0, x0, #1
+    stur x0, [x29, #-72]
+    ldur x0, [x29, #-72]
+    str x0, [sp, #-16]!
+    movz x0, #3
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24153
+    cmp x0, x1
+    cset x0, lt
+    lsl x0, x0, #1
+    add x0, x0, #2
+    b L24154
+L24153:
+    mov x2, #0
+    bl _r_porownaj
+    cmp x0, #0
+    cset x0, lt
+    lsl x0, x0, #1
+    add x0, x0, #2
+L24154:
+    bl _r_prawda
+    cbz x0, L24151
+    adrp x0, Ltekst8871@PAGE
+    add x0, x0, Ltekst8871@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    bl _r_blad_tu
+    b L24152
+L24151:
+L24152:
+    ldur x0, [x29, #-48]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-64]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-56]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-72]
+    str x0, [sp, #-16]!
+    ldr x4, [sp], #16
+    ldr x3, [sp], #16
+    ldr x2, [sp], #16
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _r_R_KOPIUJ
+    ldur x0, [x29, #-64]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-72]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24155
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24156
+L24155:
+    bl _r_dodaj
+L24156:
+    stur x0, [x29, #-64]
+    b L24139
+L24140:
+    ldur x0, [x29, #-48]
+    mov sp, x29
+    ldp x29, x30, [sp], #16
+    ret
+    mov x0, #0
+    mov sp, x29
+    ldp x29, x30, [sp], #16
+    ret
+
+.p2align 2
+_f_rt_x_ekran:
+    stp x29, x30, [sp, #-16]!
+    mov x29, sp
+    sub sp, sp, #304
+    stur xzr, [x29, #-8]
+    stur xzr, [x29, #-16]
+    stur xzr, [x29, #-24]
+    stur xzr, [x29, #-32]
+    stur xzr, [x29, #-40]
+    stur xzr, [x29, #-48]
+    stur xzr, [x29, #-56]
+    stur xzr, [x29, #-64]
+    stur xzr, [x29, #-72]
+    stur xzr, [x29, #-80]
+    stur xzr, [x29, #-88]
+    stur xzr, [x29, #-96]
+    stur xzr, [x29, #-104]
+    stur xzr, [x29, #-112]
+    stur xzr, [x29, #-120]
+    stur xzr, [x29, #-128]
+    stur xzr, [x29, #-136]
+    stur xzr, [x29, #-144]
+    stur xzr, [x29, #-152]
+    stur xzr, [x29, #-160]
+    stur xzr, [x29, #-168]
+    stur xzr, [x29, #-176]
+    stur xzr, [x29, #-184]
+    stur xzr, [x29, #-192]
+    stur xzr, [x29, #-200]
+    stur xzr, [x29, #-208]
+    stur xzr, [x29, #-216]
+    stur xzr, [x29, #-224]
+    stur xzr, [x29, #-232]
+    stur xzr, [x29, #-240]
+    stur xzr, [x29, #-248]
+    stur xzr, [x29, #-256]
+    sub x16, x29, #264
+    str xzr, [x16]
+    sub x16, x29, #272
+    str xzr, [x16]
+    sub x16, x29, #280
+    str xzr, [x16]
+    sub x16, x29, #288
+    str xzr, [x16]
+    stur x8, [x29, #-8]
+    stur x9, [x29, #-16]
+    adrp x0, Ltekst8872@PAGE
+    add x0, x0, Ltekst8872@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    mov x8, #1
+    bl _f_rt_sasiad
+    stur x0, [x29, #-24]
+    ldur x0, [x29, #-24]
+    str x0, [sp, #-16]!
+    mov x0, #0
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24159
+    cmp x0, x1
+    cset x0, eq
+    lsl x0, x0, #1
+    add x0, x0, #2
+    b L24160
+L24159:
+    mov x2, #1
+    bl _r_porownaj
+    cmp x0, #0
+    cset x0, eq
+    lsl x0, x0, #1
+    add x0, x0, #2
+L24160:
+    bl _r_prawda
+    cbz x0, L24157
+    mov x0, #0
+    mov sp, x29
+    ldp x29, x30, [sp], #16
+    ret
+    b L24158
+L24157:
+L24158:
+    ldur x0, [x29, #-24]
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst8873@PAGE
+    add x0, x0, Ltekst8873@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _f_rt_znajdz
+    stur x0, [x29, #-32]
+    ldur x0, [x29, #-32]
+    str x0, [sp, #-16]!
+    mov x0, #0
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24163
+    cmp x0, x1
+    cset x0, eq
+    lsl x0, x0, #1
+    add x0, x0, #2
+    b L24164
+L24163:
+    mov x2, #1
+    bl _r_porownaj
+    cmp x0, #0
+    cset x0, eq
+    lsl x0, x0, #1
+    add x0, x0, #2
+L24164:
+    bl _r_prawda
+    cbz x0, L24161
+    mov x0, #0
+    mov sp, x29
+    ldp x29, x30, [sp], #16
+    ret
+    b L24162
+L24161:
+L24162:
+    ldur x0, [x29, #-32]
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1920@PAGE
+    add x0, x0, Ltekst1920@PAGEOFF
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst0@PAGE
+    add x0, x0, Ltekst0@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x2, [sp], #16
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _f_rt_zamien
+    stur x0, [x29, #-32]
+    ldur x0, [x29, #-24]
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst932@PAGE
+    add x0, x0, Ltekst932@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _f_rt_zaczyna
+    bl _r_prawda
+    cbz x0, L24165
+    ldur x0, [x29, #-24]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-32]
+    str x0, [sp, #-16]!
+    mov x0, #2
+    bl _r_nowa_tablica
+    ldr x1, [sp], #16
+    str x1, [x0, #16]
+    ldr x1, [sp], #16
+    str x1, [x0, #8]
+    mov sp, x29
+    ldp x29, x30, [sp], #16
+    ret
+    b L24166
+L24165:
+L24166:
+    ldur x0, [x29, #-24]
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst1920@PAGE
+    add x0, x0, Ltekst1920@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _f_rt_zaczyna
+    bl _r_prawda
+    cbnz x0, L24169
+    ldur x0, [x29, #-24]
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst8874@PAGE
+    add x0, x0, Ltekst8874@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _f_rt_zaczyna
+    bl _r_prawda
+L24169:
+    lsl x0, x0, #1
+    add x0, x0, #2
+    bl _r_prawda
+    eor x0, x0, #1
+    lsl x0, x0, #1
+    add x0, x0, #2
+    bl _r_prawda
+    cbz x0, L24167
+    mov x0, #0
+    mov sp, x29
+    ldp x29, x30, [sp], #16
+    ret
+    b L24168
+L24167:
+L24168:
+    adrp x0, Ltekst8875@PAGE
+    add x0, x0, Ltekst8875@PAGEOFF
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-32]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24170
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24171
+L24170:
+    bl _r_dodaj
+L24171:
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-32]
+    str x0, [sp, #-16]!
+    mov x0, #2
+    bl _r_nowa_tablica
+    ldr x1, [sp], #16
+    str x1, [x0, #16]
+    ldr x1, [sp], #16
+    str x1, [x0, #8]
+    mov sp, x29
+    ldp x29, x30, [sp], #16
+    ret
+    mov x0, #0
+    mov sp, x29
+    ldp x29, x30, [sp], #16
+    ret
+
+.p2align 2
+_f_rt_x_ciasteczko:
+    stp x29, x30, [sp, #-16]!
+    mov x29, sp
+    sub sp, sp, #384
     stur xzr, [x29, #-8]
     stur xzr, [x29, #-16]
     stur xzr, [x29, #-24]
@@ -377917,6 +379326,2871 @@ _f_rt_okno_otworz:
     str xzr, [x16]
     sub x16, x29, #352
     str xzr, [x16]
+    sub x16, x29, #360
+    str xzr, [x16]
+    sub x16, x29, #368
+    str xzr, [x16]
+    stur x0, [x29, #-8]
+    stur x8, [x29, #-16]
+    stur x9, [x29, #-24]
+    adrp x0, Ltekst8876@PAGE
+    add x0, x0, Ltekst8876@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    mov x8, #1
+    bl _f_rt_sasiad
+    stur x0, [x29, #-32]
+    ldur x0, [x29, #-32]
+    str x0, [sp, #-16]!
+    mov x0, #0
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24174
+    cmp x0, x1
+    cset x0, eq
+    lsl x0, x0, #1
+    add x0, x0, #2
+    b L24175
+L24174:
+    mov x2, #1
+    bl _r_porownaj
+    cmp x0, #0
+    cset x0, eq
+    lsl x0, x0, #1
+    add x0, x0, #2
+L24175:
+    bl _r_prawda
+    cbz x0, L24172
+    adrp x0, Ltekst8877@PAGE
+    add x0, x0, Ltekst8877@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    mov x8, #1
+    bl _f_rt_sasiad
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst8878@PAGE
+    add x0, x0, Ltekst8878@PAGEOFF
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24176
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24177
+L24176:
+    bl _r_dodaj
+L24177:
+    stur x0, [x29, #-32]
+    b L24173
+L24172:
+L24173:
+    ldur x0, [x29, #-32]
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    bl _f_rt_istnieje
+    bl _r_prawda
+    eor x0, x0, #1
+    lsl x0, x0, #1
+    add x0, x0, #2
+    bl _r_prawda
+    cbz x0, L24178
+    mov x0, #0
+    bl _r_nowa_tablica
+    mov sp, x29
+    ldp x29, x30, [sp], #16
+    ret
+    b L24179
+L24178:
+L24179:
+    ldur x0, [x29, #-32]
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst6127@PAGE
+    add x0, x0, Ltekst6127@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _f_rt_otworz
+    stur x0, [x29, #-40]
+    ldur x0, [x29, #-40]
+    str x0, [sp, #-16]!
+    movz x0, #33921
+    movk x0, #30, lsl #16
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _f_rt_czytaj
+    stur x0, [x29, #-48]
+    ldur x0, [x29, #-40]
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    bl _f_rt_zamknij
+    mov x0, #4
+    bl _r_prawda
+    cbz x0, L24180
+    movz x0, #1
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-48]
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    bl _r_dlugosc
+    str x0, [sp, #-16]!
+    mov x0, #2
+    bl _r_nowa_tablica
+    ldr x1, [sp], #16
+    str x1, [x0, #16]
+    ldr x1, [sp], #16
+    str x1, [x0, #8]
+    stur x0, [x29, #-56]
+    ldur x0, [x29, #-56]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    stur x0, [x29, #-64]
+    ldur x0, [x29, #-56]
+    str x0, [sp, #-16]!
+    movz x0, #3
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    stur x0, [x29, #-72]
+    b L24181
+L24180:
+L24181:
+L24182:
+    ldur x0, [x29, #-64]
+    str x0, [sp, #-16]!
+    movz x0, #9
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24184
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24185
+L24184:
+    bl _r_dodaj
+L24185:
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-72]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24186
+    cmp x0, x1
+    cset x0, lt
+    lsl x0, x0, #1
+    add x0, x0, #2
+    b L24187
+L24186:
+    mov x2, #0
+    bl _r_porownaj
+    cmp x0, #0
+    cset x0, lt
+    lsl x0, x0, #1
+    add x0, x0, #2
+L24187:
+    bl _r_prawda
+    cbz x0, L24183
+    ldur x0, [x29, #-64]
+    str x0, [sp, #-16]!
+    movz x0, #5
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24188
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24189
+L24188:
+    bl _r_dodaj
+L24189:
+    stur x0, [x29, #-64]
+    mov x0, #0
+    bl _r_nowa_tablica
+    stur x0, [x29, #-80]
+    movz x0, #3
+    stur x0, [x29, #-88]
+    movz x0, #9
+    stur x0, [x29, #-104]
+    mov x0, #3
+    stur x0, [x29, #-112]
+L24190:
+    ldur x0, [x29, #-88]
+    mov x1, x0
+    ldur x0, [x29, #-104]
+    mov x2, x0
+    ldur x0, [x29, #-112]
+    cmp x0, #1
+    b.gt L24193
+    cmp x1, x2
+    b.lt L24192
+    b L24191L
+L24193:
+    cmp x1, x2
+    b.gt L24192
+L24191L:
+    ldur x0, [x29, #-64]
+    str x0, [sp, #-16]!
+    movz x0, #5
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24196
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24197
+L24196:
+    bl _r_dodaj
+L24197:
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-72]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24198
+    cmp x0, x1
+    cset x0, gt
+    lsl x0, x0, #1
+    add x0, x0, #2
+    b L24199
+L24198:
+    mov x2, #0
+    bl _r_porownaj
+    cmp x0, #0
+    cset x0, gt
+    lsl x0, x0, #1
+    add x0, x0, #2
+L24199:
+    bl _r_prawda
+    cbz x0, L24194
+    mov x0, #0
+    bl _r_nowa_tablica
+    mov sp, x29
+    ldp x29, x30, [sp], #16
+    ret
+    b L24195
+L24194:
+L24195:
+    ldur x0, [x29, #-48]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-64]
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    str x0, [sp, #-16]!
+    movz x0, #513
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24200
+    asr x9, x0, #1
+    sub x10, x1, #1
+    mul x0, x9, x10
+    add x0, x0, #1
+    b L24201
+L24200:
+    mov x2, #2
+    bl _r_liczbowo
+L24201:
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-48]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-64]
+    str x0, [sp, #-16]!
+    movz x0, #3
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24202
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24203
+L24202:
+    bl _r_dodaj
+L24203:
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24204
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24205
+L24204:
+    bl _r_dodaj
+L24205:
+    stur x0, [x29, #-96]
+    ldur x0, [x29, #-64]
+    str x0, [sp, #-16]!
+    movz x0, #5
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24206
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24207
+L24206:
+    bl _r_dodaj
+L24207:
+    stur x0, [x29, #-64]
+    ldur x0, [x29, #-64]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-96]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24210
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24211
+L24210:
+    bl _r_dodaj
+L24211:
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-72]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24212
+    cmp x0, x1
+    cset x0, gt
+    lsl x0, x0, #1
+    add x0, x0, #2
+    b L24213
+L24212:
+    mov x2, #0
+    bl _r_porownaj
+    cmp x0, #0
+    cset x0, gt
+    lsl x0, x0, #1
+    add x0, x0, #2
+L24213:
+    bl _r_prawda
+    cbz x0, L24208
+    mov x0, #0
+    bl _r_nowa_tablica
+    mov sp, x29
+    ldp x29, x30, [sp], #16
+    ret
+    b L24209
+L24208:
+L24209:
+    ldur x0, [x29, #-80]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-48]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-64]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-64]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-96]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24214
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24215
+L24214:
+    bl _r_dodaj
+L24215:
+    str x0, [sp, #-16]!
+    ldr x2, [sp], #16
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _f_rt_wytnij
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _f_rt_poloz
+    stur x0, [x29, #-80]
+    ldur x0, [x29, #-64]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-96]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24216
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24217
+L24216:
+    bl _r_dodaj
+L24217:
+    stur x0, [x29, #-64]
+L24191:
+    ldur x0, [x29, #-88]
+    mov x1, x0
+    ldur x0, [x29, #-112]
+    add x0, x0, x1
+    sub x0, x0, #1
+    stur x0, [x29, #-88]
+    b L24190
+L24192:
+    ldur x0, [x29, #-80]
+    str x0, [sp, #-16]!
+    movz x0, #3
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    bl _f_rt_z_bajtow
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-8]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24221
+    cmp x0, x1
+    cset x0, eq
+    lsl x0, x0, #1
+    add x0, x0, #2
+    b L24222
+L24221:
+    mov x2, #1
+    bl _r_porownaj
+    cmp x0, #0
+    cset x0, eq
+    lsl x0, x0, #1
+    add x0, x0, #2
+L24222:
+    bl _r_prawda
+    cbz x0, L24220
+    ldur x0, [x29, #-80]
+    str x0, [sp, #-16]!
+    movz x0, #5
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    bl _f_rt_z_bajtow
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst8879@PAGE
+    add x0, x0, Ltekst8879@PAGEOFF
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24223
+    cmp x0, x1
+    cset x0, eq
+    lsl x0, x0, #1
+    add x0, x0, #2
+    b L24224
+L24223:
+    mov x2, #1
+    bl _r_porownaj
+    cmp x0, #0
+    cset x0, eq
+    lsl x0, x0, #1
+    add x0, x0, #2
+L24224:
+    bl _r_prawda
+L24220:
+    lsl x0, x0, #1
+    add x0, x0, #2
+    bl _r_prawda
+    cbz x0, L24218
+    ldur x0, [x29, #-80]
+    str x0, [sp, #-16]!
+    movz x0, #7
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    mov sp, x29
+    ldp x29, x30, [sp], #16
+    ret
+    b L24219
+L24218:
+L24219:
+    b L24182
+L24183:
+    mov x0, #0
+    bl _r_nowa_tablica
+    mov sp, x29
+    ldp x29, x30, [sp], #16
+    ret
+    mov x0, #0
+    mov sp, x29
+    ldp x29, x30, [sp], #16
+    ret
+
+.p2align 2
+_f_rt_x_otworz:
+    stp x29, x30, [sp, #-16]!
+    mov x29, sp
+    sub sp, sp, #672
+    stur xzr, [x29, #-8]
+    stur xzr, [x29, #-16]
+    stur xzr, [x29, #-24]
+    stur xzr, [x29, #-32]
+    stur xzr, [x29, #-40]
+    stur xzr, [x29, #-48]
+    stur xzr, [x29, #-56]
+    stur xzr, [x29, #-64]
+    stur xzr, [x29, #-72]
+    stur xzr, [x29, #-80]
+    stur xzr, [x29, #-88]
+    stur xzr, [x29, #-96]
+    stur xzr, [x29, #-104]
+    stur xzr, [x29, #-112]
+    stur xzr, [x29, #-120]
+    stur xzr, [x29, #-128]
+    stur xzr, [x29, #-136]
+    stur xzr, [x29, #-144]
+    stur xzr, [x29, #-152]
+    stur xzr, [x29, #-160]
+    stur xzr, [x29, #-168]
+    stur xzr, [x29, #-176]
+    stur xzr, [x29, #-184]
+    stur xzr, [x29, #-192]
+    stur xzr, [x29, #-200]
+    stur xzr, [x29, #-208]
+    stur xzr, [x29, #-216]
+    stur xzr, [x29, #-224]
+    stur xzr, [x29, #-232]
+    stur xzr, [x29, #-240]
+    stur xzr, [x29, #-248]
+    stur xzr, [x29, #-256]
+    sub x16, x29, #264
+    str xzr, [x16]
+    sub x16, x29, #272
+    str xzr, [x16]
+    sub x16, x29, #280
+    str xzr, [x16]
+    sub x16, x29, #288
+    str xzr, [x16]
+    sub x16, x29, #296
+    str xzr, [x16]
+    sub x16, x29, #304
+    str xzr, [x16]
+    sub x16, x29, #312
+    str xzr, [x16]
+    sub x16, x29, #320
+    str xzr, [x16]
+    sub x16, x29, #328
+    str xzr, [x16]
+    sub x16, x29, #336
+    str xzr, [x16]
+    sub x16, x29, #344
+    str xzr, [x16]
+    sub x16, x29, #352
+    str xzr, [x16]
+    sub x16, x29, #360
+    str xzr, [x16]
+    sub x16, x29, #368
+    str xzr, [x16]
+    sub x16, x29, #376
+    str xzr, [x16]
+    sub x16, x29, #384
+    str xzr, [x16]
+    sub x16, x29, #392
+    str xzr, [x16]
+    sub x16, x29, #400
+    str xzr, [x16]
+    sub x16, x29, #408
+    str xzr, [x16]
+    sub x16, x29, #416
+    str xzr, [x16]
+    sub x16, x29, #424
+    str xzr, [x16]
+    sub x16, x29, #432
+    str xzr, [x16]
+    sub x16, x29, #440
+    str xzr, [x16]
+    sub x16, x29, #448
+    str xzr, [x16]
+    sub x16, x29, #456
+    str xzr, [x16]
+    sub x16, x29, #464
+    str xzr, [x16]
+    sub x16, x29, #472
+    str xzr, [x16]
+    sub x16, x29, #480
+    str xzr, [x16]
+    sub x16, x29, #488
+    str xzr, [x16]
+    sub x16, x29, #496
+    str xzr, [x16]
+    sub x16, x29, #504
+    str xzr, [x16]
+    sub x16, x29, #512
+    str xzr, [x16]
+    sub x16, x29, #520
+    str xzr, [x16]
+    sub x16, x29, #528
+    str xzr, [x16]
+    sub x16, x29, #536
+    str xzr, [x16]
+    sub x16, x29, #544
+    str xzr, [x16]
+    sub x16, x29, #552
+    str xzr, [x16]
+    sub x16, x29, #560
+    str xzr, [x16]
+    sub x16, x29, #568
+    str xzr, [x16]
+    sub x16, x29, #576
+    str xzr, [x16]
+    sub x16, x29, #584
+    str xzr, [x16]
+    sub x16, x29, #592
+    str xzr, [x16]
+    sub x16, x29, #600
+    str xzr, [x16]
+    sub x16, x29, #608
+    str xzr, [x16]
+    sub x16, x29, #616
+    str xzr, [x16]
+    sub x16, x29, #624
+    str xzr, [x16]
+    sub x16, x29, #632
+    str xzr, [x16]
+    sub x16, x29, #640
+    str xzr, [x16]
+    sub x16, x29, #648
+    str xzr, [x16]
+    sub x16, x29, #656
+    str xzr, [x16]
+    stur x0, [x29, #-8]
+    stur x1, [x29, #-16]
+    stur x2, [x29, #-24]
+    stur x8, [x29, #-32]
+    stur x9, [x29, #-40]
+    mov x8, #0
+    bl _f_rt_x_ekran
+    stur x0, [x29, #-48]
+    movz x0, #65535
+    movk x0, #65535, lsl #16
+    movk x0, #65535, lsl #32
+    movk x0, #65535, lsl #48
+    stur x0, [x29, #-56]
+    ldur x0, [x29, #-48]
+    str x0, [sp, #-16]!
+    mov x0, #0
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24227
+    cmp x0, x1
+    cset x0, ne
+    lsl x0, x0, #1
+    add x0, x0, #2
+    b L24228
+L24227:
+    mov x2, #1
+    bl _r_porownaj
+    cmp x0, #0
+    cset x0, ne
+    lsl x0, x0, #1
+    add x0, x0, #2
+L24228:
+    bl _r_prawda
+    cbz x0, L24225
+    movz x0, #3
+    str x0, [sp, #-16]!
+    movz x0, #3
+    str x0, [sp, #-16]!
+    movz x0, #1
+    str x0, [sp, #-16]!
+    ldr x2, [sp], #16
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    tbnz x0, #0, L24229
+    cmp x0, #4
+    csel x0, xzr, x0, ls
+    cbz x0, L24230
+    add x0, x0, #8
+    b L24230
+L24229:
+    asr x0, x0, #1
+L24230:
+    tbnz x1, #0, L24231
+    cmp x1, #4
+    csel x1, xzr, x1, ls
+    cbz x1, L24232
+    add x1, x1, #8
+    b L24232
+L24231:
+    asr x1, x1, #1
+L24232:
+    tbnz x2, #0, L24233
+    cmp x2, #4
+    csel x2, xzr, x2, ls
+    cbz x2, L24234
+    add x2, x2, #8
+    b L24234
+L24233:
+    asr x2, x2, #1
+L24234:
+    bl _socket
+    sxtw x0, w0
+    lsl x0, x0, #1
+    orr x0, x0, #1
+    stur x0, [x29, #-56]
+    b L24226
+L24225:
+L24226:
+    ldur x0, [x29, #-56]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24237
+    cmp x0, x1
+    cset x0, ge
+    lsl x0, x0, #1
+    add x0, x0, #2
+    b L24238
+L24237:
+    mov x2, #0
+    bl _r_porownaj
+    cmp x0, #0
+    cset x0, ge
+    lsl x0, x0, #1
+    add x0, x0, #2
+L24238:
+    bl _r_prawda
+    cbz x0, L24235
+    mov x0, #4
+    bl _r_prawda
+    cbz x0, L24239
+    movz x0, #221
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    bl _r_R_NOWY_TEKST
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-48]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    bl _f_rt_bajty
+    str x0, [sp, #-16]!
+    mov x0, #2
+    bl _r_nowa_tablica
+    ldr x1, [sp], #16
+    str x1, [x0, #16]
+    ldr x1, [sp], #16
+    str x1, [x0, #8]
+    stur x0, [x29, #-64]
+    ldur x0, [x29, #-64]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    stur x0, [x29, #-72]
+    ldur x0, [x29, #-64]
+    str x0, [sp, #-16]!
+    movz x0, #3
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    stur x0, [x29, #-80]
+    b L24240
+L24239:
+L24240:
+    movz x0, #1
+    stur x0, [x29, #-88]
+    movz x0, #219
+    sub x16, x29, #344
+    str x0, [x16]
+    mov x0, #3
+    sub x16, x29, #352
+    str x0, [x16]
+L24241:
+    ldur x0, [x29, #-88]
+    mov x1, x0
+    sub x16, x29, #344
+    ldr x0, [x16]
+    mov x2, x0
+    sub x16, x29, #352
+    ldr x0, [x16]
+    cmp x0, #1
+    b.gt L24244
+    cmp x1, x2
+    b.lt L24243
+    b L24242L
+L24244:
+    cmp x1, x2
+    b.gt L24243
+L24242L:
+    ldur x0, [x29, #-72]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-88]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    str x0, [sp, #-16]!
+    ldr x2, [sp], #16
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _r_R_USTAW_BAJT
+L24242:
+    ldur x0, [x29, #-88]
+    mov x1, x0
+    sub x16, x29, #352
+    ldr x0, [x16]
+    add x0, x0, x1
+    sub x0, x0, #1
+    stur x0, [x29, #-88]
+    b L24241
+L24243:
+    movz x0, #221
+    stur x0, [x29, #-96]
+    mov x8, #0
+    bl _f_rt_na_linuksie
+    bl _r_prawda
+    cbz x0, L24245
+    ldur x0, [x29, #-72]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    str x0, [sp, #-16]!
+    movz x0, #3
+    str x0, [sp, #-16]!
+    ldr x2, [sp], #16
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _r_R_USTAW_BAJT
+    b L24246
+L24245:
+    movz x0, #213
+    stur x0, [x29, #-96]
+    ldur x0, [x29, #-72]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    str x0, [sp, #-16]!
+    movz x0, #213
+    str x0, [sp, #-16]!
+    ldr x2, [sp], #16
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _r_R_USTAW_BAJT
+    ldur x0, [x29, #-72]
+    str x0, [sp, #-16]!
+    movz x0, #3
+    str x0, [sp, #-16]!
+    movz x0, #3
+    str x0, [sp, #-16]!
+    ldr x2, [sp], #16
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _r_R_USTAW_BAJT
+L24246:
+    mov x0, #4
+    bl _r_prawda
+    cbz x0, L24247
+    ldur x0, [x29, #-80]
+    stur x0, [x29, #-104]
+    ldur x0, [x29, #-104]
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    bl _f_rt_szufladki
+    bl _r_do_petli
+    sub x16, x29, #360
+    str x0, [x16]
+    mov x0, #1
+    sub x16, x29, #368
+    str x0, [x16]
+L24249:
+    sub x16, x29, #360
+    ldr x0, [x16]
+    bl _r_dlugosc
+    mov x1, x0
+    sub x16, x29, #368
+    ldr x0, [x16]
+    cmp x0, x1
+    b.ge L24251
+    mov x1, x0
+    sub x16, x29, #360
+    ldr x0, [x16]
+    bl _r_indeks
+    stur x0, [x29, #-88]
+    ldur x0, [x29, #-104]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-88]
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    stur x0, [x29, #-112]
+    ldur x0, [x29, #-88]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-96]
+    str x0, [sp, #-16]!
+    movz x0, #7
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24254
+    sub x0, x0, x1
+    add x0, x0, #1
+    b L24255
+L24254:
+    mov x2, #1
+    bl _r_liczbowo
+L24255:
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24256
+    cmp x0, x1
+    cset x0, lt
+    lsl x0, x0, #1
+    add x0, x0, #2
+    b L24257
+L24256:
+    mov x2, #0
+    bl _r_porownaj
+    cmp x0, #0
+    cset x0, lt
+    lsl x0, x0, #1
+    add x0, x0, #2
+L24257:
+    bl _r_prawda
+    cbz x0, L24252
+    ldur x0, [x29, #-72]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-88]
+    str x0, [sp, #-16]!
+    movz x0, #5
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24258
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24259
+L24258:
+    bl _r_dodaj
+L24259:
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-112]
+    str x0, [sp, #-16]!
+    ldr x2, [sp], #16
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _r_R_USTAW_BAJT
+    b L24253
+L24252:
+L24253:
+L24250:
+    sub x16, x29, #368
+    ldr x0, [x16]
+    add x0, x0, #2
+    sub x16, x29, #368
+    str x0, [x16]
+    b L24249
+L24251:
+    b L24248
+L24247:
+L24248:
+    ldur x0, [x29, #-56]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-72]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-96]
+    str x0, [sp, #-16]!
+    ldr x2, [sp], #16
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    tbnz x0, #0, L24262
+    cmp x0, #4
+    csel x0, xzr, x0, ls
+    cbz x0, L24263
+    add x0, x0, #8
+    b L24263
+L24262:
+    asr x0, x0, #1
+L24263:
+    tbnz x1, #0, L24264
+    cmp x1, #4
+    csel x1, xzr, x1, ls
+    cbz x1, L24265
+    add x1, x1, #8
+    b L24265
+L24264:
+    asr x1, x1, #1
+L24265:
+    tbnz x2, #0, L24266
+    cmp x2, #4
+    csel x2, xzr, x2, ls
+    cbz x2, L24267
+    add x2, x2, #8
+    b L24267
+L24266:
+    asr x2, x2, #1
+L24267:
+    bl _connect
+    sxtw x0, w0
+    lsl x0, x0, #1
+    orr x0, x0, #1
+    str x0, [sp, #-16]!
+    movz x0, #1
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24268
+    cmp x0, x1
+    cset x0, ne
+    lsl x0, x0, #1
+    add x0, x0, #2
+    b L24269
+L24268:
+    mov x2, #1
+    bl _r_porownaj
+    cmp x0, #0
+    cset x0, ne
+    lsl x0, x0, #1
+    add x0, x0, #2
+L24269:
+    bl _r_prawda
+    cbz x0, L24260
+    ldur x0, [x29, #-56]
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    tbnz x0, #0, L24270
+    cmp x0, #4
+    csel x0, xzr, x0, ls
+    cbz x0, L24271
+    add x0, x0, #8
+    b L24271
+L24270:
+    asr x0, x0, #1
+L24271:
+    bl _close
+    sxtw x0, w0
+    lsl x0, x0, #1
+    orr x0, x0, #1
+    movz x0, #65535
+    movk x0, #65535, lsl #16
+    movk x0, #65535, lsl #32
+    movk x0, #65535, lsl #48
+    stur x0, [x29, #-56]
+    b L24261
+L24260:
+L24261:
+    b L24236
+L24235:
+L24236:
+    ldur x0, [x29, #-56]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24274
+    cmp x0, x1
+    cset x0, lt
+    lsl x0, x0, #1
+    add x0, x0, #2
+    b L24275
+L24274:
+    mov x2, #0
+    bl _r_porownaj
+    cmp x0, #0
+    cset x0, lt
+    lsl x0, x0, #1
+    add x0, x0, #2
+L24275:
+    bl _r_prawda
+    cbz x0, L24272
+    movz x0, #1
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    tbnz x0, #0, L24276
+    cmp x0, #4
+    csel x0, xzr, x0, ls
+    cbz x0, L24277
+    add x0, x0, #8
+    b L24277
+L24276:
+    asr x0, x0, #1
+L24277:
+    bl _fflush
+    sxtw x0, w0
+    lsl x0, x0, #1
+    orr x0, x0, #1
+    adrp x0, Ltekst8880@PAGE
+    add x0, x0, Ltekst8880@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    mov x8, #1
+    bl _f_rt_stderr
+    mov x0, #0
+    mov sp, x29
+    ldp x29, x30, [sp], #16
+    ret
+    b L24273
+L24272:
+L24273:
+    mov x0, #4
+    bl _r_prawda
+    cbz x0, L24278
+    ldur x0, [x29, #-48]
+    str x0, [sp, #-16]!
+    movz x0, #3
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    mov x8, #1
+    bl _f_rt_x_ciasteczko
+    str x0, [sp, #-16]!
+    mov x0, #0
+    bl _r_nowa_tablica
+    str x0, [sp, #-16]!
+    movz x0, #217
+    str x0, [sp, #-16]!
+    movz x0, #1
+    str x0, [sp, #-16]!
+    mov x0, #2
+    bl _r_nowa_tablica
+    ldr x1, [sp], #16
+    str x1, [x0, #16]
+    ldr x1, [sp], #16
+    str x1, [x0, #8]
+    str x0, [sp, #-16]!
+    mov x0, #3
+    bl _r_nowa_tablica
+    ldr x1, [sp], #16
+    str x1, [x0, #24]
+    ldr x1, [sp], #16
+    str x1, [x0, #16]
+    ldr x1, [sp], #16
+    str x1, [x0, #8]
+    stur x0, [x29, #-120]
+    ldur x0, [x29, #-120]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    stur x0, [x29, #-128]
+    ldur x0, [x29, #-120]
+    str x0, [sp, #-16]!
+    movz x0, #3
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    stur x0, [x29, #-136]
+    ldur x0, [x29, #-120]
+    str x0, [sp, #-16]!
+    movz x0, #5
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    stur x0, [x29, #-144]
+    b L24279
+L24278:
+L24279:
+    ldur x0, [x29, #-128]
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    bl _r_dlugosc
+    str x0, [sp, #-16]!
+    movz x0, #1
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24282
+    cmp x0, x1
+    cset x0, gt
+    lsl x0, x0, #1
+    add x0, x0, #2
+    b L24283
+L24282:
+    mov x2, #0
+    bl _r_porownaj
+    cmp x0, #0
+    cset x0, gt
+    lsl x0, x0, #1
+    add x0, x0, #2
+L24283:
+    bl _r_prawda
+    cbz x0, L24280
+    adrp x0, Ltekst8879@PAGE
+    add x0, x0, Ltekst8879@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    bl _f_rt_bajty
+    stur x0, [x29, #-136]
+    b L24281
+L24280:
+L24281:
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    movz x0, #23
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_16
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_16
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-136]
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    bl _r_dlugosc
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_16
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-128]
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    bl _r_dlugosc
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_16
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_16
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-136]
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_tekst
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-128]
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_tekst
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-56]
+    str x0, [sp, #-16]!
+    mov x0, #1
+    bl _r_nowa_tablica
+    ldr x1, [sp], #16
+    str x1, [x0, #8]
+    adrp x9, _g_rt_x@PAGE
+    add x9, x9, _g_rt_x@PAGEOFF
+    str x0, [x9]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    mov x8, #1
+    bl _f_rt_x_wyslij
+    ldur x0, [x29, #-56]
+    str x0, [sp, #-16]!
+    movz x0, #17
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_czytaj
+    stur x0, [x29, #-152]
+    ldur x0, [x29, #-56]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-152]
+    str x0, [sp, #-16]!
+    movz x0, #13
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _r_R_BAJT
+    str x0, [sp, #-16]!
+    movz x0, #513
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-152]
+    str x0, [sp, #-16]!
+    movz x0, #15
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _r_R_BAJT
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24284
+    asr x9, x0, #1
+    sub x10, x1, #1
+    mul x0, x9, x10
+    add x0, x0, #1
+    b L24285
+L24284:
+    mov x2, #2
+    bl _r_liczbowo
+L24285:
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24286
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24287
+L24286:
+    bl _r_dodaj
+L24287:
+    str x0, [sp, #-16]!
+    movz x0, #9
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24288
+    asr x9, x0, #1
+    sub x10, x1, #1
+    mul x0, x9, x10
+    add x0, x0, #1
+    b L24289
+L24288:
+    mov x2, #2
+    bl _r_liczbowo
+L24289:
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_czytaj
+    stur x0, [x29, #-160]
+    ldur x0, [x29, #-152]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _r_R_BAJT
+    str x0, [sp, #-16]!
+    movz x0, #3
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24292
+    cmp x0, x1
+    cset x0, ne
+    lsl x0, x0, #1
+    add x0, x0, #2
+    b L24293
+L24292:
+    mov x2, #1
+    bl _r_porownaj
+    cmp x0, #0
+    cset x0, ne
+    lsl x0, x0, #1
+    add x0, x0, #2
+L24293:
+    bl _r_prawda
+    cbz x0, L24290
+    ldur x0, [x29, #-56]
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    tbnz x0, #0, L24294
+    cmp x0, #4
+    csel x0, xzr, x0, ls
+    cbz x0, L24295
+    add x0, x0, #8
+    b L24295
+L24294:
+    asr x0, x0, #1
+L24295:
+    bl _close
+    sxtw x0, w0
+    lsl x0, x0, #1
+    orr x0, x0, #1
+    mov x0, #0
+    adrp x9, _g_rt_x@PAGE
+    add x9, x9, _g_rt_x@PAGEOFF
+    str x0, [x9]
+    movz x0, #1
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    tbnz x0, #0, L24296
+    cmp x0, #4
+    csel x0, xzr, x0, ls
+    cbz x0, L24297
+    add x0, x0, #8
+    b L24297
+L24296:
+    asr x0, x0, #1
+L24297:
+    bl _fflush
+    sxtw x0, w0
+    lsl x0, x0, #1
+    orr x0, x0, #1
+    adrp x0, Ltekst8881@PAGE
+    add x0, x0, Ltekst8881@PAGEOFF
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    mov x8, #1
+    bl _f_rt_stderr
+    mov x0, #0
+    mov sp, x29
+    ldp x29, x30, [sp], #16
+    ret
+    b L24291
+L24290:
+L24291:
+    mov x0, #4
+    bl _r_prawda
+    cbz x0, L24298
+    ldur x0, [x29, #-160]
+    str x0, [sp, #-16]!
+    movz x0, #9
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_slowo
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-160]
+    str x0, [sp, #-16]!
+    movz x0, #33
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _r_R_BAJT
+    str x0, [sp, #-16]!
+    movz x0, #513
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-160]
+    str x0, [sp, #-16]!
+    movz x0, #35
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _r_R_BAJT
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24300
+    asr x9, x0, #1
+    sub x10, x1, #1
+    mul x0, x9, x10
+    add x0, x0, #1
+    b L24301
+L24300:
+    mov x2, #2
+    bl _r_liczbowo
+L24301:
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24302
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24303
+L24302:
+    bl _r_dodaj
+L24303:
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-160]
+    str x0, [sp, #-16]!
+    movz x0, #37
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _r_R_BAJT
+    str x0, [sp, #-16]!
+    movz x0, #513
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-160]
+    str x0, [sp, #-16]!
+    movz x0, #39
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _r_R_BAJT
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24304
+    asr x9, x0, #1
+    sub x10, x1, #1
+    mul x0, x9, x10
+    add x0, x0, #1
+    b L24305
+L24304:
+    mov x2, #2
+    bl _r_liczbowo
+L24305:
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24306
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24307
+L24306:
+    bl _r_dodaj
+L24307:
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-160]
+    str x0, [sp, #-16]!
+    movz x0, #43
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _r_R_BAJT
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-160]
+    str x0, [sp, #-16]!
+    movz x0, #53
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _r_R_BAJT
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-160]
+    str x0, [sp, #-16]!
+    movz x0, #55
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _r_R_BAJT
+    str x0, [sp, #-16]!
+    mov x0, #6
+    bl _r_nowa_tablica
+    ldr x1, [sp], #16
+    str x1, [x0, #48]
+    ldr x1, [sp], #16
+    str x1, [x0, #40]
+    ldr x1, [sp], #16
+    str x1, [x0, #32]
+    ldr x1, [sp], #16
+    str x1, [x0, #24]
+    ldr x1, [sp], #16
+    str x1, [x0, #16]
+    ldr x1, [sp], #16
+    str x1, [x0, #8]
+    stur x0, [x29, #-168]
+    ldur x0, [x29, #-168]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    stur x0, [x29, #-176]
+    ldur x0, [x29, #-168]
+    str x0, [sp, #-16]!
+    movz x0, #3
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    stur x0, [x29, #-184]
+    ldur x0, [x29, #-168]
+    str x0, [sp, #-16]!
+    movz x0, #5
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    stur x0, [x29, #-192]
+    ldur x0, [x29, #-168]
+    str x0, [sp, #-16]!
+    movz x0, #7
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    stur x0, [x29, #-200]
+    ldur x0, [x29, #-168]
+    str x0, [sp, #-16]!
+    movz x0, #9
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    stur x0, [x29, #-208]
+    ldur x0, [x29, #-168]
+    str x0, [sp, #-16]!
+    movz x0, #11
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    stur x0, [x29, #-216]
+    b L24299
+L24298:
+L24299:
+    movz x0, #65
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-184]
+    str x0, [sp, #-16]!
+    movz x0, #7
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24308
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24309
+L24308:
+    bl _r_dodaj
+L24309:
+    str x0, [sp, #-16]!
+    movz x0, #9
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24310
+    cmp x1, #1
+    b.ne L24312
+    adrp x0, Ltekst1931@PAGE
+    add x0, x0, Ltekst1931@PAGEOFF
+    bl _r_blad_tu
+L24312:
+    asr x9, x0, #1
+    asr x10, x1, #1
+    sdiv x11, x9, x10
+    lsl x0, x11, #1
+    orr x0, x0, #1
+    b L24311
+L24310:
+    mov x2, #3
+    bl _r_liczbowo
+L24311:
+    str x0, [sp, #-16]!
+    movz x0, #9
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24313
+    asr x9, x0, #1
+    sub x10, x1, #1
+    mul x0, x9, x10
+    add x0, x0, #1
+    b L24314
+L24313:
+    mov x2, #2
+    bl _r_liczbowo
+L24314:
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24315
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24316
+L24315:
+    bl _r_dodaj
+L24316:
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-200]
+    str x0, [sp, #-16]!
+    movz x0, #17
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24317
+    asr x9, x0, #1
+    sub x10, x1, #1
+    mul x0, x9, x10
+    add x0, x0, #1
+    b L24318
+L24317:
+    mov x2, #2
+    bl _r_liczbowo
+L24318:
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24319
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24320
+L24319:
+    bl _r_dodaj
+L24320:
+    stur x0, [x29, #-224]
+    mov x0, #4
+    bl _r_prawda
+    cbz x0, L24321
+    ldur x0, [x29, #-160]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-224]
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_slowo
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-160]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-224]
+    str x0, [sp, #-16]!
+    movz x0, #25
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24323
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24324
+L24323:
+    bl _r_dodaj
+L24324:
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_slowo
+    str x0, [sp, #-16]!
+    mov x0, #2
+    bl _r_nowa_tablica
+    ldr x1, [sp], #16
+    str x1, [x0, #16]
+    ldr x1, [sp], #16
+    str x1, [x0, #8]
+    stur x0, [x29, #-232]
+    ldur x0, [x29, #-232]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    stur x0, [x29, #-240]
+    ldur x0, [x29, #-232]
+    str x0, [sp, #-16]!
+    movz x0, #3
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    stur x0, [x29, #-248]
+    b L24322
+L24321:
+L24322:
+    mov x0, #4
+    bl _r_prawda
+    cbz x0, L24325
+    adrp x9, _g_rt_x_skala@PAGE
+    add x9, x9, _g_rt_x_skala@PAGEOFF
+    ldr x0, [x9]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-176]
+    str x0, [sp, #-16]!
+    movz x0, #3
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbnz x9, #0, L24327
+    adrp x2, Ltekst1078@PAGE
+    add x2, x2, Ltekst1078@PAGEOFF
+    bl _f_rt_bity
+    b L24328
+L24327:
+    orr x0, x0, x1
+L24328:
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-176]
+    str x0, [sp, #-16]!
+    movz x0, #5
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbnz x9, #0, L24329
+    adrp x2, Ltekst1078@PAGE
+    add x2, x2, Ltekst1078@PAGEOFF
+    bl _f_rt_bity
+    b L24330
+L24329:
+    orr x0, x0, x1
+L24330:
+    str x0, [sp, #-16]!
+    mov x0, #3
+    bl _r_nowa_tablica
+    ldr x1, [sp], #16
+    str x1, [x0, #24]
+    ldr x1, [sp], #16
+    str x1, [x0, #16]
+    ldr x1, [sp], #16
+    str x1, [x0, #8]
+    stur x0, [x29, #-256]
+    ldur x0, [x29, #-256]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    sub x16, x29, #264
+    str x0, [x16]
+    ldur x0, [x29, #-256]
+    str x0, [sp, #-16]!
+    movz x0, #3
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    sub x16, x29, #272
+    str x0, [x16]
+    ldur x0, [x29, #-256]
+    str x0, [sp, #-16]!
+    movz x0, #5
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    sub x16, x29, #280
+    str x0, [x16]
+    b L24326
+L24325:
+L24326:
+    movz x0, #3
+    str x0, [sp, #-16]!
+    movz x0, #1
+    str x0, [sp, #-16]!
+    mov x0, #2
+    bl _r_nowa_tablica
+    ldr x1, [sp], #16
+    str x1, [x0, #16]
+    ldr x1, [sp], #16
+    str x1, [x0, #8]
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    movz x0, #21
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_16
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    sub x16, x29, #272
+    ldr x0, [x16]
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_32
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-240]
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_32
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_32
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-8]
+    str x0, [sp, #-16]!
+    sub x16, x29, #264
+    ldr x0, [x16]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24331
+    asr x9, x0, #1
+    sub x10, x1, #1
+    mul x0, x9, x10
+    add x0, x0, #1
+    b L24332
+L24331:
+    mov x2, #2
+    bl _r_liczbowo
+L24332:
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_16
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-16]
+    str x0, [sp, #-16]!
+    sub x16, x29, #264
+    ldr x0, [x16]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24333
+    asr x9, x0, #1
+    sub x10, x1, #1
+    mul x0, x9, x10
+    add x0, x0, #1
+    b L24334
+L24333:
+    mov x2, #2
+    bl _r_liczbowo
+L24334:
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_16
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_16
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    movz x0, #3
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_16
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_32
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    movz x0, #5
+    str x0, [sp, #-16]!
+    movz x0, #4097
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbnz x9, #0, L24335
+    adrp x2, Ltekst1078@PAGE
+    add x2, x2, Ltekst1078@PAGEOFF
+    bl _f_rt_bity
+    b L24336
+L24335:
+    orr x0, x0, x1
+L24336:
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_32
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-248]
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_32
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    movz x0, #3
+    str x0, [sp, #-16]!
+    movz x0, #5
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbnz x9, #0, L24337
+    adrp x2, Ltekst1078@PAGE
+    add x2, x2, Ltekst1078@PAGEOFF
+    bl _f_rt_bity
+    b L24338
+L24337:
+    orr x0, x0, x1
+L24338:
+    str x0, [sp, #-16]!
+    movz x0, #9
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbnz x9, #0, L24339
+    adrp x2, Ltekst1078@PAGE
+    add x2, x2, Ltekst1078@PAGEOFF
+    bl _f_rt_bity
+    b L24340
+L24339:
+    orr x0, x0, x1
+L24340:
+    str x0, [sp, #-16]!
+    movz x0, #1
+    movk x0, #1, lsl #16
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbnz x9, #0, L24341
+    adrp x2, Ltekst1078@PAGE
+    add x2, x2, Ltekst1078@PAGEOFF
+    bl _f_rt_bity
+    b L24342
+L24341:
+    orr x0, x0, x1
+L24342:
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_32
+    stur x0, [x29, #-144]
+    adrp x0, Ltekst0@PAGE
+    add x0, x0, Ltekst0@PAGEOFF
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-24]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24343
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24344
+L24343:
+    bl _r_dodaj
+L24344:
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    bl _f_rt_bajty
+    sub x16, x29, #288
+    str x0, [x16]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    movz x0, #37
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _f_rt_poloz
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _f_rt_poloz
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    movz x0, #13
+    str x0, [sp, #-16]!
+    sub x16, x29, #288
+    ldr x0, [x16]
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    bl _r_dlugosc
+    str x0, [sp, #-16]!
+    movz x0, #7
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24345
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24346
+L24345:
+    bl _r_dodaj
+L24346:
+    str x0, [sp, #-16]!
+    movz x0, #9
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24347
+    cmp x1, #1
+    b.ne L24349
+    adrp x0, Ltekst1931@PAGE
+    add x0, x0, Ltekst1931@PAGEOFF
+    bl _r_blad_tu
+L24349:
+    asr x9, x0, #1
+    asr x10, x1, #1
+    sdiv x11, x9, x10
+    lsl x0, x11, #1
+    orr x0, x0, #1
+    b L24348
+L24347:
+    mov x2, #3
+    bl _r_liczbowo
+L24348:
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24350
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24351
+L24350:
+    bl _r_dodaj
+L24351:
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_16
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    sub x16, x29, #272
+    ldr x0, [x16]
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_32
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    movz x0, #79
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_32
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    movz x0, #63
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_32
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    movz x0, #17
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_32
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    sub x16, x29, #288
+    ldr x0, [x16]
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    bl _r_dlugosc
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_32
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    sub x16, x29, #288
+    ldr x0, [x16]
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_tekst
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    movz x0, #111
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _f_rt_poloz
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _f_rt_poloz
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    movz x0, #9
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_16
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    sub x16, x29, #280
+    ldr x0, [x16]
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_32
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    sub x16, x29, #272
+    ldr x0, [x16]
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_32
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_32
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    movz x0, #17
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _f_rt_poloz
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _f_rt_poloz
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    movz x0, #5
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_16
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    sub x16, x29, #272
+    ldr x0, [x16]
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_32
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-216]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-208]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24352
+    sub x0, x0, x1
+    add x0, x0, #1
+    b L24353
+L24352:
+    mov x2, #1
+    bl _r_liczbowo
+L24353:
+    str x0, [sp, #-16]!
+    movz x0, #3
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24354
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24355
+L24354:
+    bl _r_dodaj
+L24355:
+    sub x16, x29, #296
+    str x0, [x16]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    movz x0, #203
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _f_rt_poloz
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _f_rt_poloz
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    movz x0, #5
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_16
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-208]
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _f_rt_poloz
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    sub x16, x29, #296
+    ldr x0, [x16]
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _f_rt_poloz
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_16
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    mov x8, #1
+    bl _f_rt_x_wyslij
+    ldur x0, [x29, #-56]
+    str x0, [sp, #-16]!
+    movz x0, #65
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_czytaj
+    sub x16, x29, #304
+    str x0, [x16]
+L24356:
+    sub x16, x29, #304
+    ldr x0, [x16]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _r_R_BAJT
+    str x0, [sp, #-16]!
+    movz x0, #3
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24358
+    cmp x0, x1
+    cset x0, ne
+    lsl x0, x0, #1
+    add x0, x0, #2
+    b L24359
+L24358:
+    mov x2, #1
+    bl _r_porownaj
+    cmp x0, #0
+    cset x0, ne
+    lsl x0, x0, #1
+    add x0, x0, #2
+L24359:
+    bl _r_prawda
+    cbz x0, L24357
+    ldur x0, [x29, #-56]
+    str x0, [sp, #-16]!
+    movz x0, #65
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_czytaj
+    sub x16, x29, #304
+    str x0, [x16]
+    b L24356
+L24357:
+    sub x16, x29, #304
+    ldr x0, [x16]
+    str x0, [sp, #-16]!
+    movz x0, #3
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _r_R_BAJT
+    sub x16, x29, #312
+    str x0, [x16]
+    ldur x0, [x29, #-56]
+    str x0, [sp, #-16]!
+    sub x16, x29, #304
+    ldr x0, [x16]
+    str x0, [sp, #-16]!
+    movz x0, #9
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_slowo
+    str x0, [sp, #-16]!
+    movz x0, #9
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24360
+    asr x9, x0, #1
+    sub x10, x1, #1
+    mul x0, x9, x10
+    add x0, x0, #1
+    b L24361
+L24360:
+    mov x2, #2
+    bl _r_liczbowo
+L24361:
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_czytaj
+    sub x16, x29, #320
+    str x0, [x16]
+    movz x0, #5
+    str x0, [sp, #-16]!
+    movz x0, #513
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _r_R_NOWY
+    sub x16, x29, #328
+    str x0, [x16]
+    movz x0, #1
+    sub x16, x29, #336
+    str x0, [x16]
+    movz x0, #511
+    sub x16, x29, #376
+    str x0, [x16]
+    mov x0, #3
+    sub x16, x29, #384
+    str x0, [x16]
+L24362:
+    sub x16, x29, #336
+    ldr x0, [x16]
+    mov x1, x0
+    sub x16, x29, #376
+    ldr x0, [x16]
+    mov x2, x0
+    sub x16, x29, #384
+    ldr x0, [x16]
+    cmp x0, #1
+    b.gt L24365
+    cmp x1, x2
+    b.lt L24364
+    b L24363L
+L24365:
+    cmp x1, x2
+    b.gt L24364
+L24363L:
+    movz x0, #1
+    str x0, [sp, #-16]!
+    sub x16, x29, #328
+    ldr x0, [x16]
+    str x0, [sp, #-16]!
+    sub x16, x29, #336
+    ldr x0, [x16]
+    mov x1, x0
+    ldr x0, [sp], #16
+    ldr x2, [sp], #16
+    bl _r_ustaw
+L24363:
+    sub x16, x29, #336
+    ldr x0, [x16]
+    mov x1, x0
+    sub x16, x29, #384
+    ldr x0, [x16]
+    add x0, x0, x1
+    sub x0, x0, #1
+    sub x16, x29, #336
+    str x0, [x16]
+    b L24362
+L24364:
+    movz x0, #1
+    sub x16, x29, #336
+    str x0, [x16]
+    sub x16, x29, #296
+    ldr x0, [x16]
+    str x0, [sp, #-16]!
+    movz x0, #3
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24366
+    sub x0, x0, x1
+    add x0, x0, #1
+    b L24367
+L24366:
+    mov x2, #1
+    bl _r_liczbowo
+L24367:
+    sub x16, x29, #392
+    str x0, [x16]
+    mov x0, #3
+    sub x16, x29, #400
+    str x0, [x16]
+L24368:
+    sub x16, x29, #336
+    ldr x0, [x16]
+    mov x1, x0
+    sub x16, x29, #392
+    ldr x0, [x16]
+    mov x2, x0
+    sub x16, x29, #400
+    ldr x0, [x16]
+    cmp x0, #1
+    b.gt L24371
+    cmp x1, x2
+    b.lt L24370
+    b L24369L
+L24371:
+    cmp x1, x2
+    b.gt L24370
+L24369L:
+    sub x16, x29, #320
+    ldr x0, [x16]
+    str x0, [sp, #-16]!
+    sub x16, x29, #336
+    ldr x0, [x16]
+    str x0, [sp, #-16]!
+    sub x16, x29, #312
+    ldr x0, [x16]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24372
+    asr x9, x0, #1
+    sub x10, x1, #1
+    mul x0, x9, x10
+    add x0, x0, #1
+    b L24373
+L24372:
+    mov x2, #2
+    bl _r_liczbowo
+L24373:
+    str x0, [sp, #-16]!
+    movz x0, #9
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24374
+    asr x9, x0, #1
+    sub x10, x1, #1
+    mul x0, x9, x10
+    add x0, x0, #1
+    b L24375
+L24374:
+    mov x2, #2
+    bl _r_liczbowo
+L24375:
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_slowo
+    str x0, [sp, #-16]!
+    sub x16, x29, #328
+    ldr x0, [x16]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-208]
+    str x0, [sp, #-16]!
+    sub x16, x29, #336
+    ldr x0, [x16]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24376
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24377
+L24376:
+    bl _r_dodaj
+L24377:
+    mov x1, x0
+    ldr x0, [sp], #16
+    ldr x2, [sp], #16
+    bl _r_ustaw
+L24369:
+    sub x16, x29, #336
+    ldr x0, [x16]
+    mov x1, x0
+    sub x16, x29, #400
+    ldr x0, [x16]
+    add x0, x0, x1
+    sub x0, x0, #1
+    sub x16, x29, #336
+    str x0, [x16]
+    b L24368
+L24370:
+    ldur x0, [x29, #-56]
+    str x0, [sp, #-16]!
+    sub x16, x29, #272
+    ldr x0, [x16]
+    str x0, [sp, #-16]!
+    sub x16, x29, #280
+    ldr x0, [x16]
+    str x0, [sp, #-16]!
+    sub x16, x29, #328
+    ldr x0, [x16]
+    str x0, [sp, #-16]!
+    sub x16, x29, #264
+    ldr x0, [x16]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-8]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-16]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-192]
+    str x0, [sp, #-16]!
+    movz x0, #9
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24378
+    asr x9, x0, #1
+    sub x10, x1, #1
+    mul x0, x9, x10
+    add x0, x0, #1
+    b L24379
+L24378:
+    mov x2, #2
+    bl _r_liczbowo
+L24379:
+    str x0, [sp, #-16]!
+    mov x0, #0
+    str x0, [sp, #-16]!
+    mov x0, #9
+    bl _r_nowa_tablica
+    ldr x1, [sp], #16
+    str x1, [x0, #72]
+    ldr x1, [sp], #16
+    str x1, [x0, #64]
+    ldr x1, [sp], #16
+    str x1, [x0, #56]
+    ldr x1, [sp], #16
+    str x1, [x0, #48]
+    ldr x1, [sp], #16
+    str x1, [x0, #40]
+    ldr x1, [sp], #16
+    str x1, [x0, #32]
+    ldr x1, [sp], #16
+    str x1, [x0, #24]
+    ldr x1, [sp], #16
+    str x1, [x0, #16]
+    ldr x1, [sp], #16
+    str x1, [x0, #8]
+    adrp x9, _g_rt_x@PAGE
+    add x9, x9, _g_rt_x@PAGEOFF
+    str x0, [x9]
+    adrp x9, _g_rt_x@PAGE
+    add x9, x9, _g_rt_x@PAGEOFF
+    ldr x0, [x9]
+    mov sp, x29
+    ldp x29, x30, [sp], #16
+    ret
+    mov x0, #0
+    mov sp, x29
+    ldp x29, x30, [sp], #16
+    ret
+
+.p2align 2
+_f_rt_stderr:
+    stp x29, x30, [sp, #-16]!
+    mov x29, sp
+    sub sp, sp, #304
+    stur xzr, [x29, #-8]
+    stur xzr, [x29, #-16]
+    stur xzr, [x29, #-24]
+    stur xzr, [x29, #-32]
+    stur xzr, [x29, #-40]
+    stur xzr, [x29, #-48]
+    stur xzr, [x29, #-56]
+    stur xzr, [x29, #-64]
+    stur xzr, [x29, #-72]
+    stur xzr, [x29, #-80]
+    stur xzr, [x29, #-88]
+    stur xzr, [x29, #-96]
+    stur xzr, [x29, #-104]
+    stur xzr, [x29, #-112]
+    stur xzr, [x29, #-120]
+    stur xzr, [x29, #-128]
+    stur xzr, [x29, #-136]
+    stur xzr, [x29, #-144]
+    stur xzr, [x29, #-152]
+    stur xzr, [x29, #-160]
+    stur xzr, [x29, #-168]
+    stur xzr, [x29, #-176]
+    stur xzr, [x29, #-184]
+    stur xzr, [x29, #-192]
+    stur xzr, [x29, #-200]
+    stur xzr, [x29, #-208]
+    stur xzr, [x29, #-216]
+    stur xzr, [x29, #-224]
+    stur xzr, [x29, #-232]
+    stur xzr, [x29, #-240]
+    stur xzr, [x29, #-248]
+    stur xzr, [x29, #-256]
+    sub x16, x29, #264
+    str xzr, [x16]
+    sub x16, x29, #272
+    str xzr, [x16]
+    sub x16, x29, #280
+    str xzr, [x16]
+    stur x0, [x29, #-8]
+    stur x8, [x29, #-16]
+    stur x9, [x29, #-24]
+    movz x0, #5
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-8]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-8]
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    bl _r_R_DLUGOSC_BAJTOW
+    str x0, [sp, #-16]!
+    ldr x2, [sp], #16
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    tbnz x0, #0, L24380
+    cmp x0, #4
+    csel x0, xzr, x0, ls
+    cbz x0, L24381
+    add x0, x0, #8
+    b L24381
+L24380:
+    asr x0, x0, #1
+L24381:
+    tbnz x1, #0, L24382
+    cmp x1, #4
+    csel x1, xzr, x1, ls
+    cbz x1, L24383
+    add x1, x1, #8
+    b L24383
+L24382:
+    asr x1, x1, #1
+L24383:
+    tbnz x2, #0, L24384
+    cmp x2, #4
+    csel x2, xzr, x2, ls
+    cbz x2, L24385
+    add x2, x2, #8
+    b L24385
+L24384:
+    asr x2, x2, #1
+L24385:
+    bl _write
+    sxtw x0, w0
+    lsl x0, x0, #1
+    orr x0, x0, #1
+    mov x0, #0
+    mov sp, x29
+    ldp x29, x30, [sp], #16
+    ret
+
+.p2align 2
+_f_rt_okno_otworz:
+    stp x29, x30, [sp, #-16]!
+    mov x29, sp
+    sub sp, sp, #384
+    stur xzr, [x29, #-8]
+    stur xzr, [x29, #-16]
+    stur xzr, [x29, #-24]
+    stur xzr, [x29, #-32]
+    stur xzr, [x29, #-40]
+    stur xzr, [x29, #-48]
+    stur xzr, [x29, #-56]
+    stur xzr, [x29, #-64]
+    stur xzr, [x29, #-72]
+    stur xzr, [x29, #-80]
+    stur xzr, [x29, #-88]
+    stur xzr, [x29, #-96]
+    stur xzr, [x29, #-104]
+    stur xzr, [x29, #-112]
+    stur xzr, [x29, #-120]
+    stur xzr, [x29, #-128]
+    stur xzr, [x29, #-136]
+    stur xzr, [x29, #-144]
+    stur xzr, [x29, #-152]
+    stur xzr, [x29, #-160]
+    stur xzr, [x29, #-168]
+    stur xzr, [x29, #-176]
+    stur xzr, [x29, #-184]
+    stur xzr, [x29, #-192]
+    stur xzr, [x29, #-200]
+    stur xzr, [x29, #-208]
+    stur xzr, [x29, #-216]
+    stur xzr, [x29, #-224]
+    stur xzr, [x29, #-232]
+    stur xzr, [x29, #-240]
+    stur xzr, [x29, #-248]
+    stur xzr, [x29, #-256]
+    sub x16, x29, #264
+    str xzr, [x16]
+    sub x16, x29, #272
+    str xzr, [x16]
+    sub x16, x29, #280
+    str xzr, [x16]
+    sub x16, x29, #288
+    str xzr, [x16]
+    sub x16, x29, #296
+    str xzr, [x16]
+    sub x16, x29, #304
+    str xzr, [x16]
+    sub x16, x29, #312
+    str xzr, [x16]
+    sub x16, x29, #320
+    str xzr, [x16]
+    sub x16, x29, #328
+    str xzr, [x16]
+    sub x16, x29, #336
+    str xzr, [x16]
+    sub x16, x29, #344
+    str xzr, [x16]
+    sub x16, x29, #352
+    str xzr, [x16]
+    sub x16, x29, #360
+    str xzr, [x16]
+    sub x16, x29, #368
+    str xzr, [x16]
     stur x0, [x29, #-8]
     stur x1, [x29, #-16]
     stur x2, [x29, #-24]
@@ -377924,7 +382198,7 @@ _f_rt_okno_otworz:
     stur x9, [x29, #-40]
     mov x0, #4
     bl _r_prawda
-    cbz x0, L24071
+    cbz x0, L24386
     ldur x0, [x29, #-8]
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
@@ -377958,65 +382232,65 @@ _f_rt_okno_otworz:
     ldr x0, [sp], #16
     bl _r_indeks
     stur x0, [x29, #-64]
-    b L24072
-L24071:
-L24072:
+    b L24387
+L24386:
+L24387:
     ldur x0, [x29, #-56]
     str x0, [sp, #-16]!
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24076
+    tbz x9, #0, L24391
     cmp x0, x1
     cset x0, lt
     lsl x0, x0, #1
     add x0, x0, #2
-    b L24077
-L24076:
+    b L24392
+L24391:
     mov x2, #0
     bl _r_porownaj
     cmp x0, #0
     cset x0, lt
     lsl x0, x0, #1
     add x0, x0, #2
-L24077:
+L24392:
     bl _r_prawda
-    cbnz x0, L24075
+    cbnz x0, L24390
     ldur x0, [x29, #-64]
     str x0, [sp, #-16]!
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24078
+    tbz x9, #0, L24393
     cmp x0, x1
     cset x0, lt
     lsl x0, x0, #1
     add x0, x0, #2
-    b L24079
-L24078:
+    b L24394
+L24393:
     mov x2, #0
     bl _r_porownaj
     cmp x0, #0
     cset x0, lt
     lsl x0, x0, #1
     add x0, x0, #2
-L24079:
+L24394:
     bl _r_prawda
-L24075:
+L24390:
     lsl x0, x0, #1
     add x0, x0, #2
     bl _r_prawda
-    cbz x0, L24073
-    adrp x0, Ltekst8871@PAGE
-    add x0, x0, Ltekst8871@PAGEOFF
+    cbz x0, L24388
+    adrp x0, Ltekst8882@PAGE
+    add x0, x0, Ltekst8882@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     bl _r_blad_tu
-    b L24074
-L24073:
-L24074:
+    b L24389
+L24388:
+L24389:
     movz x0, #5
     str x0, [sp, #-16]!
     ldur x0, [x29, #-56]
@@ -378025,16 +382299,16 @@ L24074:
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24080
+    tbz x9, #0, L24395
     asr x9, x0, #1
     sub x10, x1, #1
     mul x0, x9, x10
     add x0, x0, #1
-    b L24081
-L24080:
+    b L24396
+L24395:
     mov x2, #2
     bl _r_liczbowo
-L24081:
+L24396:
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
@@ -378048,47 +382322,47 @@ L24081:
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24082
+    tbz x9, #0, L24397
     asr x9, x0, #1
     sub x10, x1, #1
     mul x0, x9, x10
     add x0, x0, #1
-    b L24083
-L24082:
+    b L24398
+L24397:
     mov x2, #2
     bl _r_liczbowo
-L24083:
+L24398:
     str x0, [sp, #-16]!
     movz x0, #3
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24084
+    tbz x9, #0, L24399
     sub x0, x0, x1
     add x0, x0, #1
-    b L24085
-L24084:
+    b L24400
+L24399:
     mov x2, #1
     bl _r_liczbowo
-L24085:
+L24400:
     stur x0, [x29, #-88]
     mov x0, #3
     stur x0, [x29, #-96]
-L24086:
+L24401:
     ldur x0, [x29, #-80]
     mov x1, x0
     ldur x0, [x29, #-88]
     mov x2, x0
     ldur x0, [x29, #-96]
     cmp x0, #1
-    b.gt L24089
+    b.gt L24404
     cmp x1, x2
-    b.lt L24088
-    b L24087L
-L24089:
+    b.lt L24403
+    b L24402L
+L24404:
     cmp x1, x2
-    b.gt L24088
-L24087L:
+    b.gt L24403
+L24402L:
     movz x0, #1
     str x0, [sp, #-16]!
     ldur x0, [x29, #-72]
@@ -378098,15 +382372,15 @@ L24087L:
     ldr x0, [sp], #16
     ldr x2, [sp], #16
     bl _r_ustaw
-L24087:
+L24402:
     ldur x0, [x29, #-80]
     mov x1, x0
     ldur x0, [x29, #-96]
     add x0, x0, x1
     sub x0, x0, #1
     stur x0, [x29, #-80]
-    b L24086
-L24088:
+    b L24401
+L24403:
     ldur x0, [x29, #-56]
     str x0, [sp, #-16]!
     ldur x0, [x29, #-64]
@@ -378124,6 +382398,219 @@ L24088:
     adrp x9, _g_rt_okno_stan@PAGE
     add x9, x9, _g_rt_okno_stan@PAGEOFF
     str x0, [x9]
+    movz x0, #5
+    str x0, [sp, #-16]!
+    movz x0, #513
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _r_R_NOWY
+    adrp x9, _g_rt_x_paleta@PAGE
+    add x9, x9, _g_rt_x_paleta@PAGEOFF
+    str x0, [x9]
+    movz x0, #1
+    stur x0, [x29, #-80]
+    movz x0, #511
+    stur x0, [x29, #-104]
+    mov x0, #3
+    stur x0, [x29, #-112]
+L24405:
+    ldur x0, [x29, #-80]
+    mov x1, x0
+    ldur x0, [x29, #-104]
+    mov x2, x0
+    ldur x0, [x29, #-112]
+    cmp x0, #1
+    b.gt L24408
+    cmp x1, x2
+    b.lt L24407
+    b L24406L
+L24408:
+    cmp x1, x2
+    b.gt L24407
+L24406L:
+    ldur x0, [x29, #-80]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-80]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-80]
+    str x0, [sp, #-16]!
+    mov x0, #3
+    bl _r_nowa_tablica
+    ldr x1, [sp], #16
+    str x1, [x0, #24]
+    ldr x1, [sp], #16
+    str x1, [x0, #16]
+    ldr x1, [sp], #16
+    str x1, [x0, #8]
+    str x0, [sp, #-16]!
+    adrp x9, _g_rt_x_paleta@PAGE
+    add x9, x9, _g_rt_x_paleta@PAGEOFF
+    ldr x0, [x9]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-80]
+    mov x1, x0
+    ldr x0, [sp], #16
+    ldr x2, [sp], #16
+    bl _r_ustaw
+L24406:
+    ldur x0, [x29, #-80]
+    mov x1, x0
+    ldur x0, [x29, #-112]
+    add x0, x0, x1
+    sub x0, x0, #1
+    stur x0, [x29, #-80]
+    b L24405
+L24407:
+    adrp x9, _g_rt_x_skala@PAGE
+    add x9, x9, _g_rt_x_skala@PAGEOFF
+    ldr x0, [x9]
+    str x0, [sp, #-16]!
+    mov x0, #0
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24411
+    cmp x0, x1
+    cset x0, eq
+    lsl x0, x0, #1
+    add x0, x0, #2
+    b L24412
+L24411:
+    mov x2, #1
+    bl _r_porownaj
+    cmp x0, #0
+    cset x0, eq
+    lsl x0, x0, #1
+    add x0, x0, #2
+L24412:
+    bl _r_prawda
+    cbz x0, L24409
+    movz x0, #9
+    adrp x9, _g_rt_x_skala@PAGE
+    add x9, x9, _g_rt_x_skala@PAGEOFF
+    str x0, [x9]
+    b L24410
+L24409:
+L24410:
+    ldur x0, [x29, #-56]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-64]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-24]
+    str x0, [sp, #-16]!
+    ldr x2, [sp], #16
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #3
+    bl _f_rt_x_otworz
+    str x0, [sp, #-16]!
+    mov x0, #0
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24415
+    cmp x0, x1
+    cset x0, eq
+    lsl x0, x0, #1
+    add x0, x0, #2
+    b L24416
+L24415:
+    mov x2, #1
+    bl _r_porownaj
+    cmp x0, #0
+    cset x0, eq
+    lsl x0, x0, #1
+    add x0, x0, #2
+L24416:
+    bl _r_prawda
+    cbz x0, L24413
+    movz x0, #1
+    mov sp, x29
+    ldp x29, x30, [sp], #16
+    ret
+    b L24414
+L24413:
+L24414:
+    adrp x0, Ltekst8883@PAGE
+    add x0, x0, Ltekst8883@PAGEOFF
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-56]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24417
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24418
+L24417:
+    bl _r_dodaj
+L24418:
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst2608@PAGE
+    add x0, x0, Ltekst2608@PAGEOFF
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24419
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24420
+L24419:
+    bl _r_dodaj
+L24420:
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-64]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24421
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24422
+L24421:
+    bl _r_dodaj
+L24422:
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst8884@PAGE
+    add x0, x0, Ltekst8884@PAGEOFF
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24423
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24424
+L24423:
+    bl _r_dodaj
+L24424:
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-24]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24425
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24426
+L24425:
+    bl _r_dodaj
+L24426:
+    str x0, [sp, #-16]!
+    adrp x0, Ltekst7550@PAGE
+    add x0, x0, Ltekst7550@PAGEOFF
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24427
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24428
+L24427:
+    bl _r_dodaj
+L24428:
+    bl _r_wypisz
+    bl _r_nowa_linia
     movz x0, #3
     mov sp, x29
     ldp x29, x30, [sp], #16
@@ -378176,6 +382663,100 @@ _f_rt_okno_zamknij:
     str xzr, [x16]
     stur x8, [x29, #-8]
     stur x9, [x29, #-16]
+    adrp x9, _g_rt_x@PAGE
+    add x9, x9, _g_rt_x@PAGEOFF
+    ldr x0, [x9]
+    str x0, [sp, #-16]!
+    mov x0, #0
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24431
+    cmp x0, x1
+    cset x0, ne
+    lsl x0, x0, #1
+    add x0, x0, #2
+    b L24432
+L24431:
+    mov x2, #1
+    bl _r_porownaj
+    cmp x0, #0
+    cset x0, ne
+    lsl x0, x0, #1
+    add x0, x0, #2
+L24432:
+    bl _r_prawda
+    cbz x0, L24429
+    movz x0, #9
+    str x0, [sp, #-16]!
+    movz x0, #1
+    str x0, [sp, #-16]!
+    movz x0, #5
+    str x0, [sp, #-16]!
+    movz x0, #1
+    str x0, [sp, #-16]!
+    mov x0, #4
+    bl _r_nowa_tablica
+    ldr x1, [sp], #16
+    str x1, [x0, #32]
+    ldr x1, [sp], #16
+    str x1, [x0, #24]
+    ldr x1, [sp], #16
+    str x1, [x0, #16]
+    ldr x1, [sp], #16
+    str x1, [x0, #8]
+    str x0, [sp, #-16]!
+    adrp x9, _g_rt_x@PAGE
+    add x9, x9, _g_rt_x@PAGEOFF
+    ldr x0, [x9]
+    str x0, [sp, #-16]!
+    movz x0, #3
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_32
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    mov x8, #1
+    bl _f_rt_x_wyslij
+    adrp x9, _g_rt_x@PAGE
+    add x9, x9, _g_rt_x@PAGEOFF
+    ldr x0, [x9]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    tbnz x0, #0, L24433
+    cmp x0, #4
+    csel x0, xzr, x0, ls
+    cbz x0, L24434
+    add x0, x0, #8
+    b L24434
+L24433:
+    asr x0, x0, #1
+L24434:
+    bl _close
+    sxtw x0, w0
+    lsl x0, x0, #1
+    orr x0, x0, #1
+    mov x0, #0
+    adrp x9, _g_rt_x@PAGE
+    add x9, x9, _g_rt_x@PAGEOFF
+    str x0, [x9]
+    adrp x0, Ltekst8885@PAGE
+    add x0, x0, Ltekst8885@PAGEOFF
+    bl _r_wypisz
+    bl _r_nowa_linia
+    b L24430
+L24429:
+L24430:
     mov x0, #0
     adrp x9, _g_rt_okno_stan@PAGE
     add x9, x9, _g_rt_okno_stan@PAGEOFF
@@ -378193,7 +382774,7 @@ _f_rt_okno_zamknij:
 _f_rt_paleta_ustaw:
     stp x29, x30, [sp, #-16]!
     mov x29, sp
-    sub sp, sp, #304
+    sub sp, sp, #320
     stur xzr, [x29, #-8]
     stur xzr, [x29, #-16]
     stur xzr, [x29, #-24]
@@ -378232,6 +382813,12 @@ _f_rt_paleta_ustaw:
     str xzr, [x16]
     sub x16, x29, #280
     str xzr, [x16]
+    sub x16, x29, #288
+    str xzr, [x16]
+    sub x16, x29, #296
+    str xzr, [x16]
+    sub x16, x29, #304
+    str xzr, [x16]
     stur x0, [x29, #-8]
     stur x8, [x29, #-16]
     stur x9, [x29, #-24]
@@ -378244,22 +382831,22 @@ _f_rt_paleta_ustaw:
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24093
+    tbz x9, #0, L24438
     cmp x0, x1
     cset x0, ne
     lsl x0, x0, #1
     add x0, x0, #2
-    b L24094
-L24093:
+    b L24439
+L24438:
     mov x2, #1
     bl _r_porownaj
     cmp x0, #0
     cset x0, ne
     lsl x0, x0, #1
     add x0, x0, #2
-L24094:
+L24439:
     bl _r_prawda
-    cbnz x0, L24092
+    cbnz x0, L24437
     ldur x0, [x29, #-8]
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
@@ -378269,34 +382856,250 @@ L24094:
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24095
+    tbz x9, #0, L24440
     cmp x0, x1
     cset x0, ne
     lsl x0, x0, #1
     add x0, x0, #2
-    b L24096
-L24095:
+    b L24441
+L24440:
     mov x2, #1
     bl _r_porownaj
     cmp x0, #0
     cset x0, ne
     lsl x0, x0, #1
     add x0, x0, #2
-L24096:
+L24441:
     bl _r_prawda
-L24092:
+L24437:
     lsl x0, x0, #1
     add x0, x0, #2
     bl _r_prawda
-    cbz x0, L24090
-    adrp x0, Ltekst8872@PAGE
-    add x0, x0, Ltekst8872@PAGEOFF
+    cbz x0, L24435
+    adrp x0, Ltekst8886@PAGE
+    add x0, x0, Ltekst8886@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     bl _r_blad_tu
-    b L24091
-L24090:
-L24091:
+    b L24436
+L24435:
+L24436:
+    adrp x9, _g_rt_x_paleta@PAGE
+    add x9, x9, _g_rt_x_paleta@PAGEOFF
+    ldr x0, [x9]
+    str x0, [sp, #-16]!
+    mov x0, #0
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24444
+    cmp x0, x1
+    cset x0, ne
+    lsl x0, x0, #1
+    add x0, x0, #2
+    b L24445
+L24444:
+    mov x2, #1
+    bl _r_porownaj
+    cmp x0, #0
+    cset x0, ne
+    lsl x0, x0, #1
+    add x0, x0, #2
+L24445:
+    bl _r_prawda
+    cbz x0, L24442
+    movz x0, #1
+    stur x0, [x29, #-32]
+    movz x0, #511
+    stur x0, [x29, #-40]
+    mov x0, #3
+    stur x0, [x29, #-48]
+L24446:
+    ldur x0, [x29, #-32]
+    mov x1, x0
+    ldur x0, [x29, #-40]
+    mov x2, x0
+    ldur x0, [x29, #-48]
+    cmp x0, #1
+    b.gt L24449
+    cmp x1, x2
+    b.lt L24448
+    b L24447L
+L24449:
+    cmp x1, x2
+    b.gt L24448
+L24447L:
+    ldur x0, [x29, #-8]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-32]
+    str x0, [sp, #-16]!
+    movz x0, #7
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24450
+    asr x9, x0, #1
+    sub x10, x1, #1
+    mul x0, x9, x10
+    add x0, x0, #1
+    b L24451
+L24450:
+    mov x2, #2
+    bl _r_liczbowo
+L24451:
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    mov x8, #1
+    bl _f_rt_calkowita
+    str x0, [sp, #-16]!
+    movz x0, #511
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbnz x9, #0, L24452
+    adrp x2, Ltekst1076@PAGE
+    add x2, x2, Ltekst1076@PAGEOFF
+    bl _f_rt_bity
+    b L24453
+L24452:
+    and x0, x0, x1
+L24453:
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-8]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-32]
+    str x0, [sp, #-16]!
+    movz x0, #7
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24454
+    asr x9, x0, #1
+    sub x10, x1, #1
+    mul x0, x9, x10
+    add x0, x0, #1
+    b L24455
+L24454:
+    mov x2, #2
+    bl _r_liczbowo
+L24455:
+    str x0, [sp, #-16]!
+    movz x0, #3
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24456
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24457
+L24456:
+    bl _r_dodaj
+L24457:
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    mov x8, #1
+    bl _f_rt_calkowita
+    str x0, [sp, #-16]!
+    movz x0, #511
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbnz x9, #0, L24458
+    adrp x2, Ltekst1076@PAGE
+    add x2, x2, Ltekst1076@PAGEOFF
+    bl _f_rt_bity
+    b L24459
+L24458:
+    and x0, x0, x1
+L24459:
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-8]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-32]
+    str x0, [sp, #-16]!
+    movz x0, #7
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24460
+    asr x9, x0, #1
+    sub x10, x1, #1
+    mul x0, x9, x10
+    add x0, x0, #1
+    b L24461
+L24460:
+    mov x2, #2
+    bl _r_liczbowo
+L24461:
+    str x0, [sp, #-16]!
+    movz x0, #5
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24462
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24463
+L24462:
+    bl _r_dodaj
+L24463:
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    mov x8, #1
+    bl _f_rt_calkowita
+    str x0, [sp, #-16]!
+    movz x0, #511
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbnz x9, #0, L24464
+    adrp x2, Ltekst1076@PAGE
+    add x2, x2, Ltekst1076@PAGEOFF
+    bl _f_rt_bity
+    b L24465
+L24464:
+    and x0, x0, x1
+L24465:
+    str x0, [sp, #-16]!
+    mov x0, #3
+    bl _r_nowa_tablica
+    ldr x1, [sp], #16
+    str x1, [x0, #24]
+    ldr x1, [sp], #16
+    str x1, [x0, #16]
+    ldr x1, [sp], #16
+    str x1, [x0, #8]
+    str x0, [sp, #-16]!
+    adrp x9, _g_rt_x_paleta@PAGE
+    add x9, x9, _g_rt_x_paleta@PAGEOFF
+    ldr x0, [x9]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-32]
+    mov x1, x0
+    ldr x0, [sp], #16
+    ldr x2, [sp], #16
+    bl _r_ustaw
+L24447:
+    ldur x0, [x29, #-32]
+    mov x1, x0
+    ldur x0, [x29, #-48]
+    add x0, x0, x1
+    sub x0, x0, #1
+    stur x0, [x29, #-32]
+    b L24446
+L24448:
+    b L24443
+L24442:
+L24443:
     mov x0, #0
     mov sp, x29
     ldp x29, x30, [sp], #16
@@ -378368,7 +383171,7 @@ _f_rt_piksel_maluj:
     stur x9, [x29, #-40]
     mov x0, #4
     bl _r_prawda
-    cbz x0, L24097
+    cbz x0, L24466
     mov x8, #0
     bl _f_rt_okno
     str x0, [sp, #-16]!
@@ -378414,31 +383217,31 @@ _f_rt_piksel_maluj:
     ldr x0, [sp], #16
     bl _r_indeks
     stur x0, [x29, #-72]
-    b L24098
-L24097:
-L24098:
+    b L24467
+L24466:
+L24467:
     ldur x0, [x29, #-64]
     str x0, [sp, #-16]!
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24104
+    tbz x9, #0, L24473
     cmp x0, x1
     cset x0, ge
     lsl x0, x0, #1
     add x0, x0, #2
-    b L24105
-L24104:
+    b L24474
+L24473:
     mov x2, #0
     bl _r_porownaj
     cmp x0, #0
     cset x0, ge
     lsl x0, x0, #1
     add x0, x0, #2
-L24105:
+L24474:
     bl _r_prawda
-    cbz x0, L24103
+    cbz x0, L24472
     ldur x0, [x29, #-64]
     str x0, [sp, #-16]!
     ldur x0, [x29, #-56]
@@ -378450,52 +383253,52 @@ L24105:
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24106
+    tbz x9, #0, L24475
     cmp x0, x1
     cset x0, lt
     lsl x0, x0, #1
     add x0, x0, #2
-    b L24107
-L24106:
+    b L24476
+L24475:
     mov x2, #0
     bl _r_porownaj
     cmp x0, #0
     cset x0, lt
     lsl x0, x0, #1
     add x0, x0, #2
-L24107:
+L24476:
     bl _r_prawda
-L24103:
+L24472:
     lsl x0, x0, #1
     add x0, x0, #2
     bl _r_prawda
-    cbz x0, L24102
+    cbz x0, L24471
     ldur x0, [x29, #-72]
     str x0, [sp, #-16]!
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24108
+    tbz x9, #0, L24477
     cmp x0, x1
     cset x0, ge
     lsl x0, x0, #1
     add x0, x0, #2
-    b L24109
-L24108:
+    b L24478
+L24477:
     mov x2, #0
     bl _r_porownaj
     cmp x0, #0
     cset x0, ge
     lsl x0, x0, #1
     add x0, x0, #2
-L24109:
+L24478:
     bl _r_prawda
-L24102:
+L24471:
     lsl x0, x0, #1
     add x0, x0, #2
     bl _r_prawda
-    cbz x0, L24101
+    cbz x0, L24470
     ldur x0, [x29, #-72]
     str x0, [sp, #-16]!
     ldur x0, [x29, #-56]
@@ -378507,26 +383310,26 @@ L24102:
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24110
+    tbz x9, #0, L24479
     cmp x0, x1
     cset x0, lt
     lsl x0, x0, #1
     add x0, x0, #2
-    b L24111
-L24110:
+    b L24480
+L24479:
     mov x2, #0
     bl _r_porownaj
     cmp x0, #0
     cset x0, lt
     lsl x0, x0, #1
     add x0, x0, #2
-L24111:
+L24480:
     bl _r_prawda
-L24101:
+L24470:
     lsl x0, x0, #1
     add x0, x0, #2
     bl _r_prawda
-    cbz x0, L24099
+    cbz x0, L24468
     ldur x0, [x29, #-24]
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
@@ -378537,14 +383340,14 @@ L24101:
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbnz x9, #0, L24112
+    tbnz x9, #0, L24481
     adrp x2, Ltekst1076@PAGE
     add x2, x2, Ltekst1076@PAGEOFF
     bl _f_rt_bity
-    b L24113
-L24112:
+    b L24482
+L24481:
     and x0, x0, x1
-L24113:
+L24482:
     str x0, [sp, #-16]!
     ldur x0, [x29, #-56]
     str x0, [sp, #-16]!
@@ -378564,35 +383367,35 @@ L24113:
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24114
+    tbz x9, #0, L24483
     asr x9, x0, #1
     sub x10, x1, #1
     mul x0, x9, x10
     add x0, x0, #1
-    b L24115
-L24114:
+    b L24484
+L24483:
     mov x2, #2
     bl _r_liczbowo
-L24115:
+L24484:
     str x0, [sp, #-16]!
     ldur x0, [x29, #-64]
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24116
+    tbz x9, #0, L24485
     add x0, x0, x1
     sub x0, x0, #1
-    b L24117
-L24116:
+    b L24486
+L24485:
     bl _r_dodaj
-L24117:
+L24486:
     mov x1, x0
     ldr x0, [sp], #16
     ldr x2, [sp], #16
     bl _r_ustaw
-    b L24100
-L24099:
-L24100:
+    b L24469
+L24468:
+L24469:
     mov x0, #0
     mov sp, x29
     ldp x29, x30, [sp], #16
@@ -378606,7 +383409,7 @@ L24100:
 _f_rt_ekran_odswiez:
     stp x29, x30, [sp, #-16]!
     mov x29, sp
-    sub sp, sp, #288
+    sub sp, sp, #576
     stur xzr, [x29, #-8]
     stur xzr, [x29, #-16]
     stur xzr, [x29, #-24]
@@ -378643,10 +383446,1211 @@ _f_rt_ekran_odswiez:
     str xzr, [x16]
     sub x16, x29, #272
     str xzr, [x16]
+    sub x16, x29, #280
+    str xzr, [x16]
+    sub x16, x29, #288
+    str xzr, [x16]
+    sub x16, x29, #296
+    str xzr, [x16]
+    sub x16, x29, #304
+    str xzr, [x16]
+    sub x16, x29, #312
+    str xzr, [x16]
+    sub x16, x29, #320
+    str xzr, [x16]
+    sub x16, x29, #328
+    str xzr, [x16]
+    sub x16, x29, #336
+    str xzr, [x16]
+    sub x16, x29, #344
+    str xzr, [x16]
+    sub x16, x29, #352
+    str xzr, [x16]
+    sub x16, x29, #360
+    str xzr, [x16]
+    sub x16, x29, #368
+    str xzr, [x16]
+    sub x16, x29, #376
+    str xzr, [x16]
+    sub x16, x29, #384
+    str xzr, [x16]
+    sub x16, x29, #392
+    str xzr, [x16]
+    sub x16, x29, #400
+    str xzr, [x16]
+    sub x16, x29, #408
+    str xzr, [x16]
+    sub x16, x29, #416
+    str xzr, [x16]
+    sub x16, x29, #424
+    str xzr, [x16]
+    sub x16, x29, #432
+    str xzr, [x16]
+    sub x16, x29, #440
+    str xzr, [x16]
+    sub x16, x29, #448
+    str xzr, [x16]
+    sub x16, x29, #456
+    str xzr, [x16]
+    sub x16, x29, #464
+    str xzr, [x16]
+    sub x16, x29, #472
+    str xzr, [x16]
+    sub x16, x29, #480
+    str xzr, [x16]
+    sub x16, x29, #488
+    str xzr, [x16]
+    sub x16, x29, #496
+    str xzr, [x16]
+    sub x16, x29, #504
+    str xzr, [x16]
+    sub x16, x29, #512
+    str xzr, [x16]
+    sub x16, x29, #520
+    str xzr, [x16]
+    sub x16, x29, #528
+    str xzr, [x16]
+    sub x16, x29, #536
+    str xzr, [x16]
+    sub x16, x29, #544
+    str xzr, [x16]
+    sub x16, x29, #552
+    str xzr, [x16]
+    sub x16, x29, #560
+    str xzr, [x16]
     stur x8, [x29, #-8]
     stur x9, [x29, #-16]
     mov x8, #0
     bl _f_rt_okno
+    stur x0, [x29, #-24]
+    adrp x9, _g_rt_x@PAGE
+    add x9, x9, _g_rt_x@PAGEOFF
+    ldr x0, [x9]
+    str x0, [sp, #-16]!
+    mov x0, #0
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24489
+    cmp x0, x1
+    cset x0, eq
+    lsl x0, x0, #1
+    add x0, x0, #2
+    b L24490
+L24489:
+    mov x2, #1
+    bl _r_porownaj
+    cmp x0, #0
+    cset x0, eq
+    lsl x0, x0, #1
+    add x0, x0, #2
+L24490:
+    bl _r_prawda
+    cbz x0, L24487
+    mov x0, #0
+    mov sp, x29
+    ldp x29, x30, [sp], #16
+    ret
+    b L24488
+L24487:
+L24488:
+    mov x0, #4
+    bl _r_prawda
+    cbz x0, L24491
+    ldur x0, [x29, #-24]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-24]
+    str x0, [sp, #-16]!
+    movz x0, #3
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    str x0, [sp, #-16]!
+    adrp x9, _g_rt_x@PAGE
+    add x9, x9, _g_rt_x@PAGEOFF
+    ldr x0, [x9]
+    str x0, [sp, #-16]!
+    movz x0, #9
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-24]
+    str x0, [sp, #-16]!
+    movz x0, #5
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    str x0, [sp, #-16]!
+    adrp x9, _g_rt_x_paleta@PAGE
+    add x9, x9, _g_rt_x_paleta@PAGEOFF
+    ldr x0, [x9]
+    str x0, [sp, #-16]!
+    mov x0, #5
+    bl _r_nowa_tablica
+    ldr x1, [sp], #16
+    str x1, [x0, #40]
+    ldr x1, [sp], #16
+    str x1, [x0, #32]
+    ldr x1, [sp], #16
+    str x1, [x0, #24]
+    ldr x1, [sp], #16
+    str x1, [x0, #16]
+    ldr x1, [sp], #16
+    str x1, [x0, #8]
+    stur x0, [x29, #-32]
+    ldur x0, [x29, #-32]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    stur x0, [x29, #-40]
+    ldur x0, [x29, #-32]
+    str x0, [sp, #-16]!
+    movz x0, #3
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    stur x0, [x29, #-48]
+    ldur x0, [x29, #-32]
+    str x0, [sp, #-16]!
+    movz x0, #5
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    stur x0, [x29, #-56]
+    ldur x0, [x29, #-32]
+    str x0, [sp, #-16]!
+    movz x0, #7
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    stur x0, [x29, #-64]
+    ldur x0, [x29, #-32]
+    str x0, [sp, #-16]!
+    movz x0, #9
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    stur x0, [x29, #-72]
+    b L24492
+L24491:
+L24492:
+    ldur x0, [x29, #-40]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-56]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24493
+    asr x9, x0, #1
+    sub x10, x1, #1
+    mul x0, x9, x10
+    add x0, x0, #1
+    b L24494
+L24493:
+    mov x2, #2
+    bl _r_liczbowo
+L24494:
+    str x0, [sp, #-16]!
+    movz x0, #9
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24495
+    asr x9, x0, #1
+    sub x10, x1, #1
+    mul x0, x9, x10
+    add x0, x0, #1
+    b L24496
+L24495:
+    mov x2, #2
+    bl _r_liczbowo
+L24496:
+    stur x0, [x29, #-80]
+    adrp x9, _g_rt_x@PAGE
+    add x9, x9, _g_rt_x@PAGEOFF
+    ldr x0, [x9]
+    str x0, [sp, #-16]!
+    movz x0, #15
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    str x0, [sp, #-16]!
+    movz x0, #49
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24497
+    sub x0, x0, x1
+    add x0, x0, #1
+    b L24498
+L24497:
+    mov x2, #1
+    bl _r_liczbowo
+L24498:
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-80]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-56]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24499
+    asr x9, x0, #1
+    sub x10, x1, #1
+    mul x0, x9, x10
+    add x0, x0, #1
+    b L24500
+L24499:
+    mov x2, #2
+    bl _r_liczbowo
+L24500:
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24501
+    cmp x1, #1
+    b.ne L24503
+    adrp x0, Ltekst1931@PAGE
+    add x0, x0, Ltekst1931@PAGEOFF
+    bl _r_blad_tu
+L24503:
+    asr x9, x0, #1
+    asr x10, x1, #1
+    sdiv x11, x9, x10
+    lsl x0, x11, #1
+    orr x0, x0, #1
+    b L24502
+L24501:
+    mov x2, #3
+    bl _r_liczbowo
+L24502:
+    stur x0, [x29, #-88]
+    ldur x0, [x29, #-88]
+    str x0, [sp, #-16]!
+    movz x0, #3
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24506
+    cmp x0, x1
+    cset x0, lt
+    lsl x0, x0, #1
+    add x0, x0, #2
+    b L24507
+L24506:
+    mov x2, #0
+    bl _r_porownaj
+    cmp x0, #0
+    cset x0, lt
+    lsl x0, x0, #1
+    add x0, x0, #2
+L24507:
+    bl _r_prawda
+    cbz x0, L24504
+    movz x0, #3
+    stur x0, [x29, #-88]
+    b L24505
+L24504:
+L24505:
+    ldur x0, [x29, #-88]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-48]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24510
+    cmp x0, x1
+    cset x0, gt
+    lsl x0, x0, #1
+    add x0, x0, #2
+    b L24511
+L24510:
+    mov x2, #0
+    bl _r_porownaj
+    cmp x0, #0
+    cset x0, gt
+    lsl x0, x0, #1
+    add x0, x0, #2
+L24511:
+    bl _r_prawda
+    cbz x0, L24508
+    ldur x0, [x29, #-48]
+    stur x0, [x29, #-88]
+    b L24509
+L24508:
+L24509:
+    adrp x9, _g_rt_x@PAGE
+    add x9, x9, _g_rt_x@PAGEOFF
+    ldr x0, [x9]
+    str x0, [sp, #-16]!
+    movz x0, #17
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    str x0, [sp, #-16]!
+    mov x0, #0
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24514
+    cmp x0, x1
+    cset x0, eq
+    lsl x0, x0, #1
+    add x0, x0, #2
+    b L24515
+L24514:
+    mov x2, #1
+    bl _r_porownaj
+    cmp x0, #0
+    cset x0, eq
+    lsl x0, x0, #1
+    add x0, x0, #2
+L24515:
+    bl _r_prawda
+    cbz x0, L24512
+    movz x0, #49
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-88]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-56]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24516
+    asr x9, x0, #1
+    sub x10, x1, #1
+    mul x0, x9, x10
+    add x0, x0, #1
+    b L24517
+L24516:
+    mov x2, #2
+    bl _r_liczbowo
+L24517:
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-80]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24518
+    asr x9, x0, #1
+    sub x10, x1, #1
+    mul x0, x9, x10
+    add x0, x0, #1
+    b L24519
+L24518:
+    mov x2, #2
+    bl _r_liczbowo
+L24519:
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24520
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24521
+L24520:
+    bl _r_dodaj
+L24521:
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    bl _r_R_NOWY_TEKST
+    str x0, [sp, #-16]!
+    adrp x9, _g_rt_x@PAGE
+    add x9, x9, _g_rt_x@PAGEOFF
+    ldr x0, [x9]
+    str x0, [sp, #-16]!
+    movz x0, #17
+    mov x1, x0
+    ldr x0, [sp], #16
+    ldr x2, [sp], #16
+    bl _r_ustaw
+    b L24513
+L24512:
+L24513:
+    mov x0, #4
+    bl _r_prawda
+    cbz x0, L24522
+    adrp x9, _g_rt_x@PAGE
+    add x9, x9, _g_rt_x@PAGEOFF
+    ldr x0, [x9]
+    str x0, [sp, #-16]!
+    movz x0, #17
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    str x0, [sp, #-16]!
+    movz x0, #1
+    str x0, [sp, #-16]!
+    mov x0, #2
+    bl _r_nowa_tablica
+    ldr x1, [sp], #16
+    str x1, [x0, #16]
+    ldr x1, [sp], #16
+    str x1, [x0, #8]
+    stur x0, [x29, #-96]
+    ldur x0, [x29, #-96]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    stur x0, [x29, #-104]
+    ldur x0, [x29, #-96]
+    str x0, [sp, #-16]!
+    movz x0, #3
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    stur x0, [x29, #-112]
+    b L24523
+L24522:
+L24523:
+L24524:
+    ldur x0, [x29, #-112]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-48]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24526
+    cmp x0, x1
+    cset x0, lt
+    lsl x0, x0, #1
+    add x0, x0, #2
+    b L24527
+L24526:
+    mov x2, #0
+    bl _r_porownaj
+    cmp x0, #0
+    cset x0, lt
+    lsl x0, x0, #1
+    add x0, x0, #2
+L24527:
+    bl _r_prawda
+    cbz x0, L24525
+    ldur x0, [x29, #-88]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-48]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-112]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24528
+    sub x0, x0, x1
+    add x0, x0, #1
+    b L24529
+L24528:
+    mov x2, #1
+    bl _r_liczbowo
+L24529:
+    str x0, [sp, #-16]!
+    mov x0, #2
+    bl _r_nowa_tablica
+    ldr x1, [sp], #16
+    str x1, [x0, #16]
+    ldr x1, [sp], #16
+    str x1, [x0, #8]
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    bl _f_rt_najmniejszy
+    stur x0, [x29, #-120]
+    ldur x0, [x29, #-120]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-56]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24530
+    asr x9, x0, #1
+    sub x10, x1, #1
+    mul x0, x9, x10
+    add x0, x0, #1
+    b L24531
+L24530:
+    mov x2, #2
+    bl _r_liczbowo
+L24531:
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-80]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24532
+    asr x9, x0, #1
+    sub x10, x1, #1
+    mul x0, x9, x10
+    add x0, x0, #1
+    b L24533
+L24532:
+    mov x2, #2
+    bl _r_liczbowo
+L24533:
+    stur x0, [x29, #-128]
+    movz x0, #145
+    str x0, [sp, #-16]!
+    movz x0, #5
+    str x0, [sp, #-16]!
+    mov x0, #2
+    bl _r_nowa_tablica
+    ldr x1, [sp], #16
+    str x1, [x0, #16]
+    ldr x1, [sp], #16
+    str x1, [x0, #8]
+    stur x0, [x29, #-136]
+    ldur x0, [x29, #-136]
+    str x0, [sp, #-16]!
+    movz x0, #13
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-128]
+    str x0, [sp, #-16]!
+    movz x0, #9
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24534
+    cmp x1, #1
+    b.ne L24536
+    adrp x0, Ltekst1931@PAGE
+    add x0, x0, Ltekst1931@PAGEOFF
+    bl _r_blad_tu
+L24536:
+    asr x9, x0, #1
+    asr x10, x1, #1
+    sdiv x11, x9, x10
+    lsl x0, x11, #1
+    orr x0, x0, #1
+    b L24535
+L24534:
+    mov x2, #3
+    bl _r_liczbowo
+L24535:
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24537
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24538
+L24537:
+    bl _r_dodaj
+L24538:
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_16
+    stur x0, [x29, #-136]
+    ldur x0, [x29, #-136]
+    str x0, [sp, #-16]!
+    adrp x9, _g_rt_x@PAGE
+    add x9, x9, _g_rt_x@PAGEOFF
+    ldr x0, [x9]
+    str x0, [sp, #-16]!
+    movz x0, #3
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_32
+    stur x0, [x29, #-136]
+    ldur x0, [x29, #-136]
+    str x0, [sp, #-16]!
+    adrp x9, _g_rt_x@PAGE
+    add x9, x9, _g_rt_x@PAGEOFF
+    ldr x0, [x9]
+    str x0, [sp, #-16]!
+    movz x0, #5
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_32
+    stur x0, [x29, #-136]
+    ldur x0, [x29, #-136]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-40]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-56]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24539
+    asr x9, x0, #1
+    sub x10, x1, #1
+    mul x0, x9, x10
+    add x0, x0, #1
+    b L24540
+L24539:
+    mov x2, #2
+    bl _r_liczbowo
+L24540:
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_16
+    stur x0, [x29, #-136]
+    ldur x0, [x29, #-136]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-120]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-56]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24541
+    asr x9, x0, #1
+    sub x10, x1, #1
+    mul x0, x9, x10
+    add x0, x0, #1
+    b L24542
+L24541:
+    mov x2, #2
+    bl _r_liczbowo
+L24542:
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_16
+    stur x0, [x29, #-136]
+    ldur x0, [x29, #-136]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_16
+    stur x0, [x29, #-136]
+    ldur x0, [x29, #-136]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-112]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-56]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24543
+    asr x9, x0, #1
+    sub x10, x1, #1
+    mul x0, x9, x10
+    add x0, x0, #1
+    b L24544
+L24543:
+    mov x2, #2
+    bl _r_liczbowo
+L24544:
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_16
+    stur x0, [x29, #-136]
+    ldur x0, [x29, #-136]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _f_rt_poloz
+    stur x0, [x29, #-136]
+    ldur x0, [x29, #-136]
+    str x0, [sp, #-16]!
+    movz x0, #49
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _f_rt_poloz
+    stur x0, [x29, #-136]
+    ldur x0, [x29, #-136]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_16
+    stur x0, [x29, #-136]
+    mov x0, #4
+    bl _r_prawda
+    cbz x0, L24545
+    ldur x0, [x29, #-136]
+    stur x0, [x29, #-144]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    bl _f_rt_szufladki
+    bl _r_do_petli
+    stur x0, [x29, #-232]
+    mov x0, #1
+    stur x0, [x29, #-240]
+L24547:
+    ldur x0, [x29, #-232]
+    bl _r_dlugosc
+    mov x1, x0
+    ldur x0, [x29, #-240]
+    cmp x0, x1
+    b.ge L24549
+    mov x1, x0
+    ldur x0, [x29, #-232]
+    bl _r_indeks
+    stur x0, [x29, #-152]
+    ldur x0, [x29, #-144]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-152]
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    stur x0, [x29, #-160]
+    ldur x0, [x29, #-104]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-152]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-160]
+    str x0, [sp, #-16]!
+    ldr x2, [sp], #16
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _r_R_USTAW_BAJT
+L24548:
+    ldur x0, [x29, #-240]
+    add x0, x0, #2
+    stur x0, [x29, #-240]
+    b L24547
+L24549:
+    b L24546
+L24545:
+L24546:
+    movz x0, #49
+    stur x0, [x29, #-168]
+    ldur x0, [x29, #-112]
+    stur x0, [x29, #-176]
+    ldur x0, [x29, #-112]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-120]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24550
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24551
+L24550:
+    bl _r_dodaj
+L24551:
+    str x0, [sp, #-16]!
+    movz x0, #3
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24552
+    sub x0, x0, x1
+    add x0, x0, #1
+    b L24553
+L24552:
+    mov x2, #1
+    bl _r_liczbowo
+L24553:
+    stur x0, [x29, #-248]
+    mov x0, #3
+    stur x0, [x29, #-256]
+L24554:
+    ldur x0, [x29, #-176]
+    mov x1, x0
+    ldur x0, [x29, #-248]
+    mov x2, x0
+    ldur x0, [x29, #-256]
+    cmp x0, #1
+    b.gt L24557
+    cmp x1, x2
+    b.lt L24556
+    b L24555L
+L24557:
+    cmp x1, x2
+    b.gt L24556
+L24555L:
+    mov x0, #4
+    bl _r_prawda
+    cbz x0, L24558
+    ldur x0, [x29, #-168]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-176]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-40]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24560
+    asr x9, x0, #1
+    sub x10, x1, #1
+    mul x0, x9, x10
+    add x0, x0, #1
+    b L24561
+L24560:
+    mov x2, #2
+    bl _r_liczbowo
+L24561:
+    str x0, [sp, #-16]!
+    mov x0, #2
+    bl _r_nowa_tablica
+    ldr x1, [sp], #16
+    str x1, [x0, #16]
+    ldr x1, [sp], #16
+    str x1, [x0, #8]
+    stur x0, [x29, #-184]
+    ldur x0, [x29, #-184]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    stur x0, [x29, #-192]
+    ldur x0, [x29, #-184]
+    str x0, [sp, #-16]!
+    movz x0, #3
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    stur x0, [x29, #-200]
+    b L24559
+L24558:
+L24559:
+    movz x0, #1
+    stur x0, [x29, #-208]
+    ldur x0, [x29, #-40]
+    str x0, [sp, #-16]!
+    movz x0, #3
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24562
+    sub x0, x0, x1
+    add x0, x0, #1
+    b L24563
+L24562:
+    mov x2, #1
+    bl _r_liczbowo
+L24563:
+    sub x16, x29, #264
+    str x0, [x16]
+    mov x0, #3
+    sub x16, x29, #272
+    str x0, [x16]
+L24564:
+    ldur x0, [x29, #-208]
+    mov x1, x0
+    sub x16, x29, #264
+    ldr x0, [x16]
+    mov x2, x0
+    sub x16, x29, #272
+    ldr x0, [x16]
+    cmp x0, #1
+    b.gt L24567
+    cmp x1, x2
+    b.lt L24566
+    b L24565L
+L24567:
+    cmp x1, x2
+    b.gt L24566
+L24565L:
+    ldur x0, [x29, #-72]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-64]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-200]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-208]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24568
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24569
+L24568:
+    bl _r_dodaj
+L24569:
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    stur x0, [x29, #-216]
+    movz x0, #3
+    stur x0, [x29, #-224]
+    ldur x0, [x29, #-56]
+    sub x16, x29, #280
+    str x0, [x16]
+    mov x0, #3
+    sub x16, x29, #288
+    str x0, [x16]
+L24570:
+    ldur x0, [x29, #-224]
+    mov x1, x0
+    sub x16, x29, #280
+    ldr x0, [x16]
+    mov x2, x0
+    sub x16, x29, #288
+    ldr x0, [x16]
+    cmp x0, #1
+    b.gt L24573
+    cmp x1, x2
+    b.lt L24572
+    b L24571L
+L24573:
+    cmp x1, x2
+    b.gt L24572
+L24571L:
+    ldur x0, [x29, #-104]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-168]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-216]
+    str x0, [sp, #-16]!
+    movz x0, #5
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    str x0, [sp, #-16]!
+    ldr x2, [sp], #16
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _r_R_USTAW_BAJT
+    ldur x0, [x29, #-104]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-168]
+    str x0, [sp, #-16]!
+    movz x0, #3
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24574
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24575
+L24574:
+    bl _r_dodaj
+L24575:
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-216]
+    str x0, [sp, #-16]!
+    movz x0, #3
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    str x0, [sp, #-16]!
+    ldr x2, [sp], #16
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _r_R_USTAW_BAJT
+    ldur x0, [x29, #-104]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-168]
+    str x0, [sp, #-16]!
+    movz x0, #5
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24576
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24577
+L24576:
+    bl _r_dodaj
+L24577:
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-216]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    str x0, [sp, #-16]!
+    ldr x2, [sp], #16
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _r_R_USTAW_BAJT
+    ldur x0, [x29, #-104]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-168]
+    str x0, [sp, #-16]!
+    movz x0, #7
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24578
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24579
+L24578:
+    bl _r_dodaj
+L24579:
+    str x0, [sp, #-16]!
+    movz x0, #1
+    str x0, [sp, #-16]!
+    ldr x2, [sp], #16
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _r_R_USTAW_BAJT
+    ldur x0, [x29, #-168]
+    str x0, [sp, #-16]!
+    movz x0, #9
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24580
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24581
+L24580:
+    bl _r_dodaj
+L24581:
+    stur x0, [x29, #-168]
+L24571:
+    ldur x0, [x29, #-224]
+    mov x1, x0
+    sub x16, x29, #288
+    ldr x0, [x16]
+    add x0, x0, x1
+    sub x0, x0, #1
+    stur x0, [x29, #-224]
+    b L24570
+L24572:
+L24565:
+    ldur x0, [x29, #-208]
+    mov x1, x0
+    sub x16, x29, #272
+    ldr x0, [x16]
+    add x0, x0, x1
+    sub x0, x0, #1
+    stur x0, [x29, #-208]
+    b L24564
+L24566:
+    movz x0, #5
+    stur x0, [x29, #-224]
+    ldur x0, [x29, #-56]
+    sub x16, x29, #296
+    str x0, [x16]
+    mov x0, #3
+    sub x16, x29, #304
+    str x0, [x16]
+L24582:
+    ldur x0, [x29, #-224]
+    mov x1, x0
+    sub x16, x29, #296
+    ldr x0, [x16]
+    mov x2, x0
+    sub x16, x29, #304
+    ldr x0, [x16]
+    cmp x0, #1
+    b.gt L24585
+    cmp x1, x2
+    b.lt L24584
+    b L24583L
+L24585:
+    cmp x1, x2
+    b.gt L24584
+L24583L:
+    ldur x0, [x29, #-104]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-168]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-104]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-192]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-80]
+    str x0, [sp, #-16]!
+    ldr x4, [sp], #16
+    ldr x3, [sp], #16
+    ldr x2, [sp], #16
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _r_R_KOPIUJ
+    ldur x0, [x29, #-168]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-80]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24586
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24587
+L24586:
+    bl _r_dodaj
+L24587:
+    stur x0, [x29, #-168]
+L24583:
+    ldur x0, [x29, #-224]
+    mov x1, x0
+    sub x16, x29, #304
+    ldr x0, [x16]
+    add x0, x0, x1
+    sub x0, x0, #1
+    stur x0, [x29, #-224]
+    b L24582
+L24584:
+L24555:
+    ldur x0, [x29, #-176]
+    mov x1, x0
+    ldur x0, [x29, #-256]
+    add x0, x0, x1
+    sub x0, x0, #1
+    stur x0, [x29, #-176]
+    b L24554
+L24556:
+    adrp x9, _g_rt_x@PAGE
+    add x9, x9, _g_rt_x@PAGEOFF
+    ldr x0, [x9]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-104]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-168]
+    str x0, [sp, #-16]!
+    ldr x2, [sp], #16
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #3
+    bl _f_rt_x_pisz
+    ldur x0, [x29, #-112]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-120]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24588
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24589
+L24588:
+    bl _r_dodaj
+L24589:
+    stur x0, [x29, #-112]
+    b L24524
+L24525:
     mov x0, #0
     mov sp, x29
     ldp x29, x30, [sp], #16
@@ -378716,7 +384720,7 @@ _f_rt_ekran_czysc:
     stur x9, [x29, #-24]
     mov x0, #4
     bl _r_prawda
-    cbz x0, L24118
+    cbz x0, L24590
     mov x8, #0
     bl _f_rt_okno
     str x0, [sp, #-16]!
@@ -378730,14 +384734,14 @@ _f_rt_ekran_czysc:
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbnz x9, #0, L24120
+    tbnz x9, #0, L24592
     adrp x2, Ltekst1076@PAGE
     add x2, x2, Ltekst1076@PAGEOFF
     bl _f_rt_bity
-    b L24121
-L24120:
+    b L24593
+L24592:
     and x0, x0, x1
-L24121:
+L24593:
     str x0, [sp, #-16]!
     mov x0, #2
     bl _r_nowa_tablica
@@ -378760,9 +384764,9 @@ L24121:
     ldr x0, [sp], #16
     bl _r_indeks
     stur x0, [x29, #-48]
-    b L24119
-L24118:
-L24119:
+    b L24591
+L24590:
+L24591:
     movz x0, #1
     stur x0, [x29, #-56]
     ldur x0, [x29, #-40]
@@ -378779,32 +384783,32 @@ L24119:
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24122
+    tbz x9, #0, L24594
     sub x0, x0, x1
     add x0, x0, #1
-    b L24123
-L24122:
+    b L24595
+L24594:
     mov x2, #1
     bl _r_liczbowo
-L24123:
+L24595:
     stur x0, [x29, #-64]
     mov x0, #3
     stur x0, [x29, #-72]
-L24124:
+L24596:
     ldur x0, [x29, #-56]
     mov x1, x0
     ldur x0, [x29, #-64]
     mov x2, x0
     ldur x0, [x29, #-72]
     cmp x0, #1
-    b.gt L24127
+    b.gt L24599
     cmp x1, x2
-    b.lt L24126
-    b L24125L
-L24127:
+    b.lt L24598
+    b L24597L
+L24599:
     cmp x1, x2
-    b.gt L24126
-L24125L:
+    b.gt L24598
+L24597L:
     ldur x0, [x29, #-48]
     str x0, [sp, #-16]!
     ldur x0, [x29, #-40]
@@ -378819,15 +384823,15 @@ L24125L:
     ldr x0, [sp], #16
     ldr x2, [sp], #16
     bl _r_ustaw
-L24125:
+L24597:
     ldur x0, [x29, #-56]
     mov x1, x0
     ldur x0, [x29, #-72]
     add x0, x0, x1
     sub x0, x0, #1
     stur x0, [x29, #-56]
-    b L24124
-L24126:
+    b L24596
+L24598:
     mov x0, #0
     mov sp, x29
     ldp x29, x30, [sp], #16
@@ -378896,7 +384900,7 @@ _f_rt_bufor_ramki:
     stur x9, [x29, #-32]
     mov x0, #4
     bl _r_prawda
-    cbz x0, L24128
+    cbz x0, L24600
     mov x8, #0
     bl _f_rt_okno
     str x0, [sp, #-16]!
@@ -378942,31 +384946,31 @@ _f_rt_bufor_ramki:
     ldr x0, [sp], #16
     bl _r_indeks
     stur x0, [x29, #-64]
-    b L24129
-L24128:
-L24129:
+    b L24601
+L24600:
+L24601:
     ldur x0, [x29, #-56]
     str x0, [sp, #-16]!
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24135
+    tbz x9, #0, L24607
     cmp x0, x1
     cset x0, ge
     lsl x0, x0, #1
     add x0, x0, #2
-    b L24136
-L24135:
+    b L24608
+L24607:
     mov x2, #0
     bl _r_porownaj
     cmp x0, #0
     cset x0, ge
     lsl x0, x0, #1
     add x0, x0, #2
-L24136:
+L24608:
     bl _r_prawda
-    cbz x0, L24134
+    cbz x0, L24606
     ldur x0, [x29, #-56]
     str x0, [sp, #-16]!
     ldur x0, [x29, #-48]
@@ -378978,52 +384982,52 @@ L24136:
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24137
+    tbz x9, #0, L24609
     cmp x0, x1
     cset x0, lt
     lsl x0, x0, #1
     add x0, x0, #2
-    b L24138
-L24137:
+    b L24610
+L24609:
     mov x2, #0
     bl _r_porownaj
     cmp x0, #0
     cset x0, lt
     lsl x0, x0, #1
     add x0, x0, #2
-L24138:
+L24610:
     bl _r_prawda
-L24134:
+L24606:
     lsl x0, x0, #1
     add x0, x0, #2
     bl _r_prawda
-    cbz x0, L24133
+    cbz x0, L24605
     ldur x0, [x29, #-64]
     str x0, [sp, #-16]!
     movz x0, #1
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24139
+    tbz x9, #0, L24611
     cmp x0, x1
     cset x0, ge
     lsl x0, x0, #1
     add x0, x0, #2
-    b L24140
-L24139:
+    b L24612
+L24611:
     mov x2, #0
     bl _r_porownaj
     cmp x0, #0
     cset x0, ge
     lsl x0, x0, #1
     add x0, x0, #2
-L24140:
+L24612:
     bl _r_prawda
-L24133:
+L24605:
     lsl x0, x0, #1
     add x0, x0, #2
     bl _r_prawda
-    cbz x0, L24132
+    cbz x0, L24604
     ldur x0, [x29, #-64]
     str x0, [sp, #-16]!
     ldur x0, [x29, #-48]
@@ -379035,26 +385039,26 @@ L24133:
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24141
+    tbz x9, #0, L24613
     cmp x0, x1
     cset x0, lt
     lsl x0, x0, #1
     add x0, x0, #2
-    b L24142
-L24141:
+    b L24614
+L24613:
     mov x2, #0
     bl _r_porownaj
     cmp x0, #0
     cset x0, lt
     lsl x0, x0, #1
     add x0, x0, #2
-L24142:
+L24614:
     bl _r_prawda
-L24132:
+L24604:
     lsl x0, x0, #1
     add x0, x0, #2
     bl _r_prawda
-    cbz x0, L24130
+    cbz x0, L24602
     ldur x0, [x29, #-48]
     str x0, [sp, #-16]!
     movz x0, #5
@@ -379073,37 +385077,37 @@ L24132:
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24143
+    tbz x9, #0, L24615
     asr x9, x0, #1
     sub x10, x1, #1
     mul x0, x9, x10
     add x0, x0, #1
-    b L24144
-L24143:
+    b L24616
+L24615:
     mov x2, #2
     bl _r_liczbowo
-L24144:
+L24616:
     str x0, [sp, #-16]!
     ldur x0, [x29, #-56]
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24145
+    tbz x9, #0, L24617
     add x0, x0, x1
     sub x0, x0, #1
-    b L24146
-L24145:
+    b L24618
+L24617:
     bl _r_dodaj
-L24146:
+L24618:
     mov x1, x0
     ldr x0, [sp], #16
     bl _r_indeks
     mov sp, x29
     ldp x29, x30, [sp], #16
     ret
-    b L24131
-L24130:
-L24131:
+    b L24603
+L24602:
+L24603:
     movz x0, #1
     mov sp, x29
     ldp x29, x30, [sp], #16
@@ -379117,7 +385121,7 @@ L24131:
 _f_rt_zdarzenie:
     stp x29, x30, [sp, #-16]!
     mov x29, sp
-    sub sp, sp, #288
+    sub sp, sp, #368
     stur xzr, [x29, #-8]
     stur xzr, [x29, #-16]
     stur xzr, [x29, #-24]
@@ -379154,8 +385158,50 @@ _f_rt_zdarzenie:
     str xzr, [x16]
     sub x16, x29, #272
     str xzr, [x16]
+    sub x16, x29, #280
+    str xzr, [x16]
+    sub x16, x29, #288
+    str xzr, [x16]
+    sub x16, x29, #296
+    str xzr, [x16]
+    sub x16, x29, #304
+    str xzr, [x16]
+    sub x16, x29, #312
+    str xzr, [x16]
+    sub x16, x29, #320
+    str xzr, [x16]
+    sub x16, x29, #328
+    str xzr, [x16]
+    sub x16, x29, #336
+    str xzr, [x16]
+    sub x16, x29, #344
+    str xzr, [x16]
     stur x8, [x29, #-8]
     stur x9, [x29, #-16]
+    adrp x9, _g_rt_x@PAGE
+    add x9, x9, _g_rt_x@PAGEOFF
+    ldr x0, [x9]
+    str x0, [sp, #-16]!
+    mov x0, #0
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24621
+    cmp x0, x1
+    cset x0, eq
+    lsl x0, x0, #1
+    add x0, x0, #2
+    b L24622
+L24621:
+    mov x2, #1
+    bl _r_porownaj
+    cmp x0, #0
+    cset x0, eq
+    lsl x0, x0, #1
+    add x0, x0, #2
+L24622:
+    bl _r_prawda
+    cbz x0, L24619
     movz x0, #1
     str x0, [sp, #-16]!
     movz x0, #1
@@ -379177,6 +385223,624 @@ _f_rt_zdarzenie:
     mov sp, x29
     ldp x29, x30, [sp], #16
     ret
+    b L24620
+L24619:
+L24620:
+    mov x0, #4
+    bl _r_prawda
+    cbz x0, L24623
+    adrp x9, _g_rt_x@PAGE
+    add x9, x9, _g_rt_x@PAGEOFF
+    ldr x0, [x9]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    str x0, [sp, #-16]!
+    mov x8, #0
+    bl _f_rt_na_linuksie
+    bl _r_prawda
+    cbz x0, L24625
+    movz x0, #129
+    b L24626
+L24625:
+    movz x0, #257
+L24626:
+    str x0, [sp, #-16]!
+    mov x0, #2
+    bl _r_nowa_tablica
+    ldr x1, [sp], #16
+    str x1, [x0, #16]
+    ldr x1, [sp], #16
+    str x1, [x0, #8]
+    stur x0, [x29, #-24]
+    ldur x0, [x29, #-24]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    stur x0, [x29, #-32]
+    ldur x0, [x29, #-24]
+    str x0, [sp, #-16]!
+    movz x0, #3
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    stur x0, [x29, #-40]
+    b L24624
+L24623:
+L24624:
+L24627:
+    mov x0, #4
+    bl _r_prawda
+    cbz x0, L24628
+    movz x0, #65
+    str x0, [sp, #-16]!
+    ldr x0, [sp], #16
+    bl _r_R_NOWY_TEKST
+    stur x0, [x29, #-48]
+    ldur x0, [x29, #-32]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-48]
+    str x0, [sp, #-16]!
+    movz x0, #65
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-40]
+    str x0, [sp, #-16]!
+    ldr x3, [sp], #16
+    ldr x2, [sp], #16
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    tbnz x0, #0, L24629
+    cmp x0, #4
+    csel x0, xzr, x0, ls
+    cbz x0, L24630
+    add x0, x0, #8
+    b L24630
+L24629:
+    asr x0, x0, #1
+L24630:
+    tbnz x1, #0, L24631
+    cmp x1, #4
+    csel x1, xzr, x1, ls
+    cbz x1, L24632
+    add x1, x1, #8
+    b L24632
+L24631:
+    asr x1, x1, #1
+L24632:
+    tbnz x2, #0, L24633
+    cmp x2, #4
+    csel x2, xzr, x2, ls
+    cbz x2, L24634
+    add x2, x2, #8
+    b L24634
+L24633:
+    asr x2, x2, #1
+L24634:
+    tbnz x3, #0, L24635
+    cmp x3, #4
+    csel x3, xzr, x3, ls
+    cbz x3, L24636
+    add x3, x3, #8
+    b L24636
+L24635:
+    asr x3, x3, #1
+L24636:
+    bl _recv
+    sxtw x0, w0
+    lsl x0, x0, #1
+    orr x0, x0, #1
+    stur x0, [x29, #-56]
+    ldur x0, [x29, #-56]
+    str x0, [sp, #-16]!
+    movz x0, #3
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24639
+    cmp x0, x1
+    cset x0, lt
+    lsl x0, x0, #1
+    add x0, x0, #2
+    b L24640
+L24639:
+    mov x2, #0
+    bl _r_porownaj
+    cmp x0, #0
+    cset x0, lt
+    lsl x0, x0, #1
+    add x0, x0, #2
+L24640:
+    bl _r_prawda
+    cbz x0, L24637
+    movz x0, #1
+    str x0, [sp, #-16]!
+    movz x0, #1
+    str x0, [sp, #-16]!
+    movz x0, #1
+    str x0, [sp, #-16]!
+    movz x0, #1
+    str x0, [sp, #-16]!
+    mov x0, #4
+    bl _r_nowa_tablica
+    ldr x1, [sp], #16
+    str x1, [x0, #32]
+    ldr x1, [sp], #16
+    str x1, [x0, #24]
+    ldr x1, [sp], #16
+    str x1, [x0, #16]
+    ldr x1, [sp], #16
+    str x1, [x0, #8]
+    mov sp, x29
+    ldp x29, x30, [sp], #16
+    ret
+    b L24638
+L24637:
+L24638:
+    ldur x0, [x29, #-56]
+    str x0, [sp, #-16]!
+    movz x0, #65
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24643
+    cmp x0, x1
+    cset x0, lt
+    lsl x0, x0, #1
+    add x0, x0, #2
+    b L24644
+L24643:
+    mov x2, #0
+    bl _r_porownaj
+    cmp x0, #0
+    cset x0, lt
+    lsl x0, x0, #1
+    add x0, x0, #2
+L24644:
+    bl _r_prawda
+    cbz x0, L24641
+    ldur x0, [x29, #-48]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-56]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-32]
+    str x0, [sp, #-16]!
+    movz x0, #65
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-56]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24645
+    sub x0, x0, x1
+    add x0, x0, #1
+    b L24646
+L24645:
+    mov x2, #1
+    bl _r_liczbowo
+L24646:
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_czytaj
+    str x0, [sp, #-16]!
+    movz x0, #1
+    str x0, [sp, #-16]!
+    movz x0, #65
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-56]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24647
+    sub x0, x0, x1
+    add x0, x0, #1
+    b L24648
+L24647:
+    mov x2, #1
+    bl _r_liczbowo
+L24648:
+    str x0, [sp, #-16]!
+    ldr x4, [sp], #16
+    ldr x3, [sp], #16
+    ldr x2, [sp], #16
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _r_R_KOPIUJ
+    b L24642
+L24641:
+L24642:
+    mov x0, #4
+    bl _r_prawda
+    cbz x0, L24649
+    ldur x0, [x29, #-48]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _r_R_BAJT
+    str x0, [sp, #-16]!
+    movz x0, #255
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbnz x9, #0, L24651
+    adrp x2, Ltekst1076@PAGE
+    add x2, x2, Ltekst1076@PAGEOFF
+    bl _f_rt_bity
+    b L24652
+L24651:
+    and x0, x0, x1
+L24652:
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-48]
+    str x0, [sp, #-16]!
+    movz x0, #3
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _r_R_BAJT
+    str x0, [sp, #-16]!
+    mov x0, #2
+    bl _r_nowa_tablica
+    ldr x1, [sp], #16
+    str x1, [x0, #16]
+    ldr x1, [sp], #16
+    str x1, [x0, #8]
+    stur x0, [x29, #-64]
+    ldur x0, [x29, #-64]
+    str x0, [sp, #-16]!
+    movz x0, #1
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    stur x0, [x29, #-72]
+    ldur x0, [x29, #-64]
+    str x0, [sp, #-16]!
+    movz x0, #3
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    stur x0, [x29, #-80]
+    b L24650
+L24649:
+L24650:
+    ldur x0, [x29, #-72]
+    str x0, [sp, #-16]!
+    movz x0, #3
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24655
+    cmp x0, x1
+    cset x0, eq
+    lsl x0, x0, #1
+    add x0, x0, #2
+    b L24656
+L24655:
+    mov x2, #1
+    bl _r_porownaj
+    cmp x0, #0
+    cset x0, eq
+    lsl x0, x0, #1
+    add x0, x0, #2
+L24656:
+    bl _r_prawda
+    cbz x0, L24653
+    ldur x0, [x29, #-32]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-48]
+    str x0, [sp, #-16]!
+    movz x0, #9
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_slowo
+    str x0, [sp, #-16]!
+    movz x0, #9
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24657
+    asr x9, x0, #1
+    sub x10, x1, #1
+    mul x0, x9, x10
+    add x0, x0, #1
+    b L24658
+L24657:
+    mov x2, #2
+    bl _r_liczbowo
+L24658:
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    mov x8, #2
+    bl _f_rt_x_czytaj
+    b L24654
+L24653:
+    ldur x0, [x29, #-72]
+    str x0, [sp, #-16]!
+    movz x0, #5
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24662
+    cmp x0, x1
+    cset x0, eq
+    lsl x0, x0, #1
+    add x0, x0, #2
+    b L24663
+L24662:
+    mov x2, #1
+    bl _r_porownaj
+    cmp x0, #0
+    cset x0, eq
+    lsl x0, x0, #1
+    add x0, x0, #2
+L24663:
+    bl _r_prawda
+    cbnz x0, L24661
+    ldur x0, [x29, #-72]
+    str x0, [sp, #-16]!
+    movz x0, #7
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24664
+    cmp x0, x1
+    cset x0, eq
+    lsl x0, x0, #1
+    add x0, x0, #2
+    b L24665
+L24664:
+    mov x2, #1
+    bl _r_porownaj
+    cmp x0, #0
+    cset x0, eq
+    lsl x0, x0, #1
+    add x0, x0, #2
+L24665:
+    bl _r_prawda
+L24661:
+    lsl x0, x0, #1
+    add x0, x0, #2
+    bl _r_prawda
+    cbz x0, L24659
+    ldur x0, [x29, #-72]
+    str x0, [sp, #-16]!
+    movz x0, #3
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24666
+    sub x0, x0, x1
+    add x0, x0, #1
+    b L24667
+L24666:
+    mov x2, #1
+    bl _r_liczbowo
+L24667:
+    str x0, [sp, #-16]!
+    adrp x9, _g_rt_x@PAGE
+    add x9, x9, _g_rt_x@PAGEOFF
+    ldr x0, [x9]
+    str x0, [sp, #-16]!
+    movz x0, #7
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-80]
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    str x0, [sp, #-16]!
+    movz x0, #1
+    str x0, [sp, #-16]!
+    movz x0, #1
+    str x0, [sp, #-16]!
+    mov x0, #4
+    bl _r_nowa_tablica
+    ldr x1, [sp], #16
+    str x1, [x0, #32]
+    ldr x1, [sp], #16
+    str x1, [x0, #24]
+    ldr x1, [sp], #16
+    str x1, [x0, #16]
+    ldr x1, [sp], #16
+    str x1, [x0, #8]
+    mov sp, x29
+    ldp x29, x30, [sp], #16
+    ret
+    b L24660
+L24659:
+    ldur x0, [x29, #-72]
+    str x0, [sp, #-16]!
+    movz x0, #9
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24670
+    cmp x0, x1
+    cset x0, eq
+    lsl x0, x0, #1
+    add x0, x0, #2
+    b L24671
+L24670:
+    mov x2, #1
+    bl _r_porownaj
+    cmp x0, #0
+    cset x0, eq
+    lsl x0, x0, #1
+    add x0, x0, #2
+L24671:
+    bl _r_prawda
+    cbz x0, L24668
+    adrp x9, _g_rt_x@PAGE
+    add x9, x9, _g_rt_x@PAGEOFF
+    ldr x0, [x9]
+    str x0, [sp, #-16]!
+    movz x0, #9
+    mov x1, x0
+    ldr x0, [sp], #16
+    bl _r_indeks
+    stur x0, [x29, #-88]
+    movz x0, #7
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-80]
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-48]
+    str x0, [sp, #-16]!
+    movz x0, #49
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _r_R_BAJT
+    str x0, [sp, #-16]!
+    movz x0, #513
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-48]
+    str x0, [sp, #-16]!
+    movz x0, #51
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _r_R_BAJT
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24672
+    asr x9, x0, #1
+    sub x10, x1, #1
+    mul x0, x9, x10
+    add x0, x0, #1
+    b L24673
+L24672:
+    mov x2, #2
+    bl _r_liczbowo
+L24673:
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24674
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24675
+L24674:
+    bl _r_dodaj
+L24675:
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-88]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24676
+    cmp x1, #1
+    b.ne L24678
+    adrp x0, Ltekst1931@PAGE
+    add x0, x0, Ltekst1931@PAGEOFF
+    bl _r_blad_tu
+L24678:
+    asr x9, x0, #1
+    asr x10, x1, #1
+    sdiv x11, x9, x10
+    lsl x0, x11, #1
+    orr x0, x0, #1
+    b L24677
+L24676:
+    mov x2, #3
+    bl _r_liczbowo
+L24677:
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-48]
+    str x0, [sp, #-16]!
+    movz x0, #53
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _r_R_BAJT
+    str x0, [sp, #-16]!
+    movz x0, #513
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-48]
+    str x0, [sp, #-16]!
+    movz x0, #55
+    str x0, [sp, #-16]!
+    ldr x1, [sp], #16
+    ldr x0, [sp], #16
+    bl _r_R_BAJT
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24679
+    asr x9, x0, #1
+    sub x10, x1, #1
+    mul x0, x9, x10
+    add x0, x0, #1
+    b L24680
+L24679:
+    mov x2, #2
+    bl _r_liczbowo
+L24680:
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24681
+    add x0, x0, x1
+    sub x0, x0, #1
+    b L24682
+L24681:
+    bl _r_dodaj
+L24682:
+    str x0, [sp, #-16]!
+    ldur x0, [x29, #-88]
+    mov x1, x0
+    ldr x0, [sp], #16
+    and x9, x0, x1
+    tbz x9, #0, L24683
+    cmp x1, #1
+    b.ne L24685
+    adrp x0, Ltekst1931@PAGE
+    add x0, x0, Ltekst1931@PAGEOFF
+    bl _r_blad_tu
+L24685:
+    asr x9, x0, #1
+    asr x10, x1, #1
+    sdiv x11, x9, x10
+    lsl x0, x11, #1
+    orr x0, x0, #1
+    b L24684
+L24683:
+    mov x2, #3
+    bl _r_liczbowo
+L24684:
+    str x0, [sp, #-16]!
+    mov x0, #4
+    bl _r_nowa_tablica
+    ldr x1, [sp], #16
+    str x1, [x0, #32]
+    ldr x1, [sp], #16
+    str x1, [x0, #24]
+    ldr x1, [sp], #16
+    str x1, [x0, #16]
+    ldr x1, [sp], #16
+    str x1, [x0, #8]
+    mov sp, x29
+    ldp x29, x30, [sp], #16
+    ret
+    b L24669
+L24668:
+L24669:
+L24660:
+L24654:
+    b L24627
+L24628:
     mov x0, #0
     mov sp, x29
     ldp x29, x30, [sp], #16
@@ -379225,31 +385889,31 @@ _f_rt_na_linuksie:
     str xzr, [x16]
     stur x8, [x29, #-8]
     stur x9, [x29, #-16]
-    adrp x0, Ltekst8873@PAGE
-    add x0, x0, Ltekst8873@PAGEOFF
+    adrp x0, Ltekst8887@PAGE
+    add x0, x0, Ltekst8887@PAGEOFF
     str x0, [sp, #-16]!
     movz x0, #1
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
-    tbnz x0, #0, L24147
+    tbnz x0, #0, L24686
     cmp x0, #4
     csel x0, xzr, x0, ls
-    cbz x0, L24148
+    cbz x0, L24687
     add x0, x0, #8
-    b L24148
-L24147:
+    b L24687
+L24686:
     asr x0, x0, #1
-L24148:
-    tbnz x1, #0, L24149
+L24687:
+    tbnz x1, #0, L24688
     cmp x1, #4
     csel x1, xzr, x1, ls
-    cbz x1, L24150
+    cbz x1, L24689
     add x1, x1, #8
-    b L24150
-L24149:
+    b L24689
+L24688:
     asr x1, x1, #1
-L24150:
+L24689:
     bl _access
     sxtw x0, w0
     lsl x0, x0, #1
@@ -379259,20 +385923,20 @@ L24150:
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24151
+    tbz x9, #0, L24690
     cmp x0, x1
     cset x0, eq
     lsl x0, x0, #1
     add x0, x0, #2
-    b L24152
-L24151:
+    b L24691
+L24690:
     mov x2, #1
     bl _r_porownaj
     cmp x0, #0
     cset x0, eq
     lsl x0, x0, #1
     add x0, x0, #2
-L24152:
+L24691:
     mov sp, x29
     ldp x29, x30, [sp], #16
     ret
@@ -379363,21 +386027,21 @@ _f_rt_adres_ip:
     stur x0, [x29, #-96]
     mov x0, #3
     stur x0, [x29, #-104]
-L24153:
+L24692:
     ldur x0, [x29, #-48]
     mov x1, x0
     ldur x0, [x29, #-96]
     mov x2, x0
     ldur x0, [x29, #-104]
     cmp x0, #1
-    b.gt L24156
+    b.gt L24695
     cmp x1, x2
-    b.lt L24155
-    b L24154L
-L24156:
+    b.lt L24694
+    b L24693L
+L24695:
     cmp x1, x2
-    b.gt L24155
-L24154L:
+    b.gt L24694
+L24693L:
     ldur x0, [x29, #-40]
     str x0, [sp, #-16]!
     ldur x0, [x29, #-48]
@@ -379388,19 +386052,19 @@ L24154L:
     ldr x1, [sp], #16
     ldr x0, [sp], #16
     bl _r_R_USTAW_BAJT
-L24154:
+L24693:
     ldur x0, [x29, #-48]
     mov x1, x0
     ldur x0, [x29, #-104]
     add x0, x0, x1
     sub x0, x0, #1
     stur x0, [x29, #-48]
-    b L24153
-L24155:
+    b L24692
+L24694:
     mov x8, #0
     bl _f_rt_na_linuksie
     bl _r_prawda
-    cbz x0, L24157
+    cbz x0, L24696
     ldur x0, [x29, #-40]
     str x0, [sp, #-16]!
     movz x0, #1
@@ -379411,8 +386075,8 @@ L24155:
     ldr x1, [sp], #16
     ldr x0, [sp], #16
     bl _r_R_USTAW_BAJT
-    b L24158
-L24157:
+    b L24697
+L24696:
     ldur x0, [x29, #-40]
     str x0, [sp, #-16]!
     movz x0, #1
@@ -379433,7 +386097,7 @@ L24157:
     ldr x1, [sp], #16
     ldr x0, [sp], #16
     bl _r_R_USTAW_BAJT
-L24158:
+L24697:
     ldur x0, [x29, #-40]
     str x0, [sp, #-16]!
     movz x0, #5
@@ -379444,36 +386108,36 @@ L24158:
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24159
+    tbz x9, #0, L24698
     cmp x1, #1
-    b.ne L24161
+    b.ne L24700
     adrp x0, Ltekst1931@PAGE
     add x0, x0, Ltekst1931@PAGEOFF
     bl _r_blad_tu
-L24161:
+L24700:
     asr x9, x0, #1
     asr x10, x1, #1
     sdiv x11, x9, x10
     lsl x0, x11, #1
     orr x0, x0, #1
-    b L24160
-L24159:
+    b L24699
+L24698:
     mov x2, #3
     bl _r_liczbowo
-L24160:
+L24699:
     str x0, [sp, #-16]!
     movz x0, #511
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbnz x9, #0, L24162
+    tbnz x9, #0, L24701
     adrp x2, Ltekst1076@PAGE
     add x2, x2, Ltekst1076@PAGEOFF
     bl _f_rt_bity
-    b L24163
-L24162:
+    b L24702
+L24701:
     and x0, x0, x1
-L24163:
+L24702:
     str x0, [sp, #-16]!
     ldr x2, [sp], #16
     ldr x1, [sp], #16
@@ -379489,14 +386153,14 @@ L24163:
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbnz x9, #0, L24164
+    tbnz x9, #0, L24703
     adrp x2, Ltekst1076@PAGE
     add x2, x2, Ltekst1076@PAGEOFF
     bl _f_rt_bity
-    b L24165
-L24164:
+    b L24704
+L24703:
     and x0, x0, x1
-L24165:
+L24704:
     str x0, [sp, #-16]!
     ldr x2, [sp], #16
     ldr x1, [sp], #16
@@ -379508,25 +386172,25 @@ L24165:
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24168
+    tbz x9, #0, L24707
     cmp x0, x1
     cset x0, ne
     lsl x0, x0, #1
     add x0, x0, #2
-    b L24169
-L24168:
+    b L24708
+L24707:
     mov x2, #1
     bl _r_porownaj
     cmp x0, #0
     cset x0, ne
     lsl x0, x0, #1
     add x0, x0, #2
-L24169:
+L24708:
     bl _r_prawda
-    cbz x0, L24166
+    cbz x0, L24705
     mov x0, #4
     bl _r_prawda
-    cbz x0, L24170
+    cbz x0, L24709
     adrp x0, Ltekst0@PAGE
     add x0, x0, Ltekst0@PAGEOFF
     str x0, [sp, #-16]!
@@ -379534,13 +386198,13 @@ L24169:
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24172
+    tbz x9, #0, L24711
     add x0, x0, x1
     sub x0, x0, #1
-    b L24173
-L24172:
+    b L24712
+L24711:
     bl _r_dodaj
-L24173:
+L24712:
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     mov x8, #1
@@ -379580,21 +386244,21 @@ L24173:
     ldr x0, [sp], #16
     bl _r_indeks
     stur x0, [x29, #-80]
-    b L24171
-L24170:
-L24171:
+    b L24710
+L24709:
+L24710:
     ldur x0, [x29, #-64]
     bl _r_do_petli
     stur x0, [x29, #-112]
     mov x0, #1
     stur x0, [x29, #-120]
-L24174:
+L24713:
     ldur x0, [x29, #-112]
     bl _r_dlugosc
     mov x1, x0
     ldur x0, [x29, #-120]
     cmp x0, x1
-    b.ge L24176
+    b.ge L24715
     mov x1, x0
     ldur x0, [x29, #-112]
     bl _r_indeks
@@ -379605,22 +386269,22 @@ L24174:
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24179
+    tbz x9, #0, L24718
     cmp x0, x1
     cset x0, eq
     lsl x0, x0, #1
     add x0, x0, #2
-    b L24180
-L24179:
+    b L24719
+L24718:
     mov x2, #1
     bl _r_porownaj
     cmp x0, #0
     cset x0, eq
     lsl x0, x0, #1
     add x0, x0, #2
-L24180:
+L24719:
     bl _r_prawda
-    cbz x0, L24177
+    cbz x0, L24716
     ldur x0, [x29, #-40]
     str x0, [sp, #-16]!
     ldur x0, [x29, #-80]
@@ -379637,177 +386301,177 @@ L24180:
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24181
+    tbz x9, #0, L24720
     add x0, x0, x1
     sub x0, x0, #1
-    b L24182
-L24181:
+    b L24721
+L24720:
     bl _r_dodaj
-L24182:
+L24721:
     stur x0, [x29, #-80]
     movz x0, #1
     stur x0, [x29, #-72]
-    b L24178
-L24177:
+    b L24717
+L24716:
     ldur x0, [x29, #-88]
     str x0, [sp, #-16]!
     movz x0, #97
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24186
+    tbz x9, #0, L24725
     cmp x0, x1
     cset x0, ge
     lsl x0, x0, #1
     add x0, x0, #2
-    b L24187
-L24186:
+    b L24726
+L24725:
     mov x2, #0
     bl _r_porownaj
     cmp x0, #0
     cset x0, ge
     lsl x0, x0, #1
     add x0, x0, #2
-L24187:
+L24726:
     bl _r_prawda
-    cbz x0, L24185
+    cbz x0, L24724
     ldur x0, [x29, #-88]
     str x0, [sp, #-16]!
     movz x0, #117
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24188
+    tbz x9, #0, L24727
     cmp x0, x1
     cset x0, lt
     lsl x0, x0, #1
     add x0, x0, #2
-    b L24189
-L24188:
+    b L24728
+L24727:
     mov x2, #0
     bl _r_porownaj
     cmp x0, #0
     cset x0, lt
     lsl x0, x0, #1
     add x0, x0, #2
-L24189:
+L24728:
     bl _r_prawda
-L24185:
+L24724:
     lsl x0, x0, #1
     add x0, x0, #2
     bl _r_prawda
-    cbz x0, L24183
+    cbz x0, L24722
     ldur x0, [x29, #-72]
     str x0, [sp, #-16]!
     movz x0, #21
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24190
+    tbz x9, #0, L24729
     asr x9, x0, #1
     sub x10, x1, #1
     mul x0, x9, x10
     add x0, x0, #1
-    b L24191
-L24190:
+    b L24730
+L24729:
     mov x2, #2
     bl _r_liczbowo
-L24191:
+L24730:
     str x0, [sp, #-16]!
     ldur x0, [x29, #-88]
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24192
+    tbz x9, #0, L24731
     add x0, x0, x1
     sub x0, x0, #1
-    b L24193
-L24192:
+    b L24732
+L24731:
     bl _r_dodaj
-L24193:
+L24732:
     str x0, [sp, #-16]!
     movz x0, #97
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24194
+    tbz x9, #0, L24733
     sub x0, x0, x1
     add x0, x0, #1
-    b L24195
-L24194:
+    b L24734
+L24733:
     mov x2, #1
     bl _r_liczbowo
-L24195:
+L24734:
     stur x0, [x29, #-72]
-    b L24184
-L24183:
-    adrp x0, Ltekst8874@PAGE
-    add x0, x0, Ltekst8874@PAGEOFF
+    b L24723
+L24722:
+    adrp x0, Ltekst8888@PAGE
+    add x0, x0, Ltekst8888@PAGEOFF
     str x0, [sp, #-16]!
     ldur x0, [x29, #-8]
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24196
+    tbz x9, #0, L24735
     add x0, x0, x1
     sub x0, x0, #1
-    b L24197
-L24196:
+    b L24736
+L24735:
     bl _r_dodaj
-L24197:
+L24736:
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     bl _r_blad_tu
-L24184:
-L24178:
-L24175:
+L24723:
+L24717:
+L24714:
     ldur x0, [x29, #-120]
     add x0, x0, #2
     stur x0, [x29, #-120]
-    b L24174
-L24176:
+    b L24713
+L24715:
     ldur x0, [x29, #-80]
     str x0, [sp, #-16]!
     movz x0, #15
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24200
+    tbz x9, #0, L24739
     cmp x0, x1
     cset x0, ne
     lsl x0, x0, #1
     add x0, x0, #2
-    b L24201
-L24200:
+    b L24740
+L24739:
     mov x2, #1
     bl _r_porownaj
     cmp x0, #0
     cset x0, ne
     lsl x0, x0, #1
     add x0, x0, #2
-L24201:
+L24740:
     bl _r_prawda
-    cbz x0, L24198
-    adrp x0, Ltekst8874@PAGE
-    add x0, x0, Ltekst8874@PAGEOFF
+    cbz x0, L24737
+    adrp x0, Ltekst8888@PAGE
+    add x0, x0, Ltekst8888@PAGEOFF
     str x0, [sp, #-16]!
     ldur x0, [x29, #-8]
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24202
+    tbz x9, #0, L24741
     add x0, x0, x1
     sub x0, x0, #1
-    b L24203
-L24202:
+    b L24742
+L24741:
     bl _r_dodaj
-L24203:
+L24742:
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     bl _r_blad_tu
-    b L24199
-L24198:
-L24199:
+    b L24738
+L24737:
+L24738:
     ldur x0, [x29, #-40]
     str x0, [sp, #-16]!
     movz x0, #15
@@ -379818,9 +386482,9 @@ L24199:
     ldr x1, [sp], #16
     ldr x0, [sp], #16
     bl _r_R_USTAW_BAJT
-    b L24167
-L24166:
-L24167:
+    b L24706
+L24705:
+L24706:
     ldur x0, [x29, #-40]
     mov sp, x29
     ldp x29, x30, [sp], #16
@@ -379888,7 +386552,7 @@ _f_rt_gniazdko_otworz:
     stur x9, [x29, #-24]
     mov x0, #4
     bl _r_prawda
-    cbz x0, L24204
+    cbz x0, L24743
     ldur x0, [x29, #-8]
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
@@ -379919,9 +386583,9 @@ _f_rt_gniazdko_otworz:
     ldr x0, [sp], #16
     bl _r_indeks
     stur x0, [x29, #-48]
-    b L24205
-L24204:
-L24205:
+    b L24744
+L24743:
+L24744:
     movz x0, #5
     str x0, [sp, #-16]!
     movz x0, #5
@@ -379931,33 +386595,33 @@ L24205:
     ldr x2, [sp], #16
     ldr x1, [sp], #16
     ldr x0, [sp], #16
-    tbnz x0, #0, L24206
+    tbnz x0, #0, L24745
     cmp x0, #4
     csel x0, xzr, x0, ls
-    cbz x0, L24207
+    cbz x0, L24746
     add x0, x0, #8
-    b L24207
-L24206:
+    b L24746
+L24745:
     asr x0, x0, #1
-L24207:
-    tbnz x1, #0, L24208
+L24746:
+    tbnz x1, #0, L24747
     cmp x1, #4
     csel x1, xzr, x1, ls
-    cbz x1, L24209
+    cbz x1, L24748
     add x1, x1, #8
-    b L24209
-L24208:
+    b L24748
+L24747:
     asr x1, x1, #1
-L24209:
-    tbnz x2, #0, L24210
+L24748:
+    tbnz x2, #0, L24749
     cmp x2, #4
     csel x2, xzr, x2, ls
-    cbz x2, L24211
+    cbz x2, L24750
     add x2, x2, #8
-    b L24211
-L24210:
+    b L24750
+L24749:
     asr x2, x2, #1
-L24211:
+L24750:
     bl _socket
     sxtw x0, w0
     lsl x0, x0, #1
@@ -379969,30 +386633,30 @@ L24211:
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24214
+    tbz x9, #0, L24753
     cmp x0, x1
     cset x0, lt
     lsl x0, x0, #1
     add x0, x0, #2
-    b L24215
-L24214:
+    b L24754
+L24753:
     mov x2, #0
     bl _r_porownaj
     cmp x0, #0
     cset x0, lt
     lsl x0, x0, #1
     add x0, x0, #2
-L24215:
+L24754:
     bl _r_prawda
-    cbz x0, L24212
-    adrp x0, Ltekst8875@PAGE
-    add x0, x0, Ltekst8875@PAGEOFF
+    cbz x0, L24751
+    adrp x0, Ltekst8889@PAGE
+    add x0, x0, Ltekst8889@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     bl _r_blad_tu
-    b L24213
-L24212:
-L24213:
+    b L24752
+L24751:
+L24752:
     movz x0, #9
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
@@ -380012,22 +386676,22 @@ L24213:
     str x0, [sp, #-16]!
     ldur x0, [x29, #-48]
     bl _r_prawda
-    cbz x0, L24216
+    cbz x0, L24755
     movz x0, #3
-    b L24217
-L24216:
+    b L24756
+L24755:
     movz x0, #65535
     movk x0, #1, lsl #16
-L24217:
+L24756:
     str x0, [sp, #-16]!
     ldur x0, [x29, #-48]
     bl _r_prawda
-    cbz x0, L24218
+    cbz x0, L24757
     movz x0, #5
-    b L24219
-L24218:
+    b L24758
+L24757:
     movz x0, #9
-L24219:
+L24758:
     str x0, [sp, #-16]!
     ldur x0, [x29, #-64]
     str x0, [sp, #-16]!
@@ -380038,51 +386702,51 @@ L24219:
     ldr x2, [sp], #16
     ldr x1, [sp], #16
     ldr x0, [sp], #16
-    tbnz x0, #0, L24220
+    tbnz x0, #0, L24759
     cmp x0, #4
     csel x0, xzr, x0, ls
-    cbz x0, L24221
+    cbz x0, L24760
     add x0, x0, #8
-    b L24221
-L24220:
+    b L24760
+L24759:
     asr x0, x0, #1
-L24221:
-    tbnz x1, #0, L24222
+L24760:
+    tbnz x1, #0, L24761
     cmp x1, #4
     csel x1, xzr, x1, ls
-    cbz x1, L24223
+    cbz x1, L24762
     add x1, x1, #8
-    b L24223
-L24222:
+    b L24762
+L24761:
     asr x1, x1, #1
-L24223:
-    tbnz x2, #0, L24224
+L24762:
+    tbnz x2, #0, L24763
     cmp x2, #4
     csel x2, xzr, x2, ls
-    cbz x2, L24225
+    cbz x2, L24764
     add x2, x2, #8
-    b L24225
-L24224:
+    b L24764
+L24763:
     asr x2, x2, #1
-L24225:
-    tbnz x3, #0, L24226
+L24764:
+    tbnz x3, #0, L24765
     cmp x3, #4
     csel x3, xzr, x3, ls
-    cbz x3, L24227
+    cbz x3, L24766
     add x3, x3, #8
-    b L24227
-L24226:
+    b L24766
+L24765:
     asr x3, x3, #1
-L24227:
-    tbnz x4, #0, L24228
+L24766:
+    tbnz x4, #0, L24767
     cmp x4, #4
     csel x4, xzr, x4, ls
-    cbz x4, L24229
+    cbz x4, L24768
     add x4, x4, #8
-    b L24229
-L24228:
+    b L24768
+L24767:
     asr x4, x4, #1
-L24229:
+L24768:
     bl _setsockopt
     sxtw x0, w0
     lsl x0, x0, #1
@@ -380103,33 +386767,33 @@ L24229:
     ldr x2, [sp], #16
     ldr x1, [sp], #16
     ldr x0, [sp], #16
-    tbnz x0, #0, L24232
+    tbnz x0, #0, L24771
     cmp x0, #4
     csel x0, xzr, x0, ls
-    cbz x0, L24233
+    cbz x0, L24772
     add x0, x0, #8
-    b L24233
-L24232:
+    b L24772
+L24771:
     asr x0, x0, #1
-L24233:
-    tbnz x1, #0, L24234
+L24772:
+    tbnz x1, #0, L24773
     cmp x1, #4
     csel x1, xzr, x1, ls
-    cbz x1, L24235
+    cbz x1, L24774
     add x1, x1, #8
-    b L24235
-L24234:
+    b L24774
+L24773:
     asr x1, x1, #1
-L24235:
-    tbnz x2, #0, L24236
+L24774:
+    tbnz x2, #0, L24775
     cmp x2, #4
     csel x2, xzr, x2, ls
-    cbz x2, L24237
+    cbz x2, L24776
     add x2, x2, #8
-    b L24237
-L24236:
+    b L24776
+L24775:
     asr x2, x2, #1
-L24237:
+L24776:
     bl _bind
     sxtw x0, w0
     lsl x0, x0, #1
@@ -380139,60 +386803,60 @@ L24237:
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24238
+    tbz x9, #0, L24777
     cmp x0, x1
     cset x0, ne
     lsl x0, x0, #1
     add x0, x0, #2
-    b L24239
-L24238:
+    b L24778
+L24777:
     mov x2, #1
     bl _r_porownaj
     cmp x0, #0
     cset x0, ne
     lsl x0, x0, #1
     add x0, x0, #2
-L24239:
+L24778:
     bl _r_prawda
-    cbz x0, L24230
+    cbz x0, L24769
     ldur x0, [x29, #-56]
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
-    tbnz x0, #0, L24240
+    tbnz x0, #0, L24779
     cmp x0, #4
     csel x0, xzr, x0, ls
-    cbz x0, L24241
+    cbz x0, L24780
     add x0, x0, #8
-    b L24241
-L24240:
+    b L24780
+L24779:
     asr x0, x0, #1
-L24241:
+L24780:
     bl _close
     sxtw x0, w0
     lsl x0, x0, #1
     orr x0, x0, #1
-    adrp x0, Ltekst8876@PAGE
-    add x0, x0, Ltekst8876@PAGEOFF
+    adrp x0, Ltekst8890@PAGE
+    add x0, x0, Ltekst8890@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     bl _r_blad_tu
-    b L24231
-L24230:
-L24231:
-    adrp x0, Ltekst8877@PAGE
-    add x0, x0, Ltekst8877@PAGEOFF
+    b L24770
+L24769:
+L24770:
+    adrp x0, Ltekst8891@PAGE
+    add x0, x0, Ltekst8891@PAGEOFF
     str x0, [sp, #-16]!
     ldur x0, [x29, #-40]
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24242
+    tbz x9, #0, L24781
     add x0, x0, x1
     sub x0, x0, #1
-    b L24243
-L24242:
+    b L24782
+L24781:
     bl _r_dodaj
-L24243:
+L24782:
     bl _r_wypisz
     bl _r_nowa_linia
     ldur x0, [x29, #-56]
@@ -380282,22 +386946,22 @@ _f_rt_gniazdko_wyslij:
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24246
+    tbz x9, #0, L24785
     cmp x0, x1
     cset x0, eq
     lsl x0, x0, #1
     add x0, x0, #2
-    b L24247
-L24246:
+    b L24786
+L24785:
     mov x2, #1
     bl _r_porownaj
     cmp x0, #0
     cset x0, eq
     lsl x0, x0, #1
     add x0, x0, #2
-L24247:
+L24786:
     bl _r_prawda
-    cbz x0, L24244
+    cbz x0, L24783
     mov x8, #0
     bl _f_rt_buf
     stur x0, [x29, #-64]
@@ -380306,13 +386970,13 @@ L24247:
     stur x0, [x29, #-88]
     mov x0, #1
     stur x0, [x29, #-96]
-L24248:
+L24787:
     ldur x0, [x29, #-88]
     bl _r_dlugosc
     mov x1, x0
     ldur x0, [x29, #-96]
     cmp x0, x1
-    b.ge L24250
+    b.ge L24789
     mov x1, x0
     ldur x0, [x29, #-88]
     bl _r_indeks
@@ -380329,25 +386993,25 @@ L24248:
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbnz x9, #0, L24251
+    tbnz x9, #0, L24790
     adrp x2, Ltekst1076@PAGE
     add x2, x2, Ltekst1076@PAGEOFF
     bl _f_rt_bity
-    b L24252
-L24251:
+    b L24791
+L24790:
     and x0, x0, x1
-L24252:
+L24791:
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
     mov x8, #2
     bl _f_rt_buf_dodaj
-L24249:
+L24788:
     ldur x0, [x29, #-96]
     add x0, x0, #2
     stur x0, [x29, #-96]
-    b L24248
-L24250:
+    b L24787
+L24789:
     ldur x0, [x29, #-64]
     str x0, [sp, #-16]!
     movz x0, #1
@@ -380367,8 +387031,8 @@ L24250:
     mov x8, #2
     bl _f_rt_bajty_tekst
     stur x0, [x29, #-56]
-    b L24245
-L24244:
+    b L24784
+L24783:
     ldur x0, [x29, #-32]
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
@@ -380378,31 +387042,31 @@ L24244:
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24255
+    tbz x9, #0, L24794
     cmp x0, x1
     cset x0, ne
     lsl x0, x0, #1
     add x0, x0, #2
-    b L24256
-L24255:
+    b L24795
+L24794:
     mov x2, #1
     bl _r_porownaj
     cmp x0, #0
     cset x0, ne
     lsl x0, x0, #1
     add x0, x0, #2
-L24256:
+L24795:
     bl _r_prawda
-    cbz x0, L24253
-    adrp x0, Ltekst8878@PAGE
-    add x0, x0, Ltekst8878@PAGEOFF
+    cbz x0, L24792
+    adrp x0, Ltekst8892@PAGE
+    add x0, x0, Ltekst8892@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     bl _r_blad_tu
-    b L24254
-L24253:
-L24254:
-L24245:
+    b L24793
+L24792:
+L24793:
+L24784:
     ldur x0, [x29, #-8]
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
@@ -380425,13 +387089,13 @@ L24245:
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24257
+    tbz x9, #0, L24796
     add x0, x0, x1
     sub x0, x0, #1
-    b L24258
-L24257:
+    b L24797
+L24796:
     bl _r_dodaj
-L24258:
+L24797:
     str x0, [sp, #-16]!
     ldur x0, [x29, #-24]
     str x0, [sp, #-16]!
@@ -380452,60 +387116,60 @@ L24258:
     ldr x2, [sp], #16
     ldr x1, [sp], #16
     ldr x0, [sp], #16
-    tbnz x0, #0, L24259
+    tbnz x0, #0, L24798
     cmp x0, #4
     csel x0, xzr, x0, ls
-    cbz x0, L24260
+    cbz x0, L24799
     add x0, x0, #8
-    b L24260
-L24259:
+    b L24799
+L24798:
     asr x0, x0, #1
-L24260:
-    tbnz x1, #0, L24261
+L24799:
+    tbnz x1, #0, L24800
     cmp x1, #4
     csel x1, xzr, x1, ls
-    cbz x1, L24262
+    cbz x1, L24801
     add x1, x1, #8
-    b L24262
-L24261:
+    b L24801
+L24800:
     asr x1, x1, #1
-L24262:
-    tbnz x2, #0, L24263
+L24801:
+    tbnz x2, #0, L24802
     cmp x2, #4
     csel x2, xzr, x2, ls
-    cbz x2, L24264
+    cbz x2, L24803
     add x2, x2, #8
-    b L24264
-L24263:
+    b L24803
+L24802:
     asr x2, x2, #1
-L24264:
-    tbnz x3, #0, L24265
+L24803:
+    tbnz x3, #0, L24804
     cmp x3, #4
     csel x3, xzr, x3, ls
-    cbz x3, L24266
+    cbz x3, L24805
     add x3, x3, #8
-    b L24266
-L24265:
+    b L24805
+L24804:
     asr x3, x3, #1
-L24266:
-    tbnz x4, #0, L24267
+L24805:
+    tbnz x4, #0, L24806
     cmp x4, #4
     csel x4, xzr, x4, ls
-    cbz x4, L24268
+    cbz x4, L24807
     add x4, x4, #8
-    b L24268
-L24267:
+    b L24807
+L24806:
     asr x4, x4, #1
-L24268:
-    tbnz x5, #0, L24269
+L24807:
+    tbnz x5, #0, L24808
     cmp x5, #4
     csel x5, xzr, x5, ls
-    cbz x5, L24270
+    cbz x5, L24809
     add x5, x5, #8
-    b L24270
-L24269:
+    b L24809
+L24808:
     asr x5, x5, #1
-L24270:
+L24809:
     bl _sendto
     lsl x0, x0, #1
     orr x0, x0, #1
@@ -380516,30 +387180,30 @@ L24270:
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24273
+    tbz x9, #0, L24812
     cmp x0, x1
     cset x0, lt
     lsl x0, x0, #1
     add x0, x0, #2
-    b L24274
-L24273:
+    b L24813
+L24812:
     mov x2, #0
     bl _r_porownaj
     cmp x0, #0
     cset x0, lt
     lsl x0, x0, #1
     add x0, x0, #2
-L24274:
+L24813:
     bl _r_prawda
-    cbz x0, L24271
-    adrp x0, Ltekst8879@PAGE
-    add x0, x0, Ltekst8879@PAGEOFF
+    cbz x0, L24810
+    adrp x0, Ltekst8893@PAGE
+    add x0, x0, Ltekst8893@PAGEOFF
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
     bl _r_blad_tu
-    b L24272
-L24271:
-L24272:
+    b L24811
+L24810:
+L24811:
     ldur x0, [x29, #-80]
     mov sp, x29
     ldp x29, x30, [sp], #16
@@ -380614,7 +387278,7 @@ _f_rt_gniazdko_odbierz:
     stur x9, [x29, #-32]
     mov x0, #4
     bl _r_prawda
-    cbz x0, L24275
+    cbz x0, L24814
     ldur x0, [x29, #-16]
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
@@ -380672,9 +387336,9 @@ _f_rt_gniazdko_odbierz:
     ldr x0, [sp], #16
     bl _r_indeks
     stur x0, [x29, #-72]
-    b L24276
-L24275:
-L24276:
+    b L24815
+L24814:
+L24815:
     ldur x0, [x29, #-48]
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
@@ -380703,12 +387367,12 @@ L24276:
     mov x8, #0
     bl _f_rt_na_linuksie
     bl _r_prawda
-    cbz x0, L24277
+    cbz x0, L24816
     movz x0, #129
-    b L24278
-L24277:
+    b L24817
+L24816:
     movz x0, #257
-L24278:
+L24817:
     str x0, [sp, #-16]!
     ldur x0, [x29, #-64]
     str x0, [sp, #-16]!
@@ -380720,60 +387384,60 @@ L24278:
     ldr x2, [sp], #16
     ldr x1, [sp], #16
     ldr x0, [sp], #16
-    tbnz x0, #0, L24279
+    tbnz x0, #0, L24818
     cmp x0, #4
     csel x0, xzr, x0, ls
-    cbz x0, L24280
+    cbz x0, L24819
     add x0, x0, #8
-    b L24280
-L24279:
+    b L24819
+L24818:
     asr x0, x0, #1
-L24280:
-    tbnz x1, #0, L24281
+L24819:
+    tbnz x1, #0, L24820
     cmp x1, #4
     csel x1, xzr, x1, ls
-    cbz x1, L24282
+    cbz x1, L24821
     add x1, x1, #8
-    b L24282
-L24281:
+    b L24821
+L24820:
     asr x1, x1, #1
-L24282:
-    tbnz x2, #0, L24283
+L24821:
+    tbnz x2, #0, L24822
     cmp x2, #4
     csel x2, xzr, x2, ls
-    cbz x2, L24284
+    cbz x2, L24823
     add x2, x2, #8
-    b L24284
-L24283:
+    b L24823
+L24822:
     asr x2, x2, #1
-L24284:
-    tbnz x3, #0, L24285
+L24823:
+    tbnz x3, #0, L24824
     cmp x3, #4
     csel x3, xzr, x3, ls
-    cbz x3, L24286
+    cbz x3, L24825
     add x3, x3, #8
-    b L24286
-L24285:
+    b L24825
+L24824:
     asr x3, x3, #1
-L24286:
-    tbnz x4, #0, L24287
+L24825:
+    tbnz x4, #0, L24826
     cmp x4, #4
     csel x4, xzr, x4, ls
-    cbz x4, L24288
+    cbz x4, L24827
     add x4, x4, #8
-    b L24288
-L24287:
+    b L24827
+L24826:
     asr x4, x4, #1
-L24288:
-    tbnz x5, #0, L24289
+L24827:
+    tbnz x5, #0, L24828
     cmp x5, #4
     csel x5, xzr, x5, ls
-    cbz x5, L24290
+    cbz x5, L24829
     add x5, x5, #8
-    b L24290
-L24289:
+    b L24829
+L24828:
     asr x5, x5, #1
-L24290:
+L24829:
     bl _recvfrom
     lsl x0, x0, #1
     orr x0, x0, #1
@@ -380784,29 +387448,29 @@ L24290:
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24293
+    tbz x9, #0, L24832
     cmp x0, x1
     cset x0, lt
     lsl x0, x0, #1
     add x0, x0, #2
-    b L24294
-L24293:
+    b L24833
+L24832:
     mov x2, #0
     bl _r_porownaj
     cmp x0, #0
     cset x0, lt
     lsl x0, x0, #1
     add x0, x0, #2
-L24294:
+L24833:
     bl _r_prawda
-    cbz x0, L24291
+    cbz x0, L24830
     movz x0, #1
     mov sp, x29
     ldp x29, x30, [sp], #16
     ret
-    b L24292
-L24291:
-L24292:
+    b L24831
+L24830:
+L24831:
     adrp x0, Ltekst0@PAGE
     add x0, x0, Ltekst0@PAGEOFF
     str x0, [sp, #-16]!
@@ -380820,26 +387484,26 @@ L24292:
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24295
+    tbz x9, #0, L24834
     add x0, x0, x1
     sub x0, x0, #1
-    b L24296
-L24295:
+    b L24835
+L24834:
     bl _r_dodaj
-L24296:
+L24835:
     str x0, [sp, #-16]!
     adrp x0, Ltekst48@PAGE
     add x0, x0, Ltekst48@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24297
+    tbz x9, #0, L24836
     add x0, x0, x1
     sub x0, x0, #1
-    b L24298
-L24297:
+    b L24837
+L24836:
     bl _r_dodaj
-L24298:
+L24837:
     str x0, [sp, #-16]!
     ldur x0, [x29, #-64]
     str x0, [sp, #-16]!
@@ -380851,26 +387515,26 @@ L24298:
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24299
+    tbz x9, #0, L24838
     add x0, x0, x1
     sub x0, x0, #1
-    b L24300
-L24299:
+    b L24839
+L24838:
     bl _r_dodaj
-L24300:
+L24839:
     str x0, [sp, #-16]!
     adrp x0, Ltekst48@PAGE
     add x0, x0, Ltekst48@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24301
+    tbz x9, #0, L24840
     add x0, x0, x1
     sub x0, x0, #1
-    b L24302
-L24301:
+    b L24841
+L24840:
     bl _r_dodaj
-L24302:
+L24841:
     str x0, [sp, #-16]!
     ldur x0, [x29, #-64]
     str x0, [sp, #-16]!
@@ -380882,26 +387546,26 @@ L24302:
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24303
+    tbz x9, #0, L24842
     add x0, x0, x1
     sub x0, x0, #1
-    b L24304
-L24303:
+    b L24843
+L24842:
     bl _r_dodaj
-L24304:
+L24843:
     str x0, [sp, #-16]!
     adrp x0, Ltekst48@PAGE
     add x0, x0, Ltekst48@PAGEOFF
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24305
+    tbz x9, #0, L24844
     add x0, x0, x1
     sub x0, x0, #1
-    b L24306
-L24305:
+    b L24845
+L24844:
     bl _r_dodaj
-L24306:
+L24845:
     str x0, [sp, #-16]!
     ldur x0, [x29, #-64]
     str x0, [sp, #-16]!
@@ -380913,13 +387577,13 @@ L24306:
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24307
+    tbz x9, #0, L24846
     add x0, x0, x1
     sub x0, x0, #1
-    b L24308
-L24307:
+    b L24847
+L24846:
     bl _r_dodaj
-L24308:
+L24847:
     stur x0, [x29, #-88]
     ldur x0, [x29, #-56]
     str x0, [sp, #-16]!
@@ -380948,16 +387612,16 @@ L24308:
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24309
+    tbz x9, #0, L24848
     asr x9, x0, #1
     sub x10, x1, #1
     mul x0, x9, x10
     add x0, x0, #1
-    b L24310
-L24309:
+    b L24849
+L24848:
     mov x2, #2
     bl _r_liczbowo
-L24310:
+L24849:
     str x0, [sp, #-16]!
     ldur x0, [x29, #-64]
     str x0, [sp, #-16]!
@@ -380969,13 +387633,13 @@ L24310:
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24311
+    tbz x9, #0, L24850
     add x0, x0, x1
     sub x0, x0, #1
-    b L24312
-L24311:
+    b L24851
+L24850:
     bl _r_dodaj
-L24312:
+L24851:
     str x0, [sp, #-16]!
     mov x0, #3
     bl _r_nowa_tablica
@@ -381046,21 +387710,21 @@ _f_rt_gniazdko_zamknij:
     bl _f_rt_calkowita
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
-    tbnz x0, #0, L24313
+    tbnz x0, #0, L24852
     cmp x0, #4
     csel x0, xzr, x0, ls
-    cbz x0, L24314
+    cbz x0, L24853
     add x0, x0, #8
-    b L24314
-L24313:
+    b L24853
+L24852:
     asr x0, x0, #1
-L24314:
+L24853:
     bl _close
     sxtw x0, w0
     lsl x0, x0, #1
     orr x0, x0, #1
-    adrp x0, Ltekst8880@PAGE
-    add x0, x0, Ltekst8880@PAGEOFF
+    adrp x0, Ltekst8894@PAGE
+    add x0, x0, Ltekst8894@PAGEOFF
     bl _r_wypisz
     bl _r_nowa_linia
     mov x0, #0
@@ -381123,22 +387787,22 @@ _f_rt_znak_wejscia:
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24317
+    tbz x9, #0, L24856
     cmp x0, x1
     cset x0, eq
     lsl x0, x0, #1
     add x0, x0, #2
-    b L24318
-L24317:
+    b L24857
+L24856:
     mov x2, #1
     bl _r_porownaj
     cmp x0, #0
     cset x0, eq
     lsl x0, x0, #1
     add x0, x0, #2
-L24318:
+L24857:
     bl _r_prawda
-    cbz x0, L24315
+    cbz x0, L24854
     bl _getchar
     sxtw x0, w0
     lsl x0, x0, #1
@@ -381146,23 +387810,23 @@ L24318:
     mov sp, x29
     ldp x29, x30, [sp], #16
     ret
-    b L24316
-L24315:
-L24316:
+    b L24855
+L24854:
+L24855:
     adrp x9, _g_rt_wejscie@PAGE
     add x9, x9, _g_rt_wejscie@PAGEOFF
     ldr x0, [x9]
     str x0, [sp, #-16]!
     ldr x0, [sp], #16
-    tbnz x0, #0, L24319
+    tbnz x0, #0, L24858
     cmp x0, #4
     csel x0, xzr, x0, ls
-    cbz x0, L24320
+    cbz x0, L24859
     add x0, x0, #8
-    b L24320
-L24319:
+    b L24859
+L24858:
     asr x0, x0, #1
-L24320:
+L24859:
     bl _fgetc
     sxtw x0, w0
     lsl x0, x0, #1
@@ -381228,48 +387892,48 @@ _f_rt_wejscie_z_pliku:
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24324
+    tbz x9, #0, L24863
     cmp x0, x1
     cset x0, eq
     lsl x0, x0, #1
     add x0, x0, #2
-    b L24325
-L24324:
+    b L24864
+L24863:
     mov x2, #1
     bl _r_porownaj
     cmp x0, #0
     cset x0, eq
     lsl x0, x0, #1
     add x0, x0, #2
-L24325:
+L24864:
     bl _r_prawda
-    cbnz x0, L24323
+    cbnz x0, L24862
     ldur x0, [x29, #-8]
     str x0, [sp, #-16]!
     mov x0, #0
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24326
+    tbz x9, #0, L24865
     cmp x0, x1
     cset x0, eq
     lsl x0, x0, #1
     add x0, x0, #2
-    b L24327
-L24326:
+    b L24866
+L24865:
     mov x2, #1
     bl _r_porownaj
     cmp x0, #0
     cset x0, eq
     lsl x0, x0, #1
     add x0, x0, #2
-L24327:
+L24866:
     bl _r_prawda
-L24323:
+L24862:
     lsl x0, x0, #1
     add x0, x0, #2
     bl _r_prawda
-    cbz x0, L24321
+    cbz x0, L24860
     movz x0, #65535
     movk x0, #65535, lsl #16
     movk x0, #65535, lsl #32
@@ -381277,8 +387941,8 @@ L24323:
     adrp x9, _g_rt_wejscie@PAGE
     add x9, x9, _g_rt_wejscie@PAGEOFF
     str x0, [x9]
-    b L24322
-L24321:
+    b L24861
+L24860:
     adrp x0, Ltekst0@PAGE
     add x0, x0, Ltekst0@PAGEOFF
     str x0, [sp, #-16]!
@@ -381286,44 +387950,44 @@ L24321:
     mov x1, x0
     ldr x0, [sp], #16
     and x9, x0, x1
-    tbz x9, #0, L24328
+    tbz x9, #0, L24867
     add x0, x0, x1
     sub x0, x0, #1
-    b L24329
-L24328:
+    b L24868
+L24867:
     bl _r_dodaj
-L24329:
+L24868:
     str x0, [sp, #-16]!
     adrp x0, Ltekst6127@PAGE
     add x0, x0, Ltekst6127@PAGEOFF
     str x0, [sp, #-16]!
     ldr x1, [sp], #16
     ldr x0, [sp], #16
-    tbnz x0, #0, L24330
+    tbnz x0, #0, L24869
     cmp x0, #4
     csel x0, xzr, x0, ls
-    cbz x0, L24331
+    cbz x0, L24870
     add x0, x0, #8
-    b L24331
-L24330:
+    b L24870
+L24869:
     asr x0, x0, #1
-L24331:
-    tbnz x1, #0, L24332
+L24870:
+    tbnz x1, #0, L24871
     cmp x1, #4
     csel x1, xzr, x1, ls
-    cbz x1, L24333
+    cbz x1, L24872
     add x1, x1, #8
-    b L24333
-L24332:
+    b L24872
+L24871:
     asr x1, x1, #1
-L24333:
+L24872:
     bl _fopen
     lsl x0, x0, #1
     orr x0, x0, #1
     adrp x9, _g_rt_wejscie@PAGE
     add x9, x9, _g_rt_wejscie@PAGEOFF
     str x0, [x9]
-L24322:
+L24861:
     mov x0, #0
     mov sp, x29
     ldp x29, x30, [sp], #16
@@ -383056,672 +389720,672 @@ _r_debug_globalne:
     add x2, x2, _g_FALSZ_W@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24334
-    ldr x0, [sp]
-    adrp x1, Ltekst8881@PAGE
-    add x1, x1, Ltekst8881@PAGEOFF
-    bl _f_rt_wloz
-L24334:
-    adrp x2, _g_NULL_W@PAGE
-    add x2, x2, _g_NULL_W@PAGEOFF
-    ldr x2, [x2]
-    cmp x2, #6
-    b.eq L24335
-    ldr x0, [sp]
-    adrp x1, Ltekst8882@PAGE
-    add x1, x1, Ltekst8882@PAGEOFF
-    bl _f_rt_wloz
-L24335:
-    adrp x2, _g_PRAWDA_W@PAGE
-    add x2, x2, _g_PRAWDA_W@PAGEOFF
-    ldr x2, [x2]
-    cmp x2, #6
-    b.eq L24336
-    ldr x0, [sp]
-    adrp x1, Ltekst8883@PAGE
-    add x1, x1, Ltekst8883@PAGEOFF
-    bl _f_rt_wloz
-L24336:
-    adrp x2, _g_aliasy@PAGE
-    add x2, x2, _g_aliasy@PAGEOFF
-    ldr x2, [x2]
-    cmp x2, #6
-    b.eq L24337
-    ldr x0, [sp]
-    adrp x1, Ltekst8884@PAGE
-    add x1, x1, Ltekst8884@PAGEOFF
-    bl _f_rt_wloz
-L24337:
-    adrp x2, _g_argumenty@PAGE
-    add x2, x2, _g_argumenty@PAGEOFF
-    ldr x2, [x2]
-    cmp x2, #6
-    b.eq L24338
-    ldr x0, [sp]
-    adrp x1, Ltekst8885@PAGE
-    add x1, x1, Ltekst8885@PAGEOFF
-    bl _f_rt_wloz
-L24338:
-    adrp x2, _g_blad@PAGE
-    add x2, x2, _g_blad@PAGEOFF
-    ldr x2, [x2]
-    cmp x2, #6
-    b.eq L24339
-    ldr x0, [sp]
-    adrp x1, Ltekst919@PAGE
-    add x1, x1, Ltekst919@PAGEOFF
-    bl _f_rt_wloz
-L24339:
-    adrp x2, _g_c_arnosci@PAGE
-    add x2, x2, _g_c_arnosci@PAGEOFF
-    ldr x2, [x2]
-    cmp x2, #6
-    b.eq L24340
-    ldr x0, [sp]
-    adrp x1, Ltekst8886@PAGE
-    add x1, x1, Ltekst8886@PAGEOFF
-    bl _f_rt_wloz
-L24340:
-    adrp x2, _g_c_funkcje@PAGE
-    add x2, x2, _g_c_funkcje@PAGEOFF
-    ldr x2, [x2]
-    cmp x2, #6
-    b.eq L24341
-    ldr x0, [sp]
-    adrp x1, Ltekst8887@PAGE
-    add x1, x1, Ltekst8887@PAGEOFF
-    bl _f_rt_wloz
-L24341:
-    adrp x2, _g_c_klasy@PAGE
-    add x2, x2, _g_c_klasy@PAGEOFF
-    ldr x2, [x2]
-    cmp x2, #6
-    b.eq L24342
-    ldr x0, [sp]
-    adrp x1, Ltekst8888@PAGE
-    add x1, x1, Ltekst8888@PAGEOFF
-    bl _f_rt_wloz
-L24342:
-    adrp x2, _g_c_linia@PAGE
-    add x2, x2, _g_c_linia@PAGEOFF
-    ldr x2, [x2]
-    cmp x2, #6
-    b.eq L24343
-    ldr x0, [sp]
-    adrp x1, Ltekst8889@PAGE
-    add x1, x1, Ltekst8889@PAGEOFF
-    bl _f_rt_wloz
-L24343:
-    adrp x2, _g_c_plik@PAGE
-    add x2, x2, _g_c_plik@PAGEOFF
-    ldr x2, [x2]
-    cmp x2, #6
-    b.eq L24344
-    ldr x0, [sp]
-    adrp x1, Ltekst8890@PAGE
-    add x1, x1, Ltekst8890@PAGEOFF
-    bl _f_rt_wloz
-L24344:
-    adrp x2, _g_c_problemy@PAGE
-    add x2, x2, _g_c_problemy@PAGEOFF
-    ldr x2, [x2]
-    cmp x2, #6
-    b.eq L24345
-    ldr x0, [sp]
-    adrp x1, Ltekst8891@PAGE
-    add x1, x1, Ltekst8891@PAGEOFF
-    bl _f_rt_wloz
-L24345:
-    adrp x2, _g_c_typy@PAGE
-    add x2, x2, _g_c_typy@PAGEOFF
-    ldr x2, [x2]
-    cmp x2, #6
-    b.eq L24346
-    ldr x0, [sp]
-    adrp x1, Ltekst8892@PAGE
-    add x1, x1, Ltekst8892@PAGEOFF
-    bl _f_rt_wloz
-L24346:
-    adrp x2, _g_dane@PAGE
-    add x2, x2, _g_dane@PAGEOFF
-    ldr x2, [x2]
-    cmp x2, #6
-    b.eq L24347
-    ldr x0, [sp]
-    adrp x1, Ltekst8893@PAGE
-    add x1, x1, Ltekst8893@PAGEOFF
-    bl _f_rt_wloz
-L24347:
-    adrp x2, _g_deklaracje@PAGE
-    add x2, x2, _g_deklaracje@PAGEOFF
-    ldr x2, [x2]
-    cmp x2, #6
-    b.eq L24348
-    ldr x0, [sp]
-    adrp x1, Ltekst8894@PAGE
-    add x1, x1, Ltekst8894@PAGEOFF
-    bl _f_rt_wloz
-L24348:
-    adrp x2, _g_dom@PAGE
-    add x2, x2, _g_dom@PAGEOFF
-    ldr x2, [x2]
-    cmp x2, #6
-    b.eq L24349
+    b.eq L24873
     ldr x0, [sp]
     adrp x1, Ltekst8895@PAGE
     add x1, x1, Ltekst8895@PAGEOFF
     bl _f_rt_wloz
-L24349:
-    adrp x2, _g_dynamiczna@PAGE
-    add x2, x2, _g_dynamiczna@PAGEOFF
+L24873:
+    adrp x2, _g_NULL_W@PAGE
+    add x2, x2, _g_NULL_W@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24350
+    b.eq L24874
     ldr x0, [sp]
     adrp x1, Ltekst8896@PAGE
     add x1, x1, Ltekst8896@PAGEOFF
     bl _f_rt_wloz
-L24350:
-    adrp x2, _g_enumy@PAGE
-    add x2, x2, _g_enumy@PAGEOFF
+L24874:
+    adrp x2, _g_PRAWDA_W@PAGE
+    add x2, x2, _g_PRAWDA_W@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24351
+    b.eq L24875
     ldr x0, [sp]
     adrp x1, Ltekst8897@PAGE
     add x1, x1, Ltekst8897@PAGEOFF
     bl _f_rt_wloz
-L24351:
-    adrp x2, _g_funkcje_programu@PAGE
-    add x2, x2, _g_funkcje_programu@PAGEOFF
+L24875:
+    adrp x2, _g_aliasy@PAGE
+    add x2, x2, _g_aliasy@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24352
+    b.eq L24876
     ldr x0, [sp]
     adrp x1, Ltekst8898@PAGE
     add x1, x1, Ltekst8898@PAGEOFF
     bl _f_rt_wloz
-L24352:
-    adrp x2, _g_globalne@PAGE
-    add x2, x2, _g_globalne@PAGEOFF
+L24876:
+    adrp x2, _g_argumenty@PAGE
+    add x2, x2, _g_argumenty@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24353
+    b.eq L24877
     ldr x0, [sp]
     adrp x1, Ltekst8899@PAGE
     add x1, x1, Ltekst8899@PAGEOFF
     bl _f_rt_wloz
-L24353:
-    adrp x2, _g_i@PAGE
-    add x2, x2, _g_i@PAGEOFF
+L24877:
+    adrp x2, _g_blad@PAGE
+    add x2, x2, _g_blad@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24354
+    b.eq L24878
+    ldr x0, [sp]
+    adrp x1, Ltekst919@PAGE
+    add x1, x1, Ltekst919@PAGEOFF
+    bl _f_rt_wloz
+L24878:
+    adrp x2, _g_c_arnosci@PAGE
+    add x2, x2, _g_c_arnosci@PAGEOFF
+    ldr x2, [x2]
+    cmp x2, #6
+    b.eq L24879
     ldr x0, [sp]
     adrp x1, Ltekst8900@PAGE
     add x1, x1, Ltekst8900@PAGEOFF
     bl _f_rt_wloz
-L24354:
-    adrp x2, _g_katalog_debugera@PAGE
-    add x2, x2, _g_katalog_debugera@PAGEOFF
+L24879:
+    adrp x2, _g_c_funkcje@PAGE
+    add x2, x2, _g_c_funkcje@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24355
+    b.eq L24880
     ldr x0, [sp]
     adrp x1, Ltekst8901@PAGE
     add x1, x1, Ltekst8901@PAGEOFF
     bl _f_rt_wloz
-L24355:
-    adrp x2, _g_klasy@PAGE
-    add x2, x2, _g_klasy@PAGEOFF
+L24880:
+    adrp x2, _g_c_klasy@PAGE
+    add x2, x2, _g_c_klasy@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24356
+    b.eq L24881
     ldr x0, [sp]
     adrp x1, Ltekst8902@PAGE
     add x1, x1, Ltekst8902@PAGEOFF
     bl _f_rt_wloz
-L24356:
-    adrp x2, _g_kod@PAGE
-    add x2, x2, _g_kod@PAGEOFF
+L24881:
+    adrp x2, _g_c_linia@PAGE
+    add x2, x2, _g_c_linia@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24357
+    b.eq L24882
     ldr x0, [sp]
     adrp x1, Ltekst8903@PAGE
     add x1, x1, Ltekst8903@PAGEOFF
     bl _f_rt_wloz
-L24357:
-    adrp x2, _g_komenda@PAGE
-    add x2, x2, _g_komenda@PAGEOFF
+L24882:
+    adrp x2, _g_c_plik@PAGE
+    add x2, x2, _g_c_plik@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24358
+    b.eq L24883
     ldr x0, [sp]
     adrp x1, Ltekst8904@PAGE
     add x1, x1, Ltekst8904@PAGEOFF
     bl _f_rt_wloz
-L24358:
-    adrp x2, _g_l_dokumenty@PAGE
-    add x2, x2, _g_l_dokumenty@PAGEOFF
+L24883:
+    adrp x2, _g_c_problemy@PAGE
+    add x2, x2, _g_c_problemy@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24359
+    b.eq L24884
     ldr x0, [sp]
     adrp x1, Ltekst8905@PAGE
     add x1, x1, Ltekst8905@PAGEOFF
     bl _f_rt_wloz
-L24359:
-    adrp x2, _g_l_kanoniczne@PAGE
-    add x2, x2, _g_l_kanoniczne@PAGEOFF
+L24884:
+    adrp x2, _g_c_typy@PAGE
+    add x2, x2, _g_c_typy@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24360
+    b.eq L24885
     ldr x0, [sp]
     adrp x1, Ltekst8906@PAGE
     add x1, x1, Ltekst8906@PAGEOFF
     bl _f_rt_wloz
-L24360:
-    adrp x2, _g_l_korzen_projektu@PAGE
-    add x2, x2, _g_l_korzen_projektu@PAGEOFF
+L24885:
+    adrp x2, _g_dane@PAGE
+    add x2, x2, _g_dane@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24361
+    b.eq L24886
     ldr x0, [sp]
     adrp x1, Ltekst8907@PAGE
     add x1, x1, Ltekst8907@PAGEOFF
     bl _f_rt_wloz
-L24361:
-    adrp x2, _g_l_opisy@PAGE
-    add x2, x2, _g_l_opisy@PAGEOFF
+L24886:
+    adrp x2, _g_deklaracje@PAGE
+    add x2, x2, _g_deklaracje@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24362
+    b.eq L24887
     ldr x0, [sp]
     adrp x1, Ltekst8908@PAGE
     add x1, x1, Ltekst8908@PAGEOFF
     bl _f_rt_wloz
-L24362:
-    adrp x2, _g_l_wbudowane@PAGE
-    add x2, x2, _g_l_wbudowane@PAGEOFF
+L24887:
+    adrp x2, _g_dom@PAGE
+    add x2, x2, _g_dom@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24363
+    b.eq L24888
     ldr x0, [sp]
     adrp x1, Ltekst8909@PAGE
     add x1, x1, Ltekst8909@PAGEOFF
     bl _f_rt_wloz
-L24363:
-    adrp x2, _g_l_zasiegi@PAGE
-    add x2, x2, _g_l_zasiegi@PAGEOFF
+L24888:
+    adrp x2, _g_dynamiczna@PAGE
+    add x2, x2, _g_dynamiczna@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24364
+    b.eq L24889
     ldr x0, [sp]
     adrp x1, Ltekst8910@PAGE
     add x1, x1, Ltekst8910@PAGEOFF
     bl _f_rt_wloz
-L24364:
-    adrp x2, _g_lambdy@PAGE
-    add x2, x2, _g_lambdy@PAGEOFF
+L24889:
+    adrp x2, _g_enumy@PAGE
+    add x2, x2, _g_enumy@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24365
+    b.eq L24890
     ldr x0, [sp]
     adrp x1, Ltekst8911@PAGE
     add x1, x1, Ltekst8911@PAGEOFF
     bl _f_rt_wloz
-L24365:
-    adrp x2, _g_licznik_etykiet@PAGE
-    add x2, x2, _g_licznik_etykiet@PAGEOFF
+L24890:
+    adrp x2, _g_funkcje_programu@PAGE
+    add x2, x2, _g_funkcje_programu@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24366
+    b.eq L24891
     ldr x0, [sp]
     adrp x1, Ltekst8912@PAGE
     add x1, x1, Ltekst8912@PAGEOFF
     bl _f_rt_wloz
-L24366:
-    adrp x2, _g_linia_instrukcji@PAGE
-    add x2, x2, _g_linia_instrukcji@PAGEOFF
+L24891:
+    adrp x2, _g_globalne@PAGE
+    add x2, x2, _g_globalne@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24367
+    b.eq L24892
     ldr x0, [sp]
     adrp x1, Ltekst8913@PAGE
     add x1, x1, Ltekst8913@PAGEOFF
     bl _f_rt_wloz
-L24367:
-    adrp x2, _g_linux@PAGE
-    add x2, x2, _g_linux@PAGEOFF
+L24892:
+    adrp x2, _g_i@PAGE
+    add x2, x2, _g_i@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24368
+    b.eq L24893
     ldr x0, [sp]
     adrp x1, Ltekst8914@PAGE
     add x1, x1, Ltekst8914@PAGEOFF
     bl _f_rt_wloz
-L24368:
-    adrp x2, _g_lokalne@PAGE
-    add x2, x2, _g_lokalne@PAGEOFF
+L24893:
+    adrp x2, _g_katalog_debugera@PAGE
+    add x2, x2, _g_katalog_debugera@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24369
+    b.eq L24894
     ldr x0, [sp]
     adrp x1, Ltekst8915@PAGE
     add x1, x1, Ltekst8915@PAGEOFF
     bl _f_rt_wloz
-L24369:
-    adrp x2, _g_metoda_pola@PAGE
-    add x2, x2, _g_metoda_pola@PAGEOFF
+L24894:
+    adrp x2, _g_klasy@PAGE
+    add x2, x2, _g_klasy@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24370
+    b.eq L24895
     ldr x0, [sp]
     adrp x1, Ltekst8916@PAGE
     add x1, x1, Ltekst8916@PAGEOFF
     bl _f_rt_wloz
-L24370:
-    adrp x2, _g_n_arg@PAGE
-    add x2, x2, _g_n_arg@PAGEOFF
+L24895:
+    adrp x2, _g_kod@PAGE
+    add x2, x2, _g_kod@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24371
+    b.eq L24896
     ldr x0, [sp]
     adrp x1, Ltekst8917@PAGE
     add x1, x1, Ltekst8917@PAGEOFF
     bl _f_rt_wloz
-L24371:
-    adrp x2, _g_nazwy_funkcji@PAGE
-    add x2, x2, _g_nazwy_funkcji@PAGEOFF
+L24896:
+    adrp x2, _g_komenda@PAGE
+    add x2, x2, _g_komenda@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24372
+    b.eq L24897
     ldr x0, [sp]
     adrp x1, Ltekst8918@PAGE
     add x1, x1, Ltekst8918@PAGEOFF
     bl _f_rt_wloz
-L24372:
-    adrp x2, _g_petle@PAGE
-    add x2, x2, _g_petle@PAGEOFF
+L24897:
+    adrp x2, _g_l_dokumenty@PAGE
+    add x2, x2, _g_l_dokumenty@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24373
+    b.eq L24898
     ldr x0, [sp]
     adrp x1, Ltekst8919@PAGE
     add x1, x1, Ltekst8919@PAGEOFF
     bl _f_rt_wloz
-L24373:
-    adrp x2, _g_pierwszy@PAGE
-    add x2, x2, _g_pierwszy@PAGEOFF
+L24898:
+    adrp x2, _g_l_kanoniczne@PAGE
+    add x2, x2, _g_l_kanoniczne@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24374
+    b.eq L24899
     ldr x0, [sp]
     adrp x1, Ltekst8920@PAGE
     add x1, x1, Ltekst8920@PAGEOFF
     bl _f_rt_wloz
-L24374:
-    adrp x2, _g_plik_programu@PAGE
-    add x2, x2, _g_plik_programu@PAGEOFF
+L24899:
+    adrp x2, _g_l_korzen_projektu@PAGE
+    add x2, x2, _g_l_korzen_projektu@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24375
+    b.eq L24900
     ldr x0, [sp]
     adrp x1, Ltekst8921@PAGE
     add x1, x1, Ltekst8921@PAGEOFF
     bl _f_rt_wloz
-L24375:
-    adrp x2, _g_plik_zrodlowy@PAGE
-    add x2, x2, _g_plik_zrodlowy@PAGEOFF
+L24900:
+    adrp x2, _g_l_opisy@PAGE
+    add x2, x2, _g_l_opisy@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24376
+    b.eq L24901
     ldr x0, [sp]
     adrp x1, Ltekst8922@PAGE
     add x1, x1, Ltekst8922@PAGEOFF
     bl _f_rt_wloz
-L24376:
-    adrp x2, _g_poz@PAGE
-    add x2, x2, _g_poz@PAGEOFF
+L24901:
+    adrp x2, _g_l_wbudowane@PAGE
+    add x2, x2, _g_l_wbudowane@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24377
+    b.eq L24902
     ldr x0, [sp]
     adrp x1, Ltekst8923@PAGE
     add x1, x1, Ltekst8923@PAGEOFF
     bl _f_rt_wloz
-L24377:
-    adrp x2, _g_problemy@PAGE
-    add x2, x2, _g_problemy@PAGEOFF
+L24902:
+    adrp x2, _g_l_zasiegi@PAGE
+    add x2, x2, _g_l_zasiegi@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24378
+    b.eq L24903
     ldr x0, [sp]
     adrp x1, Ltekst8924@PAGE
     add x1, x1, Ltekst8924@PAGEOFF
     bl _f_rt_wloz
-L24378:
-    adrp x2, _g_proby@PAGE
-    add x2, x2, _g_proby@PAGEOFF
+L24903:
+    adrp x2, _g_lambdy@PAGE
+    add x2, x2, _g_lambdy@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24379
+    b.eq L24904
     ldr x0, [sp]
     adrp x1, Ltekst8925@PAGE
     add x1, x1, Ltekst8925@PAGEOFF
     bl _f_rt_wloz
-L24379:
-    adrp x2, _g_przechwycone@PAGE
-    add x2, x2, _g_przechwycone@PAGEOFF
+L24904:
+    adrp x2, _g_licznik_etykiet@PAGE
+    add x2, x2, _g_licznik_etykiet@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24380
+    b.eq L24905
     ldr x0, [sp]
     adrp x1, Ltekst8926@PAGE
     add x1, x1, Ltekst8926@PAGEOFF
     bl _f_rt_wloz
-L24380:
-    adrp x2, _g_rc@PAGE
-    add x2, x2, _g_rc@PAGEOFF
+L24905:
+    adrp x2, _g_linia_instrukcji@PAGE
+    add x2, x2, _g_linia_instrukcji@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24381
+    b.eq L24906
     ldr x0, [sp]
     adrp x1, Ltekst8927@PAGE
     add x1, x1, Ltekst8927@PAGEOFF
     bl _f_rt_wloz
-L24381:
-    adrp x2, _g_teksty@PAGE
-    add x2, x2, _g_teksty@PAGEOFF
+L24906:
+    adrp x2, _g_linux@PAGE
+    add x2, x2, _g_linux@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24382
+    b.eq L24907
     ldr x0, [sp]
     adrp x1, Ltekst8928@PAGE
     add x1, x1, Ltekst8928@PAGEOFF
     bl _f_rt_wloz
-L24382:
-    adrp x2, _g_teksty_edytora@PAGE
-    add x2, x2, _g_teksty_edytora@PAGEOFF
+L24907:
+    adrp x2, _g_lokalne@PAGE
+    add x2, x2, _g_lokalne@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24383
+    b.eq L24908
     ldr x0, [sp]
     adrp x1, Ltekst8929@PAGE
     add x1, x1, Ltekst8929@PAGEOFF
     bl _f_rt_wloz
-L24383:
-    adrp x2, _g_tmp@PAGE
-    add x2, x2, _g_tmp@PAGEOFF
+L24908:
+    adrp x2, _g_metoda_pola@PAGE
+    add x2, x2, _g_metoda_pola@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24384
+    b.eq L24909
     ldr x0, [sp]
     adrp x1, Ltekst8930@PAGE
     add x1, x1, Ltekst8930@PAGEOFF
     bl _f_rt_wloz
-L24384:
-    adrp x2, _g_tokeny@PAGE
-    add x2, x2, _g_tokeny@PAGEOFF
+L24909:
+    adrp x2, _g_n_arg@PAGE
+    add x2, x2, _g_n_arg@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24385
+    b.eq L24910
     ldr x0, [sp]
     adrp x1, Ltekst8931@PAGE
     add x1, x1, Ltekst8931@PAGEOFF
     bl _f_rt_wloz
-L24385:
-    adrp x2, _g_tryb_debug@PAGE
-    add x2, x2, _g_tryb_debug@PAGEOFF
+L24910:
+    adrp x2, _g_nazwy_funkcji@PAGE
+    add x2, x2, _g_nazwy_funkcji@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24386
+    b.eq L24911
     ldr x0, [sp]
     adrp x1, Ltekst8932@PAGE
     add x1, x1, Ltekst8932@PAGEOFF
     bl _f_rt_wloz
-L24386:
-    adrp x2, _g_tylko_x86@PAGE
-    add x2, x2, _g_tylko_x86@PAGEOFF
+L24911:
+    adrp x2, _g_petle@PAGE
+    add x2, x2, _g_petle@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24387
+    b.eq L24912
     ldr x0, [sp]
     adrp x1, Ltekst8933@PAGE
     add x1, x1, Ltekst8933@PAGEOFF
     bl _f_rt_wloz
-L24387:
-    adrp x2, _g_w_runtime@PAGE
-    add x2, x2, _g_w_runtime@PAGEOFF
+L24912:
+    adrp x2, _g_pierwszy@PAGE
+    add x2, x2, _g_pierwszy@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24388
+    b.eq L24913
     ldr x0, [sp]
     adrp x1, Ltekst8934@PAGE
     add x1, x1, Ltekst8934@PAGEOFF
     bl _f_rt_wloz
-L24388:
-    adrp x2, _g_wartosci_funkcji@PAGE
-    add x2, x2, _g_wartosci_funkcji@PAGEOFF
+L24913:
+    adrp x2, _g_plik_programu@PAGE
+    add x2, x2, _g_plik_programu@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24389
+    b.eq L24914
     ldr x0, [sp]
     adrp x1, Ltekst8935@PAGE
     add x1, x1, Ltekst8935@PAGEOFF
     bl _f_rt_wloz
-L24389:
-    adrp x2, _g_wbudowane@PAGE
-    add x2, x2, _g_wbudowane@PAGEOFF
+L24914:
+    adrp x2, _g_plik_zrodlowy@PAGE
+    add x2, x2, _g_plik_zrodlowy@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24390
+    b.eq L24915
     ldr x0, [sp]
     adrp x1, Ltekst8936@PAGE
     add x1, x1, Ltekst8936@PAGEOFF
     bl _f_rt_wloz
-L24390:
-    adrp x2, _g_wej@PAGE
-    add x2, x2, _g_wej@PAGEOFF
+L24915:
+    adrp x2, _g_poz@PAGE
+    add x2, x2, _g_poz@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24391
+    b.eq L24916
     ldr x0, [sp]
     adrp x1, Ltekst8937@PAGE
     add x1, x1, Ltekst8937@PAGEOFF
     bl _f_rt_wloz
-L24391:
-    adrp x2, _g_wyj@PAGE
-    add x2, x2, _g_wyj@PAGEOFF
+L24916:
+    adrp x2, _g_problemy@PAGE
+    add x2, x2, _g_problemy@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24392
+    b.eq L24917
     ldr x0, [sp]
     adrp x1, Ltekst8938@PAGE
     add x1, x1, Ltekst8938@PAGEOFF
     bl _f_rt_wloz
-L24392:
-    adrp x2, _g_x@PAGE
-    add x2, x2, _g_x@PAGEOFF
+L24917:
+    adrp x2, _g_proby@PAGE
+    add x2, x2, _g_proby@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24393
-    ldr x0, [sp]
-    adrp x1, Ltekst2608@PAGE
-    add x1, x1, Ltekst2608@PAGEOFF
-    bl _f_rt_wloz
-L24393:
-    adrp x2, _g_x86_float@PAGE
-    add x2, x2, _g_x86_float@PAGEOFF
-    ldr x2, [x2]
-    cmp x2, #6
-    b.eq L24394
+    b.eq L24918
     ldr x0, [sp]
     adrp x1, Ltekst8939@PAGE
     add x1, x1, Ltekst8939@PAGEOFF
     bl _f_rt_wloz
-L24394:
-    adrp x2, _g_x86_funkcja@PAGE
-    add x2, x2, _g_x86_funkcja@PAGEOFF
+L24918:
+    adrp x2, _g_przechwycone@PAGE
+    add x2, x2, _g_przechwycone@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24395
+    b.eq L24919
     ldr x0, [sp]
     adrp x1, Ltekst8940@PAGE
     add x1, x1, Ltekst8940@PAGEOFF
     bl _f_rt_wloz
-L24395:
-    adrp x2, _g_x86_licznik@PAGE
-    add x2, x2, _g_x86_licznik@PAGEOFF
+L24919:
+    adrp x2, _g_rc@PAGE
+    add x2, x2, _g_rc@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24396
+    b.eq L24920
     ldr x0, [sp]
     adrp x1, Ltekst8941@PAGE
     add x1, x1, Ltekst8941@PAGEOFF
     bl _f_rt_wloz
-L24396:
-    adrp x2, _g_x86_pamiec@PAGE
-    add x2, x2, _g_x86_pamiec@PAGEOFF
+L24920:
+    adrp x2, _g_teksty@PAGE
+    add x2, x2, _g_teksty@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24397
+    b.eq L24921
     ldr x0, [sp]
     adrp x1, Ltekst8942@PAGE
     add x1, x1, Ltekst8942@PAGEOFF
     bl _f_rt_wloz
-L24397:
-    adrp x2, _g_x86_wyjscie@PAGE
-    add x2, x2, _g_x86_wyjscie@PAGEOFF
+L24921:
+    adrp x2, _g_teksty_edytora@PAGE
+    add x2, x2, _g_teksty_edytora@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24398
+    b.eq L24922
     ldr x0, [sp]
     adrp x1, Ltekst8943@PAGE
     add x1, x1, Ltekst8943@PAGEOFF
     bl _f_rt_wloz
-L24398:
-    adrp x2, _g_zaladowane@PAGE
-    add x2, x2, _g_zaladowane@PAGEOFF
+L24922:
+    adrp x2, _g_tmp@PAGE
+    add x2, x2, _g_tmp@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24399
+    b.eq L24923
     ldr x0, [sp]
     adrp x1, Ltekst8944@PAGE
     add x1, x1, Ltekst8944@PAGEOFF
     bl _f_rt_wloz
-L24399:
-    adrp x2, _g_zbieraj_bledy@PAGE
-    add x2, x2, _g_zbieraj_bledy@PAGEOFF
+L24923:
+    adrp x2, _g_tokeny@PAGE
+    add x2, x2, _g_tokeny@PAGEOFF
     ldr x2, [x2]
     cmp x2, #6
-    b.eq L24400
+    b.eq L24924
     ldr x0, [sp]
     adrp x1, Ltekst8945@PAGE
     add x1, x1, Ltekst8945@PAGEOFF
     bl _f_rt_wloz
-L24400:
+L24924:
+    adrp x2, _g_tryb_debug@PAGE
+    add x2, x2, _g_tryb_debug@PAGEOFF
+    ldr x2, [x2]
+    cmp x2, #6
+    b.eq L24925
+    ldr x0, [sp]
+    adrp x1, Ltekst8946@PAGE
+    add x1, x1, Ltekst8946@PAGEOFF
+    bl _f_rt_wloz
+L24925:
+    adrp x2, _g_tylko_x86@PAGE
+    add x2, x2, _g_tylko_x86@PAGEOFF
+    ldr x2, [x2]
+    cmp x2, #6
+    b.eq L24926
+    ldr x0, [sp]
+    adrp x1, Ltekst8947@PAGE
+    add x1, x1, Ltekst8947@PAGEOFF
+    bl _f_rt_wloz
+L24926:
+    adrp x2, _g_w_runtime@PAGE
+    add x2, x2, _g_w_runtime@PAGEOFF
+    ldr x2, [x2]
+    cmp x2, #6
+    b.eq L24927
+    ldr x0, [sp]
+    adrp x1, Ltekst8948@PAGE
+    add x1, x1, Ltekst8948@PAGEOFF
+    bl _f_rt_wloz
+L24927:
+    adrp x2, _g_wartosci_funkcji@PAGE
+    add x2, x2, _g_wartosci_funkcji@PAGEOFF
+    ldr x2, [x2]
+    cmp x2, #6
+    b.eq L24928
+    ldr x0, [sp]
+    adrp x1, Ltekst8949@PAGE
+    add x1, x1, Ltekst8949@PAGEOFF
+    bl _f_rt_wloz
+L24928:
+    adrp x2, _g_wbudowane@PAGE
+    add x2, x2, _g_wbudowane@PAGEOFF
+    ldr x2, [x2]
+    cmp x2, #6
+    b.eq L24929
+    ldr x0, [sp]
+    adrp x1, Ltekst8950@PAGE
+    add x1, x1, Ltekst8950@PAGEOFF
+    bl _f_rt_wloz
+L24929:
+    adrp x2, _g_wej@PAGE
+    add x2, x2, _g_wej@PAGEOFF
+    ldr x2, [x2]
+    cmp x2, #6
+    b.eq L24930
+    ldr x0, [sp]
+    adrp x1, Ltekst8951@PAGE
+    add x1, x1, Ltekst8951@PAGEOFF
+    bl _f_rt_wloz
+L24930:
+    adrp x2, _g_wyj@PAGE
+    add x2, x2, _g_wyj@PAGEOFF
+    ldr x2, [x2]
+    cmp x2, #6
+    b.eq L24931
+    ldr x0, [sp]
+    adrp x1, Ltekst8952@PAGE
+    add x1, x1, Ltekst8952@PAGEOFF
+    bl _f_rt_wloz
+L24931:
+    adrp x2, _g_x@PAGE
+    add x2, x2, _g_x@PAGEOFF
+    ldr x2, [x2]
+    cmp x2, #6
+    b.eq L24932
+    ldr x0, [sp]
+    adrp x1, Ltekst2608@PAGE
+    add x1, x1, Ltekst2608@PAGEOFF
+    bl _f_rt_wloz
+L24932:
+    adrp x2, _g_x86_float@PAGE
+    add x2, x2, _g_x86_float@PAGEOFF
+    ldr x2, [x2]
+    cmp x2, #6
+    b.eq L24933
+    ldr x0, [sp]
+    adrp x1, Ltekst8953@PAGE
+    add x1, x1, Ltekst8953@PAGEOFF
+    bl _f_rt_wloz
+L24933:
+    adrp x2, _g_x86_funkcja@PAGE
+    add x2, x2, _g_x86_funkcja@PAGEOFF
+    ldr x2, [x2]
+    cmp x2, #6
+    b.eq L24934
+    ldr x0, [sp]
+    adrp x1, Ltekst8954@PAGE
+    add x1, x1, Ltekst8954@PAGEOFF
+    bl _f_rt_wloz
+L24934:
+    adrp x2, _g_x86_licznik@PAGE
+    add x2, x2, _g_x86_licznik@PAGEOFF
+    ldr x2, [x2]
+    cmp x2, #6
+    b.eq L24935
+    ldr x0, [sp]
+    adrp x1, Ltekst8955@PAGE
+    add x1, x1, Ltekst8955@PAGEOFF
+    bl _f_rt_wloz
+L24935:
+    adrp x2, _g_x86_pamiec@PAGE
+    add x2, x2, _g_x86_pamiec@PAGEOFF
+    ldr x2, [x2]
+    cmp x2, #6
+    b.eq L24936
+    ldr x0, [sp]
+    adrp x1, Ltekst8956@PAGE
+    add x1, x1, Ltekst8956@PAGEOFF
+    bl _f_rt_wloz
+L24936:
+    adrp x2, _g_x86_wyjscie@PAGE
+    add x2, x2, _g_x86_wyjscie@PAGEOFF
+    ldr x2, [x2]
+    cmp x2, #6
+    b.eq L24937
+    ldr x0, [sp]
+    adrp x1, Ltekst8957@PAGE
+    add x1, x1, Ltekst8957@PAGEOFF
+    bl _f_rt_wloz
+L24937:
+    adrp x2, _g_zaladowane@PAGE
+    add x2, x2, _g_zaladowane@PAGEOFF
+    ldr x2, [x2]
+    cmp x2, #6
+    b.eq L24938
+    ldr x0, [sp]
+    adrp x1, Ltekst8958@PAGE
+    add x1, x1, Ltekst8958@PAGEOFF
+    bl _f_rt_wloz
+L24938:
+    adrp x2, _g_zbieraj_bledy@PAGE
+    add x2, x2, _g_zbieraj_bledy@PAGEOFF
+    ldr x2, [x2]
+    cmp x2, #6
+    b.eq L24939
+    ldr x0, [sp]
+    adrp x1, Ltekst8959@PAGE
+    add x1, x1, Ltekst8959@PAGEOFF
+    bl _f_rt_wloz
+L24939:
     ldr x0, [sp], #16
     ldp x29, x30, [sp], #16
     ret
@@ -383894,6 +390558,12 @@ _g_rt_hajs_stan: .quad 0
 _g_rt_okno_stan: .quad 0
 .p2align 3
 _g_rt_wejscie: .quad 0
+.p2align 3
+_g_rt_x: .quad 0
+.p2align 3
+_g_rt_x_paleta: .quad 0
+.p2align 3
+_g_rt_x_skala: .quad 0
 .p2align 3
 _g_rt_zasiane: .quad 0
 .p2align 3
@@ -419526,302 +426196,358 @@ Ltekst8870:
     .byte 79, 107, 110, 111, 32, 110, 105, 101, 32, 106, 101, 115, 116, 32, 111, 116, 119, 97, 114, 116, 101, 32, 40, 79, 75, 78, 79, 95, 79, 84, 87, 79, 82, 90, 41, 0
 .p2align 3
 Ltekst8871:
+    .quad 7425
+    .byte 83, 101, 114, 119, 101, 114, 32, 88, 32, 122, 101, 114, 119, 97, 197, 130, 32, 112, 111, 197, 130, 196, 133, 99, 122, 101, 110, 105, 101, 0
+.p2align 3
+Ltekst8872:
+    .quad 1793
+    .byte 68, 73, 83, 80, 76, 65, 89, 0
+.p2align 3
+Ltekst8873:
+    .quad 1025
+    .byte 58, 92, 100, 43, 0
+.p2align 3
+Ltekst8874:
+    .quad 1281
+    .byte 117, 110, 105, 120, 58, 0
+.p2align 3
+Ltekst8875:
+    .quad 4097
+    .byte 47, 116, 109, 112, 47, 46, 88, 49, 49, 45, 117, 110, 105, 120, 47, 88, 0
+.p2align 3
+Ltekst8876:
+    .quad 2561
+    .byte 88, 65, 85, 84, 72, 79, 82, 73, 84, 89, 0
+.p2align 3
+Ltekst8877:
+    .quad 1025
+    .byte 72, 79, 77, 69, 0
+.p2align 3
+Ltekst8878:
+    .quad 3073
+    .byte 47, 46, 88, 97, 117, 116, 104, 111, 114, 105, 116, 121, 0
+.p2align 3
+Ltekst8879:
+    .quad 4609
+    .byte 77, 73, 84, 45, 77, 65, 71, 73, 67, 45, 67, 79, 79, 75, 73, 69, 45, 49, 0
+.p2align 3
+Ltekst8880:
+    .quad 14081
+    .byte 78, 105, 101, 32, 109, 111, 197, 188, 110, 97, 32, 111, 116, 119, 111, 114, 122, 121, 196, 135, 32, 88, 49, 49, 32, 100, 105, 115, 112, 108, 97, 121, 33, 32, 67, 122, 121, 32, 88, 81, 117, 97, 114, 116, 122, 32, 100, 122, 105, 97, 197, 130, 97, 63, 10, 0
+.p2align 3
+Ltekst8881:
+    .quad 9473
+    .byte 83, 101, 114, 119, 101, 114, 32, 88, 32, 110, 105, 101, 32, 119, 112, 117, 197, 155, 99, 105, 197, 130, 32, 40, 97, 117, 116, 111, 114, 121, 122, 97, 99, 106, 97, 41, 10, 0
+.p2align 3
+Ltekst8882:
     .quad 14849
     .byte 79, 75, 78, 79, 95, 79, 84, 87, 79, 82, 90, 58, 32, 115, 122, 101, 114, 111, 107, 111, 197, 155, 196, 135, 32, 105, 32, 119, 121, 115, 111, 107, 111, 197, 155, 196, 135, 32, 109, 117, 115, 122, 196, 133, 32, 98, 121, 196, 135, 32, 100, 111, 100, 97, 116, 110, 105, 101, 0
 .p2align 3
-Ltekst8872:
+Ltekst8883:
+    .quad 4865
+    .byte 88, 49, 49, 32, 119, 105, 110, 100, 111, 119, 32, 111, 112, 101, 110, 101, 100, 58, 32, 0
+.p2align 3
+Ltekst8884:
+    .quad 513
+    .byte 32, 39, 0
+.p2align 3
+Ltekst8885:
+    .quad 4353
+    .byte 88, 49, 49, 32, 119, 105, 110, 100, 111, 119, 32, 99, 108, 111, 115, 101, 100, 0
+.p2align 3
+Ltekst8886:
     .quad 15873
     .byte 80, 65, 76, 69, 84, 65, 95, 85, 83, 84, 65, 87, 58, 32, 112, 97, 108, 101, 116, 97, 32, 109, 117, 115, 105, 32, 109, 105, 101, 196, 135, 32, 55, 54, 56, 32, 98, 97, 106, 116, 195, 179, 119, 32, 40, 50, 53, 54, 32, 107, 111, 108, 111, 114, 195, 179, 119, 32, 82, 71, 66, 41, 0
 .p2align 3
-Ltekst8873:
+Ltekst8887:
     .quad 2561
     .byte 47, 112, 114, 111, 99, 47, 115, 101, 108, 102, 0
 .p2align 3
-Ltekst8874:
+Ltekst8888:
     .quad 12545
     .byte 71, 78, 73, 65, 90, 68, 75, 79, 95, 87, 89, 83, 76, 73, 74, 58, 32, 105, 110, 101, 116, 95, 97, 100, 100, 114, 95, 111, 102, 95, 115, 116, 114, 105, 110, 103, 58, 32, 122, 197, 130, 121, 32, 97, 100, 114, 101, 115, 32, 0
 .p2align 3
-Ltekst8875:
+Ltekst8889:
     .quad 10241
     .byte 71, 78, 73, 65, 90, 68, 75, 79, 95, 79, 84, 87, 79, 82, 90, 58, 32, 115, 111, 99, 107, 101, 116, 58, 32, 110, 105, 101, 32, 117, 100, 97, 197, 130, 111, 32, 115, 105, 196, 153, 0
 .p2align 3
-Ltekst8876:
+Ltekst8890:
     .quad 11521
     .byte 71, 78, 73, 65, 90, 68, 75, 79, 95, 79, 84, 87, 79, 82, 90, 58, 32, 98, 105, 110, 100, 58, 32, 65, 100, 100, 114, 101, 115, 115, 32, 97, 108, 114, 101, 97, 100, 121, 32, 105, 110, 32, 117, 115, 101, 0
 .p2align 3
-Ltekst8877:
+Ltekst8891:
     .quad 7937
     .byte 71, 110, 105, 97, 122, 100, 107, 111, 32, 85, 68, 80, 32, 111, 116, 119, 97, 114, 116, 101, 32, 110, 97, 32, 112, 111, 114, 99, 105, 101, 32, 0
 .p2align 3
-Ltekst8878:
+Ltekst8892:
     .quad 16129
     .byte 71, 78, 73, 65, 90, 68, 75, 79, 95, 87, 89, 83, 76, 73, 74, 58, 32, 100, 97, 110, 101, 32, 109, 117, 115, 122, 196, 133, 32, 98, 121, 196, 135, 32, 116, 101, 107, 115, 116, 101, 109, 32, 97, 108, 98, 111, 32, 116, 97, 98, 108, 105, 99, 196, 133, 32, 98, 97, 106, 116, 195, 179, 119, 0
 .p2align 3
-Ltekst8879:
+Ltekst8893:
     .quad 10241
     .byte 71, 78, 73, 65, 90, 68, 75, 79, 95, 87, 89, 83, 76, 73, 74, 58, 32, 115, 101, 110, 100, 116, 111, 58, 32, 110, 105, 101, 32, 117, 100, 97, 197, 130, 111, 32, 115, 105, 196, 153, 0
 .p2align 3
-Ltekst8880:
+Ltekst8894:
     .quad 5889
     .byte 71, 110, 105, 97, 122, 100, 107, 111, 32, 85, 68, 80, 32, 122, 97, 109, 107, 110, 105, 196, 153, 116, 101, 0
 .p2align 3
-Ltekst8881:
+Ltekst8895:
     .quad 1793
     .byte 70, 65, 76, 83, 90, 95, 87, 0
 .p2align 3
-Ltekst8882:
+Ltekst8896:
     .quad 1537
     .byte 78, 85, 76, 76, 95, 87, 0
 .p2align 3
-Ltekst8883:
+Ltekst8897:
     .quad 2049
     .byte 80, 82, 65, 87, 68, 65, 95, 87, 0
 .p2align 3
-Ltekst8884:
+Ltekst8898:
     .quad 1537
     .byte 97, 108, 105, 97, 115, 121, 0
 .p2align 3
-Ltekst8885:
+Ltekst8899:
     .quad 2305
     .byte 97, 114, 103, 117, 109, 101, 110, 116, 121, 0
 .p2align 3
-Ltekst8886:
+Ltekst8900:
     .quad 2305
     .byte 99, 95, 97, 114, 110, 111, 115, 99, 105, 0
 .p2align 3
-Ltekst8887:
+Ltekst8901:
     .quad 2305
     .byte 99, 95, 102, 117, 110, 107, 99, 106, 101, 0
 .p2align 3
-Ltekst8888:
+Ltekst8902:
     .quad 1793
     .byte 99, 95, 107, 108, 97, 115, 121, 0
 .p2align 3
-Ltekst8889:
+Ltekst8903:
     .quad 1793
     .byte 99, 95, 108, 105, 110, 105, 97, 0
 .p2align 3
-Ltekst8890:
+Ltekst8904:
     .quad 1537
     .byte 99, 95, 112, 108, 105, 107, 0
 .p2align 3
-Ltekst8891:
+Ltekst8905:
     .quad 2561
     .byte 99, 95, 112, 114, 111, 98, 108, 101, 109, 121, 0
 .p2align 3
-Ltekst8892:
+Ltekst8906:
     .quad 1537
     .byte 99, 95, 116, 121, 112, 121, 0
 .p2align 3
-Ltekst8893:
+Ltekst8907:
     .quad 1025
     .byte 100, 97, 110, 101, 0
 .p2align 3
-Ltekst8894:
+Ltekst8908:
     .quad 2561
     .byte 100, 101, 107, 108, 97, 114, 97, 99, 106, 101, 0
 .p2align 3
-Ltekst8895:
+Ltekst8909:
     .quad 769
     .byte 100, 111, 109, 0
 .p2align 3
-Ltekst8896:
+Ltekst8910:
     .quad 2561
     .byte 100, 121, 110, 97, 109, 105, 99, 122, 110, 97, 0
 .p2align 3
-Ltekst8897:
+Ltekst8911:
     .quad 1281
     .byte 101, 110, 117, 109, 121, 0
 .p2align 3
-Ltekst8898:
+Ltekst8912:
     .quad 4097
     .byte 102, 117, 110, 107, 99, 106, 101, 95, 112, 114, 111, 103, 114, 97, 109, 117, 0
 .p2align 3
-Ltekst8899:
+Ltekst8913:
     .quad 2049
     .byte 103, 108, 111, 98, 97, 108, 110, 101, 0
 .p2align 3
-Ltekst8900:
+Ltekst8914:
     .quad 257
     .byte 105, 0
 .p2align 3
-Ltekst8901:
+Ltekst8915:
     .quad 4097
     .byte 107, 97, 116, 97, 108, 111, 103, 95, 100, 101, 98, 117, 103, 101, 114, 97, 0
 .p2align 3
-Ltekst8902:
+Ltekst8916:
     .quad 1281
     .byte 107, 108, 97, 115, 121, 0
 .p2align 3
-Ltekst8903:
+Ltekst8917:
     .quad 769
     .byte 107, 111, 100, 0
 .p2align 3
-Ltekst8904:
+Ltekst8918:
     .quad 1793
     .byte 107, 111, 109, 101, 110, 100, 97, 0
 .p2align 3
-Ltekst8905:
+Ltekst8919:
     .quad 2817
     .byte 108, 95, 100, 111, 107, 117, 109, 101, 110, 116, 121, 0
 .p2align 3
-Ltekst8906:
+Ltekst8920:
     .quad 3073
     .byte 108, 95, 107, 97, 110, 111, 110, 105, 99, 122, 110, 101, 0
 .p2align 3
-Ltekst8907:
+Ltekst8921:
     .quad 4353
     .byte 108, 95, 107, 111, 114, 122, 101, 110, 95, 112, 114, 111, 106, 101, 107, 116, 117, 0
 .p2align 3
-Ltekst8908:
+Ltekst8922:
     .quad 1793
     .byte 108, 95, 111, 112, 105, 115, 121, 0
 .p2align 3
-Ltekst8909:
+Ltekst8923:
     .quad 2817
     .byte 108, 95, 119, 98, 117, 100, 111, 119, 97, 110, 101, 0
 .p2align 3
-Ltekst8910:
+Ltekst8924:
     .quad 2305
     .byte 108, 95, 122, 97, 115, 105, 101, 103, 105, 0
 .p2align 3
-Ltekst8911:
+Ltekst8925:
     .quad 1537
     .byte 108, 97, 109, 98, 100, 121, 0
 .p2align 3
-Ltekst8912:
+Ltekst8926:
     .quad 3841
     .byte 108, 105, 99, 122, 110, 105, 107, 95, 101, 116, 121, 107, 105, 101, 116, 0
 .p2align 3
-Ltekst8913:
+Ltekst8927:
     .quad 4097
     .byte 108, 105, 110, 105, 97, 95, 105, 110, 115, 116, 114, 117, 107, 99, 106, 105, 0
 .p2align 3
-Ltekst8914:
+Ltekst8928:
     .quad 1281
     .byte 108, 105, 110, 117, 120, 0
 .p2align 3
-Ltekst8915:
+Ltekst8929:
     .quad 1793
     .byte 108, 111, 107, 97, 108, 110, 101, 0
 .p2align 3
-Ltekst8916:
+Ltekst8930:
     .quad 2817
     .byte 109, 101, 116, 111, 100, 97, 95, 112, 111, 108, 97, 0
 .p2align 3
-Ltekst8917:
+Ltekst8931:
     .quad 1281
     .byte 110, 95, 97, 114, 103, 0
 .p2align 3
-Ltekst8918:
+Ltekst8932:
     .quad 3329
     .byte 110, 97, 122, 119, 121, 95, 102, 117, 110, 107, 99, 106, 105, 0
 .p2align 3
-Ltekst8919:
+Ltekst8933:
     .quad 1281
     .byte 112, 101, 116, 108, 101, 0
 .p2align 3
-Ltekst8920:
+Ltekst8934:
     .quad 2049
     .byte 112, 105, 101, 114, 119, 115, 122, 121, 0
 .p2align 3
-Ltekst8921:
+Ltekst8935:
     .quad 3329
     .byte 112, 108, 105, 107, 95, 112, 114, 111, 103, 114, 97, 109, 117, 0
 .p2align 3
-Ltekst8922:
+Ltekst8936:
     .quad 3329
     .byte 112, 108, 105, 107, 95, 122, 114, 111, 100, 108, 111, 119, 121, 0
 .p2align 3
-Ltekst8923:
+Ltekst8937:
     .quad 769
     .byte 112, 111, 122, 0
 .p2align 3
-Ltekst8924:
+Ltekst8938:
     .quad 2049
     .byte 112, 114, 111, 98, 108, 101, 109, 121, 0
 .p2align 3
-Ltekst8925:
+Ltekst8939:
     .quad 1281
     .byte 112, 114, 111, 98, 121, 0
 .p2align 3
-Ltekst8926:
+Ltekst8940:
     .quad 3073
     .byte 112, 114, 122, 101, 99, 104, 119, 121, 99, 111, 110, 101, 0
 .p2align 3
-Ltekst8927:
+Ltekst8941:
     .quad 513
     .byte 114, 99, 0
 .p2align 3
-Ltekst8928:
+Ltekst8942:
     .quad 1537
     .byte 116, 101, 107, 115, 116, 121, 0
 .p2align 3
-Ltekst8929:
+Ltekst8943:
     .quad 3585
     .byte 116, 101, 107, 115, 116, 121, 95, 101, 100, 121, 116, 111, 114, 97, 0
 .p2align 3
-Ltekst8930:
+Ltekst8944:
     .quad 769
     .byte 116, 109, 112, 0
 .p2align 3
-Ltekst8931:
+Ltekst8945:
     .quad 1537
     .byte 116, 111, 107, 101, 110, 121, 0
 .p2align 3
-Ltekst8932:
+Ltekst8946:
     .quad 2561
     .byte 116, 114, 121, 98, 95, 100, 101, 98, 117, 103, 0
 .p2align 3
-Ltekst8933:
+Ltekst8947:
     .quad 2305
     .byte 116, 121, 108, 107, 111, 95, 120, 56, 54, 0
 .p2align 3
-Ltekst8934:
+Ltekst8948:
     .quad 2305
     .byte 119, 95, 114, 117, 110, 116, 105, 109, 101, 0
 .p2align 3
-Ltekst8935:
+Ltekst8949:
     .quad 4097
     .byte 119, 97, 114, 116, 111, 115, 99, 105, 95, 102, 117, 110, 107, 99, 106, 105, 0
 .p2align 3
-Ltekst8936:
+Ltekst8950:
     .quad 2305
     .byte 119, 98, 117, 100, 111, 119, 97, 110, 101, 0
 .p2align 3
-Ltekst8937:
+Ltekst8951:
     .quad 769
     .byte 119, 101, 106, 0
 .p2align 3
-Ltekst8938:
+Ltekst8952:
     .quad 769
     .byte 119, 121, 106, 0
 .p2align 3
-Ltekst8939:
+Ltekst8953:
     .quad 2305
     .byte 120, 56, 54, 95, 102, 108, 111, 97, 116, 0
 .p2align 3
-Ltekst8940:
+Ltekst8954:
     .quad 2817
     .byte 120, 56, 54, 95, 102, 117, 110, 107, 99, 106, 97, 0
 .p2align 3
-Ltekst8941:
+Ltekst8955:
     .quad 2817
     .byte 120, 56, 54, 95, 108, 105, 99, 122, 110, 105, 107, 0
 .p2align 3
-Ltekst8942:
+Ltekst8956:
     .quad 2561
     .byte 120, 56, 54, 95, 112, 97, 109, 105, 101, 99, 0
 .p2align 3
-Ltekst8943:
+Ltekst8957:
     .quad 2817
     .byte 120, 56, 54, 95, 119, 121, 106, 115, 99, 105, 101, 0
 .p2align 3
-Ltekst8944:
+Ltekst8958:
     .quad 2561
     .byte 122, 97, 108, 97, 100, 111, 119, 97, 110, 101, 0
 .p2align 3
-Ltekst8945:
+Ltekst8959:
     .quad 3329
     .byte 122, 98, 105, 101, 114, 97, 106, 95, 98, 108, 101, 100, 121, 0
 .p2align 3
