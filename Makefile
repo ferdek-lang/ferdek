@@ -138,7 +138,7 @@ test-examples: build
 	$(call run_ferdek,$(EXAMPLE_TESTS))
 
 # Wszystkie testy
-test: test-ferdek0 test-repl test-errors test-check test-docs test-runner test-fmt test-lsp test-tutorial test-debug test-dap test-args test-input test-patterns
+test: test-ferdek0 test-repl test-errors test-check test-docs test-runner test-fmt test-lsp test-tutorial test-debug test-dap test-args test-input test-patterns test-cycu
 	$(call run_ferdek,$(ALL_TESTS))
 
 # ferdek --fmt: dla każdego programu w repo formatowanie nie zmienia AST i jest stabilne
@@ -231,6 +231,10 @@ test-input: build
 test-patterns: build
 	python3 scripts/test_patterns.py 300 2026 $(FERDEK)
 
+# ferdek cycu: zależności z lokalnego repozytorium gita (wersje, zamek, aktualizacja, import)
+test-cycu: build
+	@sh tests/cycu/test_cycu.sh $(FERDEK)
+
 test-lsp: build
 	python3 scripts/test_lsp.py $(FERDEK)
 
@@ -276,4 +280,4 @@ reinstall:
 	@echo ""
 	@echo "=== Reinstalacja zakończona! ==="
 
-.PHONY: playground test-playground all build clean distclean test test-args test-input test-patterns test-repl test-errors test-check test-docs test-runner test-fmt test-lsp test-tutorial test-debug test-dap docs test-network update-expected test-stdlib test-features test-examples test-all link install r reinstall
+.PHONY: test-cycu playground test-playground all build clean distclean test test-args test-input test-patterns test-repl test-errors test-check test-docs test-runner test-fmt test-lsp test-tutorial test-debug test-dap docs test-network update-expected test-stdlib test-features test-examples test-all link install r reinstall

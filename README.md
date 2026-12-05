@@ -62,6 +62,18 @@ Some examples:
 
 Start a project: `ferdek nowy moj_projekt` (program, module, test and README).
 
+Dependencies (`ferdek cycu`): list them in `Cycufile`, one per line - `name [git URL] [version]`; without
+a URL it is `https://github.com/ferdek-lang/name.git`, without a version the default branch:
+
+```
+piwnica
+narzedzia https://github.com/ktos/narzedzia.git v1.0
+```
+
+`ferdek cycu` clones them into `.cycu/` and pins exact commits in `Cycufile.lock` (commit it);
+`ferdek cycu aktualizuj [name]` moves to newer versions. `O KOGO MOJE PIĘKNE OCZY WIDZĄ piwnica` then finds
+`.cycu/piwnica/piwnica.ferdek` (`piwnica/modul` - another module of the package).
+
 Run your tests - every `*_test.ferdek` file under a directory (use BABKA for assertions):
 
 ```bash

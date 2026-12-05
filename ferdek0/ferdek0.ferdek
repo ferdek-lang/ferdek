@@ -345,7 +345,11 @@ NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
 NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO nazwa, skad
     CYCU PRZYNIEŚ NO krotka
     TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK W MORDĘ JEŻA ZACZYNA SIĘ OD(nazwa, "KLAMOTY/") A PROSZĘ BARDZO W MORDĘ JEŻA KANAPA Z BAJTÓW(W MORDĘ JEŻA WYTNIJ Z WERSALKI(W MORDĘ JEŻA BAJTY Z KANAPY(nazwa), 8, W MORDĘ JEŻA ILE NA WERSALCE(W MORDĘ JEŻA BAJTY Z KANAPY(nazwa)))) A DUPA TAM nazwa
-    KRĘCI CEMENT BETONIARA p Z [W MORDĘ JEŻA katalog(skad) BABKA DAWAJ RENTĘ nazwa BABKA DAWAJ RENTĘ ".ferdek", nazwa BABKA DAWAJ RENTĘ ".ferdek", dom BABKA DAWAJ RENTĘ "stdlib/KLAMOTY/" BABKA DAWAJ RENTĘ krotka BABKA DAWAJ RENTĘ "/" BABKA DAWAJ RENTĘ krotka BABKA DAWAJ RENTĘ ".ferdek", dom BABKA DAWAJ RENTĘ "stdlib/KLAMOTY/" BABKA DAWAJ RENTĘ krotka BABKA DAWAJ RENTĘ ".ferdek"]
+    RYM CYM CYM obok pliku, względem bieżącego katalogu, zależności z ferdek cycu (.cycu/pakiet/pakiet.ferdek
+    RYM CYM CYM albo .cycu/pakiet/moduł.ferdek przy imporcie pakiet/moduł), na końcu KLAMOTY
+    CYCU PRZYNIEŚ NO k
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA katalog(skad)
+    KRĘCI CEMENT BETONIARA p Z [k BABKA DAWAJ RENTĘ nazwa BABKA DAWAJ RENTĘ ".ferdek", nazwa BABKA DAWAJ RENTĘ ".ferdek", k BABKA DAWAJ RENTĘ ".cycu/" BABKA DAWAJ RENTĘ nazwa BABKA DAWAJ RENTĘ "/" BABKA DAWAJ RENTĘ nazwa BABKA DAWAJ RENTĘ ".ferdek", k BABKA DAWAJ RENTĘ ".cycu/" BABKA DAWAJ RENTĘ nazwa BABKA DAWAJ RENTĘ ".ferdek", ".cycu/" BABKA DAWAJ RENTĘ nazwa BABKA DAWAJ RENTĘ "/" BABKA DAWAJ RENTĘ nazwa BABKA DAWAJ RENTĘ ".ferdek", ".cycu/" BABKA DAWAJ RENTĘ nazwa BABKA DAWAJ RENTĘ ".ferdek", dom BABKA DAWAJ RENTĘ "stdlib/KLAMOTY/" BABKA DAWAJ RENTĘ krotka BABKA DAWAJ RENTĘ "/" BABKA DAWAJ RENTĘ krotka BABKA DAWAJ RENTĘ ".ferdek", dom BABKA DAWAJ RENTĘ "stdlib/KLAMOTY/" BABKA DAWAJ RENTĘ krotka BABKA DAWAJ RENTĘ ".ferdek"]
         NO JAK NIE JAK TAK W MORDĘ JEŻA CZY KIBEL ZAJĘTY(p)
             I JA INFORMUJĘ ŻE WYCHODZĘ p
         DO CHAŁUPY ALE JUŻ
@@ -515,6 +519,7 @@ ALE WIE PAN JA ZASADNICZO pomoc
     PANIE SENSACJA REWELACJA "  -o <wyjście>            Gdzie to schować, żeby Halina nie znalazła? (Plik wyjściowy)"
     PANIE SENSACJA REWELACJA "  --check <plik>          Sprawdź bez uruchamiania: nieznane funkcje, liczba argumentów, składnia."
     PANIE SENSACJA REWELACJA "  test [katalog]          Uruchom wszystkie pliki *_test.ferdek (np. z BABKĄ) i podsumuj."
+    PANIE SENSACJA REWELACJA "  cycu [aktualizuj]       Zależności z Cycufile (repozytoria gita) do .cycu/, wersje w Cycufile.lock."
     PANIE SENSACJA REWELACJA "  nowy <nazwa>            Nowy projekt: program, moduł, test BABKI i README."
     PANIE SENSACJA REWELACJA "  --fmt <plik>            Wypisz program z uporządkowanymi wcięciami."
     PANIE SENSACJA REWELACJA "  --fmt-check <plik>      Sprawdź, że formatowanie jest stabilne."
@@ -590,7 +595,8 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO n
     W MORDĘ JEŻA zapisz_plik(n BABKA DAWAJ RENTĘ "/pomocnik.ferdek", "CO JEST KURDE\nRYM CYM CYM Moduł projektu - funkcje do użycia w programie i w testach\n\nALE WIE PAN JA ZASADNICZO powitanie\nNO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ TO SĄ STRINGI\nNA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO kto TO SĄ STRINGI\n    I JA INFORMUJĘ ŻE WYCHODZĘ \"Walduś, to jest \" BABKA DAWAJ RENTĘ kto BABKA DAWAJ RENTĘ \"!\"\nDO WIDZENIA PANU\nMOJA NOGA JUŻ TUTAJ NIE POSTANIE\n")
     W MORDĘ JEŻA zapisz_plik(n BABKA DAWAJ RENTĘ "/pomocnik_test.ferdek", "CO JEST KURDE\nRYM CYM CYM Testy - uruchom: ferdek test\nO KOGO MOJE PIĘKNE OCZY WIDZĄ BABKA\nO KOGO MOJE PIĘKNE OCZY WIDZĄ pomocnik\n\nW MORDĘ JEŻA MA BYĆ RÓWNE(\"Walduś, to jest Boczek!\", W MORDĘ JEŻA powitanie(\"Boczek\"))\nW MORDĘ JEŻA BABKA PODSUMUJ\nMOJA NOGA JUŻ TUTAJ NIE POSTANIE\n")
     W MORDĘ JEŻA zapisz_plik(n BABKA DAWAJ RENTĘ "/README.md", "# " BABKA DAWAJ RENTĘ n BABKA DAWAJ RENTĘ "\n\nProjekt w języku Ferdek.\n\n- `ferdek " BABKA DAWAJ RENTĘ n BABKA DAWAJ RENTĘ ".ferdek` - uruchom\n- `ferdek test` - testy (pliki `*_test.ferdek`, asercje z modułu BABKA)\n- `ferdek -c " BABKA DAWAJ RENTĘ n BABKA DAWAJ RENTĘ ".ferdek -o " BABKA DAWAJ RENTĘ n BABKA DAWAJ RENTĘ "` - skompiluj do pliku wykonywalnego\n- `ferdek --check " BABKA DAWAJ RENTĘ n BABKA DAWAJ RENTĘ ".ferdek` - sprawdź bez uruchamiania\n")
-    W MORDĘ JEŻA zapisz_plik(n BABKA DAWAJ RENTĘ "/.gitignore", n BABKA DAWAJ RENTĘ "\n")
+    W MORDĘ JEŻA zapisz_plik(n BABKA DAWAJ RENTĘ "/.gitignore", n BABKA DAWAJ RENTĘ "\n.cycu/\n")
+    W MORDĘ JEŻA zapisz_plik(n BABKA DAWAJ RENTĘ "/Cycufile", "# Zależności (ferdek cycu): nazwa [adres gita] [wersja], np.:\n# piwnica\n# narzedzia https://github.com/ktos/narzedzia.git v1.0\n")
     PANIE SENSACJA REWELACJA "Zrobione! Projekt " BABKA DAWAJ RENTĘ n BABKA DAWAJ RENTĘ ":\n  cd " BABKA DAWAJ RENTĘ n BABKA DAWAJ RENTĘ "\n  ferdek " BABKA DAWAJ RENTĘ n BABKA DAWAJ RENTĘ ".ferdek\n  ferdek test"
     I JA INFORMUJĘ ŻE WYCHODZĘ 0
 DO WIDZENIA PANU
@@ -599,6 +605,142 @@ ALE WIE PAN JA ZASADNICZO a_fe
 NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO msg
     PANIE SENSACJA REWELACJA "A fe! " BABKA DAWAJ RENTĘ msg
     W MORDĘ JEŻA ZAMYKAM INTERES(1)
+DO WIDZENIA PANU
+
+RYM CYM CYM ============ ferdek cycu: zależności z gita ============
+RYM CYM CYM Cycufile: linia "nazwa [adres] [wersja]" (# - komentarz). Bez adresu: github.com/ferdek-lang/nazwa.
+RYM CYM CYM Wersja: tag, gałąź albo commit; bez niej domyślna gałąź. Repozytoria lądują w .cycu/nazwa, dokładne
+RYM CYM CYM commity w Cycufile.lock ("nazwa adres commit") - następne "ferdek cycu" bierze te same.
+RYM CYM CYM ponytail: bez zależności zależności (ich Cycufile nie jest czytany) - dodać, gdy pojawią się takie biblioteki.
+CYCU PRZYNIEŚ NO cycu_organizacja
+TO NIE SĄ TANIE RZECZY "https://github.com/ferdek-lang/"
+
+ALE WIE PAN JA ZASADNICZO cycu_wpisy
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO plik
+    CYCU PRZYNIEŚ NO w
+    TO NIE SĄ TANIE RZECZY []
+    KRĘCI CEMENT BETONIARA l Z W MORDĘ JEŻA linie(W MORDĘ JEŻA czytaj_caly(plik))
+        CYCU PRZYNIEŚ NO t
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ZNAJDŹ WSZYSTKO NA KANAPIE(l, "\\S+")
+        NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(t) GRUBA ŚWINIA 0 PIWO I TELEWIZOR TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA ZACZYNA SIĘ OD(t[0], "#")
+            AFERA JEST w W MORDĘ JEŻA POŁÓŻ NA WERSALCE(w, t)
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ w
+DO WIDZENIA PANU
+
+RYM CYM CYM [nazwa, adres, wersja albo ""] z linii Cycufile
+ALE WIE PAN JA ZASADNICZO cycu_zaleznosc
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO t
+    CYCU PRZYNIEŚ NO adres, wersja, i
+    TO NIE SĄ TANIE RZECZY [cycu_organizacja BABKA DAWAJ RENTĘ t[0] BABKA DAWAJ RENTĘ ".git", "", 1]
+    NO JAK NIE JAK TAK i ŁYSA PAŁA W MORDĘ JEŻA ILE NA WERSALCE(t)
+        NO JAK NIE JAK TAK W MORDĘ JEŻA CZY SIEDZI NA KANAPIE(t[i], "://") ALBO JUTRO U ADWOKATA W MORDĘ JEŻA ZACZYNA SIĘ OD(t[i], "git@") ALBO JUTRO U ADWOKATA W MORDĘ JEŻA ZACZYNA SIĘ OD(t[i], "/") ALBO JUTRO U ADWOKATA W MORDĘ JEŻA ZACZYNA SIĘ OD(t[i], ".")
+            O KURDE MAM POMYSŁA adres A PROSZĘ BARDZO t[i] NO I GITARA
+            DOLEJ 1 DO i
+        DO CHAŁUPY ALE JUŻ
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK i ŁYSA PAŁA W MORDĘ JEŻA ILE NA WERSALCE(t)
+        O KURDE MAM POMYSŁA wersja A PROSZĘ BARDZO t[i] NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ [t[0], adres, wersja]
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO cycu_git
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO katalog_repo, polecenie
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA odpal("git -C " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(katalog_repo) BABKA DAWAJ RENTĘ " " BABKA DAWAJ RENTĘ polecenie BABKA DAWAJ RENTĘ " >/dev/null 2>&1")
+DO WIDZENIA PANU
+
+RYM CYM CYM ferdek cycu [aktualizuj [nazwa...]] - wynik: kod wyjścia
+ALE WIE PAN JA ZASADNICZO cycu
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO args
+    NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA CZY KIBEL ZAJĘTY("Cycufile")
+        PANIE SENSACJA REWELACJA "A fe! Nie ma Cycufile. Wpisz zależności, po jednej w linii, np.:\n  piwnica\n  narzedzia https://github.com/ktos/narzedzia.git v1.0"
+        I JA INFORMUJĘ ŻE WYCHODZĘ 1
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK W MORDĘ JEŻA odpal("git --version >/dev/null 2>&1") PAN TU NIE MIESZKASZ 0
+        PANIE SENSACJA REWELACJA "A fe! Cycu potrzebuje gita (git)"
+        I JA INFORMUJĘ ŻE WYCHODZĘ 1
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO aktualizuj, ktore
+    TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA ILE NA WERSALCE(args) GRUBA ŚWINIA 0 PIWO I TELEWIZOR args[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "aktualizuj", []]
+    NO JAK NIE JAK TAK aktualizuj
+        O KURDE MAM POMYSŁA ktore A PROSZĘ BARDZO W MORDĘ JEŻA WYTNIJ Z WERSALKI(args, 1, W MORDĘ JEŻA ILE NA WERSALCE(args)) NO I GITARA
+    AAA TO ZMIENIA POSTAĆ RZECZY W MORDĘ JEŻA ILE NA WERSALCE(args) GRUBA ŚWINIA 0
+        PANIE SENSACJA REWELACJA "A fe! Użycie: ferdek cycu [aktualizuj [nazwa...]]"
+        I JA INFORMUJĘ ŻE WYCHODZĘ 1
+    DO CHAŁUPY ALE JUŻ
+    RYM CYM CYM zamknięte wersje: nazwa -> [adres, commit]
+    CYCU PRZYNIEŚ NO zamek
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWÓRZ SZAFKĘ()
+    KRĘCI CEMENT BETONIARA t Z W MORDĘ JEŻA cycu_wpisy("Cycufile.lock")
+        NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(t) TO PANU SIĘ CHCE WTEDY KIEDY MNIE 3
+            O KURDE MAM POMYSŁA zamek[t[0]] A PROSZĘ BARDZO [t[1], t[2]] NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    CYCU PRZYNIEŚ NO nowy_zamek, bledy
+    TO NIE SĄ TANIE RZECZY ["", 0]
+    W MORDĘ JEŻA ZRÓB KIBEL(".cycu")
+    KRĘCI CEMENT BETONIARA t Z W MORDĘ JEŻA cycu_wpisy("Cycufile")
+        CYCU PRZYNIEŚ NO z
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA cycu_zaleznosc(t)
+        CYCU PRZYNIEŚ NO nazwa, adres, wersja
+        TO NIE SĄ TANIE RZECZY [z[0], z[1], z[2]]
+        CYCU PRZYNIEŚ NO d
+        TO NIE SĄ TANIE RZECZY ".cycu/" BABKA DAWAJ RENTĘ nazwa
+        RYM CYM CYM cel: commit z zamka (ten sam adres, bez aktualizacji), inaczej wersja z Cycufile albo domyślna gałąź
+        CYCU PRZYNIEŚ NO cel
+        TO NIE SĄ TANIE RZECZY ""
+        CYCU PRZYNIEŚ NO odswiez
+        TO NIE SĄ TANIE RZECZY aktualizuj PIWO I TELEWIZOR (W MORDĘ JEŻA ILE NA WERSALCE(ktore) TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0 ALBO JUTRO U ADWOKATA W MORDĘ JEŻA CZY LEŻY NA WERSALCE(ktore, nazwa))
+        NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE odswiez PIWO I TELEWIZOR W MORDĘ JEŻA CZY W SZAFCE(zamek, nazwa)
+            NO JAK NIE JAK TAK zamek[nazwa][0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE adres
+                O KURDE MAM POMYSŁA cel A PROSZĘ BARDZO zamek[nazwa][1] NO I GITARA
+            DO CHAŁUPY ALE JUŻ
+        DO CHAŁUPY ALE JUŻ
+        CYCU PRZYNIEŚ NO ok
+        TO NIE SĄ TANIE RZECZY A ŻEBYŚ PAN WIEDZIAŁ
+        NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA CZY KIBEL ZAJĘTY(d BABKA DAWAJ RENTĘ "/.git")
+            W MORDĘ JEŻA SYSTEM("rm -rf " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(d))
+            O KURDE MAM POMYSŁA ok A PROSZĘ BARDZO W MORDĘ JEŻA odpal("git clone -q " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(adres) BABKA DAWAJ RENTĘ " " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(d) BABKA DAWAJ RENTĘ " >/dev/null 2>&1") TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0 NO I GITARA
+        AAA TO ZMIENIA POSTAĆ RZECZY odswiez ALBO JUTRO U ADWOKATA cel TO PANU SIĘ CHCE WTEDY KIEDY MNIE "" ALBO JUTRO U ADWOKATA W MORDĘ JEŻA cycu_git(d, "cat-file -e " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(cel BABKA DAWAJ RENTĘ "^{commit}")) PAN TU NIE MIESZKASZ 0
+            W MORDĘ JEŻA cycu_git(d, "remote set-url origin " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(adres))
+            O KURDE MAM POMYSŁA ok A PROSZĘ BARDZO W MORDĘ JEŻA cycu_git(d, "fetch -q --tags --force origin") TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0 NO I GITARA
+            W MORDĘ JEŻA cycu_git(d, "remote set-head origin -a")
+        DO CHAŁUPY ALE JUŻ
+        NO JAK NIE JAK TAK ok PIWO I TELEWIZOR cel TO PANU SIĘ CHCE WTEDY KIEDY MNIE ""
+            RYM CYM CYM gałąź z origin ma pierwszeństwo przed lokalną (świeża po fetch)
+            NO JAK NIE JAK TAK wersja TO PANU SIĘ CHCE WTEDY KIEDY MNIE ""
+                O KURDE MAM POMYSŁA cel A PROSZĘ BARDZO "origin/HEAD" NO I GITARA
+            AAA TO ZMIENIA POSTAĆ RZECZY W MORDĘ JEŻA cycu_git(d, "rev-parse -q --verify " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow("origin/" BABKA DAWAJ RENTĘ wersja BABKA DAWAJ RENTĘ "^{commit}")) TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0
+                O KURDE MAM POMYSŁA cel A PROSZĘ BARDZO "origin/" BABKA DAWAJ RENTĘ wersja NO I GITARA
+            A DUPA TAM
+                O KURDE MAM POMYSŁA cel A PROSZĘ BARDZO wersja NO I GITARA
+            DO CHAŁUPY ALE JUŻ
+        DO CHAŁUPY ALE JUŻ
+        NO JAK NIE JAK TAK ok
+            O KURDE MAM POMYSŁA ok A PROSZĘ BARDZO W MORDĘ JEŻA cycu_git(d, "checkout -q --detach " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(cel BABKA DAWAJ RENTĘ "^{commit}")) TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0 NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+        NO JAK NIE JAK TAK ok
+            CYCU PRZYNIEŚ NO sha
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA WYTRZEP KANAPĘ(W MORDĘ JEŻA SYSTEM("git -C " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(d) BABKA DAWAJ RENTĘ " rev-parse HEAD"))
+            O KURDE MAM POMYSŁA nowy_zamek A PROSZĘ BARDZO nowy_zamek BABKA DAWAJ RENTĘ nazwa BABKA DAWAJ RENTĘ " " BABKA DAWAJ RENTĘ adres BABKA DAWAJ RENTĘ " " BABKA DAWAJ RENTĘ sha BABKA DAWAJ RENTĘ "\n" NO I GITARA
+            PANIE SENSACJA REWELACJA "Cycu przyniósł: " BABKA DAWAJ RENTĘ nazwa BABKA DAWAJ RENTĘ " (" BABKA DAWAJ RENTĘ W MORDĘ JEŻA POTNIJ KANAPĘ(sha, 0, 7) BABKA DAWAJ RENTĘ ")"
+        A DUPA TAM
+            PANIE SENSACJA REWELACJA "A fe! Cycu nie przyniósł " BABKA DAWAJ RENTĘ nazwa BABKA DAWAJ RENTĘ " z " BABKA DAWAJ RENTĘ adres BABKA DAWAJ RENTĘ (NO JAK NIE JAK TAK cel PAN TU NIE MIESZKASZ "" A PROSZĘ BARDZO " (" BABKA DAWAJ RENTĘ cel BABKA DAWAJ RENTĘ ")" A DUPA TAM "")
+            DOLEJ 1 DO bledy
+            RYM CYM CYM stara wersja zostaje w zamku
+            NO JAK NIE JAK TAK W MORDĘ JEŻA CZY W SZAFCE(zamek, nazwa)
+                O KURDE MAM POMYSŁA nowy_zamek A PROSZĘ BARDZO nowy_zamek BABKA DAWAJ RENTĘ nazwa BABKA DAWAJ RENTĘ " " BABKA DAWAJ RENTĘ zamek[nazwa][0] BABKA DAWAJ RENTĘ " " BABKA DAWAJ RENTĘ zamek[nazwa][1] BABKA DAWAJ RENTĘ "\n" NO I GITARA
+            DO CHAŁUPY ALE JUŻ
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    W MORDĘ JEŻA zapisz_plik("Cycufile.lock", nowy_zamek)
+    I JA INFORMUJĘ ŻE WYCHODZĘ NO JAK NIE JAK TAK bledy GRUBA ŚWINIA 0 A PROSZĘ BARDZO 1 A DUPA TAM 0
 DO WIDZENIA PANU
 
 RYM CYM CYM ============ ferdek --dap: adapter ============
@@ -871,6 +1013,9 @@ NO JAK NIE JAK TAK pierwszy TO PANU SIĘ CHCE WTEDY KIEDY MNIE "nowy"
         W MORDĘ JEŻA a_fe("Użycie: ferdek nowy nazwa_projektu")
     DO CHAŁUPY ALE JUŻ
     W MORDĘ JEŻA ZAMYKAM INTERES(W MORDĘ JEŻA nowy_projekt(argumenty[1]))
+DO CHAŁUPY ALE JUŻ
+NO JAK NIE JAK TAK pierwszy TO PANU SIĘ CHCE WTEDY KIEDY MNIE "cycu"
+    W MORDĘ JEŻA ZAMYKAM INTERES(W MORDĘ JEŻA cycu(W MORDĘ JEŻA WYTNIJ Z WERSALKI(argumenty, 1, n_arg)))
 DO CHAŁUPY ALE JUŻ
 NO JAK NIE JAK TAK pierwszy TO PANU SIĘ CHCE WTEDY KIEDY MNIE "test"
     W MORDĘ JEŻA ZAMYKAM INTERES(W MORDĘ JEŻA testy(NO JAK NIE JAK TAK n_arg GRUBA ŚWINIA 1 A PROSZĘ BARDZO argumenty[1] A DUPA TAM "."))
