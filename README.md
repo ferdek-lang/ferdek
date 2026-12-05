@@ -4,7 +4,7 @@ A humorous programming language based on the Polish sitcom "Świat według Kieps
 
 ## VS Code Extension
 
-There's a [VS Code extension](https://github.com/kupolak/ferdek-vscode) with syntax highlighting, auto-completion, and snippets. Get it from the [marketplace](https://marketplace.visualstudio.com/items?itemName=JakubPolak.vscode-ferdek).
+There's a [VS Code extension](https://github.com/ferdek-lang/ferdek-vscode) with syntax highlighting, auto-completion, and snippets. Get it from the [marketplace](https://marketplace.visualstudio.com/items?itemName=JakubPolak.vscode-ferdek).
 
 New to Ferdek? Start with the tutorial: [Ferdek w 15 minut](docs/SAMOUCZEK.md) (Polish).
 
@@ -104,7 +104,7 @@ vim.lsp.start({ name = "ferdek", cmd = { "ferdek", "--lsp" } })
 ## Playground
 
 Ferdek in the browser: the old OCaml interpreter (`src/`, kept only for this) compiled to JavaScript (js_of_ocaml), running in a Web Worker,
-with examples and the stdlib built in. Online at <https://kupolak.github.io/ferdek/> (a workflow deploys
+with examples and the stdlib built in. Online at <https://ferdek-lang.github.io/ferdek/> (a workflow deploys
 it from `main`). Locally: build it with `make playground` (needs
 `opam install js_of_ocaml js_of_ocaml-compiler`) and serve `_build/playground/` with any static
 file server. Everything works except networking; files live in memory and are gone when the program ends
@@ -122,7 +122,7 @@ run but get no events. `make test-playground` checks it with node.
 ### Quick install
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/kupolak/ferdek/main/scripts/install-full.sh | bash
+curl -fsSL https://raw.githubusercontent.com/ferdek-lang/ferdek/main/scripts/install-full.sh | bash
 ```
 
 On Linux x86_64 and macOS arm64 this downloads a ready binary (the `latest` release, rebuilt from `main`).
@@ -135,7 +135,7 @@ The compiler (`kompilator/`) is written in Ferdek and starts from a seed - itsel
 ARM64, `cc` on Linux x86-64.
 
 ```bash
-git clone https://github.com/kupolak/ferdek.git
+git clone https://github.com/ferdek-lang/ferdek.git
 cd ferdek
 make                 # seed -> compiler -> compiler again; .build/ferdek points at the result
 ./scripts/install.sh # binary to ~/.local/bin (or /usr/local/bin as root), runtime and stdlib to ../share/ferdek

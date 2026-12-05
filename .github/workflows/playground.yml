@@ -1,7 +1,7 @@
 name: Plac zabaw
 
 # Buduje plac zabaw (interpreter w przeglądarce) i wystawia go na GitHub Pages:
-# https://kupolak.github.io/ferdek/. W ustawieniach repo: Pages -> Source -> "GitHub Actions".
+# https://ferdek-lang.github.io/ferdek/. W ustawieniach repo: Pages -> Source -> "GitHub Actions".
 on:
   push:
     branches: [main]

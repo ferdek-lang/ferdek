@@ -50,7 +50,7 @@ ALE WIE PAN JA ZASADNICZO pomoc
     PANIE SENSACJA REWELACJA "  --debug <plik>          Debugger: krok po kroku, punkty zatrzymania, podgląd zmiennych."
     PANIE SENSACJA REWELACJA "  --dap                   Debugger dla edytorów (Debug Adapter Protocol, np. VS Code)."
     PANIE SENSACJA REWELACJA ""
-    PANIE SENSACJA REWELACJA "Więcej głupot (i dokumentacji): https://github.com/kupolak/ferdek"
+    PANIE SENSACJA REWELACJA "Więcej głupot (i dokumentacji): https://github.com/ferdek-lang/ferdek"
 DO WIDZENIA PANU
 
 RYM CYM CYM ferdek test [katalog]: każdy *_test.ferdek osobno; porażka = niezerowy kod wyjścia

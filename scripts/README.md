@@ -8,7 +8,7 @@ Instalacja:
   (`FERDEK_ZE_ZRODEL=1`):
 
   ```bash
-  curl -fsSL https://raw.githubusercontent.com/kupolak/ferdek/main/scripts/install-full.sh | bash
+  curl -fsSL https://raw.githubusercontent.com/ferdek-lang/ferdek/main/scripts/install-full.sh | bash
   ```
 
 - `uninstall.sh` - usuwa to, co zainstalowały powyższe.

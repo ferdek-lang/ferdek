@@ -75,7 +75,7 @@ let print_help () =
   Printf.printf "  ferdek -c program.ferdek -o app # Budujemy 'apkę' (Paździoch sprzeda to na bazarku).\n";
   Printf.printf "  ferdek --run program.ferdek     # Testujemy na prędko, czy działa piwo.\n";
   Printf.printf "  ferdek --repl                   # Czas na filozoficzne rozmowy o życiu.\n\n";
-  Printf.printf "Więcej głupot (i dokumentacji): https://github.com/kupolak/ferdek\n"
+  Printf.printf "Więcej głupot (i dokumentacji): https://github.com/ferdek-lang/ferdek\n"
 
 (* Wyświetla wersję *)
 let print_version () =
