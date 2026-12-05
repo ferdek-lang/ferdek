@@ -12,6 +12,7 @@ O KOGO MOJE PIĘKNE OCZY WIDZĄ arm64
 O KOGO MOJE PIĘKNE OCZY WIDZĄ runtime_arm64
 O KOGO MOJE PIĘKNE OCZY WIDZĄ typy
 O KOGO MOJE PIĘKNE OCZY WIDZĄ x86_64
+O KOGO MOJE PIĘKNE OCZY WIDZĄ kwalifikuj
 
 RYM CYM CYM Cel: macOS ARM64 (as + ld) albo Linux x86-64 (tłumaczenie asemblera, cc). --x86-64-linux: sam asembler
 RYM CYM CYM x86-64 (np. do złożenia na Linuksie), bez budowania.
@@ -80,8 +81,13 @@ DO WIDZENIA PANU
 
 ALE WIE PAN JA ZASADNICZO dolacz
 NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO sciezka, wynik
+    W MORDĘ JEŻA dolacz_deklaracje(sciezka, W MORDĘ JEŻA wczytaj(sciezka)[1], wynik)
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO dolacz_deklaracje
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO sciezka, deklaracje, wynik
     W MORDĘ JEŻA DODAJ(wynik, ["File", sciezka])
-    KRĘCI CEMENT BETONIARA d Z W MORDĘ JEŻA wczytaj(sciezka)[1]
+    KRĘCI CEMENT BETONIARA d Z deklaracje
         NO JAK NIE JAK TAK d[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "Import"
             CYCU PRZYNIEŚ NO m
             TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA znajdz_modul(d[1], sciezka)
@@ -90,6 +96,16 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO sciezka, wynik
                 W MORDĘ JEŻA dolacz(m, wynik)
                 W MORDĘ JEŻA DODAJ(wynik, ["File", sciezka])
             DO CHAŁUPY ALE JUŻ
+        AAA TO ZMIENIA POSTAĆ RZECZY d[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "ImportAs"
+            RYM CYM CYM każdy alias to osobna kopia modułu, nazwy z przedrostkiem "alias."
+            CYCU PRZYNIEŚ NO m
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA znajdz_modul(d[1], sciezka)
+            CYCU PRZYNIEŚ NO dm
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA wczytaj(m)[1]
+            W MORDĘ JEŻA KWALIFIKUJ(dm, d[2])
+            W MORDĘ JEŻA DODAJ(wynik, ["Alias", d[2]])
+            W MORDĘ JEŻA dolacz_deklaracje(m, dm, wynik)
+            W MORDĘ JEŻA DODAJ(wynik, ["File", sciezka])
         A DUPA TAM
             W MORDĘ JEŻA DODAJ(wynik, d)
         DO CHAŁUPY ALE JUŻ

@@ -456,8 +456,11 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO rozkaz, ops
             NO JAK NIE JAK TAK a PAN TU NIE MIESZKASZ "rsi"
                 W MORDĘ JEŻA xe("mov rsi, " BABKA DAWAJ RENTĘ a)
             DO CHAŁUPY ALE JUŻ
-            W MORDĘ JEŻA xe("mov rcx, " BABKA DAWAJ RENTĘ (W MORDĘ JEŻA ZRÓB DŁUGI(W MORDĘ JEŻA x_imm(ops[1])) RUSZ SIĘ W LEWO s))
-            W MORDĘ JEŻA xe("mov rdi, " BABKA DAWAJ RENTĘ (65535 RUSZ SIĘ W LEWO s))
+            RYM CYM CYM przesunięcia w asemblerze: lsl #48 nie mieści się w liczbie Ferdka (63 bity)
+            W MORDĘ JEŻA xe("mov rcx, " BABKA DAWAJ RENTĘ W MORDĘ JEŻA x_imm(ops[1]))
+            W MORDĘ JEŻA xe("shl rcx, " BABKA DAWAJ RENTĘ s)
+            W MORDĘ JEŻA xe("mov rdi, 65535")
+            W MORDĘ JEŻA xe("shl rdi, " BABKA DAWAJ RENTĘ s)
             W MORDĘ JEŻA xe("not rdi")
             W MORDĘ JEŻA xe("and rsi, rdi")
             W MORDĘ JEŻA xe("or rsi, rcx")

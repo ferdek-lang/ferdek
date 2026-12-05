@@ -88,20 +88,22 @@ FERDEK0_TESTS = \
 	examples/variadic_simple tests/integration/features/array_literals tests/integration/features/arrays tests/integration/features/bledy_do_zlapania \
 	tests/integration/features/co_to_je tests/integration/features/co_to_je_wartosc tests/integration/features/conditional tests/integration/features/dolej_ulej \
 	tests/integration/features/domyslne_parametry tests/integration/features/else_if tests/integration/features/exceptions tests/integration/features/exceptions_nested \
-	tests/integration/features/for_loop tests/integration/features/function_values tests/integration/features/functions tests/integration/features/imports \
-	tests/integration/features/indeksy_gole tests/integration/features/inheritance tests/integration/features/jedno_albo_drugie tests/integration/features/kolejnosc_obliczen \
+	tests/integration/features/for_loop tests/integration/features/function_values tests/integration/features/functions tests/integration/features/import_jako \
+	tests/integration/features/imports tests/integration/features/indeksy tests/integration/features/indeksy_dalej tests/integration/features/indeksy_gole \
+	tests/integration/features/inheritance tests/integration/features/jedno_albo_drugie tests/integration/features/kolejnosc_obliczen tests/integration/features/kropka \
 	tests/integration/features/lambdy tests/integration/features/lambdy_bloki tests/integration/features/lambdy_stan tests/integration/features/liczby_bez_pudelka \
 	tests/integration/features/logic tests/integration/features/logika_leniwa tests/integration/features/matematyka tests/integration/features/na_dzien_dobry \
 	tests/integration/features/obiekt_wypisany tests/integration/features/objects tests/integration/features/objects_semantics tests/integration/features/parametry_w_try \
 	tests/integration/features/petla_lokalna tests/integration/features/petla_po tests/integration/features/po_pierwsze_primo tests/integration/features/pole_w_petli \
 	tests/integration/features/polskie_nazwy tests/integration/features/posprzatac tests/integration/features/print tests/integration/features/przed_deklaracja \
-	tests/integration/features/puste_linie tests/integration/features/rozpakowanie tests/integration/features/scopes tests/integration/features/stale \
-	tests/integration/features/szafka_duza tests/integration/features/szafka_literal tests/integration/features/test_interpreter tests/integration/features/types_strict \
-	tests/integration/features/typy tests/integration/features/variables tests/integration/features/wstawki tests/integration/stdlib/test_bez_ogonkow \
-	tests/integration/stdlib/test_dodaj_inline tests/integration/stdlib/test_kanapa tests/integration/stdlib/test_kanapa_brzegi tests/integration/stdlib/test_kanapa_litery \
-	tests/integration/stdlib/test_kanapa_utf8 tests/integration/stdlib/test_kibel tests/integration/stdlib/test_klatka_bezpieczna tests/integration/stdlib/test_losowanie \
-	tests/integration/stdlib/test_simple_skrzynka tests/integration/stdlib/test_skrzynka tests/integration/stdlib/test_skrzynka_matma tests/integration/stdlib/test_stdlib \
-	tests/integration/stdlib/test_szafka tests/integration/stdlib/test_szafka_pelna tests/integration/stdlib/test_wersalka tests/integration/stdlib/test_wersalka_funkcje
+	tests/integration/features/puste_linie tests/integration/features/rownosc tests/integration/features/rozpakowanie tests/integration/features/scopes \
+	tests/integration/features/sloik tests/integration/features/stale tests/integration/features/szafka_duza tests/integration/features/szafka_literal \
+	tests/integration/features/test_interpreter tests/integration/features/typ_jako_wartosc tests/integration/features/types_strict tests/integration/features/typy \
+	tests/integration/features/variables tests/integration/features/wstawki tests/integration/stdlib/test_bez_ogonkow tests/integration/stdlib/test_dodaj_inline \
+	tests/integration/stdlib/test_kanapa tests/integration/stdlib/test_kanapa_brzegi tests/integration/stdlib/test_kanapa_litery tests/integration/stdlib/test_kanapa_utf8 \
+	tests/integration/stdlib/test_kibel tests/integration/stdlib/test_klatka_bezpieczna tests/integration/stdlib/test_losowanie tests/integration/stdlib/test_simple_skrzynka \
+	tests/integration/stdlib/test_skrzynka tests/integration/stdlib/test_skrzynka_matma tests/integration/stdlib/test_stdlib tests/integration/stdlib/test_szafka \
+	tests/integration/stdlib/test_szafka_pelna tests/integration/stdlib/test_wersalka tests/integration/stdlib/test_wersalka_funkcje
 F0 = _build/ferdek0
 F0_SYS = $$(uname -s)-$$(uname -m)
 F0_OK = case "$(F0_SYS)" in Darwin-arm64|Linux-x86_64) ;; *) echo "--- ferdek0: tylko macOS ARM64 i Linux x86-64, pomijam"; exit 0;; esac
