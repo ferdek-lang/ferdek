@@ -513,16 +513,34 @@ def ocaml_docs():
             "let entries = [\n" + "\n".join(rows) + "\n]\n")
 
 
+def ferdek_docs():
+    """ferdek0/opisy.ferdek - te same opisy dla ferdek --lsp z ferdek0"""
+    q = lambda t: '"' + t.replace("\\", "\\\\").replace('"', '\\"').replace("\n", "\\n").replace("{", "\\{").replace("}", "\\}") + '"'
+    rows = [f"        [{q(e['word'])}, {q(e['insert'])}, {q(e['doc'])}, "
+            f"{'A ŻEBYŚ PAN WIEDZIAŁ' if e['kind'] == 'function' else 'GÓWNO PRAWDA'}],"
+            for e in keyword_docs()]
+    return ("CO JEST KURDE\n\n"
+            "RYM CYM CYM ferdek0: opisy słów kluczowych i funkcji wbudowanych dla ferdek --lsp (podpowiedzi, uzupełnianie).\n"
+            "RYM CYM CYM Każdy: [słowo, tekst do wstawienia (z sygnaturą), opis, czy funkcja wbudowana].\n"
+            "RYM CYM CYM Wygenerowane przez scripts/gen_keywords.py - nie edytuj ręcznie.\n\n"
+            "ALE WIE PAN JA ZASADNICZO OPISY_SLOW\nNO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ\n"
+            "    I JA INFORMUJĘ ŻE WYCHODZĘ [\n" + "\n".join(rows)[:-1] + "\n    ]\nDO WIDZENIA PANU\n\n"
+            "MOJA NOGA JUŻ TUTAJ NIE POSTANIE\n")
+
+
 if __name__ == "__main__":
     dump = lambda data: json.dumps(data, ensure_ascii=False, indent=2) + "\n"
     doc_path = ROOT / "docs" / "JEZYK.md"
     ml_path = ROOT / "src" / "tools" / "keyword_docs.ml"
+    fd_path = ROOT / "ferdek0" / "opisy.ferdek"
     if sys.argv[1:] == ["--check"]:
         keyword_docs()  # przerwie, jeśli jakieś słowo nie ma opisu
         if not doc_path.exists() or doc_path.read_text(encoding="utf-8") != docs():
             sys.exit("docs/JEZYK.md jest nieaktualny - uruchom: python3 scripts/gen_keywords.py")
         if ml_path.read_text(encoding="utf-8") != ocaml_docs():
             sys.exit("src/tools/keyword_docs.ml jest nieaktualny - uruchom: python3 scripts/gen_keywords.py")
+        if fd_path.read_text(encoding="utf-8") != ferdek_docs():
+            sys.exit("ferdek0/opisy.ferdek jest nieaktualny - uruchom: python3 scripts/gen_keywords.py")
         sys.exit(0)
     doc_path.parent.mkdir(exist_ok=True)
     doc_path.write_text(docs(), encoding="utf-8")
