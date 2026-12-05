@@ -46,6 +46,9 @@ TO NIE SĄ TANIE RZECZY [W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENI
 RYM CYM CYM Bieżąca funkcja: lokalne (nazwa -> numer miejsca w ramce) albo null w programie głównym; pętle: [etykieta dalej, etykieta koniec]
 CYCU PRZYNIEŚ NO lokalne, petle, plik_programu, w_runtime
 TO NIE SĄ TANIE RZECZY [W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM, [], "", GÓWNO PRAWDA]
+RYM CYM CYM Linia bieżącej instrukcji (do błędów bez własnego miejsca, np. nieznana zmienna)
+CYCU PRZYNIEŚ NO linia_instrukcji
+TO NIE SĄ TANIE RZECZY 0
 
 RYM CYM CYM Wbudowane funkcje: nazwa w Ferdku -> [symbol, liczba argumentów]. Prymitywy R_* to procedury runtime'u
 RYM CYM CYM w asemblerze (tylko dla rt.ferdek), reszta to funkcje z rt.ferdek.
@@ -53,7 +56,7 @@ ALE WIE PAN JA ZASADNICZO g_wbudowane
 NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
     CYCU PRZYNIEŚ NO w
     TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWÓRZ SZAFKĘ()
-    KRĘCI CEMENT BETONIARA x Z [["ILE NA WERSALCE", "_r_dlugosc", 1], ["R_DLUGOSC", "_r_dlugosc", 1], ["R_NOWY", "_r_R_NOWY", 2], ["R_RODZAJ", "_r_R_RODZAJ", 1], ["R_POLE", "_r_R_POLE", 2], ["R_USTAW_POLE", "_r_R_USTAW_POLE", 3], ["R_BLAD", "_r_blad_tu", 1], ["POŁÓŻ NA WERSALCE", "rt_poloz", 2], ["ZDEJMIJ Z WERSALKI", "rt_zdejmij", 1], ["WYTNIJ Z WERSALKI", "rt_wytnij", 3], ["ZESTAW WERSALKI", "rt_zestaw", 2], ["WŁÓŻ DO SZAFKI", "rt_wloz", 3], ["WYJMIJ Z SZAFKI", "rt_wyjmij", 2], ["CZY W SZAFCE", "rt_czy_w_szafce", 2], ["WYRZUĆ ZE SZAFKI", "rt_wyrzuc", 2], ["WSZYSTKIE SZUFLADKI", "rt_szufladki", 1], ["WSZYSTKIE RZECZY", "rt_rzeczy", 1], ["ILE W SZAFCE", "rt_ile_w_szafce", 1], ["R_BAJT", "_r_R_BAJT", 2], ["R_USTAW_BAJT", "_r_R_USTAW_BAJT", 3], ["R_DLUGOSC_BAJTOW", "_r_R_DLUGOSC_BAJTOW", 1], ["R_NOWY_TEKST", "_r_R_NOWY_TEKST", 1], ["R_KOPIUJ", "_r_R_KOPIUJ", 5], ["R_SUROWE", "_r_R_SUROWE", 1], ["R_ARGC", "_r_R_ARGC", 0], ["R_ARGV", "_r_R_ARGV", 1], ["BAJTY Z KANAPY", "rt_bajty", 1], ["KANAPA Z BAJTÓW", "rt_z_bajtow", 1], ["POSKŁADAJ KANAPĘ", "rt_poskladaj", 2], ["ZACZYNA SIĘ OD", "rt_zaczyna", 2], ["OPAKUJ W GAZETĘ", "rt_gazeta", 1], ["CZY LEŻY NA WERSALCE", "rt_czy_lezy", 2], ["POSKŁADAJ WERSALKĘ", "rt_sortuj", 2], ["CO PAN PRZYNIÓSŁ", "rt_argumenty", 0], ["OTWORZ", "rt_otworz", 2], ["CZYTAJ", "rt_czytaj", 2], ["PISZ", "rt_pisz", 2], ["ZAMKNIJ", "rt_zamknij", 1], ["SYSTEM", "rt_system", 1], ["ZAMYKAM INTERES", "rt_wyjdz", 1], ["CZY KIBEL ZAJĘTY", "rt_istnieje", 1], ["TABLICA 2D", "rt_tablica_2d", 2], ["R_OBETNIJ", "_r_R_OBETNIJ", 1], ["R_PRIMO", "_r_R_PRIMO", 2], ["ZRÓB DŁUGI", "rt_zrob_dlugi", 1], ["ZRÓB BAJCIK", "rt_zrob_bajcik", 1], ["ZRÓB KRÓTKI", "rt_zrob_krotki", 1], ["PIERWIASTEK ZE SKRZYNKI", "rt_pierwiastek", 1], ["SINUS ZE SKRZYNKI", "rt_sinus", 1], ["COSINUS ZE SKRZYNKI", "rt_cosinus", 1], ["TANGENS ZE SKRZYNKI", "rt_tangens", 1], ["POTĘGA ZE SKRZYNKI", "rt_potega", 2], ["LOGARYTM ZE SKRZYNKI", "rt_logarytm", 1], ["PODŁOGA ZE SKRZYNKI", "rt_podloga", 1], ["SUFIT ZE SKRZYNKI", "rt_sufit", 1], ["MODUŁ ZE SKRZYNKI", "rt_modul", 1], ["PO PIERWSZE PRIMO", "rt_primo", 2], ["CO TO ZA TYP", "rt_jaki_typ", 1], ["KARTA LUBI DYM/1", "rt_karta_ziarno", 1], ["KARTA LUBI DYM/2", "rt_karta", 2], ["R_SPRAWDZ_TYP", "rt_sprawdz_typ", 3], ["USIĄDŹ NA KANAPIE", "rt_usiadz", -1], ["ROZCIĄGNIJ KANAPĘ", "rt_rozciagnij", 2], ["ROZCIĄGNIJ Z LEWEJ", "rt_rozciagnij_z_lewej", 2], ["POTNIJ KANAPĘ", "rt_potnij", 3], ["PRZESUŃ NA KANAPIE", "rt_przesun", 2], ["WYTRZEP KANAPĘ", "rt_wytrzep", 1], ["ZAMIEŃ NA KANAPIE", "rt_zamien", 3], ["ZNAK Z KANAPY", "rt_znak_z", 2], ["KANAPA DO GÓRY", "rt_do_gory", 1], ["KANAPA W DÓŁ", "rt_w_dol", 1], ["ILE MIEJSCA NA KANAPIE", "rt_ile_znakow", 1], ["POWTÓRZ NA KANAPIE", "rt_powtorz", 2], ["CZY SIEDZI NA KANAPIE", "rt_czy_siedzi", 2], ["GDZIE SIEDZI NA KANAPIE", "rt_gdzie_siedzi", 2], ["KOŃCZY SIĘ NA", "rt_konczy", 2], ["ODWRÓĆ KANAPĘ", "rt_odwroc_kanape", 1], ["ODWRÓĆ WERSALKĘ", "rt_odwroc", 1], ["PRZERABIAJ WERSALKĘ", "rt_przerabiaj", 2], ["PRZEFILTRUJ WERSALKĘ", "rt_przefiltruj", 2], ["ZWIŃ WERSALKĘ", "rt_zwin", 3], ["GDZIE LEŻY NA WERSALCE", "rt_gdzie_lezy", 2], ["BEZ POWTÓREK", "rt_bez_powtorek", 1], ["ZSUMUJ WERSALKĘ", "rt_zsumuj", 1], ["NAJMNIEJSZY NA WERSALCE", "rt_najmniejszy", 1], ["NAJWIĘKSZY NA WERSALCE", "rt_najwiekszy", 1], ["ZRÓB KOLEJKĘ", "rt_kolejka", 2], ["WYLOSUJ Z WERSALKI", "rt_wylosuj", 1], ["TABLICA 3D", "rt_tablica_3d", 3], ["DOŁÓŻ SZAFKĘ", "rt_doloz_szafke", 2], ["R_WSKAZNIK", "rt_wskaznik", 1], ["R_WYLUSKAJ", "rt_wyluskaj", 1], ["R_WSKAZNIK_PLUS", "rt_wskaznik_plus", 3], ["R_RESZTA", "rt_reszta", 8], ["CZYTAJ/1", "rt_czytaj_bajt", 1], ["POSKŁADAJ WERSALKĘ/1", "rt_sortuj_zwykle", 1], ["POZYCJA", "rt_pozycja", 1], ["SKOCZ/2", "rt_skocz", 2], ["SKOCZ/3", "rt_skocz_tryb", 3], ["OTWÓRZ KIBEL", "rt_otworz_kibel", 1], ["OTWÓRZ KIBEL DO ZAPISU", "rt_otworz_do_zapisu", 1], ["ZAMKNIJ KIBEL", "rt_zamknij", 1], ["SPUŚĆ WODĘ", "rt_spusc_wode", 2], ["WYPOMPUJ", "rt_wypompuj", 1], ["ZRÓB KIBEL", "rt_zrob_kibel", 1], ["WYWAL KIBEL", "rt_wywal_kibel", 1], ["CZY TO KIBEL", "rt_czy_to_kibel", 1], ["CO W KIBLU", "rt_co_w_kiblu", 1], ["PRZEKOPIUJ KIBEL", "rt_przekopiuj_kibel", 2], ["PRZENIEŚ KIBEL", "rt_przenies_kibel", 2], ["WYKOP WSZYSTKIE KIBLE", "rt_wykop_kible", 1], ["ZAPAKUJ DO SŁOIKA", "rt_sloik_pakuj", 1], ["WYJMIJ ZE SŁOIKA", "rt_sloik_wyjmij", 1], ["R_JAKA_KLASA", "rt_jaka_klasa", 3], ["JEST TRZECIA W NOCY", "rt_trzecia", 0], ["TRZEBA SPAĆ", "rt_spij", 1], ["JAKI DZIŚ DZIEŃ", "rt_dzis", 0], ["KTÓRA GODZINA", "rt_godzina", 0], ["DZIEŃ TYGODNIA", "rt_dzien_tygodnia", 1], ["DODAJ DNI", "rt_dodaj_dni", 2], ["ILE DNI MIĘDZY", "rt_ile_dni", 2], ["CZY KANAPA PASUJE", "rt_pasuje", 2], ["ZNAJDŹ NA KANAPIE", "rt_znajdz", 2], ["ZNAJDŹ WSZYSTKO NA KANAPIE", "rt_znajdz_wszystko", 2], ["PODMIEŃ NA KANAPIE", "rt_podmien", 3], ["ZRÓB UŁAMEK", "rt_zrob_ulamek", 1], ["R_NA_FIXED", "rt_na_fixed", 1], ["R_Z_FIXED", "rt_z_fixed", 1], ["DAJ MI HAJS", "rt_daj_hajs", 2], ["ODDAJ WSZYSTKO", "rt_oddaj_wszystko", 1], ["KOMORNICZY WINDYKACJA", "rt_windykacja", 2], ["ZAPISZ DO BLOKU", "rt_zapisz_do_bloku", 3], ["CZYTAJ Z BLOKU", "rt_czytaj_z_bloku", 2], ["ROZMIAR BLOKU", "rt_rozmiar_bloku", 1], ["ILE KASY LECI", "rt_ile_kasy", 0], ["PISZ BAJT", "rt_pisz_bajt", 3], ["CZYTAJ BAJT", "rt_czytaj_bajt_bloku", 2], ["KOPIUJ PAMIĘĆ", "rt_kopiuj_pamiec", 3], ["WŁĄCZ TELEWIZOR", "rt_wlacz_telewizor", 2], ["WYŁĄCZ TELEWIZOR", "rt_wylacz_telewizor", 1], ["ZMIEŃ KANAŁ", "rt_zmien_kanal", 4], ["CO LECI W TELEWIZORZE", "rt_co_leci", 3], ["STWÓRZ TABELĘ", "rt_stworz_tabele", 1], ["WPISZ DO TABELI", "rt_wpisz_do_tabeli", 3], ["SPRAWDŹ W TABELI", "rt_sprawdz_w_tabeli", 2], ["TAG_TRWALE", "rt_tag_trwale", 0], ["TAG_POZIOM", "rt_tag_poziom", 0], ["TAG_SMIECIOWE", "rt_tag_smieciowe", 0]]
+    KRĘCI CEMENT BETONIARA x Z [["ILE NA WERSALCE", "_r_dlugosc", 1], ["R_DLUGOSC", "_r_dlugosc", 1], ["R_NOWY", "_r_R_NOWY", 2], ["R_RODZAJ", "_r_R_RODZAJ", 1], ["R_POLE", "_r_R_POLE", 2], ["R_USTAW_POLE", "_r_R_USTAW_POLE", 3], ["R_BLAD", "_r_blad_tu", 1], ["POŁÓŻ NA WERSALCE", "rt_poloz", 2], ["ZDEJMIJ Z WERSALKI", "rt_zdejmij", 1], ["WYTNIJ Z WERSALKI", "rt_wytnij", 3], ["ZESTAW WERSALKI", "rt_zestaw", 2], ["WŁÓŻ DO SZAFKI", "rt_wloz", 3], ["WYJMIJ Z SZAFKI", "rt_wyjmij", 2], ["CZY W SZAFCE", "rt_czy_w_szafce", 2], ["WYRZUĆ ZE SZAFKI", "rt_wyrzuc", 2], ["WSZYSTKIE SZUFLADKI", "rt_szufladki", 1], ["WSZYSTKIE RZECZY", "rt_rzeczy", 1], ["ILE W SZAFCE", "rt_ile_w_szafce", 1], ["R_BAJT", "_r_R_BAJT", 2], ["R_USTAW_BAJT", "_r_R_USTAW_BAJT", 3], ["R_DLUGOSC_BAJTOW", "_r_R_DLUGOSC_BAJTOW", 1], ["R_NOWY_TEKST", "_r_R_NOWY_TEKST", 1], ["R_KOPIUJ", "_r_R_KOPIUJ", 5], ["R_SUROWE", "_r_R_SUROWE", 1], ["R_ARGC", "_r_R_ARGC", 0], ["R_ARGV", "_r_R_ARGV", 1], ["BAJTY Z KANAPY", "rt_bajty", 1], ["KANAPA Z BAJTÓW", "rt_z_bajtow", 1], ["POSKŁADAJ KANAPĘ", "rt_poskladaj", 2], ["ZACZYNA SIĘ OD", "rt_zaczyna", 2], ["OPAKUJ W GAZETĘ", "rt_gazeta", 1], ["CZY LEŻY NA WERSALCE", "rt_czy_lezy", 2], ["POSKŁADAJ WERSALKĘ", "rt_sortuj", 2], ["CO PAN PRZYNIÓSŁ", "rt_argumenty", 0], ["OTWORZ", "rt_otworz", 2], ["CZYTAJ", "rt_czytaj", 2], ["PISZ", "rt_pisz", 2], ["ZAMKNIJ", "rt_zamknij", 1], ["SYSTEM", "rt_system", 1], ["ZAMYKAM INTERES", "rt_wyjdz", 1], ["CZY KIBEL ZAJĘTY", "rt_istnieje", 1], ["TABLICA 2D", "rt_tablica_2d", 2], ["R_OBETNIJ", "_r_R_OBETNIJ", 1], ["R_PRIMO", "_r_R_PRIMO", 2], ["ZRÓB DŁUGI", "rt_zrob_dlugi", 1], ["ZRÓB BAJCIK", "rt_zrob_bajcik", 1], ["ZRÓB KRÓTKI", "rt_zrob_krotki", 1], ["PIERWIASTEK ZE SKRZYNKI", "rt_pierwiastek", 1], ["SINUS ZE SKRZYNKI", "rt_sinus", 1], ["COSINUS ZE SKRZYNKI", "rt_cosinus", 1], ["TANGENS ZE SKRZYNKI", "rt_tangens", 1], ["POTĘGA ZE SKRZYNKI", "rt_potega", 2], ["LOGARYTM ZE SKRZYNKI", "rt_logarytm", 1], ["PODŁOGA ZE SKRZYNKI", "rt_podloga", 1], ["SUFIT ZE SKRZYNKI", "rt_sufit", 1], ["MODUŁ ZE SKRZYNKI", "rt_modul", 1], ["PO PIERWSZE PRIMO", "rt_primo", 2], ["CO TO ZA TYP", "rt_jaki_typ", 1], ["KARTA LUBI DYM/1", "rt_karta_ziarno", 1], ["KARTA LUBI DYM/2", "rt_karta", 2], ["R_SPRAWDZ_TYP", "rt_sprawdz_typ", 3], ["USIĄDŹ NA KANAPIE", "rt_usiadz", -1], ["ROZCIĄGNIJ KANAPĘ", "rt_rozciagnij", 2], ["ROZCIĄGNIJ Z LEWEJ", "rt_rozciagnij_z_lewej", 2], ["POTNIJ KANAPĘ", "rt_potnij", 3], ["PRZESUŃ NA KANAPIE", "rt_przesun", 2], ["WYTRZEP KANAPĘ", "rt_wytrzep", 1], ["ZAMIEŃ NA KANAPIE", "rt_zamien", 3], ["ZNAK Z KANAPY", "rt_znak_z", 2], ["KANAPA DO GÓRY", "rt_do_gory", 1], ["KANAPA W DÓŁ", "rt_w_dol", 1], ["ILE MIEJSCA NA KANAPIE", "rt_ile_znakow", 1], ["POWTÓRZ NA KANAPIE", "rt_powtorz", 2], ["CZY SIEDZI NA KANAPIE", "rt_czy_siedzi", 2], ["GDZIE SIEDZI NA KANAPIE", "rt_gdzie_siedzi", 2], ["KOŃCZY SIĘ NA", "rt_konczy", 2], ["ODWRÓĆ KANAPĘ", "rt_odwroc_kanape", 1], ["ODWRÓĆ WERSALKĘ", "rt_odwroc", 1], ["PRZERABIAJ WERSALKĘ", "rt_przerabiaj", 2], ["PRZEFILTRUJ WERSALKĘ", "rt_przefiltruj", 2], ["ZWIŃ WERSALKĘ", "rt_zwin", 3], ["GDZIE LEŻY NA WERSALCE", "rt_gdzie_lezy", 2], ["BEZ POWTÓREK", "rt_bez_powtorek", 1], ["ZSUMUJ WERSALKĘ", "rt_zsumuj", 1], ["NAJMNIEJSZY NA WERSALCE", "rt_najmniejszy", 1], ["NAJWIĘKSZY NA WERSALCE", "rt_najwiekszy", 1], ["ZRÓB KOLEJKĘ", "rt_kolejka", 2], ["WYLOSUJ Z WERSALKI", "rt_wylosuj", 1], ["TABLICA 3D", "rt_tablica_3d", 3], ["DOŁÓŻ SZAFKĘ", "rt_doloz_szafke", 2], ["R_WSKAZNIK", "rt_wskaznik", 1], ["R_WYLUSKAJ", "rt_wyluskaj", 1], ["R_WSKAZNIK_PLUS", "rt_wskaznik_plus", 3], ["R_RESZTA", "rt_reszta", 8], ["CZYTAJ/1", "rt_czytaj_bajt", 1], ["POSKŁADAJ WERSALKĘ/1", "rt_sortuj_zwykle", 1], ["POZYCJA", "rt_pozycja", 1], ["SKOCZ/2", "rt_skocz", 2], ["SKOCZ/3", "rt_skocz_tryb", 3], ["OTWÓRZ KIBEL", "rt_otworz_kibel", 1], ["OTWÓRZ KIBEL DO ZAPISU", "rt_otworz_do_zapisu", 1], ["ZAMKNIJ KIBEL", "rt_zamknij", 1], ["SPUŚĆ WODĘ", "rt_spusc_wode", 2], ["WYPOMPUJ", "rt_wypompuj", 1], ["ZRÓB KIBEL", "rt_zrob_kibel", 1], ["WYWAL KIBEL", "rt_wywal_kibel", 1], ["CZY TO KIBEL", "rt_czy_to_kibel", 1], ["CO W KIBLU", "rt_co_w_kiblu", 1], ["PRZEKOPIUJ KIBEL", "rt_przekopiuj_kibel", 2], ["PRZENIEŚ KIBEL", "rt_przenies_kibel", 2], ["WYKOP WSZYSTKIE KIBLE", "rt_wykop_kible", 1], ["ZAPAKUJ DO SŁOIKA", "rt_sloik_pakuj", 1], ["WYJMIJ ZE SŁOIKA", "rt_sloik_wyjmij", 1], ["R_JAKA_KLASA", "rt_jaka_klasa", 3], ["R_MIEJSCE", "_r_R_MIEJSCE", 0], ["GNIAZDKO_OTWORZ", "rt_gniazdko_otworz", 1], ["GNIAZDKO_WYSLIJ", "rt_gniazdko_wyslij", 4], ["GNIAZDKO_ODBIERZ", "rt_gniazdko_odbierz", 2], ["GNIAZDKO_ZAMKNIJ", "rt_gniazdko_zamknij", 1], ["OKNO_OTWORZ", "rt_okno_otworz", 3], ["OKNO_ZAMKNIJ", "rt_okno_zamknij", 0], ["PALETA_USTAW", "rt_paleta_ustaw", 1], ["PIKSEL_MALUJ", "rt_piksel_maluj", 3], ["EKRAN_ODŚWIEŻ", "rt_ekran_odswiez", 0], ["EKRAN_CZYŚĆ", "rt_ekran_czysc", 1], ["EKRAN_ODŚWIEŹ", "rt_ekran_odswiez", 0], ["EKRAN_ODSWIEZ", "rt_ekran_odswiez", 0], ["EKRAN_CZYSĆ", "rt_ekran_czysc", 1], ["EKRAN_CZYSC", "rt_ekran_czysc", 1], ["BUFOR_RAMKI_POBIERZ", "rt_bufor_ramki", 2], ["ZDARZENIE_CZEKAJ", "rt_zdarzenie", 0], ["R_C_TEKST", "_r_R_C_TEKST", 1], ["CO MÓWI SĄSIAD", "rt_sasiad", 1], ["NASTĘPNA LINIJKA", "rt_nastepna_linijka", 0], ["CAŁE WEJŚCIE", "rt_cale_wejscie", 0], ["POLAŁA SIĘ KREW", "rt_polala_krew", -1], ["R_CZYTAJ_WEJSCIE", "rt_czytaj_wejscie", 0], ["R_GLEBIA", "_r_R_GLEBIA", 0], ["R_RAMKA", "_r_R_RAMKA", 2], ["JEST TRZECIA W NOCY", "rt_trzecia", 0], ["TRZEBA SPAĆ", "rt_spij", 1], ["JAKI DZIŚ DZIEŃ", "rt_dzis", 0], ["KTÓRA GODZINA", "rt_godzina", 0], ["DZIEŃ TYGODNIA", "rt_dzien_tygodnia", 1], ["DODAJ DNI", "rt_dodaj_dni", 2], ["ILE DNI MIĘDZY", "rt_ile_dni", 2], ["CZY KANAPA PASUJE", "rt_pasuje", 2], ["ZNAJDŹ NA KANAPIE", "rt_znajdz", 2], ["ZNAJDŹ WSZYSTKO NA KANAPIE", "rt_znajdz_wszystko", 2], ["PODMIEŃ NA KANAPIE", "rt_podmien", 3], ["ZRÓB UŁAMEK", "rt_zrob_ulamek", 1], ["R_NA_FIXED", "rt_na_fixed", 1], ["R_Z_FIXED", "rt_z_fixed", 1], ["DAJ MI HAJS", "rt_daj_hajs", 2], ["ODDAJ WSZYSTKO", "rt_oddaj_wszystko", 1], ["KOMORNICZY WINDYKACJA", "rt_windykacja", 2], ["ZAPISZ DO BLOKU", "rt_zapisz_do_bloku", 3], ["CZYTAJ Z BLOKU", "rt_czytaj_z_bloku", 2], ["ROZMIAR BLOKU", "rt_rozmiar_bloku", 1], ["ILE KASY LECI", "rt_ile_kasy", 0], ["PISZ BAJT", "rt_pisz_bajt", 3], ["CZYTAJ BAJT", "rt_czytaj_bajt_bloku", 2], ["KOPIUJ PAMIĘĆ", "rt_kopiuj_pamiec", 3], ["WŁĄCZ TELEWIZOR", "rt_wlacz_telewizor", 2], ["WYŁĄCZ TELEWIZOR", "rt_wylacz_telewizor", 1], ["ZMIEŃ KANAŁ", "rt_zmien_kanal", 4], ["CO LECI W TELEWIZORZE", "rt_co_leci", 3], ["STWÓRZ TABELĘ", "rt_stworz_tabele", 1], ["WPISZ DO TABELI", "rt_wpisz_do_tabeli", 3], ["SPRAWDŹ W TABELI", "rt_sprawdz_w_tabeli", 2], ["TAG_TRWALE", "rt_tag_trwale", 0], ["TAG_POZIOM", "rt_tag_poziom", 0], ["TAG_SMIECIOWE", "rt_tag_smieciowe", 0]]
         CYCU PRZYNIEŚ NO sym
         TO NIE SĄ TANIE RZECZY x[1]
         NO JAK NIE JAK TAK W MORDĘ JEŻA ZACZYNA SIĘ OD(sym, "rt_")
@@ -252,6 +255,7 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO nazwa
     NO JAK NIE JAK TAK W MORDĘ JEŻA g_zlapana(nazwa)
         W MORDĘ JEŻA g_czytaj_prosta("(domkniecie)")
         W MORDĘ JEŻA g_e(POWIEM PANU TAK "ldr x0, [x0, #{16 BABKA DAWAJ RENTĘ 8 ROZDUPCĘ BANK przechwycone[nazwa]}]")
+        W MORDĘ JEŻA g_sprawdz_ustawiona(nazwa)
         I JA INFORMUJĘ ŻE WYCHODZĘ
     DO CHAŁUPY ALE JUŻ
     NO JAK NIE JAK TAK W MORDĘ JEŻA g_pole_ja(nazwa)
@@ -279,6 +283,21 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO nazwa
         W MORDĘ JEŻA g_adres("x9", W MORDĘ JEŻA g_globalna(nazwa))
         W MORDĘ JEŻA g_e("ldr x0, [x9]")
     DO CHAŁUPY ALE JUŻ
+    W MORDĘ JEŻA g_sprawdz_ustawiona(nazwa)
+DO WIDZENIA PANU
+
+RYM CYM CYM Zmienna programu przed pierwszym przypisaniem ma wartość 6 (nieustawiona) - odczyt to błąd jak w interpreterze
+ALE WIE PAN JA ZASADNICZO g_sprawdz_ustawiona
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO nazwa
+    NO JAK NIE JAK TAK w_runtime ALBO JUTRO U ADWOKATA W MORDĘ JEŻA ZACZYNA SIĘ OD(nazwa, "(")
+        I JA INFORMUJĘ ŻE WYCHODZĘ
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO dalej
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA g_etykieta()
+    W MORDĘ JEŻA g_e("cmp x0, #6")
+    W MORDĘ JEŻA g_e(POWIEM PANU TAK "b.ne {dalej}")
+    W MORDĘ JEŻA g_blad_wykonania("Nieznana zmienna: " BABKA DAWAJ RENTĘ nazwa, linia_instrukcji)
+    W MORDĘ JEŻA g_postaw(dalej)
 DO WIDZENIA PANU
 
 ALE WIE PAN JA ZASADNICZO g_zapisz_zmienna
@@ -316,6 +335,47 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO nazwa
 DO WIDZENIA PANU
 
 RYM CYM CYM Błąd wykonania z linią programu: komunikat w danych, potem skok do _r_blad (nie wraca)
+RYM CYM CYM Ślad wywołań: wejście do funkcji programu odkłada [nazwa, miejsce wywołania] (do 1024 ramek, dalej
+RYM CYM CYM tylko liczy), wyjście zdejmuje. Funkcje runtime (rt_) nie mają ramek.
+ALE WIE PAN JA ZASADNICZO g_ramka_wejscie
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO nazwa
+    CYCU PRZYNIEŚ NO dalej
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA g_etykieta()
+    W MORDĘ JEŻA g_adres("x10", "_r_glebia")
+    W MORDĘ JEŻA g_e("ldr x11, [x10]")
+    W MORDĘ JEŻA g_e("add x12, x11, #1")
+    W MORDĘ JEŻA g_e("str x12, [x10]")
+    W MORDĘ JEŻA g_e("cmp x11, #1024")
+    W MORDĘ JEŻA g_e(POWIEM PANU TAK "b.hs {dalej}")
+    W MORDĘ JEŻA g_e("lsl x11, x11, #4")
+    W MORDĘ JEŻA g_adres("x12", "_r_ramki")
+    W MORDĘ JEŻA g_e("add x12, x12, x11")
+    W MORDĘ JEŻA g_adres("x13", W MORDĘ JEŻA g_tekst_w_danych(nazwa))
+    W MORDĘ JEŻA g_e("str x13, [x12]")
+    W MORDĘ JEŻA g_adres("x13", "_r_miejsce")
+    W MORDĘ JEŻA g_e("ldr x13, [x13]")
+    W MORDĘ JEŻA g_e("str x13, [x12, #8]")
+    W MORDĘ JEŻA g_postaw(dalej)
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO g_ramka_wyjscie
+    NO JAK NIE JAK TAK w_runtime ALBO JUTRO U ADWOKATA lokalne TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        I JA INFORMUJĘ ŻE WYCHODZĘ
+    DO CHAŁUPY ALE JUŻ
+    W MORDĘ JEŻA g_adres("x10", "_r_glebia")
+    W MORDĘ JEŻA g_e("ldr x11, [x10]")
+    W MORDĘ JEŻA g_e("sub x11, x11, #1")
+    W MORDĘ JEŻA g_e("str x11, [x10]")
+DO WIDZENIA PANU
+
+RYM CYM CYM Błąd, którego ŁAPANIE nie łapie (break/return w złym miejscu - jak w interpreterze)
+ALE WIE PAN JA ZASADNICZO g_blad_nielapany
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO tekst, linia
+    W MORDĘ JEŻA g_ustaw_miejsce(linia)
+    W MORDĘ JEŻA g_adres("x0", W MORDĘ JEŻA g_tekst_w_danych(tekst))
+    W MORDĘ JEŻA g_e("bl _r_blad_drukuj")
+DO WIDZENIA PANU
+
 ALE WIE PAN JA ZASADNICZO g_blad_wykonania
 NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO tekst, linia
     W MORDĘ JEŻA g_ustaw_miejsce(linia)
@@ -327,7 +387,7 @@ RYM CYM CYM Miejsce w programie dla błędów z runtime'u (_r_miejsce = tekst "p
 ALE WIE PAN JA ZASADNICZO g_ustaw_miejsce
 NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO linia
     RYM CYM CYM w rt.ferdek miejsce zostaje to z programu (wywołanie wbudowanej funkcji)
-    NO JAK NIE JAK TAK w_runtime
+    NO JAK NIE JAK TAK w_runtime ALBO JUTRO U ADWOKATA linia ŁYSA PAŁA 0
         I JA INFORMUJĘ ŻE WYCHODZĘ
     DO CHAŁUPY ALE JUŻ
     W MORDĘ JEŻA g_adres("x9", W MORDĘ JEŻA g_tekst_w_danych(POWIEM PANU TAK "{plik_programu}, linia {linia}"))
@@ -422,7 +482,8 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO w, linia
         JAK JE "Dereference"
             W MORDĘ JEŻA g_wywolanie("R_WYLUSKAJ", [w[1]], linia)
         JAK JE "Checked"
-            W MORDĘ JEŻA g_wywolanie("R_SPRAWDZ_TYP", [w[1], ["StringLiteral", w[2]], ["StringLiteral", w[3]]], linia)
+            RYM CYM CYM parametr: błąd w miejscu wywołania (jak w interpreterze) - linia -1 nie rusza _r_miejsce
+            W MORDĘ JEŻA g_wywolanie("R_SPRAWDZ_TYP", [w[1], ["StringLiteral", w[2]], ["StringLiteral", w[3]]], NO JAK NIE JAK TAK W MORDĘ JEŻA ZACZYNA SIĘ OD(w[3], "Parametr ") A PROSZĘ BARDZO -1 A DUPA TAM linia)
         JAK JE "NewStruct"
             W MORDĘ JEŻA g_nowy_obiekt(w[1], [], linia, "struct")
         JAK JE "NewUnion"
@@ -714,6 +775,7 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO nazwa, argumenty, linia
         O KARWASZ TWARZ POWIEM PANU TAK "ferdek0 jeszcze nie umie wywołać funkcji z więcej niż 8 argumentami ({nazwa}, linia {linia})"
     DO CHAŁUPY ALE JUŻ
     W MORDĘ JEŻA g_argumenty(argumenty, linia)
+    W MORDĘ JEŻA g_ustaw_miejsce(linia)
     W MORDĘ JEŻA g_e(POWIEM PANU TAK "mov x8, #{x8}")
     W MORDĘ JEŻA g_e("bl _f_" BABKA DAWAJ RENTĘ W MORDĘ JEŻA g_symbol(nazwa))
 DO WIDZENIA PANU
@@ -946,7 +1008,8 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO argumenty, linia
     CYCU PRZYNIEŚ NO n
     TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ILE NA WERSALCE(argumenty)
     NO JAK NIE JAK TAK n PROSZĘ MNIE NATYCHMIAST OPUŚCIĆ 2 PAN TU NIE MIESZKASZ 0
-        O KARWASZ TWARZ POWIEM PANU TAK "OTWÓRZ SZAFKĘ: potrzebne pary klucz, wartość ({plik_programu}, linia {linia})"
+        W MORDĘ JEŻA g_blad_wykonania("OTWÓRZ SZAFKĘ: potrzebne pary klucz, wartość (parzysta liczba argumentów)", linia)
+        I JA INFORMUJĘ ŻE WYCHODZĘ
     DO CHAŁUPY ALE JUŻ
     W MORDĘ JEŻA g_e("bl _f_rt_szafka")
     W MORDĘ JEŻA g_poloz()
@@ -986,6 +1049,7 @@ ALE WIE PAN JA ZASADNICZO g_instrukcja
 NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO s
     CYCU PRZYNIEŚ NO l
     TO NIE SĄ TANIE RZECZY s[1]
+    O KURDE MAM POMYSŁA linia_instrukcji A PROSZĘ BARDZO l NO I GITARA
     CO TO JE s[0]
         JAK JE "Print", "PrintInline"
             W MORDĘ JEŻA g_wyrazenie(s[2], l)
@@ -1052,7 +1116,15 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO s
             W MORDĘ JEŻA g_zdejmij("x2")
             W MORDĘ JEŻA g_ustaw_miejsce(l)
             W MORDĘ JEŻA g_e("bl _r_ustaw")
+        JAK JE "Read"
+            RYM CYM CYM CO TAM U PANA SŁYCHAĆ x: linia wejścia, liczba gdy to liczba, null na końcu
+            W MORDĘ JEŻA g_wywolanie("R_CZYTAJ_WEJSCIE", [], l)
+            W MORDĘ JEŻA g_zapisz_zmienna(s[2])
         JAK JE "Return"
+            NO JAK NIE JAK TAK lokalne TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+                W MORDĘ JEŻA g_blad_nielapany("I JA INFORMUJĘ ŻE WYCHODZĘ poza funkcją", l)
+                I JA INFORMUJĘ ŻE WYCHODZĘ
+            DO CHAŁUPY ALE JUŻ
             NO JAK NIE JAK TAK s[2] TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
                 W MORDĘ JEŻA g_e("mov x0, #0")
             A DUPA TAM
@@ -1063,18 +1135,22 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO s
                 W MORDĘ JEŻA g_zdejmij_proby(0)
                 W MORDĘ JEŻA g_zdejmij("x0")
             DO CHAŁUPY ALE JUŻ
+            W MORDĘ JEŻA g_ramka_wyjscie()
             W MORDĘ JEŻA g_e("mov sp, x29")
             W MORDĘ JEŻA g_e("ldp x29, x30, [sp], #16")
             W MORDĘ JEŻA g_e("ret")
         JAK JE "Break"
             NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(petle) TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0
-                O KARWASZ TWARZ POWIEM PANU TAK "A POCAŁUJCIE MNIE WSZYSCY W DUPĘ poza pętlą ({plik_programu}, linia {l})"
+                RYM CYM CYM jak w interpreterze: błąd dopiero, gdy program tu dojdzie
+                W MORDĘ JEŻA g_blad_nielapany("A POCAŁUJCIE MNIE WSZYSCY W DUPĘ poza pętlą", l)
+                I JA INFORMUJĘ ŻE WYCHODZĘ
             DO CHAŁUPY ALE JUŻ
             W MORDĘ JEŻA g_zdejmij_proby(petle[-1][2])
             W MORDĘ JEŻA g_e(POWIEM PANU TAK "b {petle[W MORDĘ JEŻA ILE NA WERSALCE(petle) PASZOŁ WON 1][1]}")
         JAK JE "Continue"
             NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(petle) TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0
-                O KARWASZ TWARZ POWIEM PANU TAK "AKUKARACZA poza pętlą ({plik_programu}, linia {l})"
+                W MORDĘ JEŻA g_blad_nielapany("AKUKARACZA poza pętlą", l)
+                I JA INFORMUJĘ ŻE WYCHODZĘ
             DO CHAŁUPY ALE JUŻ
             W MORDĘ JEŻA g_zdejmij_proby(petle[-1][2])
             W MORDĘ JEŻA g_e(POWIEM PANU TAK "b {petle[W MORDĘ JEŻA ILE NA WERSALCE(petle) PASZOŁ WON 1][0]}")
@@ -1212,9 +1288,13 @@ RYM CYM CYM (potem wyjątek leci dalej) i przy return/break/continue (g_wyjdz_z_
 ALE WIE PAN JA ZASADNICZO g_obsluga
 NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO zm, lap
     RYM CYM CYM rekord: nagłówek (rodzaj 9, 4 pola), poprzedni, sp, x29, adres łapania
-    W MORDĘ JEŻA g_e("mov x0, #40")
+    RYM CYM CYM + głębokość śladu wywołań (przywracana przy łapaniu)
+    W MORDĘ JEŻA g_e("mov x0, #48")
     W MORDĘ JEŻA g_e("bl _r_przydziel")
-    W MORDĘ JEŻA g_e("mov x12, #1033")
+    W MORDĘ JEŻA g_adres("x9", "_r_glebia")
+    W MORDĘ JEŻA g_e("ldr x10, [x9]")
+    W MORDĘ JEŻA g_e("str x10, [x0, #40]")
+    W MORDĘ JEŻA g_e("mov x12, #1289")
     W MORDĘ JEŻA g_e("str x12, [x0]")
     W MORDĘ JEŻA g_adres("x9", "_r_obsluga")
     W MORDĘ JEŻA g_e("ldr x10, [x9]")
@@ -1329,7 +1409,7 @@ ALE WIE PAN JA ZASADNICZO g_zbierz_lokalne
 NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO blok_f, wynik
     KRĘCI CEMENT BETONIARA s Z blok_f
         CO TO JE s[0]
-            JAK JE "VarDecl", "ConstDecl", "ArrayDecl", "FunctionCallWithAssign"
+            JAK JE "VarDecl", "ConstDecl", "ArrayDecl", "FunctionCallWithAssign", "Read"
                 W MORDĘ JEŻA g_dodaj_lokalna(wynik, s[2])
             JAK JE "Assign"
                 RYM CYM CYM w metodzie przypisanie do nazwy, która nie jest polem, tworzy lokalną (jak w interpreterze)
@@ -1455,9 +1535,19 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO f
     W MORDĘ JEŻA g_e("stp x29, x30, [sp, #-16]!")
     W MORDĘ JEŻA g_e("mov x29, sp")
     W MORDĘ JEŻA g_e(POWIEM PANU TAK "sub sp, sp, #{ramka}")
-    RYM CYM CYM wszystkie miejsca na null (zmienna przed przypisaniem), potem argumenty
+    RYM CYM CYM miejsca: zmienne programu "nieustawione" (6), ukryte null; potem argumenty
+    CYCU PRZYNIEŚ NO nazwane
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWÓRZ SZAFKĘ()
+    NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE w_runtime
+        KRĘCI CEMENT BETONIARA nz Z W MORDĘ JEŻA WSZYSTKIE SZUFLADKI(lokalne)
+            NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA ZACZYNA SIĘ OD(nz, "(")
+                O KURDE MAM POMYSŁA nazwane["" BABKA DAWAJ RENTĘ lokalne[nz]] A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+            DO CHAŁUPY ALE JUŻ
+        A ROBIĆ NI MA KOMU
+        W MORDĘ JEŻA g_e("mov x10, #6")
+    DO CHAŁUPY ALE JUŻ
     KRĘCI CEMENT BETONIARA k OD 0 DO miejsc PASZOŁ WON 1
-        W MORDĘ JEŻA g_e(POWIEM PANU TAK "stur xzr, [x29, #-{8 ROZDUPCĘ BANK (k BABKA DAWAJ RENTĘ 1)}]")
+        W MORDĘ JEŻA g_e(POWIEM PANU TAK "stur {NO JAK NIE JAK TAK W MORDĘ JEŻA CZY W SZAFCE(nazwane, "" BABKA DAWAJ RENTĘ k) A PROSZĘ BARDZO "x10" A DUPA TAM "xzr"}, [x29, #-{8 ROZDUPCĘ BANK (k BABKA DAWAJ RENTĘ 1)}]")
     A ROBIĆ NI MA KOMU
     KRĘCI CEMENT BETONIARA i, p Z parametry
         W MORDĘ JEŻA g_e(POWIEM PANU TAK "stur x{i}, [x29, #-{8 ROZDUPCĘ BANK (lokalne[p] BABKA DAWAJ RENTĘ 1)}]")
@@ -1513,6 +1603,9 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO f
         W MORDĘ JEŻA g_e("bl _r_blad_tu")
         W MORDĘ JEŻA g_postaw(dobrze)
     DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE w_runtime
+        W MORDĘ JEŻA g_ramka_wejscie(nazwa_bledu)
+    DO CHAŁUPY ALE JUŻ
     RYM CYM CYM wartości domyślne pominiętych parametrów (liczone w funkcji, widzą wcześniejsze parametry)
     KRĘCI CEMENT BETONIARA d Z f[6]
         CYCU PRZYNIEŚ NO pomin
@@ -1532,6 +1625,7 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO f
     W MORDĘ JEŻA g_blok(cialo)
     RYM CYM CYM bez I JA INFORMUJĘ ŻE WYCHODZĘ na końcu: null
     W MORDĘ JEŻA g_e("mov x0, #0")
+    W MORDĘ JEŻA g_ramka_wyjscie()
     W MORDĘ JEŻA g_e("mov sp, x29")
     W MORDĘ JEŻA g_e("ldp x29, x30, [sp], #16")
     W MORDĘ JEŻA g_e("ret")
@@ -1776,7 +1870,8 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO program, plik, runtime, rt, plik_rt
     W MORDĘ JEŻA DODAJ(kod, ".section __DATA,__data")
     KRĘCI CEMENT BETONIARA sym Z W MORDĘ JEŻA WSZYSTKIE SZUFLADKI(globalne)
         W MORDĘ JEŻA DODAJ(kod, ".p2align 3")
-        W MORDĘ JEŻA DODAJ(kod, sym BABKA DAWAJ RENTĘ ": .quad 0")
+        RYM CYM CYM zmienne programu nieustawione (6), zmienne runtime (rt_) null
+        W MORDĘ JEŻA DODAJ(kod, sym BABKA DAWAJ RENTĘ (NO JAK NIE JAK TAK W MORDĘ JEŻA ZACZYNA SIĘ OD(sym, "_g_rt_") A PROSZĘ BARDZO ": .quad 0" A DUPA TAM ": .quad 6"))
     A ROBIĆ NI MA KOMU
     KRĘCI CEMENT BETONIARA l Z W MORDĘ JEŻA JAKO_TABLICA(dane)
         W MORDĘ JEŻA DODAJ(kod, l)

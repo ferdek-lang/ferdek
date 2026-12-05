@@ -119,15 +119,15 @@ ferdek0-bootstrap:
 	if [ "$(F0_SYS)" = Darwin-arm64 ]; then z=ferdek0/ziarno/ferdek0.s; \
 	  as -arch arm64 -o $(F0)/z0.o $$z && ld -arch arm64 -lSystem -syslibroot "$$(xcrun --show-sdk-path)" -e _main -o $(F0)/z0 $(F0)/z0.o; \
 	else z=ferdek0/ziarno/ferdek0_x86_64.s; cc -no-pie -o $(F0)/z0 $$z -lm; fi && \
-	$(F0)/z0 ferdek0/ferdek0.ferdek $(F0)/f1 && $(F0)/f1 ferdek0/ferdek0.ferdek $(F0)/f2 && \
+	$(F0)/z0 -c ferdek0/ferdek0.ferdek -o $(F0)/f1 && $(F0)/f1 -c ferdek0/ferdek0.ferdek -o $(F0)/f2 && \
 	cmp $(F0)/f1.s $(F0)/f2.s && echo "--- ferdek0: bootstrap z ziarna OK (f1 = f2)" && \
 	{ cmp -s $(F0)/f2.s $$z || { echo "--- ferdek0: ziarno nieaktualne - make ferdek0-ziarno"; exit 1; }; }
 # Nowe ziarna po zmianach w ferdek0 (na macOS ARM64). Przez interpreter, bo stare ziarno może nie znać tego,
 # czego używa nowy kod; ziarno x86-64 to ferdek0 przetłumaczony przez siebie (--x86-64-linux).
 ferdek0-ziarno: build
 	@[ "$(F0_SYS)" = Darwin-arm64 ] || { echo "--- ferdek0-ziarno: tylko na macOS ARM64"; exit 1; }; mkdir -p $(F0) && \
-	$(FERDEK) ferdek0/ferdek0.ferdek ferdek0/ferdek0.ferdek $(F0)/f0 && \
-	$(F0)/f0 ferdek0/ferdek0.ferdek $(F0)/f1 && $(F0)/f1 ferdek0/ferdek0.ferdek $(F0)/f2 && \
+	$(FERDEK) ferdek0/ferdek0.ferdek -c ferdek0/ferdek0.ferdek -o $(F0)/f0 && \
+	$(F0)/f0 -c ferdek0/ferdek0.ferdek -o $(F0)/f1 && $(F0)/f1 -c ferdek0/ferdek0.ferdek -o $(F0)/f2 && \
 	cmp $(F0)/f1.s $(F0)/f2.s && cp $(F0)/f2.s ferdek0/ziarno/ferdek0.s && \
 	$(F0)/f2 --x86-64-linux ferdek0/ferdek0.ferdek $(F0)/x86 && cp $(F0)/x86.s ferdek0/ziarno/ferdek0_x86_64.s && \
 	echo "--- ferdek0: nowe ziarna"
@@ -135,7 +135,7 @@ test-ferdek0: ferdek0-bootstrap
 	@$(F0_OK); \
 	fail=0; for t in $(FERDEK0_TESTS); do \
 	  printf -- "--- [ferdek0] %s: " $$t; $(oczekiwane) \
-	  if ! $(F0)/f2 $$t.ferdek $(F0)/t > $(F0)/t.log 2>&1; then \
+	  if ! $(F0)/f2 -c $$t.ferdek -o $(F0)/t > $(F0)/t.log 2>&1; then \
 	    echo "FAIL (kompilacja)"; tail -3 $(F0)/t.log; fail=$$((fail+1)); \
 	  else $(F0)/t > $(F0)/t.out 2>&1 < /dev/null; \
 	    if ! grep -v "Piwo dla Pana" $$exp | diff -u - $(F0)/t.out > $(F0)/t.diff; then \
@@ -146,7 +146,7 @@ test-ferdek0: ferdek0-bootstrap
 test-ferdek0-gc: ferdek0-bootstrap
 	@$(F0_OK); \
 	fail=0; for t in $(FERDEK0_TESTS); do \
-	  $(oczekiwane) $(F0)/f2 $$t.ferdek $(F0)/t > /dev/null 2>&1 && \
+	  $(oczekiwane) $(F0)/f2 -c $$t.ferdek -o $(F0)/t > /dev/null 2>&1 && \
 	  FERDEK_GC_STRESS=1 $(F0)/t > $(F0)/t.out 2>&1 < /dev/null; \
 	  grep -v "Piwo dla Pana" $$exp | diff -q - $(F0)/t.out > /dev/null || { echo "FAIL (GC) $$t"; fail=$$((fail+1)); }; \
 	done; [ $$fail -eq 0 ] && echo "--- ferdek0: odśmiecacz pod stresem OK" || { echo "Padło: $$fail"; exit 1; }
@@ -255,6 +255,10 @@ test-dap: build
 # Debugger: zapisana sesja poleceń (krok, wejście do funkcji, zmienne, punkt zatrzymania...)
 test-debug: build
 	@$(FERDEK) --debug tests/debug/program.ferdek < tests/debug/session.in 2>&1 | diff -u tests/debug/session.out - && echo "--- debugger: OK"
+
+# Wszystkie programy testowe przez komendę ferdek (bez kompilacji przez C)
+test-programs:
+	$(call run_ferdek,$(ALL_TESTS))
 
 test-compiled: build
 	$(call run_compiled,$(COMPILED_TESTS))

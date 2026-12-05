@@ -1,10 +1,12 @@
 CO JEST KURDE
 
-RYM CYM CYM ferdek0 - kompilator Ferdka napisany w Ferdku. Program -> asembler ARM64 -> binarka (systemowe as i ld).
+RYM CYM CYM ferdek - kompilator Ferdka napisany w Ferdku i komenda dla ludzi. Program -> asembler ARM64 -> binarka
+RYM CYM CYM (systemowe as i ld; na Linuksie tłumaczenie na x86-64 i cc).
 RYM CYM CYM
-RYM CYM CYM   ferdek ferdek0/ferdek0.ferdek program.ferdek [binarka]
-RYM CYM CYM
-RYM CYM CYM Obok binarki zostaje binarka.s (asembler). Na razie podzbiór języka - patrz arm64.ferdek.
+RYM CYM CYM   ferdek program.ferdek [argumenty]       skompiluj do pliku tymczasowego i uruchom
+RYM CYM CYM   ferdek -c program.ferdek [-o binarka]   binarka (obok zostaje binarka.s)
+RYM CYM CYM   ferdek --x86-64-linux program.ferdek wyjście   sam asembler x86-64 (wyjście.s)
+RYM CYM CYM   reszta: ferdek -h
 
 O KOGO MOJE PIĘKNE OCZY WIDZĄ lekser
 O KOGO MOJE PIĘKNE OCZY WIDZĄ parser
@@ -14,6 +16,9 @@ O KOGO MOJE PIĘKNE OCZY WIDZĄ typy
 O KOGO MOJE PIĘKNE OCZY WIDZĄ x86_64
 O KOGO MOJE PIĘKNE OCZY WIDZĄ kwalifikuj
 O KOGO MOJE PIĘKNE OCZY WIDZĄ preprocesor
+O KOGO MOJE PIĘKNE OCZY WIDZĄ stale
+O KOGO MOJE PIĘKNE OCZY WIDZĄ sprawdz
+O KOGO MOJE PIĘKNE OCZY WIDZĄ formatuj
 
 RYM CYM CYM Cel: macOS ARM64 (as + ld) albo Linux x86-64 (tłumaczenie asemblera, cc). --x86-64-linux: sam asembler
 RYM CYM CYM x86-64 (np. do złożenia na Linuksie), bez budowania.
@@ -26,13 +31,6 @@ NO JAK NIE JAK TAK tylko_x86
 DO CHAŁUPY ALE JUŻ
 CYCU PRZYNIEŚ NO linux
 TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ZACZYNA SIĘ OD(W MORDĘ JEŻA SYSTEM("uname -s"), "Linux")
-NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(argumenty) ŁYSA PAŁA 1
-    O KARWASZ TWARZ "Użycie: ferdek ferdek0/ferdek0.ferdek program.ferdek [binarka]"
-DO CHAŁUPY ALE JUŻ
-CYCU PRZYNIEŚ NO wejscie
-TO NIE SĄ TANIE RZECZY argumenty[0]
-CYCU PRZYNIEŚ NO wyjscie
-TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(argumenty) GRUBA ŚWINIA 1 A PROSZĘ BARDZO argumenty[1] A DUPA TAM "a.out"
 
 RYM CYM CYM Program z importami: moduł wklejany raz, w miejscu pierwszego importu (jak w interpreterze - wspólne
 RYM CYM CYM zmienne globalne). Szukany obok importującego pliku, potem w stdlib/KLAMOTY. Przed deklaracjami modułu
@@ -48,7 +46,246 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO sciezka
     CYCU PRZYNIEŚ NO t
     TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA KANAPA Z BAJTÓW(W MORDĘ JEŻA CZYTAJ(f, 100000000))
     W MORDĘ JEŻA ZAMKNIJ(f)
-    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA PARSUJ(W MORDĘ JEŻA LEKSUJ(W MORDĘ JEŻA PREPROCESUJ(t, linux ALBO JUTRO U ADWOKATA tylko_x86)), sciezka)
+    CYCU PRZYNIEŚ NO pt
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA PREPROCESUJ(t, linux ALBO JUTRO U ADWOKATA tylko_x86)
+    CYCU PRZYNIEŚ NO program
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA parsuj_z_bledami(pt, sciezka)
+    RYM CYM CYM stałe i parametry domyślne - błędy z linią i znaczkiem pod początkiem instrukcji (jak Loader)
+    CYCU PRZYNIEŚ NO bledy
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA SPRAWDZ_STALE(program)
+    NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(bledy) GRUBA ŚWINIA 0
+        CYCU PRZYNIEŚ NO linie_pliku
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA linie_wszystkie(pt)
+        CYCU PRZYNIEŚ NO teksty
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA NOWA_LISTA()
+        KRĘCI CEMENT BETONIARA b Z bledy
+            NO JAK NIE JAK TAK b[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0
+                W MORDĘ JEŻA DODAJ(teksty, "A to nie tak! W " BABKA DAWAJ RENTĘ sciezka BABKA DAWAJ RENTĘ ": " BABKA DAWAJ RENTĘ b[1] BABKA DAWAJ RENTĘ ".")
+            A DUPA TAM
+                CYCU PRZYNIEŚ NO l
+                TO NIE SĄ TANIE RZECZY linie_pliku[b[0] PASZOŁ WON 1]
+                CYCU PRZYNIEŚ NO wc
+                TO NIE SĄ TANIE RZECZY ""
+                KRĘCI CEMENT BETONIARA c Z W MORDĘ JEŻA BAJTY Z KANAPY(l)
+                    NO JAK NIE JAK TAK c TO PANU SIĘ CHCE WTEDY KIEDY MNIE 32 ALBO JUTRO U ADWOKATA c TO PANU SIĘ CHCE WTEDY KIEDY MNIE 9
+                        O KURDE MAM POMYSŁA wc A PROSZĘ BARDZO wc BABKA DAWAJ RENTĘ W MORDĘ JEŻA KANAPA Z BAJTÓW([c]) NO I GITARA
+                    A DUPA TAM
+                        A POCAŁUJCIE MNIE WSZYSCY W DUPĘ
+                    DO CHAŁUPY ALE JUŻ
+                A ROBIĆ NI MA KOMU
+                W MORDĘ JEŻA DODAJ(teksty, "A to nie tak! W " BABKA DAWAJ RENTĘ sciezka BABKA DAWAJ RENTĘ ", linia " BABKA DAWAJ RENTĘ b[0] BABKA DAWAJ RENTĘ ": " BABKA DAWAJ RENTĘ b[1] BABKA DAWAJ RENTĘ ".\n" BABKA DAWAJ RENTĘ W MORDĘ JEŻA ROZCIĄGNIJ Z LEWEJ("" BABKA DAWAJ RENTĘ b[0], 5) BABKA DAWAJ RENTĘ " | " BABKA DAWAJ RENTĘ l BABKA DAWAJ RENTĘ "\n      | " BABKA DAWAJ RENTĘ wc BABKA DAWAJ RENTĘ "^")
+            DO CHAŁUPY ALE JUŻ
+        A ROBIĆ NI MA KOMU
+        O KARWASZ TWARZ W MORDĘ JEŻA POSKŁADAJ KANAPĘ(W MORDĘ JEŻA JAKO_TABLICA(teksty), "\nA fe! ")
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ program
+DO WIDZENIA PANU
+
+RYM CYM CYM Linie tekstu (także puste), bez końcowych spacji, tabulatorów i \r
+ALE WIE PAN JA ZASADNICZO linie_wszystkie
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO t
+    CYCU PRZYNIEŚ NO b, wynik, od
+    TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA BAJTY Z KANAPY(t), W MORDĘ JEŻA NOWA_LISTA(), 0]
+    KRĘCI CEMENT BETONIARA i OD 0 DO W MORDĘ JEŻA ILE NA WERSALCE(b)
+        NO JAK NIE JAK TAK i TO PANU SIĘ CHCE WTEDY KIEDY MNIE W MORDĘ JEŻA ILE NA WERSALCE(b) ALBO JUTRO U ADWOKATA b[i] TO PANU SIĘ CHCE WTEDY KIEDY MNIE 10
+            CYCU PRZYNIEŚ NO k
+            TO NIE SĄ TANIE RZECZY i
+            CHLUŚNIEM BO UŚNIEM k GRUBA ŚWINIA od PIWO I TELEWIZOR (b[k PASZOŁ WON 1] TO PANU SIĘ CHCE WTEDY KIEDY MNIE 32 ALBO JUTRO U ADWOKATA b[k PASZOŁ WON 1] TO PANU SIĘ CHCE WTEDY KIEDY MNIE 9 ALBO JUTRO U ADWOKATA b[k PASZOŁ WON 1] TO PANU SIĘ CHCE WTEDY KIEDY MNIE 13)
+                ULEJ 1 Z k
+            A ROBIĆ NI MA KOMU
+            W MORDĘ JEŻA DODAJ(wynik, W MORDĘ JEŻA KANAPA Z BAJTÓW(W MORDĘ JEŻA WYTNIJ Z WERSALKI(b, od, k)))
+            O KURDE MAM POMYSŁA od A PROSZĘ BARDZO i BABKA DAWAJ RENTĘ 1 NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA JAKO_TABLICA(wynik)
+DO WIDZENIA PANU
+
+RYM CYM CYM ============ błędy składni jak w interpreterze (loader.ml) ============
+
+RYM CYM CYM Pierwszy token linii (null, gdy pusta albo lekser się wyłoży)
+ALE WIE PAN JA ZASADNICZO tokeny_linii
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO l
+    HELENA MUSZĘ CI COŚ POWIEDZIEĆ
+        I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA LEKSUJ(l)
+    HELENA MAM ZAWAŁ e
+        I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+    DO CHAŁUPY ALE JUŻ
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO zaczyna_instrukcje
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO l
+    CYCU PRZYNIEŚ NO t
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA tokeny_linii(l)
+    NO JAK NIE JAK TAK t TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        I JA INFORMUJĘ ŻE WYCHODZĘ A ŻEBYŚ PAN WIEDZIAŁ
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA CZY LEŻY NA WERSALCE(["VAR_DECL", "ARRAY_DECL", "PRINT", "PRINT_INLINE", "PRINT_NEWLINE", "READ", "ASSIGN_START", "INCREMENT", "DECREMENT", "IF", "ELSE", "ELSE_IF", "END_IF", "WHILE", "END_WHILE", "FOR", "FUNC_CALL", "FUNC_CALL_ASSIGN", "RETURN", "TRY", "CATCH", "THROW", "BREAK", "CONTINUE", "FUNC_DECL", "FUNC_END", "CLASS", "STRUCT", "END_STRUCT", "UNION", "END_UNION", "ENUM", "END_ENUM", "IMPORT", "PROGRAM_START", "PROGRAM_END", "SWITCH", "CASE", "DEFAULT", "END_SWITCH", "CONST", "FINALLY"], t[0][0])
+DO WIDZENIA PANU
+
+RYM CYM CYM Linia otwiera albo zamyka blok (albo program) - po jej wycięciu posypałyby się fałszywe błędy
+ALE WIE PAN JA ZASADNICZO strukturalna
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO l
+    CYCU PRZYNIEŚ NO t
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA tokeny_linii(l)
+    NO JAK NIE JAK TAK t TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        I JA INFORMUJĘ ŻE WYCHODZĘ A ŻEBYŚ PAN WIEDZIAŁ
+    DO CHAŁUPY ALE JUŻ
+    KRĘCI CEMENT BETONIARA x Z t
+        NO JAK NIE JAK TAK W MORDĘ JEŻA CZY LEŻY NA WERSALCE(["IF", "WHILE", "FOR", "FUNC_DECL", "CLASS", "STRUCT", "UNION", "ENUM", "TRY", "SWITCH", "END_IF", "END_WHILE", "FUNC_END", "END_STRUCT", "END_UNION", "END_ENUM", "END_SWITCH", "PROGRAM_END", "PROGRAM_START"], x[0])
+            I JA INFORMUJĘ ŻE WYCHODZĘ A ŻEBYŚ PAN WIEDZIAŁ
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ GÓWNO PRAWDA
+DO WIDZENIA PANU
+
+RYM CYM CYM Odległość edycyjna (na bajtach, bez wielkości liter ASCII)
+ALE WIE PAN JA ZASADNICZO odleglosc
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO a, b
+    CYCU PRZYNIEŚ NO x, y
+    TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA BAJTY Z KANAPY(W MORDĘ JEŻA KANAPA W DÓŁ(a)), W MORDĘ JEŻA BAJTY Z KANAPY(W MORDĘ JEŻA KANAPA W DÓŁ(b))]
+    CYCU PRZYNIEŚ NO poprz
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ZRÓB KOLEJKĘ(0, W MORDĘ JEŻA ILE NA WERSALCE(y))
+    KRĘCI CEMENT BETONIARA i OD 1 DO W MORDĘ JEŻA ILE NA WERSALCE(x)
+        CYCU PRZYNIEŚ NO akt
+        TO NIE SĄ TANIE RZECZY [i]
+        KRĘCI CEMENT BETONIARA j OD 1 DO W MORDĘ JEŻA ILE NA WERSALCE(y)
+            CYCU PRZYNIEŚ NO k
+            TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK x[i PASZOŁ WON 1] TO PANU SIĘ CHCE WTEDY KIEDY MNIE y[j PASZOŁ WON 1] A PROSZĘ BARDZO 0 A DUPA TAM 1
+            AFERA JEST akt W MORDĘ JEŻA POŁÓŻ NA WERSALCE(akt, W MORDĘ JEŻA NAJMNIEJSZY NA WERSALCE([poprz[j] BABKA DAWAJ RENTĘ 1, akt[j PASZOŁ WON 1] BABKA DAWAJ RENTĘ 1, poprz[j PASZOŁ WON 1] BABKA DAWAJ RENTĘ k]))
+        A ROBIĆ NI MA KOMU
+        O KURDE MAM POMYSŁA poprz A PROSZĘ BARDZO akt NO I GITARA
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ poprz[W MORDĘ JEŻA ILE NA WERSALCE(y)]
+DO WIDZENIA PANU
+
+RYM CYM CYM Literówka w wielowyrazowej funkcji wbudowanej (W MORDĘ JEŻA ILE MIEJSCA NA KANAPE(...)): " Może chodziło o '...'?"
+ALE WIE PAN JA ZASADNICZO literowka
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO l
+    CYCU PRZYNIEŚ NO m
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ZNAJDŹ NA KANAPIE(l, "W MORD[EĘ]* JE[ZŻ]*A [^(]*[^( ] *\\(")
+    NO JAK NIE JAK TAK m TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        I JA INFORMUJĘ ŻE WYCHODZĘ ""
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO nazwa
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA WYTRZEP KANAPĘ(W MORDĘ JEŻA PODMIEŃ NA KANAPIE(W MORDĘ JEŻA PODMIEŃ NA KANAPIE(m, "^W MORD[EĘ]* JE[ZŻ]*A ", ""), "\\($", ""))
+    CYCU PRZYNIEŚ NO fn
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWÓRZ SZAFKĘ()
+    KRĘCI CEMENT BETONIARA w Z W MORDĘ JEŻA SLOWA_KLUCZOWE()
+        NO JAK NIE JAK TAK w[1] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "IDENTIFIER" PIWO I TELEWIZOR w[2] TO PANU SIĘ CHCE WTEDY KIEDY MNIE w[0]
+            O KURDE MAM POMYSŁA fn[w[0]] A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA CZY SIEDZI NA KANAPIE(nazwa, " ") ALBO JUTRO U ADWOKATA W MORDĘ JEŻA CZY W SZAFCE(fn, nazwa)
+        I JA INFORMUJĘ ŻE WYCHODZĘ ""
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO dl
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ILE MIEJSCA NA KANAPIE(nazwa)
+    CYCU PRZYNIEŚ NO limit
+    TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK dl ŁYSA PAŁA 3 A PROSZĘ BARDZO 0 A DUPA TAM (NO JAK NIE JAK TAK dl ŁYSA PAŁA 4 A PROSZĘ BARDZO 1 A DUPA TAM (NO JAK NIE JAK TAK dl ŁYSA PAŁA 7 A PROSZĘ BARDZO 2 A DUPA TAM 3))
+    CYCU PRZYNIEŚ NO najl, najd
+    TO NIE SĄ TANIE RZECZY [W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM, 1000]
+    KRĘCI CEMENT BETONIARA c Z W MORDĘ JEŻA POSKŁADAJ WERSALKĘ(W MORDĘ JEŻA WSZYSTKIE SZUFLADKI(fn))
+        CYCU PRZYNIEŚ NO d
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA odleglosc(nazwa, c)
+        NO JAK NIE JAK TAK d ŁYSA PAŁA najd PIWO I TELEWIZOR TAK BYĆ NIE BĘDZIE (d GRUBA ŚWINIA limit)
+            O KURDE MAM POMYSŁA najl A PROSZĘ BARDZO c NO I GITARA
+            O KURDE MAM POMYSŁA najd A PROSZĘ BARDZO d NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ NO JAK NIE JAK TAK najl TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM A PROSZĘ BARDZO "" A DUPA TAM " Może chodziło o '" BABKA DAWAJ RENTĘ najl BABKA DAWAJ RENTĘ "'?"
+DO WIDZENIA PANU
+
+RYM CYM CYM Linia ze znaczkiem pod kolumną (bajtową, od 1): tabulatory zostają, reszta to spacje - znak na znak UTF-8
+ALE WIE PAN JA ZASADNICZO znaczek
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO linie, n, kol
+    NO JAK NIE JAK TAK n ŁYSA PAŁA 1 ALBO JUTRO U ADWOKATA n GRUBA ŚWINIA W MORDĘ JEŻA ILE NA WERSALCE(linie)
+        I JA INFORMUJĘ ŻE WYCHODZĘ ""
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO l, b, wc
+    TO NIE SĄ TANIE RZECZY [linie[n PASZOŁ WON 1], W MORDĘ JEŻA BAJTY Z KANAPY(linie[n PASZOŁ WON 1]), ""]
+    KRĘCI CEMENT BETONIARA i OD 0 DO W MORDĘ JEŻA NAJMNIEJSZY NA WERSALCE([kol PASZOŁ WON 1, W MORDĘ JEŻA ILE NA WERSALCE(b)]) PASZOŁ WON 1
+        NO JAK NIE JAK TAK b[i] TO PANU SIĘ CHCE WTEDY KIEDY MNIE 9
+            O KURDE MAM POMYSŁA wc A PROSZĘ BARDZO wc BABKA DAWAJ RENTĘ "\t" NO I GITARA
+        AAA TO ZMIENIA POSTAĆ RZECZY (b[i] WSZYSTKO MUSI BYĆ 192) PAN TU NIE MIESZKASZ 128
+            O KURDE MAM POMYSŁA wc A PROSZĘ BARDZO wc BABKA DAWAJ RENTĘ " " NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ "\n" BABKA DAWAJ RENTĘ W MORDĘ JEŻA ROZCIĄGNIJ Z LEWEJ("" BABKA DAWAJ RENTĘ n, 5) BABKA DAWAJ RENTĘ " | " BABKA DAWAJ RENTĘ l BABKA DAWAJ RENTĘ "\n      | " BABKA DAWAJ RENTĘ wc BABKA DAWAJ RENTĘ "^"
+DO WIDZENIA PANU
+
+RYM CYM CYM Parsowanie z kilkoma błędami naraz: po błędzie zepsuta instrukcja (od linii, w której się zaczęła) znika
+RYM CYM CYM i parsujemy dalej. ponytail: naprawa na poziomie linii, jak w loader.ml
+ALE WIE PAN JA ZASADNICZO parsuj_z_bledami
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO tekst, sciezka
+    CYCU PRZYNIEŚ NO oryginal, bledy, widziane, t
+    TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA linie_wszystkie(tekst), W MORDĘ JEŻA NOWA_LISTA(), W MORDĘ JEŻA OTWÓRZ SZAFKĘ(), tekst]
+    CHLUŚNIEM BO UŚNIEM A ŻEBYŚ PAN WIEDZIAŁ
+        CYCU PRZYNIEŚ NO e, prog
+        TO NIE SĄ TANIE RZECZY [W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM, W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM]
+        HELENA MUSZĘ CI COŚ POWIEDZIEĆ
+            O KURDE MAM POMYSŁA prog A PROSZĘ BARDZO W MORDĘ JEŻA PARSUJ(W MORDĘ JEŻA LEKSUJ(t), sciezka) NO I GITARA
+        HELENA MAM ZAWAŁ blad
+            O KURDE MAM POMYSŁA e A PROSZĘ BARDZO blad NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+        NO JAK NIE JAK TAK e TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+            NO JAK NIE JAK TAK bledy.n TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0
+                I JA INFORMUJĘ ŻE WYCHODZĘ prog
+            DO CHAŁUPY ALE JUŻ
+            A POCAŁUJCIE MNIE WSZYSCY W DUPĘ
+        DO CHAŁUPY ALE JUŻ
+        NO JAK NIE JAK TAK W MORDĘ JEŻA CO TO ZA TYP(e) PAN TU NIE MIESZKASZ "TABLICA"
+            NO JAK NIE JAK TAK bledy.n TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0
+                O KARWASZ TWARZ e
+            DO CHAŁUPY ALE JUŻ
+            A POCAŁUJCIE MNIE WSZYSCY W DUPĘ
+        DO CHAŁUPY ALE JUŻ
+        CYCU PRZYNIEŚ NO klucz
+        TO NIE SĄ TANIE RZECZY e[4] BABKA DAWAJ RENTĘ ":" BABKA DAWAJ RENTĘ e[5]
+        NO JAK NIE JAK TAK W MORDĘ JEŻA CZY W SZAFCE(widziane, klucz)
+            A POCAŁUJCIE MNIE WSZYSCY W DUPĘ
+        DO CHAŁUPY ALE JUŻ
+        O KURDE MAM POMYSŁA widziane[klucz] A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+        CYCU PRZYNIEŚ NO linie
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA linie_wszystkie(t)
+        CYCU PRZYNIEŚ NO typo
+        TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK e[4] JA JESTEM PONAD TO 1 PIWO I TELEWIZOR e[4] ŁYSA PAŁA W MORDĘ JEŻA ILE NA WERSALCE(linie) BABKA DAWAJ RENTĘ 1 A PROSZĘ BARDZO W MORDĘ JEŻA literowka(linie[e[4] PASZOŁ WON 1]) A DUPA TAM ""
+        W MORDĘ JEŻA DODAJ(bledy, e[6] BABKA DAWAJ RENTĘ typo BABKA DAWAJ RENTĘ W MORDĘ JEŻA znaczek(oryginal, e[1], e[2]))
+        RYM CYM CYM wycięcie: od początku instrukcji do linii błędu (gdy błąd wyszedł na początku następnej - bez niej)
+        CYCU PRZYNIEŚ NO pierwsza, ostatnia
+        TO NIE SĄ TANIE RZECZY [e[3], NO JAK NIE JAK TAK e[3] ŁYSA PAŁA e[4] A PROSZĘ BARDZO e[4] PASZOŁ WON 1 A DUPA TAM e[4]]
+        CHLUŚNIEM BO UŚNIEM pierwsza GRUBA ŚWINIA 1 PIWO I TELEWIZOR TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA zaczyna_instrukcje(linie[pierwsza PASZOŁ WON 1])
+            ULEJ 1 Z pierwsza
+        A ROBIĆ NI MA KOMU
+        NO JAK NIE JAK TAK bledy.n JA JESTEM PONAD TO 10 ALBO JUTRO U ADWOKATA ostatnia GRUBA ŚWINIA W MORDĘ JEŻA ILE NA WERSALCE(linie)
+            A POCAŁUJCIE MNIE WSZYSCY W DUPĘ
+        DO CHAŁUPY ALE JUŻ
+        CYCU PRZYNIEŚ NO cos, struktura
+        TO NIE SĄ TANIE RZECZY [GÓWNO PRAWDA, GÓWNO PRAWDA]
+        KRĘCI CEMENT BETONIARA k OD pierwsza DO ostatnia
+            NO JAK NIE JAK TAK W MORDĘ JEŻA WYTRZEP KANAPĘ(linie[k PASZOŁ WON 1]) PAN TU NIE MIESZKASZ ""
+                O KURDE MAM POMYSŁA cos A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+            DO CHAŁUPY ALE JUŻ
+            NO JAK NIE JAK TAK W MORDĘ JEŻA strukturalna(linie[k PASZOŁ WON 1])
+                O KURDE MAM POMYSŁA struktura A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+            DO CHAŁUPY ALE JUŻ
+        A ROBIĆ NI MA KOMU
+        NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE cos ALBO JUTRO U ADWOKATA struktura
+            A POCAŁUJCIE MNIE WSZYSCY W DUPĘ
+        DO CHAŁUPY ALE JUŻ
+        KRĘCI CEMENT BETONIARA k OD pierwsza DO ostatnia
+            O KURDE MAM POMYSŁA linie[k PASZOŁ WON 1] A PROSZĘ BARDZO "" NO I GITARA
+        A ROBIĆ NI MA KOMU
+        O KURDE MAM POMYSŁA t A PROSZĘ BARDZO W MORDĘ JEŻA POSKŁADAJ KANAPĘ(linie, "\n") NO I GITARA
+    A ROBIĆ NI MA KOMU
+    O KARWASZ TWARZ W MORDĘ JEŻA POSKŁADAJ KANAPĘ(W MORDĘ JEŻA JAKO_TABLICA(bledy), "\nA fe! ")
 DO WIDZENIA PANU
 
 ALE WIE PAN JA ZASADNICZO katalog
@@ -72,7 +309,7 @@ NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
 NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO nazwa, skad
     CYCU PRZYNIEŚ NO krotka
     TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK W MORDĘ JEŻA ZACZYNA SIĘ OD(nazwa, "KLAMOTY/") A PROSZĘ BARDZO W MORDĘ JEŻA KANAPA Z BAJTÓW(W MORDĘ JEŻA WYTNIJ Z WERSALKI(W MORDĘ JEŻA BAJTY Z KANAPY(nazwa), 8, W MORDĘ JEŻA ILE NA WERSALCE(W MORDĘ JEŻA BAJTY Z KANAPY(nazwa)))) A DUPA TAM nazwa
-    KRĘCI CEMENT BETONIARA p Z [W MORDĘ JEŻA katalog(skad) BABKA DAWAJ RENTĘ nazwa BABKA DAWAJ RENTĘ ".ferdek", "stdlib/KLAMOTY/" BABKA DAWAJ RENTĘ krotka BABKA DAWAJ RENTĘ "/" BABKA DAWAJ RENTĘ krotka BABKA DAWAJ RENTĘ ".ferdek", "stdlib/KLAMOTY/" BABKA DAWAJ RENTĘ krotka BABKA DAWAJ RENTĘ ".ferdek"]
+    KRĘCI CEMENT BETONIARA p Z [W MORDĘ JEŻA katalog(skad) BABKA DAWAJ RENTĘ nazwa BABKA DAWAJ RENTĘ ".ferdek", nazwa BABKA DAWAJ RENTĘ ".ferdek", dom BABKA DAWAJ RENTĘ "stdlib/KLAMOTY/" BABKA DAWAJ RENTĘ krotka BABKA DAWAJ RENTĘ "/" BABKA DAWAJ RENTĘ krotka BABKA DAWAJ RENTĘ ".ferdek", dom BABKA DAWAJ RENTĘ "stdlib/KLAMOTY/" BABKA DAWAJ RENTĘ krotka BABKA DAWAJ RENTĘ ".ferdek"]
         NO JAK NIE JAK TAK W MORDĘ JEŻA CZY KIBEL ZAJĘTY(p)
             I JA INFORMUJĘ ŻE WYCHODZĘ p
         DO CHAŁUPY ALE JUŻ
@@ -113,36 +350,503 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO sciezka, deklaracje, wynik
     A ROBIĆ NI MA KOMU
 DO WIDZENIA PANU
 
-CYCU PRZYNIEŚ NO deklaracje
-TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA NOWA_LISTA()
-O KURDE MAM POMYSŁA zaladowane[wejscie] A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
-W MORDĘ JEŻA dolacz(wejscie, deklaracje)
+RYM CYM CYM ============ komenda ferdek ============
 
-RYM CYM CYM runtime w Ferdku leży obok kompilatora
-CYCU PRZYNIEŚ NO sciezka_rt
-TO NIE SĄ TANIE RZECZY "ferdek0/rt.ferdek"
+ALE WIE PAN JA ZASADNICZO cudzyslow
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO t
+    I JA INFORMUJĘ ŻE WYCHODZĘ "'" BABKA DAWAJ RENTĘ W MORDĘ JEŻA ZAMIEŃ NA KANAPIE(t, "'", "'\\''") BABKA DAWAJ RENTĘ "'"
+DO WIDZENIA PANU
 
-CYCU PRZYNIEŚ NO asm
-TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA GENERUJ_ARM64(W MORDĘ JEŻA TYPY(["Program", W MORDĘ JEŻA JAKO_TABLICA(deklaracje)]), wejscie, W MORDĘ JEŻA RUNTIME_ARM64(), W MORDĘ JEŻA wczytaj(sciezka_rt), sciezka_rt)
-NO JAK NIE JAK TAK linux ALBO JUTRO U ADWOKATA tylko_x86
-    O KURDE MAM POMYSŁA asm A PROSZĘ BARDZO W MORDĘ JEŻA TLUMACZ_X86(asm) NO I GITARA
-DO CHAŁUPY ALE JUŻ
-CYCU PRZYNIEŚ NO plik_s
-TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWORZ(wyjscie BABKA DAWAJ RENTĘ ".s", "wb")
-W MORDĘ JEŻA PISZ(plik_s, asm)
-W MORDĘ JEŻA ZAMKNIJ(plik_s)
+RYM CYM CYM Tekst na linie (bez pustych)
+ALE WIE PAN JA ZASADNICZO linie
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO t
+    CYCU PRZYNIEŚ NO b, wynik, od
+    TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA BAJTY Z KANAPY(t), W MORDĘ JEŻA NOWA_LISTA(), 0]
+    KRĘCI CEMENT BETONIARA i OD 0 DO W MORDĘ JEŻA ILE NA WERSALCE(b)
+        NO JAK NIE JAK TAK i TO PANU SIĘ CHCE WTEDY KIEDY MNIE W MORDĘ JEŻA ILE NA WERSALCE(b) ALBO JUTRO U ADWOKATA b[i] TO PANU SIĘ CHCE WTEDY KIEDY MNIE 10
+            NO JAK NIE JAK TAK i GRUBA ŚWINIA od
+                W MORDĘ JEŻA DODAJ(wynik, W MORDĘ JEŻA KANAPA Z BAJTÓW(W MORDĘ JEŻA WYTNIJ Z WERSALKI(b, od, i)))
+            DO CHAŁUPY ALE JUŻ
+            O KURDE MAM POMYSŁA od A PROSZĘ BARDZO i BABKA DAWAJ RENTĘ 1 NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA JAKO_TABLICA(wynik)
+DO WIDZENIA PANU
 
-RYM CYM CYM as i ld z systemu; wynik "OK" albo komunikaty narzędzi
-CYCU PRZYNIEŚ NO s, o
-TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA OPAKUJ W GAZETĘ(wyjscie BABKA DAWAJ RENTĘ ".s"), W MORDĘ JEŻA OPAKUJ W GAZETĘ(wyjscie BABKA DAWAJ RENTĘ ".o")]
-NO JAK NIE JAK TAK tylko_x86
+RYM CYM CYM Ścieżka tej binarki (do wołania samej siebie i szukania runtime); "" pod interpreterem
+ALE WIE PAN JA ZASADNICZO ja_sam
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    CYCU PRZYNIEŚ NO a0
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA R_ARGV(0)
+    NO JAK NIE JAK TAK W MORDĘ JEŻA katalog(a0) TO PANU SIĘ CHCE WTEDY KIEDY MNIE ""
+        O KURDE MAM POMYSŁA a0 A PROSZĘ BARDZO W MORDĘ JEŻA WYTRZEP KANAPĘ(W MORDĘ JEŻA SYSTEM("command -v " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(a0))) NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO r
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA WYTRZEP KANAPĘ(W MORDĘ JEŻA SYSTEM("realpath " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(a0) BABKA DAWAJ RENTĘ " 2>/dev/null"))
+    I JA INFORMUJĘ ŻE WYCHODZĘ NO JAK NIE JAK TAK r TO PANU SIĘ CHCE WTEDY KIEDY MNIE "" A PROSZĘ BARDZO a0 A DUPA TAM r
+DO WIDZENIA PANU
+
+RYM CYM CYM Katalog z ferdek0/rt.ferdek i stdlib: bieżący, $FERDEK_HOME, obok binarki (../, ../share/ferdek/)
+ALE WIE PAN JA ZASADNICZO znajdz_dom
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    NO JAK NIE JAK TAK W MORDĘ JEŻA CZY KIBEL ZAJĘTY("ferdek0/rt.ferdek")
+        I JA INFORMUJĘ ŻE WYCHODZĘ ""
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO env
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA WYTRZEP KANAPĘ(W MORDĘ JEŻA SYSTEM("printf %s \"$FERDEK_HOME\""))
+    CYCU PRZYNIEŚ NO k
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA katalog(W MORDĘ JEŻA ja_sam())
+    KRĘCI CEMENT BETONIARA d Z [env BABKA DAWAJ RENTĘ "/", k, k BABKA DAWAJ RENTĘ "../", k BABKA DAWAJ RENTĘ "../../", k BABKA DAWAJ RENTĘ "../share/ferdek/"]
+        NO JAK NIE JAK TAK d PAN TU NIE MIESZKASZ "/" PIWO I TELEWIZOR W MORDĘ JEŻA CZY KIBEL ZAJĘTY(d BABKA DAWAJ RENTĘ "ferdek0/rt.ferdek")
+            I JA INFORMUJĘ ŻE WYCHODZĘ d
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    O KARWASZ TWARZ "Nie ma runtime (ferdek0/rt.ferdek) - ustaw FERDEK_HOME na katalog Ferdka"
+DO WIDZENIA PANU
+
+CYCU PRZYNIEŚ NO dom
+TO NIE SĄ TANIE RZECZY ""
+
+RYM CYM CYM Program -> asembler (wyjscie.s); bez sam_asm także binarka. Wynik "" albo komunikat błędu.
+ALE WIE PAN JA ZASADNICZO kompiluj
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO wejscie, wyjscie, sam_asm
+    CYCU PRZYNIEŚ NO asm
+    TO NIE SĄ TANIE RZECZY ""
+    HELENA MUSZĘ CI COŚ POWIEDZIEĆ
+        O KURDE MAM POMYSŁA dom A PROSZĘ BARDZO W MORDĘ JEŻA znajdz_dom() NO I GITARA
+        O KURDE MAM POMYSŁA zaladowane A PROSZĘ BARDZO W MORDĘ JEŻA OTWÓRZ SZAFKĘ() NO I GITARA
+        CYCU PRZYNIEŚ NO deklaracje
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA NOWA_LISTA()
+        O KURDE MAM POMYSŁA zaladowane[wejscie] A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+        W MORDĘ JEŻA dolacz(wejscie, deklaracje)
+        CYCU PRZYNIEŚ NO sciezka_rt
+        TO NIE SĄ TANIE RZECZY dom BABKA DAWAJ RENTĘ "ferdek0/rt.ferdek"
+        O KURDE MAM POMYSŁA asm A PROSZĘ BARDZO W MORDĘ JEŻA GENERUJ_ARM64(W MORDĘ JEŻA TYPY(["Program", W MORDĘ JEŻA JAKO_TABLICA(deklaracje)]), wejscie, W MORDĘ JEŻA RUNTIME_ARM64(), W MORDĘ JEŻA wczytaj(sciezka_rt), sciezka_rt) NO I GITARA
+    HELENA MAM ZAWAŁ blad
+        I JA INFORMUJĘ ŻE WYCHODZĘ "" BABKA DAWAJ RENTĘ blad
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK sam_asm TO PANU SIĘ CHCE WTEDY KIEDY MNIE "sprawdz"
+        I JA INFORMUJĘ ŻE WYCHODZĘ ""
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK linux ALBO JUTRO U ADWOKATA tylko_x86
+        O KURDE MAM POMYSŁA asm A PROSZĘ BARDZO W MORDĘ JEŻA TLUMACZ_X86(asm) NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO plik_s
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWORZ(wyjscie BABKA DAWAJ RENTĘ ".s", "wb")
+    W MORDĘ JEŻA PISZ(plik_s, asm)
+    W MORDĘ JEŻA ZAMKNIJ(plik_s)
+    NO JAK NIE JAK TAK sam_asm
+        I JA INFORMUJĘ ŻE WYCHODZĘ ""
+    DO CHAŁUPY ALE JUŻ
+    RYM CYM CYM as i ld z systemu (na Linuksie cc); wynik "OK" albo komunikaty narzędzi
+    CYCU PRZYNIEŚ NO s, o, b
+    TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA cudzyslow(wyjscie BABKA DAWAJ RENTĘ ".s"), W MORDĘ JEŻA cudzyslow(wyjscie BABKA DAWAJ RENTĘ ".o"), W MORDĘ JEŻA cudzyslow(wyjscie)]
+    CYCU PRZYNIEŚ NO wynik
+    TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK linux A PROSZĘ BARDZO W MORDĘ JEŻA SYSTEM(POWIEM PANU TAK "cc -no-pie -o {b} {s} -lm 2>&1 && echo OK") A DUPA TAM W MORDĘ JEŻA SYSTEM(POWIEM PANU TAK "as -arch arm64 -o {o} {s} 2>&1 && ld -arch arm64 -o {b} {o} -lSystem -syslibroot \"$(xcrun --show-sdk-path)\" -e _main 2>&1 && rm -f {o} && echo OK")
+    NO JAK NIE JAK TAK W MORDĘ JEŻA ZACZYNA SIĘ OD(wynik, "OK")
+        I JA INFORMUJĘ ŻE WYCHODZĘ ""
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ wynik
+DO WIDZENIA PANU
+
+RYM CYM CYM Kod wyjścia polecenia powłoki (stdin/stdout programu zostają terminala)
+ALE WIE PAN JA ZASADNICZO odpal
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO komenda
+    W MORDĘ JEŻA R_C32("fflush", 0)
+    I JA INFORMUJĘ ŻE WYCHODZĘ (W MORDĘ JEŻA R_C32("system", komenda) MUSZĘ DO SRACZA 256) WSZYSTKO MUSI BYĆ 255
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO pomoc
+    PANIE SENSACJA REWELACJA "Ferdek - Język Biedy i Zjednoczenia Narodowego v1.0"
+    PANIE SENSACJA REWELACJA ""
+    PANIE SENSACJA REWELACJA "Jak uruchomić, żeby nie było wstydu: ferdek [opcje] [plik.ferdek]"
+    PANIE SENSACJA REWELACJA ""
+    PANIE SENSACJA REWELACJA "Opcje:"
+    PANIE SENSACJA REWELACJA "  -h, --help              Pytaj o pomoc. Ferdek jest bezrobotny i ma czas."
+    PANIE SENSACJA REWELACJA "  -v, --version           Sprawdza, czy to jest już ta nowa, lepsza Polska."
+    PANIE SENSACJA REWELACJA "  <plik> [argumenty]      Kompiluj na szybko i odpal (standard)."
+    PANIE SENSACJA REWELACJA "  -c, --compile <plik>    Rób karierę, kompiluj do binarki (dla ambitnych, jak Paździoch)."
+    PANIE SENSACJA REWELACJA "  -o <wyjście>            Gdzie to schować, żeby Halina nie znalazła? (Plik wyjściowy)"
+    PANIE SENSACJA REWELACJA "  --check <plik>          Sprawdź bez uruchamiania: nieznane funkcje, liczba argumentów, składnia."
+    PANIE SENSACJA REWELACJA "  test [katalog]          Uruchom wszystkie pliki *_test.ferdek (np. z BABKĄ) i podsumuj."
+    PANIE SENSACJA REWELACJA "  nowy <nazwa>            Nowy projekt: program, moduł, test BABKI i README."
+    PANIE SENSACJA REWELACJA "  --fmt <plik>            Wypisz program z uporządkowanymi wcięciami."
+    PANIE SENSACJA REWELACJA "  --fmt-check <plik>      Sprawdź, że formatowanie jest stabilne."
+    PANIE SENSACJA REWELACJA "  --repl                  Pogadaj sobie z Ferdkiem (tryb interaktywny)."
+    PANIE SENSACJA REWELACJA ""
+    PANIE SENSACJA REWELACJA "Więcej głupot (i dokumentacji): https://github.com/kupolak/ferdek"
+DO WIDZENIA PANU
+
+RYM CYM CYM ferdek test [katalog]: każdy *_test.ferdek osobno; porażka = niezerowy kod wyjścia
+ALE WIE PAN JA ZASADNICZO testy
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO kat
+    CYCU PRZYNIEŚ NO pliki
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA linie(W MORDĘ JEŻA SYSTEM("find " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(kat) BABKA DAWAJ RENTĘ " -name '*_test.ferdek' -not -path '*/_build/*' -not -path '*/.*' 2>/dev/null | LC_ALL=C sort"))
+    NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(pliki) TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0
+        PANIE SENSACJA REWELACJA "Nie ma żadnych plików *_test.ferdek w " BABKA DAWAJ RENTĘ kat
+        I JA INFORMUJĘ ŻE WYCHODZĘ 1
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO log, zle
+    TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA WYTRZEP KANAPĘ(W MORDĘ JEŻA SYSTEM("mktemp \"${TMPDIR:-/tmp}/ferdek_test.XXXXXX\"")), 0]
+    KRĘCI CEMENT BETONIARA f Z pliki
+        CYCU PRZYNIEŚ NO rc
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA odpal(W MORDĘ JEŻA cudzyslow(W MORDĘ JEŻA ja_sam()) BABKA DAWAJ RENTĘ " " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(f) BABKA DAWAJ RENTĘ " > " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(log) BABKA DAWAJ RENTĘ " 2>&1 < /dev/null")
+        NO JAK NIE JAK TAK rc TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0
+            PANIE SENSACJA REWELACJA "--- " BABKA DAWAJ RENTĘ f BABKA DAWAJ RENTĘ ": OK"
+        A DUPA TAM
+            PANIE SENSACJA REWELACJA "--- " BABKA DAWAJ RENTĘ f BABKA DAWAJ RENTĘ ": OBLANY"
+            KRĘCI CEMENT BETONIARA l Z W MORDĘ JEŻA linie(W MORDĘ JEŻA SYSTEM("tail -3 " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(log)))
+                PANIE SENSACJA REWELACJA "    " BABKA DAWAJ RENTĘ l
+            A ROBIĆ NI MA KOMU
+            DOLEJ 1 DO zle
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    W MORDĘ JEŻA SYSTEM("rm -f " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(log))
+    CYCU PRZYNIEŚ NO n
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ILE NA WERSALCE(pliki)
+    PANIE SENSACJA REWELACJA "Zaliczone: " BABKA DAWAJ RENTĘ (n PASZOŁ WON zle) BABKA DAWAJ RENTĘ "/" BABKA DAWAJ RENTĘ n BABKA DAWAJ RENTĘ (NO JAK NIE JAK TAK zle TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0 A PROSZĘ BARDZO " - Babka zadowolona!" A DUPA TAM " - Babka niezadowolona.")
+    I JA INFORMUJĘ ŻE WYCHODZĘ NO JAK NIE JAK TAK zle TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0 A PROSZĘ BARDZO 0 A DUPA TAM 1
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO zapisz_plik
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO sciezka, tresc
+    CYCU PRZYNIEŚ NO f
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWORZ(sciezka, "wb")
+    W MORDĘ JEŻA PISZ(f, tresc)
+    W MORDĘ JEŻA ZAMKNIJ(f)
+DO WIDZENIA PANU
+
+RYM CYM CYM ferdek nowy nazwa: szkielet projektu - program, moduł z funkcją, test BABKI, README
+ALE WIE PAN JA ZASADNICZO nowy_projekt
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO n
+    CYCU PRZYNIEŚ NO dobra
+    TO NIE SĄ TANIE RZECZY n PAN TU NIE MIESZKASZ ""
+    KRĘCI CEMENT BETONIARA c Z W MORDĘ JEŻA BAJTY Z KANAPY(n)
+        NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE ((c JA JESTEM PONAD TO 97 PIWO I TELEWIZOR c ŁYSA PAŁA 123) ALBO JUTRO U ADWOKATA (c JA JESTEM PONAD TO 65 PIWO I TELEWIZOR c ŁYSA PAŁA 91) ALBO JUTRO U ADWOKATA (c JA JESTEM PONAD TO 48 PIWO I TELEWIZOR c ŁYSA PAŁA 58) ALBO JUTRO U ADWOKATA c TO PANU SIĘ CHCE WTEDY KIEDY MNIE 95 ALBO JUTRO U ADWOKATA c TO PANU SIĘ CHCE WTEDY KIEDY MNIE 45)
+            O KURDE MAM POMYSŁA dobra A PROSZĘ BARDZO GÓWNO PRAWDA NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE dobra
+        PANIE SENSACJA REWELACJA "A fe! Nazwa projektu: litery, cyfry, _ i - (bez polskich znaków i spacji)"
+        I JA INFORMUJĘ ŻE WYCHODZĘ 1
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK W MORDĘ JEŻA CZY KIBEL ZAJĘTY(n)
+        PANIE SENSACJA REWELACJA "A fe! " BABKA DAWAJ RENTĘ n BABKA DAWAJ RENTĘ " już istnieje - nie ruszam"
+        I JA INFORMUJĘ ŻE WYCHODZĘ 1
+    DO CHAŁUPY ALE JUŻ
+    W MORDĘ JEŻA ZRÓB KIBEL(n)
+    W MORDĘ JEŻA zapisz_plik(n BABKA DAWAJ RENTĘ "/" BABKA DAWAJ RENTĘ n BABKA DAWAJ RENTĘ ".ferdek", "CO JEST KURDE\nRYM CYM CYM " BABKA DAWAJ RENTĘ n BABKA DAWAJ RENTĘ " - uruchom: ferdek " BABKA DAWAJ RENTĘ n BABKA DAWAJ RENTĘ ".ferdek\nO KOGO MOJE PIĘKNE OCZY WIDZĄ pomocnik\n\nPANIE SENSACJA REWELACJA W MORDĘ JEŻA powitanie(\"Ferdek\")\nMOJA NOGA JUŻ TUTAJ NIE POSTANIE\n")
+    W MORDĘ JEŻA zapisz_plik(n BABKA DAWAJ RENTĘ "/pomocnik.ferdek", "CO JEST KURDE\nRYM CYM CYM Moduł projektu - funkcje do użycia w programie i w testach\n\nALE WIE PAN JA ZASADNICZO powitanie\nNO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ TO SĄ STRINGI\nNA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO kto TO SĄ STRINGI\n    I JA INFORMUJĘ ŻE WYCHODZĘ \"Walduś, to jest \" BABKA DAWAJ RENTĘ kto BABKA DAWAJ RENTĘ \"!\"\nDO WIDZENIA PANU\nMOJA NOGA JUŻ TUTAJ NIE POSTANIE\n")
+    W MORDĘ JEŻA zapisz_plik(n BABKA DAWAJ RENTĘ "/pomocnik_test.ferdek", "CO JEST KURDE\nRYM CYM CYM Testy - uruchom: ferdek test\nO KOGO MOJE PIĘKNE OCZY WIDZĄ BABKA\nO KOGO MOJE PIĘKNE OCZY WIDZĄ pomocnik\n\nW MORDĘ JEŻA MA BYĆ RÓWNE(\"Walduś, to jest Boczek!\", W MORDĘ JEŻA powitanie(\"Boczek\"))\nW MORDĘ JEŻA BABKA PODSUMUJ\nMOJA NOGA JUŻ TUTAJ NIE POSTANIE\n")
+    W MORDĘ JEŻA zapisz_plik(n BABKA DAWAJ RENTĘ "/README.md", "# " BABKA DAWAJ RENTĘ n BABKA DAWAJ RENTĘ "\n\nProjekt w języku Ferdek.\n\n- `ferdek " BABKA DAWAJ RENTĘ n BABKA DAWAJ RENTĘ ".ferdek` - uruchom\n- `ferdek test` - testy (pliki `*_test.ferdek`, asercje z modułu BABKA)\n- `ferdek -c " BABKA DAWAJ RENTĘ n BABKA DAWAJ RENTĘ ".ferdek -o " BABKA DAWAJ RENTĘ n BABKA DAWAJ RENTĘ "` - skompiluj do pliku wykonywalnego\n- `ferdek --check " BABKA DAWAJ RENTĘ n BABKA DAWAJ RENTĘ ".ferdek` - sprawdź bez uruchamiania\n")
+    W MORDĘ JEŻA zapisz_plik(n BABKA DAWAJ RENTĘ "/.gitignore", n BABKA DAWAJ RENTĘ "\n")
+    PANIE SENSACJA REWELACJA "Zrobione! Projekt " BABKA DAWAJ RENTĘ n BABKA DAWAJ RENTĘ ":\n  cd " BABKA DAWAJ RENTĘ n BABKA DAWAJ RENTĘ "\n  ferdek " BABKA DAWAJ RENTĘ n BABKA DAWAJ RENTĘ ".ferdek\n  ferdek test"
+    I JA INFORMUJĘ ŻE WYCHODZĘ 0
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO a_fe
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO msg
+    PANIE SENSACJA REWELACJA "A fe! " BABKA DAWAJ RENTĘ msg
+    W MORDĘ JEŻA ZAMYKAM INTERES(1)
+DO WIDZENIA PANU
+
+RYM CYM CYM ============ REPL ============
+RYM CYM CYM Kompilator nie ma stanu między liniami, więc sesja to program z udanych kawałków: każdy nowy kawałek
+RYM CYM CYM kompilujemy razem z poprzednimi, uruchamiamy i pokazujemy tylko nowe wyjście.
+RYM CYM CYM ponytail: poprzednie kawałki wykonują się od nowa (pliki, czekanie, losowanie powtarzają się po cichu).
+
+ALE WIE PAN JA ZASADNICZO czytaj_caly
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO sciezka
+    NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA CZY KIBEL ZAJĘTY(sciezka)
+        I JA INFORMUJĘ ŻE WYCHODZĘ ""
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO f
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWORZ(sciezka, "rb")
+    CYCU PRZYNIEŚ NO t
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA KANAPA Z BAJTÓW(W MORDĘ JEŻA CZYTAJ(f, 100000000))
+    W MORDĘ JEŻA ZAMKNIJ(f)
+    I JA INFORMUJĘ ŻE WYCHODZĘ t
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO ile_linii
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO t
+    CYCU PRZYNIEŚ NO n
+    TO NIE SĄ TANIE RZECZY 0
+    KRĘCI CEMENT BETONIARA c Z W MORDĘ JEŻA BAJTY Z KANAPY(t)
+        NO JAK NIE JAK TAK c TO PANU SIĘ CHCE WTEDY KIEDY MNIE 10
+            DOLEJ 1 DO n
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ n
+DO WIDZENIA PANU
+
+RYM CYM CYM Bajty tekstu od pozycji od (bajtowo)
+ALE WIE PAN JA ZASADNICZO od_bajtu
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO t, od
+    CYCU PRZYNIEŚ NO b
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA BAJTY Z KANAPY(t)
+    NO JAK NIE JAK TAK od JA JESTEM PONAD TO W MORDĘ JEŻA ILE NA WERSALCE(b)
+        I JA INFORMUJĘ ŻE WYCHODZĘ ""
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA KANAPA Z BAJTÓW(W MORDĘ JEŻA WYTNIJ Z WERSALKI(b, od, W MORDĘ JEŻA ILE NA WERSALCE(b)))
+DO WIDZENIA PANU
+
+RYM CYM CYM "... (ścieżka, linia N)" na końcu komunikatu -> [komunikat bez miejsca, N] (N = 0, gdy nie ma)
+ALE WIE PAN JA ZASADNICZO bez_miejsca
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO m
+    CYCU PRZYNIEŚ NO z
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ZNAJDŹ NA KANAPIE(m, " \\(.*, linia \\d+\\)$")
+    NO JAK NIE JAK TAK z TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        I JA INFORMUJĘ ŻE WYCHODZĘ [m, 0]
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO n
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ZRÓB DŁUGI(W MORDĘ JEŻA ZNAJDŹ NA KANAPIE(W MORDĘ JEŻA ZNAJDŹ NA KANAPIE(z, "linia \\d+\\)$"), "\\d+"))
+    CYCU PRZYNIEŚ NO bm, bz
+    TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA BAJTY Z KANAPY(m), W MORDĘ JEŻA BAJTY Z KANAPY(z)]
+    I JA INFORMUJĘ ŻE WYCHODZĘ [W MORDĘ JEŻA KANAPA Z BAJTÓW(W MORDĘ JEŻA WYTNIJ Z WERSALKI(bm, 0, W MORDĘ JEŻA ILE NA WERSALCE(bm) PASZOŁ WON W MORDĘ JEŻA ILE NA WERSALCE(bz))), n]
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO repl
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    PANIE SENSACJA REWELACJA "Ferdek REPL - Gadka Szmatka v1.0"
+    PANIE SENSACJA REWELACJA "Wpisz 'wypad' albo 'spadaj' aby iść na piwo (exit/quit)"
+    PANIE SENSACJA REWELACJA "Instrukcje na kilka linii zbieram, aż będą kompletne. Pusta linia = porzuć."
+    PANIE SENSACJA REWELACJA ""
+    CYCU PRZYNIEŚ NO poczatek, koniec
+    TO NIE SĄ TANIE RZECZY ["CO JEST KURDE\n", "\nMOJA NOGA JUŻ TUTAJ NIE POSTANIE\n"]
+    CYCU PRZYNIEŚ NO historia, bylo_wyjscia, buf
+    TO NIE SĄ TANIE RZECZY ["", 0, ""]
+    CYCU PRZYNIEŚ NO tmp
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA WYTRZEP KANAPĘ(W MORDĘ JEŻA SYSTEM("mktemp \"${TMPDIR:-/tmp}/ferdek_repl.XXXXXX\""))
+    CYCU PRZYNIEŚ NO plik, wyj
+    TO NIE SĄ TANIE RZECZY [tmp BABKA DAWAJ RENTĘ ".ferdek", tmp BABKA DAWAJ RENTĘ ".out"]
+    CHLUŚNIEM BO UŚNIEM A ŻEBYŚ PAN WIEDZIAŁ
+        JEDZIEM Z TYM ŚLEDZIEM NO JAK NIE JAK TAK buf TO PANU SIĘ CHCE WTEDY KIEDY MNIE "" A PROSZĘ BARDZO "(Ferdek)> " A DUPA TAM "      ...> "
+        CYCU PRZYNIEŚ NO linia
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA NASTĘPNA LINIJKA()
+        NO JAK NIE JAK TAK linia TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+            PANIE SENSACJA REWELACJA ""
+            A POCAŁUJCIE MNIE WSZYSCY W DUPĘ
+        DO CHAŁUPY ALE JUŻ
+        CYCU PRZYNIEŚ NO l
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA WYTRZEP KANAPĘ(linia)
+        NO JAK NIE JAK TAK buf TO PANU SIĘ CHCE WTEDY KIEDY MNIE "" PIWO I TELEWIZOR W MORDĘ JEŻA CZY LEŻY NA WERSALCE(["exit", "quit", "wypad", "spadaj"], l)
+            PANIE SENSACJA REWELACJA "Trzeba kończyć, robota czeka... (na kanapie)"
+            A POCAŁUJCIE MNIE WSZYSCY W DUPĘ
+        DO CHAŁUPY ALE JUŻ
+        NO JAK NIE JAK TAK l TO PANU SIĘ CHCE WTEDY KIEDY MNIE ""
+            NO JAK NIE JAK TAK buf PAN TU NIE MIESZKASZ ""
+                PANIE SENSACJA REWELACJA "Porzucam niedokończoną instrukcję."
+            DO CHAŁUPY ALE JUŻ
+            O KURDE MAM POMYSŁA buf A PROSZĘ BARDZO "" NO I GITARA
+            AKUKARACZA
+        DO CHAŁUPY ALE JUŻ
+        O KURDE MAM POMYSŁA buf A PROSZĘ BARDZO NO JAK NIE JAK TAK buf TO PANU SIĘ CHCE WTEDY KIEDY MNIE "" A PROSZĘ BARDZO linia A DUPA TAM buf BABKA DAWAJ RENTĘ "\n" BABKA DAWAJ RENTĘ linia NO I GITARA
+        RYM CYM CYM kompletne? parser potknął się dopiero na doklejonym końcu programu = brakuje reszty
+        CYCU PRZYNIEŚ NO zly
+        TO NIE SĄ TANIE RZECZY W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        HELENA MUSZĘ CI COŚ POWIEDZIEĆ
+            W MORDĘ JEŻA PARSUJ(W MORDĘ JEŻA LEKSUJ(poczatek BABKA DAWAJ RENTĘ buf BABKA DAWAJ RENTĘ koniec), "repl.ferdek")
+        HELENA MAM ZAWAŁ e
+            O KURDE MAM POMYSŁA zly A PROSZĘ BARDZO e NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+        NO JAK NIE JAK TAK zly PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+            NO JAK NIE JAK TAK W MORDĘ JEŻA CO TO ZA TYP(zly) PAN TU NIE MIESZKASZ "TABLICA"
+                PANIE SENSACJA REWELACJA "Błąd leksera: Ktoś tu kłamie! " BABKA DAWAJ RENTĘ zly
+                O KURDE MAM POMYSŁA buf A PROSZĘ BARDZO "" NO I GITARA
+                AKUKARACZA
+            DO CHAŁUPY ALE JUŻ
+            NO JAK NIE JAK TAK W MORDĘ JEŻA CZY SIEDZI NA KANAPIE(zly[6], "'MOJA NOGA JUŻ TUTAJ NIE POSTANIE'")
+                AKUKARACZA
+            DO CHAŁUPY ALE JUŻ
+            CYCU PRZYNIEŚ NO podp
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ZNAJDŹ NA KANAPIE(zly[6], " Spodziewałem się.*$")
+            PANIE SENSACJA REWELACJA "Błąd parsowania. Jak ten Walduś w szkole!" BABKA DAWAJ RENTĘ (NO JAK NIE JAK TAK podp TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM A PROSZĘ BARDZO "" A DUPA TAM podp)
+            O KURDE MAM POMYSŁA buf A PROSZĘ BARDZO "" NO I GITARA
+            AKUKARACZA
+        DO CHAŁUPY ALE JUŻ
+        RYM CYM CYM cała sesja z nowym kawałkiem: kompilacja, uruchomienie, nowe wyjście
+        CYCU PRZYNIEŚ NO start
+        TO NIE SĄ TANIE RZECZY 2 BABKA DAWAJ RENTĘ W MORDĘ JEŻA ile_linii(historia)
+        W MORDĘ JEŻA zapisz_plik(plik, poczatek BABKA DAWAJ RENTĘ historia BABKA DAWAJ RENTĘ buf BABKA DAWAJ RENTĘ koniec)
+        CYCU PRZYNIEŚ NO blad
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA kompiluj(plik, tmp, GÓWNO PRAWDA)
+        NO JAK NIE JAK TAK blad PAN TU NIE MIESZKASZ ""
+            CYCU PRZYNIEŚ NO stala
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ZNAJDŹ NA KANAPIE(blad, "^A to nie tak! W [^:]*: ")
+            NO JAK NIE JAK TAK stala PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+                CYCU PRZYNIEŚ NO tresc
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA linie(W MORDĘ JEŻA od_bajtu(blad, W MORDĘ JEŻA ILE NA WERSALCE(W MORDĘ JEŻA BAJTY Z KANAPY(stala))))[0]
+                PANIE SENSACJA REWELACJA "A to nie tak! " BABKA DAWAJ RENTĘ tresc
+            A DUPA TAM
+                CYCU PRZYNIEŚ NO bm
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA bez_miejsca(W MORDĘ JEŻA linie(blad)[0])
+                PANIE SENSACJA REWELACJA "Błąd: " BABKA DAWAJ RENTĘ bm[0] BABKA DAWAJ RENTĘ (NO JAK NIE JAK TAK bm[1] GRUBA ŚWINIA 0 A PROSZĘ BARDZO " (linia " BABKA DAWAJ RENTĘ (bm[1] PASZOŁ WON start BABKA DAWAJ RENTĘ 1) BABKA DAWAJ RENTĘ ")" A DUPA TAM "")
+            DO CHAŁUPY ALE JUŻ
+            O KURDE MAM POMYSŁA buf A PROSZĘ BARDZO "" NO I GITARA
+            AKUKARACZA
+        DO CHAŁUPY ALE JUŻ
+        CYCU PRZYNIEŚ NO rc
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA odpal(W MORDĘ JEŻA cudzyslow(tmp) BABKA DAWAJ RENTĘ " > " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(wyj) BABKA DAWAJ RENTĘ " 2>&1 < /dev/null")
+        CYCU PRZYNIEŚ NO wszystko
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA czytaj_caly(wyj)
+        CYCU PRZYNIEŚ NO nowe
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA od_bajtu(wszystko, bylo_wyjscia)
+        NO JAK NIE JAK TAK rc TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0
+            JEDZIEM Z TYM ŚLEDZIEM nowe
+            O KURDE MAM POMYSŁA historia A PROSZĘ BARDZO historia BABKA DAWAJ RENTĘ buf BABKA DAWAJ RENTĘ "\n" NO I GITARA
+            O KURDE MAM POMYSŁA bylo_wyjscia A PROSZĘ BARDZO W MORDĘ JEŻA ILE NA WERSALCE(W MORDĘ JEŻA BAJTY Z KANAPY(wszystko)) NO I GITARA
+        A DUPA TAM
+            RYM CYM CYM wyjście przed błędem, potem błąd z linią liczoną od początku kawałka
+            KRĘCI CEMENT BETONIARA x Z W MORDĘ JEŻA linie(nowe)
+                NO JAK NIE JAK TAK W MORDĘ JEŻA ZACZYNA SIĘ OD(x, "Błąd Wykonania: ")
+                    CYCU PRZYNIEŚ NO bm
+                    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA bez_miejsca(W MORDĘ JEŻA PODMIEŃ NA KANAPIE(x, "^Błąd Wykonania: 'W mordę jeża!'. Nie działa, bo: ", ""))
+                    PANIE SENSACJA REWELACJA "Błąd: " BABKA DAWAJ RENTĘ bm[0] BABKA DAWAJ RENTĘ (NO JAK NIE JAK TAK bm[1] GRUBA ŚWINIA 0 A PROSZĘ BARDZO " (linia " BABKA DAWAJ RENTĘ (bm[1] PASZOŁ WON start BABKA DAWAJ RENTĘ 1) BABKA DAWAJ RENTĘ ")" A DUPA TAM "")
+                    A POCAŁUJCIE MNIE WSZYSCY W DUPĘ
+                DO CHAŁUPY ALE JUŻ
+                PANIE SENSACJA REWELACJA x
+            A ROBIĆ NI MA KOMU
+        DO CHAŁUPY ALE JUŻ
+        O KURDE MAM POMYSŁA buf A PROSZĘ BARDZO "" NO I GITARA
+    A ROBIĆ NI MA KOMU
+    W MORDĘ JEŻA SYSTEM("rm -f " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(tmp) BABKA DAWAJ RENTĘ " " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(plik) BABKA DAWAJ RENTĘ " " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(wyj) BABKA DAWAJ RENTĘ " " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(tmp BABKA DAWAJ RENTĘ ".s"))
+    I JA INFORMUJĘ ŻE WYCHODZĘ 0
+DO WIDZENIA PANU
+
+RYM CYM CYM ---- rozbiór argumentów ----
+CYCU PRZYNIEŚ NO n_arg
+TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ILE NA WERSALCE(argumenty)
+CYCU PRZYNIEŚ NO pierwszy
+TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK n_arg GRUBA ŚWINIA 0 A PROSZĘ BARDZO argumenty[0] A DUPA TAM ""
+NO JAK NIE JAK TAK n_arg TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0 ALBO JUTRO U ADWOKATA pierwszy TO PANU SIĘ CHCE WTEDY KIEDY MNIE "-h" ALBO JUTRO U ADWOKATA pierwszy TO PANU SIĘ CHCE WTEDY KIEDY MNIE "--help"
+    W MORDĘ JEŻA pomoc()
     W MORDĘ JEŻA ZAMYKAM INTERES(0)
 DO CHAŁUPY ALE JUŻ
-CYCU PRZYNIEŚ NO wynik
-TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK linux A PROSZĘ BARDZO W MORDĘ JEŻA SYSTEM(POWIEM PANU TAK "cc -no-pie -o {W MORDĘ JEŻA OPAKUJ W GAZETĘ(wyjscie)} {s} -lm 2>&1 && echo OK") A DUPA TAM W MORDĘ JEŻA SYSTEM(POWIEM PANU TAK "as -arch arm64 -o {o} {s} 2>&1 && ld -arch arm64 -o {W MORDĘ JEŻA OPAKUJ W GAZETĘ(wyjscie)} {o} -lSystem -syslibroot \"$(xcrun --show-sdk-path)\" -e _main 2>&1 && rm -f {o} && echo OK")
-NO JAK NIE JAK TAK W MORDĘ JEŻA ZACZYNA SIĘ OD(wynik, "OK")
+NO JAK NIE JAK TAK pierwszy TO PANU SIĘ CHCE WTEDY KIEDY MNIE "-v" ALBO JUTRO U ADWOKATA pierwszy TO PANU SIĘ CHCE WTEDY KIEDY MNIE "--version"
+    PANIE SENSACJA REWELACJA "Ferdek - Język Prawdziwych Polaków v1.0"
+    PANIE SENSACJA REWELACJA "Nie ma pracy dla ludzi z naszym wykształceniem! / Walduś, to jest język!"
     W MORDĘ JEŻA ZAMYKAM INTERES(0)
 DO CHAŁUPY ALE JUŻ
-PANIE SENSACJA REWELACJA wynik
-W MORDĘ JEŻA ZAMYKAM INTERES(1)
+NO JAK NIE JAK TAK pierwszy TO PANU SIĘ CHCE WTEDY KIEDY MNIE "nowy"
+    NO JAK NIE JAK TAK n_arg ŁYSA PAŁA 2
+        W MORDĘ JEŻA a_fe("Użycie: ferdek nowy nazwa_projektu")
+    DO CHAŁUPY ALE JUŻ
+    W MORDĘ JEŻA ZAMYKAM INTERES(W MORDĘ JEŻA nowy_projekt(argumenty[1]))
+DO CHAŁUPY ALE JUŻ
+NO JAK NIE JAK TAK pierwszy TO PANU SIĘ CHCE WTEDY KIEDY MNIE "test"
+    W MORDĘ JEŻA ZAMYKAM INTERES(W MORDĘ JEŻA testy(NO JAK NIE JAK TAK n_arg GRUBA ŚWINIA 1 A PROSZĘ BARDZO argumenty[1] A DUPA TAM "."))
+DO CHAŁUPY ALE JUŻ
+NO JAK NIE JAK TAK pierwszy TO PANU SIĘ CHCE WTEDY KIEDY MNIE "--check"
+    NO JAK NIE JAK TAK n_arg ŁYSA PAŁA 2
+        W MORDĘ JEŻA a_fe("Użycie: ferdek --check plik.ferdek")
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO deklaracje
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA NOWA_LISTA()
+    HELENA MUSZĘ CI COŚ POWIEDZIEĆ
+        O KURDE MAM POMYSŁA dom A PROSZĘ BARDZO W MORDĘ JEŻA znajdz_dom() NO I GITARA
+        O KURDE MAM POMYSŁA zaladowane[argumenty[1]] A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+        W MORDĘ JEŻA dolacz(argumenty[1], deklaracje)
+    HELENA MAM ZAWAŁ blad
+        W MORDĘ JEŻA a_fe("" BABKA DAWAJ RENTĘ blad)
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO problemy
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA SPRAWDZ_PROGRAM(W MORDĘ JEŻA JAKO_TABLICA(deklaracje), W MORDĘ JEŻA g_wbudowane())
+    NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(problemy) TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0
+        PANIE SENSACJA REWELACJA "Wszystko gra, można odpalać: " BABKA DAWAJ RENTĘ argumenty[1]
+        W MORDĘ JEŻA ZAMYKAM INTERES(0)
+    DO CHAŁUPY ALE JUŻ
+    KRĘCI CEMENT BETONIARA x Z problemy
+        PANIE SENSACJA REWELACJA "Paździoch znalazł: " BABKA DAWAJ RENTĘ x
+    A ROBIĆ NI MA KOMU
+    PANIE SENSACJA REWELACJA "Problemów: " BABKA DAWAJ RENTĘ W MORDĘ JEŻA ILE NA WERSALCE(problemy)
+    W MORDĘ JEŻA ZAMYKAM INTERES(1)
+DO CHAŁUPY ALE JUŻ
+NO JAK NIE JAK TAK pierwszy TO PANU SIĘ CHCE WTEDY KIEDY MNIE "--fmt" ALBO JUTRO U ADWOKATA pierwszy TO PANU SIĘ CHCE WTEDY KIEDY MNIE "--fmt-check"
+    NO JAK NIE JAK TAK n_arg ŁYSA PAŁA 2
+        W MORDĘ JEŻA a_fe("Użycie: ferdek " BABKA DAWAJ RENTĘ pierwszy BABKA DAWAJ RENTĘ " plik.ferdek")
+    DO CHAŁUPY ALE JUŻ
+    W MORDĘ JEŻA ZAMYKAM INTERES(W MORDĘ JEŻA FORMATUJ_PLIK(argumenty[1], pierwszy TO PANU SIĘ CHCE WTEDY KIEDY MNIE "--fmt-check"))
+DO CHAŁUPY ALE JUŻ
+NO JAK NIE JAK TAK pierwszy TO PANU SIĘ CHCE WTEDY KIEDY MNIE "--repl"
+    W MORDĘ JEŻA ZAMYKAM INTERES(W MORDĘ JEŻA repl())
+DO CHAŁUPY ALE JUŻ
+NO JAK NIE JAK TAK pierwszy TO PANU SIĘ CHCE WTEDY KIEDY MNIE "-c" ALBO JUTRO U ADWOKATA pierwszy TO PANU SIĘ CHCE WTEDY KIEDY MNIE "--compile" ALBO JUTRO U ADWOKATA tylko_x86
+    RYM CYM CYM -c plik [-o wyjście]; --x86-64-linux plik wyjście (sam asembler)
+    CYCU PRZYNIEŚ NO wej, wyj
+    TO NIE SĄ TANIE RZECZY [W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM, W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM]
+    CYCU PRZYNIEŚ NO i
+    TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK tylko_x86 A PROSZĘ BARDZO 0 A DUPA TAM 1
+    CHLUŚNIEM BO UŚNIEM i ŁYSA PAŁA n_arg
+        NO JAK NIE JAK TAK argumenty[i] TO PANU SIĘ CHCE WTEDY KIEDY MNIE "-o" PIWO I TELEWIZOR i BABKA DAWAJ RENTĘ 1 ŁYSA PAŁA n_arg
+            O KURDE MAM POMYSŁA wyj A PROSZĘ BARDZO argumenty[i BABKA DAWAJ RENTĘ 1] NO I GITARA
+            DOLEJ 1 DO i
+        AAA TO ZMIENIA POSTAĆ RZECZY wej TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+            O KURDE MAM POMYSŁA wej A PROSZĘ BARDZO argumenty[i] NO I GITARA
+        AAA TO ZMIENIA POSTAĆ RZECZY wyj TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+            O KURDE MAM POMYSŁA wyj A PROSZĘ BARDZO argumenty[i] NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+        DOLEJ 1 DO i
+    A ROBIĆ NI MA KOMU
+    NO JAK NIE JAK TAK wej TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        W MORDĘ JEŻA a_fe("Użycie: ferdek -c plik.ferdek [-o binarka]")
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK wyj TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        O KURDE MAM POMYSŁA wyj A PROSZĘ BARDZO NO JAK NIE JAK TAK W MORDĘ JEŻA KOŃCZY SIĘ NA(wej, ".ferdek") A PROSZĘ BARDZO W MORDĘ JEŻA KANAPA Z BAJTÓW(W MORDĘ JEŻA WYTNIJ Z WERSALKI(W MORDĘ JEŻA BAJTY Z KANAPY(wej), 0, W MORDĘ JEŻA ILE NA WERSALCE(W MORDĘ JEŻA BAJTY Z KANAPY(wej)) PASZOŁ WON 7)) A DUPA TAM wej BABKA DAWAJ RENTĘ ".out" NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO blad
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA kompiluj(wej, wyj, tylko_x86)
+    NO JAK NIE JAK TAK blad PAN TU NIE MIESZKASZ ""
+        W MORDĘ JEŻA a_fe(blad)
+    DO CHAŁUPY ALE JUŻ
+    W MORDĘ JEŻA ZAMYKAM INTERES(0)
+DO CHAŁUPY ALE JUŻ
+NO JAK NIE JAK TAK W MORDĘ JEŻA ZACZYNA SIĘ OD(pierwszy, "-") PIWO I TELEWIZOR pierwszy PAN TU NIE MIESZKASZ "-r" PIWO I TELEWIZOR pierwszy PAN TU NIE MIESZKASZ "--run" PIWO I TELEWIZOR pierwszy PAN TU NIE MIESZKASZ "-i" PIWO I TELEWIZOR pierwszy PAN TU NIE MIESZKASZ "--interpret"
+    PANIE SENSACJA REWELACJA "Nieznana opcja: " BABKA DAWAJ RENTĘ pierwszy BABKA DAWAJ RENTĘ ". Ktoś tu oszukuje!"
+    PANIE SENSACJA REWELACJA ""
+    W MORDĘ JEŻA pomoc()
+    W MORDĘ JEŻA ZAMYKAM INTERES(1)
+DO CHAŁUPY ALE JUŻ
+
+NO JAK NIE JAK TAK pierwszy TO PANU SIĘ CHCE WTEDY KIEDY MNIE "-r" ALBO JUTRO U ADWOKATA pierwszy TO PANU SIĘ CHCE WTEDY KIEDY MNIE "--run" ALBO JUTRO U ADWOKATA pierwszy TO PANU SIĘ CHCE WTEDY KIEDY MNIE "-i" ALBO JUTRO U ADWOKATA pierwszy TO PANU SIĘ CHCE WTEDY KIEDY MNIE "--interpret"
+    RYM CYM CYM dawne tryby interpretera i szybkiego uruchomienia - dziś to samo
+    O KURDE MAM POMYSŁA argumenty A PROSZĘ BARDZO W MORDĘ JEŻA WYTNIJ Z WERSALKI(argumenty, 1, n_arg) NO I GITARA
+    NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(argumenty) TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0
+        W MORDĘ JEŻA a_fe("Użycie: ferdek " BABKA DAWAJ RENTĘ pierwszy BABKA DAWAJ RENTĘ " plik.ferdek")
+    DO CHAŁUPY ALE JUŻ
+    O KURDE MAM POMYSŁA pierwszy A PROSZĘ BARDZO argumenty[0] NO I GITARA
+DO CHAŁUPY ALE JUŻ
+RYM CYM CYM ferdek plik [argumenty]: binarka tymczasowa, uruchomienie z argumentami, sprzątanie, kod wyjścia programu
+CYCU PRZYNIEŚ NO tmp
+TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA WYTRZEP KANAPĘ(W MORDĘ JEŻA SYSTEM("mktemp \"${TMPDIR:-/tmp}/ferdek_run.XXXXXX\""))
+CYCU PRZYNIEŚ NO blad
+TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA kompiluj(pierwszy, tmp, GÓWNO PRAWDA)
+NO JAK NIE JAK TAK blad PAN TU NIE MIESZKASZ ""
+    W MORDĘ JEŻA SYSTEM("rm -f " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(tmp) BABKA DAWAJ RENTĘ " " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(tmp BABKA DAWAJ RENTĘ ".s"))
+    W MORDĘ JEŻA a_fe(blad)
+DO CHAŁUPY ALE JUŻ
+CYCU PRZYNIEŚ NO komenda
+TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA cudzyslow(tmp)
+KRĘCI CEMENT BETONIARA i, x Z argumenty
+    NO JAK NIE JAK TAK i GRUBA ŚWINIA 0
+        O KURDE MAM POMYSŁA komenda A PROSZĘ BARDZO komenda BABKA DAWAJ RENTĘ " " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(x) NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+A ROBIĆ NI MA KOMU
+CYCU PRZYNIEŚ NO rc
+TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA odpal(komenda)
+W MORDĘ JEŻA SYSTEM("rm -f " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(tmp) BABKA DAWAJ RENTĘ " " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(tmp BABKA DAWAJ RENTĘ ".s"))
+NO JAK NIE JAK TAK rc TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0
+    PANIE SENSACJA REWELACJA "Program zakończony pomyślnie. Piwo dla Pana!"
+DO CHAŁUPY ALE JUŻ
+W MORDĘ JEŻA ZAMYKAM INTERES(rc)
 MOJA NOGA JUŻ TUTAJ NIE POSTANIE

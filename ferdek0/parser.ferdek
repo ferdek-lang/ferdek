@@ -43,9 +43,68 @@ DO WIDZENIA PANU
 
 ALE WIE PAN JA ZASADNICZO blad
 NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO czego
-    CYCU PRZYNIEŚ NO t
-    TO NIE SĄ TANIE RZECZY tokeny[poz]
-    O KARWASZ TWARZ POWIEM PANU TAK "Błąd Parsowania w {plik_zrodlowy}, linia {t[2]}, przy {t[0]} {t[1]}: spodziewałem się {czego}"
+    W MORDĘ JEŻA blad_lista([czego])
+DO WIDZENIA PANU
+
+RYM CYM CYM Jak napisać token w podpowiedzi (pierwsza pisownia z tabeli słów); null - token nic nie mówi (operator,
+RYM CYM CYM początek instrukcji - pasują prawie wszędzie, jak is_noise w syntax_errors.ml)
+ALE WIE PAN JA ZASADNICZO pisownia
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO rodzaj
+    NO JAK NIE JAK TAK W MORDĘ JEŻA CZY LEŻY NA WERSALCE(["PLUS", "MINUS", "MULTIPLY", "DIVIDE", "MODULO", "EQUAL", "NOT_EQUAL", "GREATER", "LESS", "GREATER_EQUAL", "AND", "OR", "BIT_AND", "BIT_OR", "BIT_XOR", "BIT_SHIFT_LEFT", "BIT_SHIFT_RIGHT", "VAR_DECL", "ARRAY_DECL", "PRINT", "PRINT_INLINE", "PRINT_NEWLINE", "READ", "ASSIGN_START", "INCREMENT", "DECREMENT", "IF", "WHILE", "FOR", "SWITCH", "CONST", "FUNC_CALL", "FUNC_CALL_ASSIGN", "RETURN", "TRY", "THROW", "BREAK", "CONTINUE", "FUNC_DECL", "CLASS", "STRUCT", "UNION", "ENUM", "IMPORT", "PROGRAM_END", "EOF"], rodzaj)
+        I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO znaki
+    TO NIE SĄ TANIE RZECZY CO TO JE rodzaj JAK JE "LPAREN" A PROSZĘ BARDZO "(" JAK JE "RPAREN" A PROSZĘ BARDZO ")" JAK JE "COMMA" A PROSZĘ BARDZO "," JAK JE "LBRACKET" A PROSZĘ BARDZO "[" JAK JE "RBRACKET" A PROSZĘ BARDZO "]" JAK JE "INTERP_END", "INTERP_PART" A PROSZĘ BARDZO "}" JAK JE "IDENTIFIER" A PROSZĘ BARDZO "nazwa" JAK JE "SLASH" A PROSZĘ BARDZO "/" JAK JE "ELLIPSIS" A PROSZĘ BARDZO "..." A JAK NIC Z TEGO "" KONIEC GADANIA
+    NO JAK NIE JAK TAK znaki PAN TU NIE MIESZKASZ ""
+        I JA INFORMUJĘ ŻE WYCHODZĘ znaki
+    DO CHAŁUPY ALE JUŻ
+    KRĘCI CEMENT BETONIARA w Z W MORDĘ JEŻA SLOWA_KLUCZOWE()
+        NO JAK NIE JAK TAK w[1] TO PANU SIĘ CHCE WTEDY KIEDY MNIE rodzaj
+            I JA INFORMUJĘ ŻE WYCHODZĘ w[0]
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+DO WIDZENIA PANU
+
+RYM CYM CYM Błąd składni jak w interpreterze (loader.ml): wyjątek ["SKLADNIA", linia znaczka, kolumna znaczka,
+RYM CYM CYM linia poprzedniego tokenu, linia błędu, kolumna błędu, komunikat]. Na początku linii instrukcja urwała się
+RYM CYM CYM na końcu poprzedniej - tam znaczek. czego: rodzaje tokenów albo opis ("wyrażenia ...", "instrukcji").
+ALE WIE PAN JA ZASADNICZO blad_lista
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO czego
+    CYCU PRZYNIEŚ NO t, p
+    TO NIE SĄ TANIE RZECZY [tokeny[poz], tokeny[NO JAK NIE JAK TAK poz GRUBA ŚWINIA 0 A PROSZĘ BARDZO poz PASZOŁ WON 1 A DUPA TAM 0]]
+    CYCU PRZYNIEŚ NO slowa, wyrazenie
+    TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA NOWA_LISTA(), GÓWNO PRAWDA]
+    KRĘCI CEMENT BETONIARA c Z czego
+        NO JAK NIE JAK TAK W MORDĘ JEŻA ZACZYNA SIĘ OD(c, "wyrażenia") ALBO JUTRO U ADWOKATA W MORDĘ JEŻA ZACZYNA SIĘ OD(c, "nazwy")
+            O KURDE MAM POMYSŁA wyrazenie A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+        AAA TO ZMIENIA POSTAĆ RZECZY W MORDĘ JEŻA ZACZYNA SIĘ OD(c, "instrukcji") ALBO JUTRO U ADWOKATA W MORDĘ JEŻA ZACZYNA SIĘ OD(c, "deklaracji")
+            RYM CYM CYM na początku instrukcji: wyrażenie tylko wtedy, gdy poprzednie mogło się ciągnąć ( ( [ ... )
+            O KURDE MAM POMYSŁA wyrazenie A PROSZĘ BARDZO W MORDĘ JEŻA CZY LEŻY NA WERSALCE(["IDENTIFIER", "INTEGER", "FLOAT", "STRING", "RPAREN", "RBRACKET", "TRUE", "FALSE", "NULL", "INTERP_END"], p[0]) NO I GITARA
+        A DUPA TAM
+            CYCU PRZYNIEŚ NO w
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA pisownia(c)
+            NO JAK NIE JAK TAK w PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+                W MORDĘ JEŻA DODAJ(slowa, w)
+            DO CHAŁUPY ALE JUŻ
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    CYCU PRZYNIEŚ NO l
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA BEZ POWTÓREK(W MORDĘ JEŻA POSKŁADAJ WERSALKĘ(W MORDĘ JEŻA JAKO_TABLICA(slowa)))
+    CYCU PRZYNIEŚ NO podp
+    TO NIE SĄ TANIE RZECZY ""
+    NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(l) GRUBA ŚWINIA 0
+        O KURDE MAM POMYSŁA podp A PROSZĘ BARDZO " Spodziewałem się: " BABKA DAWAJ RENTĘ W MORDĘ JEŻA POSKŁADAJ KANAPĘ(W MORDĘ JEŻA PRZERABIAJ WERSALKĘ(l, JAK ROBIĆ ŻEBY SIĘ NIE NAROBIĆ(x) "'" BABKA DAWAJ RENTĘ x BABKA DAWAJ RENTĘ "'"), " albo ") BABKA DAWAJ RENTĘ "." NO I GITARA
+    AAA TO ZMIENIA POSTAĆ RZECZY wyrazenie
+        O KURDE MAM POMYSŁA podp A PROSZĘ BARDZO " Spodziewałem się wyrażenia (liczby, tekstu, nazwy...)." NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO naglowek
+    TO NIE SĄ TANIE RZECZY "Błąd Parsowania! Walduś, coś tu jest pokręcone! W " BABKA DAWAJ RENTĘ plik_zrodlowy
+    NO JAK NIE JAK TAK p[2] ŁYSA PAŁA t[2] PIWO I TELEWIZOR t[5] PAN TU NIE MIESZKASZ ""
+        O KARWASZ TWARZ ["SKLADNIA", p[2], p[4], p[2], t[2], t[3], naglowek BABKA DAWAJ RENTĘ ", linia " BABKA DAWAJ RENTĘ p[2] BABKA DAWAJ RENTĘ ", na końcu linii (dalej jest '" BABKA DAWAJ RENTĘ t[5] BABKA DAWAJ RENTĘ "')." BABKA DAWAJ RENTĘ podp]
+    DO CHAŁUPY ALE JUŻ
+    O KARWASZ TWARZ ["SKLADNIA", t[2], t[3], p[2], t[2], t[3], naglowek BABKA DAWAJ RENTĘ ", linia " BABKA DAWAJ RENTĘ t[2] BABKA DAWAJ RENTĘ ", kolumna " BABKA DAWAJ RENTĘ t[3] BABKA DAWAJ RENTĘ ", przy '" BABKA DAWAJ RENTĘ t[5] BABKA DAWAJ RENTĘ "'." BABKA DAWAJ RENTĘ podp]
 DO WIDZENIA PANU
 
 RYM CYM CYM Token danego rodzaju (inaczej błąd); wynik: jego wartość
@@ -474,6 +533,9 @@ NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
     DO CHAŁUPY ALE JUŻ
     CYCU PRZYNIEŚ NO l
     TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA linia()
+    NO JAK NIE JAK TAK W MORDĘ JEŻA teraz() PAN TU NIE MIESZKASZ "ELSE_IF"
+        W MORDĘ JEŻA blad_lista(["ELSE", "ELSE_IF", "END_IF"])
+    DO CHAŁUPY ALE JUŻ
     W MORDĘ JEŻA oczekuj("ELSE_IF")
     CYCU PRZYNIEŚ NO c
     TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA wyrazenie()

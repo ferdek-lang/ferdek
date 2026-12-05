@@ -1,0 +1,401 @@
+CO JEST KURDE
+
+RYM CYM CYM ferdek0: ferdek --check jak src/tools/checker.ml - nieznane zmienne i funkcje oraz zła liczba argumentów,
+RYM CYM CYM z plikiem i linią. Celowo pobłażliwy: zmienne programu głównego widać wszędzie (jak w interpreterze).
+RYM CYM CYM Wejście: deklaracje programu z modułami (ze znacznikami ["File", ścieżka]) i tabela wbudowanych z generatora.
+
+O KOGO MOJE PIĘKNE OCZY WIDZĄ lista
+
+CYCU PRZYNIEŚ NO c_problemy, c_plik, c_linia, c_arnosci, c_funkcje, c_typy, c_klasy
+TO NIE SĄ TANIE RZECZY [W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM, "", 0, W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM, W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM, W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM, W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM]
+
+ALE WIE PAN JA ZASADNICZO c_zglos
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO msg
+    CYCU PRZYNIEŚ NO gdzie
+    TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK c_linia TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0 A PROSZĘ BARDZO "" A DUPA TAM (NO JAK NIE JAK TAK c_plik TO PANU SIĘ CHCE WTEDY KIEDY MNIE "" A PROSZĘ BARDZO "linia " BABKA DAWAJ RENTĘ c_linia BABKA DAWAJ RENTĘ ": " A DUPA TAM c_plik BABKA DAWAJ RENTĘ ", linia " BABKA DAWAJ RENTĘ c_linia BABKA DAWAJ RENTĘ ": ")
+    W MORDĘ JEŻA DODAJ(c_problemy, gdzie BABKA DAWAJ RENTĘ msg)
+DO WIDZENIA PANU
+
+RYM CYM CYM "2 argumentów", "1 argumentu", "od 1 do 2 argumentów"
+ALE WIE PAN JA ZASADNICZO c_argumentow
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO mini, maks
+    CYCU PRZYNIEŚ NO a
+    TO NIE SĄ TANIE RZECZY maks BABKA DAWAJ RENTĘ (NO JAK NIE JAK TAK maks TO PANU SIĘ CHCE WTEDY KIEDY MNIE 1 A PROSZĘ BARDZO " argumentu" A DUPA TAM " argumentów")
+    NO JAK NIE JAK TAK mini TO PANU SIĘ CHCE WTEDY KIEDY MNIE maks
+        I JA INFORMUJĘ ŻE WYCHODZĘ a
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ "od " BABKA DAWAJ RENTĘ mini BABKA DAWAJ RENTĘ " do " BABKA DAWAJ RENTĘ a
+DO WIDZENIA PANU
+
+RYM CYM CYM Najbliższa nazwa (literówka): " Może chodziło o 'x'?" po kropce albo ""
+ALE WIE PAN JA ZASADNICZO c_podpowiedz
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO nazwa, kandydaci
+    CYCU PRZYNIEŚ NO dl
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ILE MIEJSCA NA KANAPIE(nazwa)
+    CYCU PRZYNIEŚ NO limit
+    TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK dl ŁYSA PAŁA 3 A PROSZĘ BARDZO 0 A DUPA TAM (NO JAK NIE JAK TAK dl ŁYSA PAŁA 4 A PROSZĘ BARDZO 1 A DUPA TAM (NO JAK NIE JAK TAK dl ŁYSA PAŁA 7 A PROSZĘ BARDZO 2 A DUPA TAM 3))
+    CYCU PRZYNIEŚ NO najl, najd
+    TO NIE SĄ TANIE RZECZY [W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM, 1000]
+    KRĘCI CEMENT BETONIARA c Z W MORDĘ JEŻA BEZ POWTÓREK(W MORDĘ JEŻA POSKŁADAJ WERSALKĘ(kandydaci))
+        NO JAK NIE JAK TAK c PAN TU NIE MIESZKASZ nazwa
+            CYCU PRZYNIEŚ NO d
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA odleglosc(nazwa, c)
+            NO JAK NIE JAK TAK d ŁYSA PAŁA najd PIWO I TELEWIZOR TAK BYĆ NIE BĘDZIE (d GRUBA ŚWINIA limit)
+                O KURDE MAM POMYSŁA najl A PROSZĘ BARDZO c NO I GITARA
+                O KURDE MAM POMYSŁA najd A PROSZĘ BARDZO d NO I GITARA
+            DO CHAŁUPY ALE JUŻ
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ NO JAK NIE JAK TAK najl TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM A PROSZĘ BARDZO "" A DUPA TAM ". Może chodziło o '" BABKA DAWAJ RENTĘ najl BABKA DAWAJ RENTĘ "'?"
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO c_kopia
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO m
+    CYCU PRZYNIEŚ NO w
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWÓRZ SZAFKĘ()
+    KRĘCI CEMENT BETONIARA k Z W MORDĘ JEŻA WSZYSTKIE SZUFLADKI(m)
+        O KURDE MAM POMYSŁA w[k] A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ w
+DO WIDZENIA PANU
+
+RYM CYM CYM Zmienne ustawiane w bloku (deklaracje i przypisania, bez wnętrz lambd) do szafki
+ALE WIE PAN JA ZASADNICZO c_dodaj_nazwy
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO blok, m
+    CYCU PRZYNIEŚ NO u
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA NOWA_LISTA()
+    W MORDĘ JEŻA s_ustawienia(blok, u)
+    KRĘCI CEMENT BETONIARA x Z W MORDĘ JEŻA JAKO_TABLICA(u)
+        O KURDE MAM POMYSŁA m[x[0]] A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+    A ROBIĆ NI MA KOMU
+DO WIDZENIA PANU
+
+RYM CYM CYM Nazwa przed kropką (obiekt.pole) - tylko ona musi istnieć
+ALE WIE PAN JA ZASADNICZO c_glowa
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO n
+    CYCU PRZYNIEŚ NO b
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA BAJTY Z KANAPY(n)
+    KRĘCI CEMENT BETONIARA i, c Z b
+        NO JAK NIE JAK TAK c TO PANU SIĘ CHCE WTEDY KIEDY MNIE 46
+            I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA KANAPA Z BAJTÓW(W MORDĘ JEŻA WYTNIJ Z WERSALKI(b, 0, i))
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ n
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO c_jest
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO zm, n
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA CZY W SZAFCE(zm, n) ALBO JUTRO U ADWOKATA W MORDĘ JEŻA CZY W SZAFCE(c_funkcje, n) ALBO JUTRO U ADWOKATA W MORDĘ JEŻA CZY W SZAFCE(c_typy, n)
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO c_nazwy
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO zm
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA ZESTAW WERSALKI(W MORDĘ JEŻA WSZYSTKIE SZUFLADKI(zm), W MORDĘ JEŻA WSZYSTKIE SZUFLADKI(c_funkcje))
+DO WIDZENIA PANU
+
+RYM CYM CYM Wbudowane widoczne dla programu (bez prymitywów R_ i wariantów "/n")
+ALE WIE PAN JA ZASADNICZO c_wbudowane_nazwy
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    CYCU PRZYNIEŚ NO w
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA NOWA_LISTA()
+    KRĘCI CEMENT BETONIARA k Z W MORDĘ JEŻA WSZYSTKIE SZUFLADKI(c_arnosci)
+        NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA ZACZYNA SIĘ OD(k, "R_") PIWO I TELEWIZOR TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA CZY SIEDZI NA KANAPIE(k, "/")
+            W MORDĘ JEŻA DODAJ(w, k)
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA JAKO_TABLICA(w)
+DO WIDZENIA PANU
+
+RYM CYM CYM Liczba argumentów wbudowanej albo null (wariadyczna albo z kilkoma wersjami)
+ALE WIE PAN JA ZASADNICZO c_arnosc
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO n
+    NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA CZY W SZAFCE(c_arnosci, n)
+        I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+    DO CHAŁUPY ALE JUŻ
+    KRĘCI CEMENT BETONIARA k Z W MORDĘ JEŻA WSZYSTKIE SZUFLADKI(c_arnosci)
+        NO JAK NIE JAK TAK W MORDĘ JEŻA ZACZYNA SIĘ OD(k, n BABKA DAWAJ RENTĘ "/")
+            I JA INFORMUJĘ ŻE WYCHODZĘ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    CYCU PRZYNIEŚ NO a
+    TO NIE SĄ TANIE RZECZY c_arnosci[n][1]
+    I JA INFORMUJĘ ŻE WYCHODZĘ NO JAK NIE JAK TAK a ŁYSA PAŁA 0 A PROSZĘ BARDZO W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM A DUPA TAM a
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO c_wbudowana
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO n
+    RYM CYM CYM obsługiwane osobno w generatorze
+    NO JAK NIE JAK TAK n TO PANU SIĘ CHCE WTEDY KIEDY MNIE "OTWÓRZ SZAFKĘ"
+        I JA INFORMUJĘ ŻE WYCHODZĘ A ŻEBYŚ PAN WIEDZIAŁ
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK W MORDĘ JEŻA CZY W SZAFCE(c_arnosci, n)
+        I JA INFORMUJĘ ŻE WYCHODZĘ A ŻEBYŚ PAN WIEDZIAŁ
+    DO CHAŁUPY ALE JUŻ
+    KRĘCI CEMENT BETONIARA k Z W MORDĘ JEŻA WSZYSTKIE SZUFLADKI(c_arnosci)
+        NO JAK NIE JAK TAK W MORDĘ JEŻA ZACZYNA SIĘ OD(k, n BABKA DAWAJ RENTĘ "/")
+            I JA INFORMUJĘ ŻE WYCHODZĘ A ŻEBYŚ PAN WIEDZIAŁ
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ GÓWNO PRAWDA
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO c_typ_slowami
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO t
+    I JA INFORMUJĘ ŻE WYCHODZĘ CO TO JE t JAK JE "int" A PROSZĘ BARDZO "TO JE LICZBA SYNEK" JAK JE "float" A PROSZĘ BARDZO "TO JE LICZBA Z PRZECINKIEM" JAK JE "string" A PROSZĘ BARDZO "TO SĄ STRINGI" JAK JE "bool" A PROSZĘ BARDZO "TO JE TAK ALBO NIE" JAK JE "array" A PROSZĘ BARDZO "TO JE WERSALKA" JAK JE "map" A PROSZĘ BARDZO "TO JE SZAFKA" A JAK NIC Z TEGO "TO JE FUNKCJA" KONIEC GADANIA
+DO WIDZENIA PANU
+
+RYM CYM CYM Wyrażenie (i każda tablica w środku: argumenty, elementy...)
+ALE WIE PAN JA ZASADNICZO c_wyr
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO zm, e
+    NO JAK NIE JAK TAK W MORDĘ JEŻA CO TO ZA TYP(e) PAN TU NIE MIESZKASZ "TABLICA" ALBO JUTRO U ADWOKATA W MORDĘ JEŻA ILE NA WERSALCE(e) TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0
+        I JA INFORMUJĘ ŻE WYCHODZĘ
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO k
+    TO NIE SĄ TANIE RZECZY e[0]
+    NO JAK NIE JAK TAK W MORDĘ JEŻA CO TO ZA TYP(k) PAN TU NIE MIESZKASZ "TEKST"
+        KRĘCI CEMENT BETONIARA x Z e
+            W MORDĘ JEŻA c_wyr(zm, x)
+        A ROBIĆ NI MA KOMU
+        I JA INFORMUJĘ ŻE WYCHODZĘ
+    DO CHAŁUPY ALE JUŻ
+    CO TO JE k
+        JAK JE "Identifier"
+            CYCU PRZYNIEŚ NO n
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA c_glowa(e[1])
+            NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA c_jest(zm, n) PIWO I TELEWIZOR n TO PANU SIĘ CHCE WTEDY KIEDY MNIE e[1]
+                W MORDĘ JEŻA c_zglos("Nieznana zmienna: " BABKA DAWAJ RENTĘ n BABKA DAWAJ RENTĘ W MORDĘ JEŻA c_podpowiedz(n, W MORDĘ JEŻA c_nazwy(zm)))
+            DO CHAŁUPY ALE JUŻ
+        JAK JE "AddressOf"
+            W MORDĘ JEŻA c_wyr(zm, ["Identifier", e[1]])
+        JAK JE "FunctionCall"
+            KRĘCI CEMENT BETONIARA a Z e[2]
+                W MORDĘ JEŻA c_wyr(zm, a)
+            A ROBIĆ NI MA KOMU
+            W MORDĘ JEŻA c_wywolanie(zm, e[1], W MORDĘ JEŻA ILE NA WERSALCE(e[2]))
+        JAK JE "NewObject"
+            KRĘCI CEMENT BETONIARA a Z e[2]
+                W MORDĘ JEŻA c_wyr(zm, a)
+            A ROBIĆ NI MA KOMU
+            NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE (W MORDĘ JEŻA CZY W SZAFCE(c_typy, e[1]) ALBO JUTRO U ADWOKATA W MORDĘ JEŻA CZY W SZAFCE(zm, e[1]))
+                W MORDĘ JEŻA c_zglos("Nieznana klasa: " BABKA DAWAJ RENTĘ e[1])
+            DO CHAŁUPY ALE JUŻ
+        JAK JE "NewStruct", "NewUnion"
+            NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE (W MORDĘ JEŻA CZY W SZAFCE(c_typy, e[1]) ALBO JUTRO U ADWOKATA W MORDĘ JEŻA CZY W SZAFCE(zm, e[1]))
+                W MORDĘ JEŻA c_zglos("Nieznany typ: " BABKA DAWAJ RENTĘ e[1])
+            DO CHAŁUPY ALE JUŻ
+        JAK JE "Lambda"
+            CYCU PRZYNIEŚ NO z2
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA c_kopia(zm)
+            KRĘCI CEMENT BETONIARA p Z e[1]
+                O KURDE MAM POMYSŁA z2[p] A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+            A ROBIĆ NI MA KOMU
+            W MORDĘ JEŻA c_dodaj_nazwy(e[2], z2)
+            W MORDĘ JEŻA c_blok(z2, e[2])
+        JAK JE "Checked"
+            W MORDĘ JEŻA c_wyr(zm, e[1])
+            CYCU PRZYNIEŚ NO znany
+            TO NIE SĄ TANIE RZECZY CO TO JE e[1][0] JAK JE "IntLiteral" A PROSZĘ BARDZO "int" JAK JE "FloatLiteral" A PROSZĘ BARDZO "float" JAK JE "StringLiteral" A PROSZĘ BARDZO "string" JAK JE "BoolLiteral" A PROSZĘ BARDZO "bool" JAK JE "ArrayLiteral" A PROSZĘ BARDZO "array" JAK JE "Lambda" A PROSZĘ BARDZO "function" A JAK NIC Z TEGO "" KONIEC GADANIA
+            NO JAK NIE JAK TAK znany PAN TU NIE MIESZKASZ "" PIWO I TELEWIZOR znany PAN TU NIE MIESZKASZ e[2]
+                CYCU PRZYNIEŚ NO rzecz
+                TO NIE SĄ TANIE RZECZY CO TO JE znany JAK JE "int" A PROSZĘ BARDZO "liczbę całkowitą" JAK JE "float" A PROSZĘ BARDZO "liczbę z przecinkiem" JAK JE "string" A PROSZĘ BARDZO "tekst" JAK JE "bool" A PROSZĘ BARDZO "prawdę/fałsz" JAK JE "array" A PROSZĘ BARDZO "tablicę" A JAK NIC Z TEGO "funkcję" KONIEC GADANIA
+                W MORDĘ JEŻA c_zglos(e[3] BABKA DAWAJ RENTĘ ": " BABKA DAWAJ RENTĘ W MORDĘ JEŻA c_typ_slowami(e[2]) BABKA DAWAJ RENTĘ ", a dostaje " BABKA DAWAJ RENTĘ rzecz)
+            DO CHAŁUPY ALE JUŻ
+        JAK JE "IntLiteral", "FloatLiteral", "StringLiteral", "BoolLiteral", "NullLiteral", "TypeName"
+            I JA INFORMUJĘ ŻE WYCHODZĘ
+        A JAK NIC Z TEGO
+            KRĘCI CEMENT BETONIARA i, x Z e
+                NO JAK NIE JAK TAK i GRUBA ŚWINIA 0
+                    W MORDĘ JEŻA c_wyr(zm, x)
+                DO CHAŁUPY ALE JUŻ
+            A ROBIĆ NI MA KOMU
+    KONIEC GADANIA
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO c_wywolanie
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO zm, nazwa, n
+    CYCU PRZYNIEŚ NO glowa
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA c_glowa(nazwa)
+    NO JAK NIE JAK TAK glowa PAN TU NIE MIESZKASZ nazwa PIWO I TELEWIZOR TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA CZY W SZAFCE(c_funkcje, nazwa)
+        RYM CYM CYM obiekt.metoda(...) - liczy się obiekt
+        W MORDĘ JEŻA c_wyr(zm, ["Identifier", nazwa])
+        I JA INFORMUJĘ ŻE WYCHODZĘ
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK W MORDĘ JEŻA c_wbudowana(nazwa) PIWO I TELEWIZOR TAK BYĆ NIE BĘDZIE W MORDĘ JEŻA CZY W SZAFCE(c_funkcje, nazwa)
+        CYCU PRZYNIEŚ NO a
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA c_arnosc(nazwa)
+        NO JAK NIE JAK TAK a PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM PIWO I TELEWIZOR a PAN TU NIE MIESZKASZ n
+            W MORDĘ JEŻA c_zglos(nazwa BABKA DAWAJ RENTĘ " oczekuje " BABKA DAWAJ RENTĘ W MORDĘ JEŻA c_argumentow(a, a) BABKA DAWAJ RENTĘ ", podano " BABKA DAWAJ RENTĘ n)
+        DO CHAŁUPY ALE JUŻ
+        I JA INFORMUJĘ ŻE WYCHODZĘ
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK W MORDĘ JEŻA CZY W SZAFCE(zm, nazwa)
+        I JA INFORMUJĘ ŻE WYCHODZĘ
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK W MORDĘ JEŻA CZY W SZAFCE(c_funkcje, nazwa)
+        CYCU PRZYNIEŚ NO f
+        TO NIE SĄ TANIE RZECZY c_funkcje[nazwa]
+        CYCU PRZYNIEŚ NO p
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ILE NA WERSALCE(f[2])
+        NO JAK NIE JAK TAK f[3]
+            NO JAK NIE JAK TAK n ŁYSA PAŁA p
+                W MORDĘ JEŻA c_zglos(nazwa BABKA DAWAJ RENTĘ " oczekuje co najmniej " BABKA DAWAJ RENTĘ W MORDĘ JEŻA c_argumentow(p, p) BABKA DAWAJ RENTĘ ", podano " BABKA DAWAJ RENTĘ n)
+            DO CHAŁUPY ALE JUŻ
+        A DUPA TAM
+            CYCU PRZYNIEŚ NO lo
+            TO NIE SĄ TANIE RZECZY p PASZOŁ WON W MORDĘ JEŻA ILE NA WERSALCE(f[6])
+            NO JAK NIE JAK TAK n ŁYSA PAŁA lo ALBO JUTRO U ADWOKATA n GRUBA ŚWINIA p
+                W MORDĘ JEŻA c_zglos(nazwa BABKA DAWAJ RENTĘ " oczekuje " BABKA DAWAJ RENTĘ W MORDĘ JEŻA c_argumentow(lo, p) BABKA DAWAJ RENTĘ ", podano " BABKA DAWAJ RENTĘ n)
+            DO CHAŁUPY ALE JUŻ
+        DO CHAŁUPY ALE JUŻ
+        I JA INFORMUJĘ ŻE WYCHODZĘ
+    DO CHAŁUPY ALE JUŻ
+    W MORDĘ JEŻA c_zglos("Nieznana funkcja: " BABKA DAWAJ RENTĘ nazwa BABKA DAWAJ RENTĘ W MORDĘ JEŻA c_podpowiedz(nazwa, W MORDĘ JEŻA ZESTAW WERSALKI(W MORDĘ JEŻA c_nazwy(zm), W MORDĘ JEŻA c_wbudowane_nazwy())))
+DO WIDZENIA PANU
+
+RYM CYM CYM Instrukcje: linia z instrukcji, wyrażenia w środku, zagnieżdżone bloki (tablice instrukcji)
+ALE WIE PAN JA ZASADNICZO c_blok
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO zm, blok
+    KRĘCI CEMENT BETONIARA s Z blok
+        W MORDĘ JEŻA c_instrukcja(zm, s)
+    A ROBIĆ NI MA KOMU
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO c_instrukcja
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO zm, s
+    O KURDE MAM POMYSŁA c_linia A PROSZĘ BARDZO s[1] NO I GITARA
+    CO TO JE s[0]
+        JAK JE "FunctionCallStmt"
+            KRĘCI CEMENT BETONIARA a Z s[3]
+                W MORDĘ JEŻA c_wyr(zm, a)
+            A ROBIĆ NI MA KOMU
+            W MORDĘ JEŻA c_wywolanie(zm, s[2], W MORDĘ JEŻA ILE NA WERSALCE(s[3]))
+        JAK JE "FunctionCallWithAssign"
+            KRĘCI CEMENT BETONIARA a Z s[4]
+                W MORDĘ JEŻA c_wyr(zm, a)
+            A ROBIĆ NI MA KOMU
+            W MORDĘ JEŻA c_wywolanie(zm, s[3], W MORDĘ JEŻA ILE NA WERSALCE(s[4]))
+        JAK JE "Read", "Break", "Continue"
+            I JA INFORMUJĘ ŻE WYCHODZĘ
+        A JAK NIC Z TEGO
+            KRĘCI CEMENT BETONIARA i, x Z s
+                NO JAK NIE JAK TAK i GRUBA ŚWINIA 1 PIWO I TELEWIZOR W MORDĘ JEŻA CO TO ZA TYP(x) TO PANU SIĘ CHCE WTEDY KIEDY MNIE "TABLICA"
+                    RYM CYM CYM blok instrukcji (tablica tablic z nazwą instrukcji na początku) albo wyrażenie
+                    NO JAK NIE JAK TAK W MORDĘ JEŻA ILE NA WERSALCE(x) GRUBA ŚWINIA 0 PIWO I TELEWIZOR W MORDĘ JEŻA CO TO ZA TYP(x[0]) TO PANU SIĘ CHCE WTEDY KIEDY MNIE "TABLICA"
+                        W MORDĘ JEŻA c_blok(zm, x)
+                    A DUPA TAM
+                        W MORDĘ JEŻA c_wyr(zm, x)
+                    DO CHAŁUPY ALE JUŻ
+                DO CHAŁUPY ALE JUŻ
+            A ROBIĆ NI MA KOMU
+    KONIEC GADANIA
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO c_funkcja
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO globalne, f, dodatkowe
+    CYCU PRZYNIEŚ NO zm
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA c_kopia(globalne)
+    KRĘCI CEMENT BETONIARA p Z W MORDĘ JEŻA ZESTAW WERSALKI(dodatkowe, f[2])
+        O KURDE MAM POMYSŁA zm[p] A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+    A ROBIĆ NI MA KOMU
+    NO JAK NIE JAK TAK f[3]
+        O KURDE MAM POMYSŁA zm["varargs"] A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    W MORDĘ JEŻA c_dodaj_nazwy(f[5], zm)
+    O KURDE MAM POMYSŁA c_linia A PROSZĘ BARDZO 0 NO I GITARA
+    KRĘCI CEMENT BETONIARA d Z f[6]
+        W MORDĘ JEŻA c_wyr(zm, d[1])
+    A ROBIĆ NI MA KOMU
+    W MORDĘ JEŻA c_blok(zm, f[5])
+DO WIDZENIA PANU
+
+RYM CYM CYM Pola i metody klasy oraz przodków
+ALE WIE PAN JA ZASADNICZO c_czlonki
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO c
+    CYCU PRZYNIEŚ NO w
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA NOWA_LISTA()
+    KRĘCI CEMENT BETONIARA p Z c[3]
+        W MORDĘ JEŻA DODAJ(w, p[0])
+    A ROBIĆ NI MA KOMU
+    KRĘCI CEMENT BETONIARA m Z c[4]
+        W MORDĘ JEŻA DODAJ(w, m[1])
+    A ROBIĆ NI MA KOMU
+    NO JAK NIE JAK TAK c[2] PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        NO JAK NIE JAK TAK W MORDĘ JEŻA CZY W SZAFCE(c_klasy, c[2])
+            KRĘCI CEMENT BETONIARA x Z W MORDĘ JEŻA c_czlonki(c_klasy[c[2]])
+                W MORDĘ JEŻA DODAJ(w, x)
+            A ROBIĆ NI MA KOMU
+        A DUPA TAM
+            W MORDĘ JEŻA c_zglos("Nieznana klasa bazowa: " BABKA DAWAJ RENTĘ c[2])
+        DO CHAŁUPY ALE JUŻ
+    DO CHAŁUPY ALE JUŻ
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA JAKO_TABLICA(w)
+DO WIDZENIA PANU
+
+ALE WIE PAN JA ZASADNICZO SPRAWDZ_PROGRAM
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO deklaracje, arnosci
+    O KURDE MAM POMYSŁA c_problemy A PROSZĘ BARDZO W MORDĘ JEŻA NOWA_LISTA() NO I GITARA
+    O KURDE MAM POMYSŁA c_arnosci A PROSZĘ BARDZO arnosci NO I GITARA
+    O KURDE MAM POMYSŁA c_funkcje A PROSZĘ BARDZO W MORDĘ JEŻA OTWÓRZ SZAFKĘ() NO I GITARA
+    O KURDE MAM POMYSŁA c_typy A PROSZĘ BARDZO W MORDĘ JEŻA OTWÓRZ SZAFKĘ() NO I GITARA
+    O KURDE MAM POMYSŁA c_klasy A PROSZĘ BARDZO W MORDĘ JEŻA OTWÓRZ SZAFKĘ() NO I GITARA
+    CYCU PRZYNIEŚ NO globalne
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWÓRZ SZAFKĘ()
+    KRĘCI CEMENT BETONIARA d Z deklaracje
+        CO TO JE d[0]
+            JAK JE "Statement"
+                W MORDĘ JEŻA c_dodaj_nazwy([d[1]], globalne)
+            JAK JE "FunctionDecl"
+                O KURDE MAM POMYSŁA c_funkcje[d[1][1]] A PROSZĘ BARDZO d[1] NO I GITARA
+            JAK JE "EnumDecl"
+                O KURDE MAM POMYSŁA c_typy[d[1]] A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+                KRĘCI CEMENT BETONIARA v Z d[2]
+                    O KURDE MAM POMYSŁA globalne[v[0]] A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+                A ROBIĆ NI MA KOMU
+            JAK JE "ClassDecl"
+                O KURDE MAM POMYSŁA c_typy[d[1]] A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+                O KURDE MAM POMYSŁA c_klasy[d[1]] A PROSZĘ BARDZO d NO I GITARA
+            JAK JE "StructDecl", "UnionDecl"
+                O KURDE MAM POMYSŁA c_typy[d[1]] A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+        KONIEC GADANIA
+    A ROBIĆ NI MA KOMU
+    KRĘCI CEMENT BETONIARA d Z deklaracje
+        NO JAK NIE JAK TAK d[0] PAN TU NIE MIESZKASZ "Statement"
+            O KURDE MAM POMYSŁA c_linia A PROSZĘ BARDZO 0 NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+        CO TO JE d[0]
+            JAK JE "File"
+                O KURDE MAM POMYSŁA c_plik A PROSZĘ BARDZO d[1] NO I GITARA
+            JAK JE "Statement"
+                W MORDĘ JEŻA c_instrukcja(globalne, d[1])
+            JAK JE "FunctionDecl"
+                W MORDĘ JEŻA c_funkcja(globalne, d[1], [])
+            JAK JE "ClassDecl"
+                KRĘCI CEMENT BETONIARA p Z d[3]
+                    W MORDĘ JEŻA c_wyr(globalne, p[1])
+                A ROBIĆ NI MA KOMU
+                CYCU PRZYNIEŚ NO czl
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA c_czlonki(d)
+                KRĘCI CEMENT BETONIARA m Z d[4]
+                    W MORDĘ JEŻA c_funkcja(globalne, m, czl)
+                A ROBIĆ NI MA KOMU
+            JAK JE "StructDecl", "UnionDecl"
+                KRĘCI CEMENT BETONIARA p Z d[2]
+                    W MORDĘ JEŻA c_wyr(globalne, p[1])
+                A ROBIĆ NI MA KOMU
+        KONIEC GADANIA
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA JAKO_TABLICA(c_problemy)
+DO WIDZENIA PANU
+
+MOJA NOGA JUŻ TUTAJ NIE POSTANIE

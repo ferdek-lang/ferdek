@@ -161,6 +161,32 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO b, i, j, minus
     I JA INFORMUJĘ ŻE WYCHODZĘ NO JAK NIE JAK TAK minus A PROSZĘ BARDZO 0 PASZOŁ WON n A DUPA TAM n
 DO WIDZENIA PANU
 
+RYM CYM CYM Pozycje tokenów dodanych w ostatnim obrocie: [3] kolumna początku, [4] kolumna za tokenem (bajty, od 1),
+RYM CYM CYM [5] tekst tokenu ze źródła - do komunikatów błędów składni
+ALE WIE PAN JA ZASADNICZO l_pozycje
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO tokeny, od, i0, i1, pocz, b
+    CYCU PRZYNIEŚ NO k
+    TO NIE SĄ TANIE RZECZY od
+    CHLUŚNIEM BO UŚNIEM k ŁYSA PAŁA tokeny.n
+        O KURDE MAM POMYSŁA tokeny.t[k] A PROSZĘ BARDZO W MORDĘ JEŻA ZESTAW WERSALKI(tokeny.t[k], [i0 PASZOŁ WON pocz BABKA DAWAJ RENTĘ 1, i1 PASZOŁ WON pocz BABKA DAWAJ RENTĘ 1, W MORDĘ JEŻA KANAPA Z BAJTÓW(W MORDĘ JEŻA WYTNIJ Z WERSALKI(b, i0, i1))]) NO I GITARA
+        DOLEJ 1 DO k
+    A ROBIĆ NI MA KOMU
+DO WIDZENIA PANU
+
+RYM CYM CYM Początek linii po ostatnim \n w b[od..do), inaczej pocz
+ALE WIE PAN JA ZASADNICZO l_pocz_linii
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO b, od, do, pocz
+    CYCU PRZYNIEŚ NO w
+    TO NIE SĄ TANIE RZECZY pocz
+    KRĘCI CEMENT BETONIARA k OD od DO do PASZOŁ WON 1
+        NO JAK NIE JAK TAK b[k] TO PANU SIĘ CHCE WTEDY KIEDY MNIE 10
+            O KURDE MAM POMYSŁA w A PROSZĘ BARDZO k BABKA DAWAJ RENTĘ 1 NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
+    I JA INFORMUJĘ ŻE WYCHODZĘ w
+DO WIDZENIA PANU
+
 RYM CYM CYM Cały program -> tablica tokenów; na końcu ["EOF", "", linia]
 ALE WIE PAN JA ZASADNICZO LEKSUJ
 NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
@@ -171,7 +197,13 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO tekst
     TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA ILE NA WERSALCE(b), 0, 1, 0]
     CYCU PRZYNIEŚ NO indeks, tokeny
     TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA indeks_slow(), W MORDĘ JEŻA NOWA_LISTA()]
+    CYCU PRZYNIEŚ NO pocz, ost_n, ost_i, ost_pocz
+    TO NIE SĄ TANIE RZECZY [0, 0, 0, 0]
     CHLUŚNIEM BO UŚNIEM i ŁYSA PAŁA n
+        W MORDĘ JEŻA l_pozycje(tokeny, ost_n, ost_i, i, ost_pocz, b)
+        O KURDE MAM POMYSŁA ost_n A PROSZĘ BARDZO tokeny.n NO I GITARA
+        O KURDE MAM POMYSŁA ost_i A PROSZĘ BARDZO i NO I GITARA
+        O KURDE MAM POMYSŁA ost_pocz A PROSZĘ BARDZO pocz NO I GITARA
         CYCU PRZYNIEŚ NO c
         TO NIE SĄ TANIE RZECZY b[i]
         RYM CYM CYM odstępy i nowe linie (\r\n to jedna linia)
@@ -185,6 +217,7 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO tekst
             DO CHAŁUPY ALE JUŻ
             DOLEJ 1 DO i
             DOLEJ 1 DO linia
+            O KURDE MAM POMYSŁA pocz A PROSZĘ BARDZO i NO I GITARA
             AKUKARACZA
         DO CHAŁUPY ALE JUŻ
         RYM CYM CYM tekst
@@ -192,6 +225,7 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO tekst
             CYCU PRZYNIEŚ NO t
             TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA czytaj_tekst(b, i BABKA DAWAJ RENTĘ 1, n, GÓWNO PRAWDA, linia)
             W MORDĘ JEŻA DODAJ(tokeny, ["STRING", t[0], linia])
+            O KURDE MAM POMYSŁA pocz A PROSZĘ BARDZO W MORDĘ JEŻA l_pocz_linii(b, i, t[1], pocz) NO I GITARA
             O KURDE MAM POMYSŁA i A PROSZĘ BARDZO t[1] NO I GITARA
             DOLEJ t[2] DO linia
             AKUKARACZA
@@ -210,6 +244,7 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO tekst
             A DUPA TAM
                 W MORDĘ JEŻA DODAJ(tokeny, ["INTERP_END", t[0], linia])
             DO CHAŁUPY ALE JUŻ
+            O KURDE MAM POMYSŁA pocz A PROSZĘ BARDZO W MORDĘ JEŻA l_pocz_linii(b, i, t[1], pocz) NO I GITARA
             O KURDE MAM POMYSŁA i A PROSZĘ BARDZO t[1] NO I GITARA
             DOLEJ t[2] DO linia
             AKUKARACZA
@@ -273,6 +308,7 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO tekst
                     A DUPA TAM
                         W MORDĘ JEŻA DODAJ(tokeny, ["STRING", t[0], linia])
                     DO CHAŁUPY ALE JUŻ
+                    O KURDE MAM POMYSŁA pocz A PROSZĘ BARDZO W MORDĘ JEŻA l_pocz_linii(b, i, t[1], pocz) NO I GITARA
                     O KURDE MAM POMYSŁA i A PROSZĘ BARDZO t[1] NO I GITARA
                     DOLEJ t[2] DO linia
                 A JAK NIC Z TEGO
@@ -322,7 +358,8 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO tekst
         W MORDĘ JEŻA DODAJ(tokeny, [rodzaj, "", linia])
         DOLEJ 1 DO i
     A ROBIĆ NI MA KOMU
-    W MORDĘ JEŻA DODAJ(tokeny, ["EOF", "", linia])
+    W MORDĘ JEŻA l_pozycje(tokeny, ost_n, ost_i, i, ost_pocz, b)
+    W MORDĘ JEŻA DODAJ(tokeny, ["EOF", "", linia, n PASZOŁ WON pocz BABKA DAWAJ RENTĘ 1, n PASZOŁ WON pocz BABKA DAWAJ RENTĘ 1, ""])
     I JA INFORMUJĘ ŻE WYCHODZĘ W MORDĘ JEŻA JAKO_TABLICA(tokeny)
 DO WIDZENIA PANU
 
