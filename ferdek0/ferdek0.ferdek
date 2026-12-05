@@ -5,7 +5,7 @@ RYM CYM CYM (systemowe as i ld; na Linuksie tłumaczenie na x86-64 i cc).
 RYM CYM CYM
 RYM CYM CYM   ferdek program.ferdek [argumenty]       skompiluj do pliku tymczasowego i uruchom
 RYM CYM CYM   ferdek -c program.ferdek [-o binarka]   binarka (obok zostaje binarka.s)
-RYM CYM CYM   ferdek --x86-64-linux program.ferdek wyjście   sam asembler x86-64 (wyjście.s)
+RYM CYM CYM   ferdek --x86-64-linux program.ferdek wyjście.s   sam asembler x86-64
 RYM CYM CYM   reszta: ferdek -h
 
 O KOGO MOJE PIĘKNE OCZY WIDZĄ lekser
@@ -480,18 +480,26 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO wejscie, wyjscie, sam_asm
     NO JAK NIE JAK TAK linux ALBO JUTRO U ADWOKATA tylko_x86
         O KURDE MAM POMYSŁA asm A PROSZĘ BARDZO W MORDĘ JEŻA TLUMACZ_X86(asm) NO I GITARA
     DO CHAŁUPY ALE JUŻ
+    RYM CYM CYM sam asembler (-S, --x86-64-linux): dokładnie do pliku wyjście; binarka: asembler i plik .o tylko
+    RYM CYM CYM w katalogu tymczasowym - obok programu powstaje sama binarka
     CYCU PRZYNIEŚ NO plik_s
-    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWORZ(wyjscie BABKA DAWAJ RENTĘ ".s", "wb")
-    W MORDĘ JEŻA PISZ(plik_s, asm)
-    W MORDĘ JEŻA ZAMKNIJ(plik_s)
+    TO NIE SĄ TANIE RZECZY wyjscie
+    NO JAK NIE JAK TAK TAK BYĆ NIE BĘDZIE sam_asm
+        O KURDE MAM POMYSŁA plik_s A PROSZĘ BARDZO W MORDĘ JEŻA WYTRZEP KANAPĘ(W MORDĘ JEŻA SYSTEM("mktemp -d \"${TMPDIR:-/tmp}/ferdek_c.XXXXXX\"")) BABKA DAWAJ RENTĘ "/program.s" NO I GITARA
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO f_s
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWORZ(plik_s, "wb")
+    W MORDĘ JEŻA PISZ(f_s, asm)
+    W MORDĘ JEŻA ZAMKNIJ(f_s)
     NO JAK NIE JAK TAK sam_asm
         I JA INFORMUJĘ ŻE WYCHODZĘ ""
     DO CHAŁUPY ALE JUŻ
     RYM CYM CYM as i ld z systemu (na Linuksie cc); wynik "OK" albo komunikaty narzędzi
-    CYCU PRZYNIEŚ NO s, o, b
-    TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA cudzyslow(wyjscie BABKA DAWAJ RENTĘ ".s"), W MORDĘ JEŻA cudzyslow(wyjscie BABKA DAWAJ RENTĘ ".o"), W MORDĘ JEŻA cudzyslow(wyjscie)]
+    CYCU PRZYNIEŚ NO s, o, b, tmp
+    TO NIE SĄ TANIE RZECZY [W MORDĘ JEŻA cudzyslow(plik_s), W MORDĘ JEŻA cudzyslow(plik_s BABKA DAWAJ RENTĘ ".o"), W MORDĘ JEŻA cudzyslow(wyjscie), W MORDĘ JEŻA cudzyslow(W MORDĘ JEŻA katalog(plik_s))]
     CYCU PRZYNIEŚ NO wynik
-    TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK linux A PROSZĘ BARDZO W MORDĘ JEŻA SYSTEM(POWIEM PANU TAK "cc -no-pie -o {b} {s} -lm 2>&1 && echo OK") A DUPA TAM W MORDĘ JEŻA SYSTEM(POWIEM PANU TAK "as -arch arm64 -o {o} {s} 2>&1 && ld -arch arm64 -o {b} {o} -lSystem -syslibroot \"$(xcrun --show-sdk-path)\" -e _main 2>&1 && rm -f {o} && echo OK")
+    TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK linux A PROSZĘ BARDZO W MORDĘ JEŻA SYSTEM(POWIEM PANU TAK "cc -no-pie -o {b} {s} -lm 2>&1 && echo OK") A DUPA TAM W MORDĘ JEŻA SYSTEM(POWIEM PANU TAK "as -arch arm64 -o {o} {s} 2>&1 && ld -arch arm64 -o {b} {o} -lSystem -syslibroot \"$(xcrun --show-sdk-path)\" -e _main 2>&1 && echo OK")
+    W MORDĘ JEŻA SYSTEM("rm -rf " BABKA DAWAJ RENTĘ tmp)
     NO JAK NIE JAK TAK W MORDĘ JEŻA ZACZYNA SIĘ OD(wynik, "OK")
         I JA INFORMUJĘ ŻE WYCHODZĘ ""
     DO CHAŁUPY ALE JUŻ
@@ -516,6 +524,7 @@ ALE WIE PAN JA ZASADNICZO pomoc
     PANIE SENSACJA REWELACJA "  -v, --version           Sprawdza, czy to jest już ta nowa, lepsza Polska."
     PANIE SENSACJA REWELACJA "  <plik> [argumenty]      Kompiluj na szybko i odpal (standard)."
     PANIE SENSACJA REWELACJA "  -c, --compile <plik>    Rób karierę, kompiluj do binarki (dla ambitnych, jak Paździoch)."
+    PANIE SENSACJA REWELACJA "  -S <plik> [-o plik.s]   Sam asembler (bez binarki) - do podejrzenia."
     PANIE SENSACJA REWELACJA "  -o <wyjście>            Gdzie to schować, żeby Halina nie znalazła? (Plik wyjściowy)"
     PANIE SENSACJA REWELACJA "  --check <plik>          Sprawdź bez uruchamiania: nieznane funkcje, liczba argumentów, składnia."
     PANIE SENSACJA REWELACJA "  test [katalog]          Uruchom wszystkie pliki *_test.ferdek (np. z BABKĄ) i podsumuj."
@@ -946,8 +955,10 @@ DO CHAŁUPY ALE JUŻ
 NO JAK NIE JAK TAK pierwszy TO PANU SIĘ CHCE WTEDY KIEDY MNIE "--repl"
     W MORDĘ JEŻA ZAMYKAM INTERES(W MORDĘ JEŻA repl())
 DO CHAŁUPY ALE JUŻ
-NO JAK NIE JAK TAK pierwszy TO PANU SIĘ CHCE WTEDY KIEDY MNIE "-c" ALBO JUTRO U ADWOKATA pierwszy TO PANU SIĘ CHCE WTEDY KIEDY MNIE "--compile" ALBO JUTRO U ADWOKATA tylko_x86
-    RYM CYM CYM -c plik [-o wyjście]; --x86-64-linux plik wyjście (sam asembler)
+NO JAK NIE JAK TAK pierwszy TO PANU SIĘ CHCE WTEDY KIEDY MNIE "-c" ALBO JUTRO U ADWOKATA pierwszy TO PANU SIĘ CHCE WTEDY KIEDY MNIE "--compile" ALBO JUTRO U ADWOKATA pierwszy TO PANU SIĘ CHCE WTEDY KIEDY MNIE "-S" ALBO JUTRO U ADWOKATA tylko_x86
+    RYM CYM CYM -c plik [-o binarka]; -S plik [-o plik.s] (sam asembler); --x86-64-linux plik wyjście.s
+    CYCU PRZYNIEŚ NO sam_asm
+    TO NIE SĄ TANIE RZECZY tylko_x86 ALBO JUTRO U ADWOKATA pierwszy TO PANU SIĘ CHCE WTEDY KIEDY MNIE "-S"
     CYCU PRZYNIEŚ NO wej, wyj
     TO NIE SĄ TANIE RZECZY [W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM, W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM]
     CYCU PRZYNIEŚ NO i
@@ -968,9 +979,12 @@ NO JAK NIE JAK TAK pierwszy TO PANU SIĘ CHCE WTEDY KIEDY MNIE "-c" ALBO JUTRO U
     DO CHAŁUPY ALE JUŻ
     NO JAK NIE JAK TAK wyj TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
         O KURDE MAM POMYSŁA wyj A PROSZĘ BARDZO NO JAK NIE JAK TAK W MORDĘ JEŻA KOŃCZY SIĘ NA(wej, ".ferdek") A PROSZĘ BARDZO W MORDĘ JEŻA KANAPA Z BAJTÓW(W MORDĘ JEŻA WYTNIJ Z WERSALKI(W MORDĘ JEŻA BAJTY Z KANAPY(wej), 0, W MORDĘ JEŻA ILE NA WERSALCE(W MORDĘ JEŻA BAJTY Z KANAPY(wej)) PASZOŁ WON 7)) A DUPA TAM wej BABKA DAWAJ RENTĘ ".out" NO I GITARA
+        NO JAK NIE JAK TAK sam_asm
+            O KURDE MAM POMYSŁA wyj A PROSZĘ BARDZO wyj BABKA DAWAJ RENTĘ ".s" NO I GITARA
+        DO CHAŁUPY ALE JUŻ
     DO CHAŁUPY ALE JUŻ
     CYCU PRZYNIEŚ NO blad
-    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA kompiluj(wej, wyj, tylko_x86)
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA kompiluj(wej, wyj, sam_asm)
     NO JAK NIE JAK TAK blad PAN TU NIE MIESZKASZ ""
         W MORDĘ JEŻA a_fe(blad)
     DO CHAŁUPY ALE JUŻ

@@ -85,16 +85,18 @@ FERDEK0_TESTS = \
 	tests/integration/stdlib/test_wersalka_funkcje
 F0 = _build/ferdek0
 F0_SYS = $$(uname -s)-$$(uname -m)
+# Asembler -> binarka (l plik.s binarka): macOS as i ld, Linux cc
+F0_LINK = l() { if [ "$(F0_SYS)" = Darwin-arm64 ]; then as -arch arm64 -o "$$2.o" "$$1" && ld -arch arm64 -lSystem -syslibroot "$$(xcrun --show-sdk-path)" -e _main -o "$$2" "$$2.o" && rm -f "$$2.o"; else cc -no-pie -o "$$2" "$$1" -lm; fi; }
 F0_OK = case "$(F0_SYS)" in Darwin-arm64|Linux-x86_64) ;; *) echo "--- ferdek0: tylko macOS ARM64 i Linux x86-64, pomijam"; exit 0;; esac
 # Kompilator z ziarna (ferdek0 skompilowany sobą): macOS ARM64 - ferdek0/ziarno/ferdek0.s przez as i ld,
 # Linux x86-64 - ferdek0/ziarno/ferdek0_x86_64.s (to samo przetłumaczone na x86-64) przez cc. Bez OCamla.
 # Bootstrap: ziarno kompiluje ferdek0 do f1, f1 do f2; f1.s = f2.s (punkt stały) i f2.s = ziarno (ziarno aktualne).
 ferdek0-bootstrap:
-	@$(F0_OK); mkdir -p $(F0) && \
-	if [ "$(F0_SYS)" = Darwin-arm64 ]; then z=ferdek0/ziarno/ferdek0.s; \
-	  as -arch arm64 -o $(F0)/z0.o $$z && ld -arch arm64 -lSystem -syslibroot "$$(xcrun --show-sdk-path)" -e _main -o $(F0)/z0 $(F0)/z0.o; \
-	else z=ferdek0/ziarno/ferdek0_x86_64.s; cc -no-pie -o $(F0)/z0 $$z -lm; fi && \
-	$(F0)/z0 -c ferdek0/ferdek0.ferdek -o $(F0)/f1 && $(F0)/f1 -c ferdek0/ferdek0.ferdek -o $(F0)/f2 && \
+	@$(F0_OK); mkdir -p $(F0) && $(F0_LINK) && \
+	if [ "$(F0_SYS)" = Darwin-arm64 ]; then z=ferdek0/ziarno/ferdek0.s; else z=ferdek0/ziarno/ferdek0_x86_64.s; fi && \
+	l $$z $(F0)/z0 && \
+	$(F0)/z0 -S ferdek0/ferdek0.ferdek -o $(F0)/f1.s && l $(F0)/f1.s $(F0)/f1 && \
+	$(F0)/f1 -S ferdek0/ferdek0.ferdek -o $(F0)/f2.s && l $(F0)/f2.s $(F0)/f2 && \
 	cmp $(F0)/f1.s $(F0)/f2.s && echo "--- ferdek0: bootstrap z ziarna OK (f1 = f2)" && \
 	{ cmp -s $(F0)/f2.s $$z || { echo "--- ferdek0: ziarno nieaktualne - make ferdek0-ziarno"; exit 1; }; }
 # Nowe ziarna po zmianach w ferdek0 (na macOS ARM64); ziarno x86-64 to ferdek0 przetłumaczony przez siebie.
@@ -102,11 +104,12 @@ ferdek0-bootstrap:
 FERDEK0_STARY ?= $(F0)/z0
 ferdek0-ziarno:
 	@[ "$(F0_SYS)" = Darwin-arm64 ] || { echo "--- ferdek0-ziarno: tylko na macOS ARM64"; exit 1; }; mkdir -p $(F0) && \
-	{ [ -x $(F0)/z0 ] || { as -arch arm64 -o $(F0)/z0.o ferdek0/ziarno/ferdek0.s && ld -arch arm64 -lSystem -syslibroot "$$(xcrun --show-sdk-path)" -e _main -o $(F0)/z0 $(F0)/z0.o; }; } && \
+	$(F0_LINK) && { [ -x $(F0)/z0 ] || l ferdek0/ziarno/ferdek0.s $(F0)/z0; } && \
 	$(FERDEK0_STARY) -c ferdek0/ferdek0.ferdek -o $(F0)/f0 && \
-	$(F0)/f0 -c ferdek0/ferdek0.ferdek -o $(F0)/f1 && $(F0)/f1 -c ferdek0/ferdek0.ferdek -o $(F0)/f2 && \
+	$(F0)/f0 -S ferdek0/ferdek0.ferdek -o $(F0)/f1.s && l $(F0)/f1.s $(F0)/f1 && \
+	$(F0)/f1 -S ferdek0/ferdek0.ferdek -o $(F0)/f2.s && l $(F0)/f2.s $(F0)/f2 && \
 	cmp $(F0)/f1.s $(F0)/f2.s && cp $(F0)/f2.s ferdek0/ziarno/ferdek0.s && \
-	$(F0)/f2 --x86-64-linux ferdek0/ferdek0.ferdek $(F0)/x86 && cp $(F0)/x86.s ferdek0/ziarno/ferdek0_x86_64.s && \
+	$(F0)/f2 --x86-64-linux ferdek0/ferdek0.ferdek ferdek0/ziarno/ferdek0_x86_64.s && \
 	echo "--- ferdek0: nowe ziarna"
 test-ferdek0: ferdek0-bootstrap
 	@$(F0_OK); \

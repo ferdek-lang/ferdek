@@ -166,8 +166,9 @@ Compile and run:
 ferdek -r examples/hello.ferdek
 ```
 
-`ferdek -c` writes a native binary (and its assembly next to it, `app.s`), with no C compiler involved.
-`ferdek --x86-64-linux program.ferdek app` writes Linux x86-64 assembly (`app.s`; finish with `cc -no-pie app.s -lm`).
+`ferdek -c` writes only the native binary (no C compiler involved, no leftover files); `ferdek -S program.ferdek`
+writes the assembly instead (`program.s`, or `-o file.s`).
+`ferdek --x86-64-linux program.ferdek app.s` writes Linux x86-64 assembly (finish with `cc -no-pie app.s -lm`).
 
 ## Example Program
 

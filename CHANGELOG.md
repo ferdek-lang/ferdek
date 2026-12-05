@@ -180,6 +180,8 @@
 - `BAJTY Z KANAPY` returns plain numbers (`DŁUGI`), not `BAJCIK` values.
 - Imports find packages installed by [Cycu](https://github.com/ferdek-lang/cycu), the package manager,
   in `.cycu/` (`.cycu/name/name.ferdek`, or `name/module`) before the standard library.
+- `ferdek -c` leaves only the binary - the assembly goes to a temporary directory; `ferdek -S` writes the
+  assembly when you want to see it.
 - Windows (`OKNO_OTWORZ`, `EKRAN_ODŚWIEŻ`, `ZDARZENIE_CZEKAJ`...) talk the X11 protocol over the local
   socket themselves - no libX11 needed, only a running X server (XQuartz on macOS).
 
