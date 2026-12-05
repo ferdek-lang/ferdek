@@ -1,4 +1,0 @@
-; Tymczasowe narzędzia do porównania leksera i parsera ferdek0 z oryginałem
-(executables
- (names tokeny_ocaml drzewo_ocaml)
- (libraries ferdek_lib))

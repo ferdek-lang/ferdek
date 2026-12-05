@@ -17,8 +17,7 @@ install: build
 
 # Czyszczenie plików pośrednich
 clean:
-	dune clean
-	rm -rf .build
+	rm -rf _build .build
 	rm -f *.cmi *.cmo *.cmx *.o *.c
 	rm -f src/*.cmi src/*.cmo src/*.cmx src/*.o
 	rm -f tests/*.cmi tests/*.cmo tests/*.cmx tests/*.o
@@ -42,12 +41,6 @@ EXAMPLE_TESTS = $(addprefix examples/,advanced_features arrays2d bitwise bubble_
 	selection_sort simple_compile structs types unions variadic variadic_simple)
 ALL_TESTS = $(STDLIB_TESTS) $(FEATURE_TESTS) $(EXAMPLE_TESTS)
 
-# Testy, które kompilator do C musi przejść z identycznym wyjściem
-COMPILED_TESTS = $(addprefix examples/,advanced_features arrays2d bitwise bubble_sort classes enums fizzbuzz framebuffer function_pointers hello io lodowka macros_demo makra_ferdek memory operations pointers selection_sort simple_compile structs types unions variadic variadic_simple) \
-	$(FEATURE_TESTS) \
-	$(addprefix tests/integration/stdlib/,test_bez_ogonkow test_dodaj_inline test_kanapa test_kanapa_brzegi test_kanapa_litery test_kanapa_utf8 test_kibel test_klatka_bezpieczna test_losowanie test_piwnica test_piwnica_latki test_simple_skrzynka test_skrzynka test_skrzynka_matma test_stdlib test_szafka test_szafka_pelna test_wersalka test_wersalka_funkcje) \
-	stdlib/KLAMOTY/BABKA/przyklad_testow
-
 # Oczekiwane wyjście: tests/expected/<ścieżka>.out (brak pliku = sprawdzamy tylko kod wyjścia);
 # <ścieżka>.<uname -s>.out (np. .Linux.out) ma pierwszeństwo - dla programów, które wypisują system
 oczekiwane = exp=tests/expected/$$t.out; [ -f tests/expected/$$t.$$(uname -s).out ] && exp=tests/expected/$$t.$$(uname -s).out;
@@ -61,22 +54,7 @@ run_ferdek = @fail=0; for t in $(1); do \
 	  else echo OK; fi; \
 	done; [ $$fail -eq 0 ] || { echo "Padło testów: $$fail"; exit 1; }
 
-# Kompiluje przez C, uruchamia i porównuje z tym samym .out co interpreter
-# (bez linii "Piwo dla Pana" - drukuje ją tylko interpreter)
-run_compiled = @fail=0; for t in $(1); do \
-	  printf -- "--- [C] %s: " $$t; $(oczekiwane) \
-	  if ! $(FERDEK) -c $$t.ferdek -o _build/ferdek_ct > _build/ferdek_ct.log 2>&1; then \
-	    echo "FAIL (kompilacja)"; tail -3 _build/ferdek_ct.log; fail=$$((fail+1)); \
-	  elif ! _build/ferdek_ct > _build/ferdek_ct.out 2>&1 < /dev/null; then \
-	    echo FAIL; tail -3 _build/ferdek_ct.out; fail=$$((fail+1)); \
-	  elif ! grep -v "Piwo dla Pana" $$exp | diff -u - _build/ferdek_ct.out > _build/ferdek_ct.diff; then \
-	    echo "FAIL (inne wyjście)"; head -20 _build/ferdek_ct.diff; fail=$$((fail+1)); \
-	  else echo OK; fi; \
-	done; [ $$fail -eq 0 ] || { echo "Padło testów kompilatora: $$fail"; exit 1; }
-
-# ferdek0 (kompilator Ferdka w Ferdku, ARM64 macOS). Bootstrap: interpreter kompiluje ferdek0 do f0, f0 kompiluje
-# ferdek0 do f1, f1 do f2 - asembler f1 i f2 musi być identyczny (punkt stały). Testy kompiluje natywny f2;
-# programy muszą dać wyjście z tests/expected (bez linii "Piwo dla Pana"). Lista rośnie razem z ferdek0.
+# Programy, które test-ferdek0 kompiluje do binarki i porównuje z tests/expected (bez linii "Piwo dla Pana")
 FERDEK0_TESTS = \
 	examples/advanced_features examples/arrays2d examples/bitwise examples/bubble_sort \
 	examples/classes examples/enums examples/fizzbuzz examples/framebuffer \
@@ -150,10 +128,6 @@ test-ferdek0-gc: ferdek0-bootstrap
 	  grep -v "Piwo dla Pana" $$exp | diff -q - $(F0)/t.out > /dev/null || { echo "FAIL (GC) $$t"; fail=$$((fail+1)); }; \
 	done; [ $$fail -eq 0 ] && echo "--- ferdek0: odśmiecacz pod stresem OK" || { echo "Padło: $$fail"; exit 1; }
 
-# Testy jednostkowe
-test-unit:
-	dune build @runtest
-
 test-stdlib: build
 	$(call run_ferdek,$(STDLIB_TESTS))
 
@@ -164,19 +138,8 @@ test-examples: build
 	$(call run_ferdek,$(EXAMPLE_TESTS))
 
 # Wszystkie testy
-test: test-unit test-ferdek0 test-repl test-errors test-check test-docs test-runner test-fmt test-lsp test-tutorial test-debug test-dap test-runtime test-graphics test-args test-input test-patterns
+test: test-ferdek0 test-repl test-errors test-check test-docs test-runner test-fmt test-lsp test-tutorial test-debug test-dap test-args test-input test-patterns
 	$(call run_ferdek,$(ALL_TESTS))
-	$(call run_compiled,$(COMPILED_TESTS))
-
-# Czas: interpreter vs skompilowany C (bench/*.ferdek), wyniki muszą się zgadzać
-bench: build
-	python3 scripts/bench.py
-
-# Losowe programy: interpreter i skompilowany C muszą dać identyczne wyjście (make test-fuzz FUZZ_COUNT=100)
-FUZZ_COUNT ?= 20
-FUZZ_SEED ?= 2026
-test-fuzz: build
-	python3 scripts/fuzz_parity.py $(FUZZ_COUNT) $(FUZZ_SEED)
 
 # ferdek --fmt: dla każdego programu w repo formatowanie nie zmienia AST i jest stabilne
 FMT_FILES = $(wildcard examples/*.ferdek ferdek0/*.ferdek tests/integration/*/*.ferdek tests/integration/features/moduly/*.ferdek \
@@ -230,24 +193,7 @@ test-errors: build
 test-repl: build
 	@$(FERDEK) --repl < tests/repl/session.in 2>&1 | diff -u tests/repl/session.out - && echo "--- REPL: OK"
 
-# Runtime programów C (src/compiler/runtime/*.c, sklejone przez dune w runtime.c) kompiluje się bez ostrzeżeń; source_line dopisuje
-# dopiero wygenerowany program - tu zaślepka
-test-runtime:
-	@dune build src/compiler/runtime.c && { cat _build/default/src/compiler/runtime.c; echo 'static const char* source_line(const char* f, int l) { (void)f; (void)l; return 0; }'; } > _build/runtime_check.c
-	@cc -std=c99 -fsyntax-only -Wall -Wextra -Wno-unused-parameter -Werror _build/runtime_check.c && echo "--- runtime.c: bez ostrzeżeń"
-
-# Skompilowane testy z odśmiecaczem sprzątającym co kilka alokacji (wymaga bdw-gc):
-# łapie wartości, których odśmiecacz nie widzi, choć program ich jeszcze używa
-test-gc: export FERDEK_CC = cc -DFERDEK_GC_STRESS
-test-gc: build
-	$(call run_compiled,$(COMPILED_TESTS))
-
 # Debugger dla edytorów (DAP): punkt zatrzymania, stos, zmienne, krok, wyjście programu
-# Okno X11 bez serwera X: atrapy Xlib, sprawdzany obraz wysyłany na ekran i pozycja myszy
-test-graphics:
-	@mkdir -p _build && cc -std=c99 -w -I/opt/X11/include -I/opt/homebrew/include -I/usr/local/include tests/test_graphics.c -o _build/test_graphics \
-	  && _build/test_graphics > _build/test_graphics.log 2>&1 && echo "--- grafika X11 (atrapa): OK" || { cat _build/test_graphics.log; echo "--- grafika X11: FAIL"; exit 1; }
-
 test-dap: build
 	python3 scripts/test_dap.py $(FERDEK)
 
@@ -258,9 +204,6 @@ test-debug: build
 # Wszystkie programy testowe przez komendę ferdek (bez kompilacji przez C)
 test-programs:
 	$(call run_ferdek,$(ALL_TESTS))
-
-test-compiled: build
-	$(call run_compiled,$(COMPILED_TESTS))
 
 # Samouczek: każdy program z docs/SAMOUCZEK.md daje wypisany pod nim wynik (w obu trybach)
 test-tutorial: build
@@ -333,4 +276,4 @@ reinstall:
 	@echo ""
 	@echo "=== Reinstalacja zakończona! ==="
 
-.PHONY: playground test-playground all build clean distclean test test-args test-input test-patterns test-unit test-repl test-errors test-check test-docs test-runner test-fmt test-lsp test-tutorial test-debug test-dap test-runtime docs test-compiled test-fuzz bench test-network update-expected test-stdlib test-features test-examples test-all link install r reinstall
+.PHONY: playground test-playground all build clean distclean test test-args test-input test-patterns test-repl test-errors test-check test-docs test-runner test-fmt test-lsp test-tutorial test-debug test-dap docs test-network update-expected test-stdlib test-features test-examples test-all link install r reinstall

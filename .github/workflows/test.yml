@@ -14,28 +14,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      # Grafika (X11) jest częścią biblioteki, więc potrzebne są nagłówki i libX11;
-      # bdw-gc / libgc-dev - odśmiecacz dla skompilowanych programów (opcjonalny, ale testujemy z nim)
-      - name: X11 (Linux)
-        if: runner.os == 'Linux'
-        run: sudo apt-get update && sudo apt-get install -y libx11-dev libgc-dev
-      - name: X11 (macOS)
-        if: runner.os == 'macOS'
-        run: brew install libx11 bdw-gc
-
-      - uses: ocaml/setup-ocaml@v3
-        with:
-          ocaml-compiler: 5.2
-
-      # js_of_ocaml: "dune build" buduje też plac zabaw (playground/), bez niego budowanie się wywraca
-      - name: Zależności OCaml
-        run: opam install -y dune menhir menhirLib yojson js_of_ocaml js_of_ocaml-compiler
-
-      # Testy jednostkowe, integracyjne (interpreter + kompilacja do C), błędy, REPL,
-      # --check, aktualność docs/JEZYK.md. Bez sieci (test-network) i bez okien X11.
+      # ferdek0 z ziarna: na macOS as/ld, na Linuksie cc - bez OCamla
       - name: make test
-        run: opam exec -- make test
-
-      # Losowe programy: interpreter i skompilowany C muszą dać to samo
-      - name: Zgodność trybów (fuzz)
-        run: opam exec -- make test-fuzz FUZZ_COUNT=30
+        run: make test

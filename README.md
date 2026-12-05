@@ -1,6 +1,6 @@
 <img src="ferdek.png" width="300" alt="Ferdek programming language">
 
-A humorous programming language based on the Polish sitcom "Świat według Kiepskich", implemented in OCaml.
+A humorous programming language based on the Polish sitcom "Świat według Kiepskich", written in Ferdek: the `ferdek` command is a native compiler (macOS ARM64, Linux x86-64) that builds itself.
 
 ## VS Code Extension
 
@@ -75,8 +75,6 @@ Tidy up indentation (4 spaces per block; comments and strings untouched):
 ferdek --fmt program.ferdek > program_ladny.ferdek
 ```
 
-Pick the C compiler with `FERDEK_CC` (default `cc`), e.g. `FERDEK_CC=gcc-15 ferdek -c program.ferdek -o app`.
-
 Check a program without running it (unknown names, wrong argument counts):
 
 ```bash
@@ -99,7 +97,7 @@ vim.lsp.start({ name = "ferdek", cmd = { "ferdek", "--lsp" } })
 
 ## Playground
 
-Ferdek in the browser: the interpreter compiled to JavaScript (js_of_ocaml), running in a Web Worker,
+Ferdek in the browser: the old OCaml interpreter (`src/`, kept only for this) compiled to JavaScript (js_of_ocaml), running in a Web Worker,
 with examples and the stdlib built in. Online at <https://kupolak.github.io/ferdek/> (a workflow deploys
 it from `main`). Locally: build it with `make playground` (needs
 `opam install js_of_ocaml js_of_ocaml-compiler`) and serve `_build/playground/` with any static
@@ -121,60 +119,24 @@ run but get no events. `make test-playground` checks it with node.
 curl -fsSL https://raw.githubusercontent.com/kupolak/ferdek/main/scripts/install-full.sh | bash
 ```
 
-On Linux x86_64 and macOS arm64 this downloads a ready binary (the `latest` release, rebuilt from `main`),
-so OCaml is not needed. Elsewhere, or with `FERDEK_ZE_ZRODEL=1`, it builds from source.
-
-The binary does not depend on X11: `libX11` is looked up only when a program opens a window
-(XQuartz on macOS, `libx11-6` on Linux). `ferdek -c` needs a C compiler (`cc`), and for programs
-with graphics also the X11 headers.
+On Linux x86_64 and macOS arm64 this downloads a ready binary (the `latest` release, rebuilt from `main`).
+With `FERDEK_ZE_ZRODEL=1` it builds from source.
 
 ### Build from source
 
-You'll need:
-
-- OCaml (4.08+) and opam
-- Menhir
-
-Then:
+The compiler (`ferdek0/`) is written in Ferdek and starts from a seed - itself compiled to assembly
+(`ferdek0/ziarno/`). Building needs only an assembler and linker: Xcode Command Line Tools on macOS
+ARM64, `cc` on Linux x86-64.
 
 ```bash
-# macOS
-brew install ocaml opam
-opam init && opam install menhir menhirLib yojson
-
-# Linux
-sudo apt-get install ocaml opam
-opam init && opam install menhir menhirLib yojson
-
-# Build
 git clone https://github.com/kupolak/ferdek.git
 cd ferdek
-make
-./scripts/install.sh
+make                 # seed -> ferdek0 -> ferdek0 again; .build/ferdek points at the result
+./scripts/install.sh # binary to ~/.local/bin (or /usr/local/bin as root), runtime and stdlib to ../share/ferdek
 ```
 
-Run tests with `make test` (fails if any test fails).
-
-You can create a local wrapper/symlink with:
-
-```bash
-make link   # creates `.build/ferdek` pointing at the built binary
-./.build/ferdek examples/hello.ferdek
-```
-
-To make `ferdek` available system-wide (or for your user), run the installer which will copy the `ferdek` binary to `$HOME/.local/bin` or `/usr/local/bin`:
-
-```bash
-./scripts/install.sh
-# then ensure that ~/.local/bin is in your PATH (or run as root to install to /usr/local/bin)
-```
-
-If you prefer, you can also install via the quick installer:
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/kupolak/ferdek/main/scripts/install-full.sh | bash
-```
-
+Run tests with `make test` (fails if any test fails). After changing `ferdek0/`, `make ferdek0-ziarno`
+refreshes the seeds.
 
 ## Usage
 
@@ -200,20 +162,8 @@ Compile and run:
 ferdek -r examples/hello.ferdek
 ```
 
-Generate C source only (any `-o` ending in `.c`):
-```bash
-ferdek -c examples/hello.ferdek -o hello.c
-```
-
-The compiler (needs `cc` on your PATH) handles the whole language: classes, structs, unions,
-pointers, files, memory, maps, UDP networking and X11 graphics included (graphics programs are
-linked with `-lX11`). Compiled programs print exactly what the interpreter prints, including
-error messages - `make test` and a fuzzer check this.
-
-Compiled programs are optimized (`-O2`, 7-23x faster than the interpreter on `make bench`). If the
-Boehm garbage collector is installed (`brew install bdw-gc`, `apt install libgc-dev`), `ferdek -c`
-uses it automatically, so long-running programs keep a small memory footprint; without it memory
-is never freed, which is fine for short programs.
+`ferdek -c` writes a native binary (and its assembly next to it, `app.s`), with no C compiler involved.
+`ferdek --x86-64-linux program.ferdek app` writes Linux x86-64 assembly (`app.s`; finish with `cc -no-pie app.s -lm`).
 
 ## Example Program
 

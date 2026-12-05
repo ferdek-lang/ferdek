@@ -26,33 +26,17 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      # Nagłówki X11 są potrzebne tylko do budowania; binarka szuka libX11 dopiero przy otwarciu okna
-      - name: X11 (Linux)
-        if: runner.os == 'Linux'
-        run: sudo apt-get update && sudo apt-get install -y libx11-dev
-      - name: X11 (macOS)
-        if: runner.os == 'macOS'
-        run: brew install libx11
-
-      - uses: ocaml/setup-ocaml@v3
-        with:
-          ocaml-compiler: 5.2
-
-      - name: Zależności OCaml
-        run: opam install -y dune menhir menhirLib yojson
-
-      - name: Budowanie
-        run: opam exec -- dune build src/ferdek.exe
-
-      # Paczka: ferdek + stdlib/KLAMOTY. Zanim trafi do wydania, musi uruchomić program z importem.
+      # ferdek0 z ziarna (bez OCamla); paczka: ferdek + runtime (ferdek0/*.ferdek) + stdlib/KLAMOTY.
+      # Zanim trafi do wydania, musi uruchomić program z importem.
       - name: Paczka
         run: |
-          mkdir -p paczka/stdlib
-          cp _build/default/src/ferdek.exe paczka/ferdek
-          chmod +x paczka/ferdek
+          make build
+          mkdir -p paczka/stdlib paczka/ferdek0
+          cp _build/ferdek0/f2 paczka/ferdek
+          cp ferdek0/*.ferdek paczka/ferdek0/
           cp -r stdlib/KLAMOTY paczka/stdlib/
-          (cd paczka && ./ferdek ../stdlib/KLAMOTY/BABKA/przyklad_testow.ferdek)
-          tar -czf ferdek-${{ matrix.name }}.tar.gz -C paczka ferdek stdlib
+          (cd paczka && FERDEK_HOME="$PWD" ./ferdek ../stdlib/KLAMOTY/BABKA/przyklad_testow.ferdek)
+          tar -czf ferdek-${{ matrix.name }}.tar.gz -C paczka ferdek ferdek0 stdlib
 
       - name: Wydanie latest
         env:

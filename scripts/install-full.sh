@@ -23,7 +23,7 @@ TEMP_DIR="/tmp/ferdek-install-$$"
 rm -rf "$TEMP_DIR"
 
 # ---------------------------------------------------------
-# ETAP 0: Gotowa binarka (bez OCamla), jeśli jest dla tego systemu
+# ETAP 0: Gotowa binarka, jeśli jest dla tego systemu
 # ---------------------------------------------------------
 # FERDEK_ZE_ZRODEL=1 pomija binarkę i buduje ze źródeł.
 
@@ -41,7 +41,7 @@ if [ -n "$PACZKA" ] && [ -z "$FERDEK_ZE_ZRODEL" ]; then
     if curl -fsSL "$REPO_URL/releases/download/latest/ferdek-$PACZKA.tar.gz" | tar -xz -C "$TEMP_DIR" 2>/dev/null \
        && "$TEMP_DIR/ferdek" --help > /dev/null 2>&1; then
         BIN="$TEMP_DIR/ferdek"
-        echo -e "${GREEN}✓ Jest binarka. OCaml niepotrzebny.${NC}"
+        echo -e "${GREEN}✓ Jest binarka.${NC}"
     else
         echo -e "${YELLOW}Binarki nie ma albo nie działa na tym systemie. Buduję ze źródeł.${NC}"
         rm -rf "$TEMP_DIR"
@@ -61,40 +61,7 @@ if [ -z "$BIN" ]; then
         echo -e "${CYAN}Alpine Linux wykryty! Instaluję pakiety...${NC}"
         echo -e "${YELLOW}Ferdek:${NC} 'W tym kraju trzeba mieć wszystko na miejscu!'"
     
-        apk add --no-cache \
-            git \
-            make \
-            gcc \
-            g++ \
-            musl-dev \
-            ocaml \
-            ocaml-compiler-libs \
-            ocaml-runtime \
-            opam \
-            libx11-dev \
-            m4 \
-            patch \
-            unzip \
-            bubblewrap \
-            rsync
-    
-        echo -e "${GREEN}✓ Pakiety zainstalowane!${NC}"
-        echo ""
-    
-        # Inicjalizacja opam dla Alpine
-        echo -e "${CYAN}Inicjalizuję opam...${NC}"
-        echo -e "${YELLOW}Walduś:${NC} 'Tato, co to jest opam?'"
-        echo -e "${GREEN}Ferdek:${NC} 'To jak sklepik z narzędziami, synu!'"
-    
-        export OPAMROOT=/root/.opam
-        opam init --disable-sandboxing -y -a
-        eval $(opam env)
-    
-        echo -e "${CYAN}Instaluję menhir...${NC}"
-        opam install menhir menhirLib yojson -y
-        eval $(opam env)
-    
-        echo -e "${GREEN}✓ Opam i menhir zainstalowane!${NC}"
+        apk add --no-cache git make gcc musl-dev
         echo ""
     fi
 
@@ -135,9 +102,8 @@ if [ -z "$BIN" ]; then
 
     cd "$TEMP_DIR"
 
-    # Kompiluj projekt
-    make clean
-    make
+    # ferdek0 z ziarna: na macOS as/ld (Xcode CLT), na Linuksie cc
+    make build
 
     if [ $? -ne 0 ]; then
         echo -e "${RED}Kompilacja się nie powiodła!${NC}"
@@ -150,7 +116,7 @@ if [ -z "$BIN" ]; then
     echo -e "${GREEN}✓ Skompilowano!${NC}"
     echo ""
 
-    BIN="$TEMP_DIR/_build/default/src/ferdek.exe"
+    BIN="$TEMP_DIR/_build/ferdek0/f2"
 fi
 
 # ---------------------------------------------------------
@@ -224,19 +190,21 @@ echo -e "${GREEN}✓ Zainstalowano: $INSTALL_DIR/ferdek${NC}"
 echo ""
 
 # ---------------------------------------------------------
-# ETAP 5: Kopiowanie standardowej biblioteki (KLAMOTY!)
+# ETAP 5: Runtime kompilatora i KLAMOTY (standardowa biblioteka) w bin/../share/ferdek
 # ---------------------------------------------------------
 
-STDLIB_DIR="$HOME/.ferdek/stdlib"
+SHARE_DIR="$INSTALL_DIR/../share/ferdek"
+SUDO=""; [ "$NEED_SUDO" = true ] && SUDO="sudo"
 
-echo -e "${CYAN}Kopiowanie KLAMOTY (standardowa biblioteka)...${NC}"
+echo -e "${CYAN}Kopiowanie runtime i KLAMOTY...${NC}"
 echo -e "${GREEN}Ferdek:${NC} 'Bez KLAMOTY to ja nie żyję!'"
 
-mkdir -p "$STDLIB_DIR"
-rm -rf "$STDLIB_DIR/KLAMOTY"
-cp -r "$TEMP_DIR/stdlib/KLAMOTY" "$STDLIB_DIR/"
+$SUDO mkdir -p "$SHARE_DIR/ferdek0" "$SHARE_DIR/stdlib"
+$SUDO rm -rf "$SHARE_DIR/stdlib/KLAMOTY"
+$SUDO cp -f "$TEMP_DIR"/ferdek0/*.ferdek "$SHARE_DIR/ferdek0/"
+$SUDO cp -r "$TEMP_DIR/stdlib/KLAMOTY" "$SHARE_DIR/stdlib/"
 
-echo -e "${GREEN}✓ KLAMOTY zainstalowane w: $STDLIB_DIR${NC}"
+echo -e "${GREEN}✓ Runtime i KLAMOTY w: $SHARE_DIR${NC}"
 echo ""
 
 # ---------------------------------------------------------
