@@ -19,6 +19,8 @@ O KOGO MOJE PIĘKNE OCZY WIDZĄ preprocesor
 O KOGO MOJE PIĘKNE OCZY WIDZĄ stale
 O KOGO MOJE PIĘKNE OCZY WIDZĄ sprawdz
 O KOGO MOJE PIĘKNE OCZY WIDZĄ formatuj
+O KOGO MOJE PIĘKNE OCZY WIDZĄ lsp
+O KOGO MOJE PIĘKNE OCZY WIDZĄ debuger
 
 RYM CYM CYM Cel: macOS ARM64 (as + ld) albo Linux x86-64 (tłumaczenie asemblera, cc). --x86-64-linux: sam asembler
 RYM CYM CYM x86-64 (np. do złożenia na Linuksie), bez budowania.
@@ -37,15 +39,26 @@ RYM CYM CYM zmienne globalne). Szukany obok importującego pliku, potem w stdlib
 RYM CYM CYM znacznik ["File", ścieżka] - generator podaje w błędach właściwy plik.
 CYCU PRZYNIEŚ NO zaladowane
 TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWÓRZ SZAFKĘ()
+RYM CYM CYM teksty plików otwartych w edytorze (--lsp): ścieżka -> tekst; wczytaj bierze je zamiast dysku
+CYCU PRZYNIEŚ NO teksty_edytora
+TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWÓRZ SZAFKĘ()
+RYM CYM CYM błędy składni zamiast wyjątku: lista [linia, kolumna, komunikat] (null - rzucaj jak zwykle)
+CYCU PRZYNIEŚ NO zbieraj_bledy
+TO NIE SĄ TANIE RZECZY W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
 
 ALE WIE PAN JA ZASADNICZO wczytaj
 NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
 NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO sciezka
-    CYCU PRZYNIEŚ NO f
-    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWORZ(sciezka, "rb")
     CYCU PRZYNIEŚ NO t
-    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA KANAPA Z BAJTÓW(W MORDĘ JEŻA CZYTAJ(f, 100000000))
-    W MORDĘ JEŻA ZAMKNIJ(f)
+    TO NIE SĄ TANIE RZECZY ""
+    NO JAK NIE JAK TAK W MORDĘ JEŻA CZY W SZAFCE(teksty_edytora, sciezka)
+        O KURDE MAM POMYSŁA t A PROSZĘ BARDZO teksty_edytora[sciezka] NO I GITARA
+    A DUPA TAM
+        CYCU PRZYNIEŚ NO f
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA OTWORZ(sciezka, "rb")
+        O KURDE MAM POMYSŁA t A PROSZĘ BARDZO W MORDĘ JEŻA KANAPA Z BAJTÓW(W MORDĘ JEŻA CZYTAJ(f, 100000000)) NO I GITARA
+        W MORDĘ JEŻA ZAMKNIJ(f)
+    DO CHAŁUPY ALE JUŻ
     CYCU PRZYNIEŚ NO pt
     TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA PREPROCESUJ(t, linux ALBO JUTRO U ADWOKATA tylko_x86)
     CYCU PRZYNIEŚ NO program
@@ -76,6 +89,23 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO sciezka
                 W MORDĘ JEŻA DODAJ(teksty, "A to nie tak! W " BABKA DAWAJ RENTĘ sciezka BABKA DAWAJ RENTĘ ", linia " BABKA DAWAJ RENTĘ b[0] BABKA DAWAJ RENTĘ ": " BABKA DAWAJ RENTĘ b[1] BABKA DAWAJ RENTĘ ".\n" BABKA DAWAJ RENTĘ W MORDĘ JEŻA ROZCIĄGNIJ Z LEWEJ("" BABKA DAWAJ RENTĘ b[0], 5) BABKA DAWAJ RENTĘ " | " BABKA DAWAJ RENTĘ l BABKA DAWAJ RENTĘ "\n      | " BABKA DAWAJ RENTĘ wc BABKA DAWAJ RENTĘ "^")
             DO CHAŁUPY ALE JUŻ
         A ROBIĆ NI MA KOMU
+        NO JAK NIE JAK TAK zbieraj_bledy PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+            KRĘCI CEMENT BETONIARA b Z bledy
+                CYCU PRZYNIEŚ NO kol
+                TO NIE SĄ TANIE RZECZY 1
+                NO JAK NIE JAK TAK b[0] GRUBA ŚWINIA 0 PIWO I TELEWIZOR b[0] ŁYSA PAŁA W MORDĘ JEŻA ILE NA WERSALCE(linie_pliku) BABKA DAWAJ RENTĘ 1
+                    KRĘCI CEMENT BETONIARA c Z W MORDĘ JEŻA BAJTY Z KANAPY(linie_pliku[b[0] PASZOŁ WON 1])
+                        NO JAK NIE JAK TAK c TO PANU SIĘ CHCE WTEDY KIEDY MNIE 32 ALBO JUTRO U ADWOKATA c TO PANU SIĘ CHCE WTEDY KIEDY MNIE 9
+                            DOLEJ 1 DO kol
+                        A DUPA TAM
+                            A POCAŁUJCIE MNIE WSZYSCY W DUPĘ
+                        DO CHAŁUPY ALE JUŻ
+                    A ROBIĆ NI MA KOMU
+                DO CHAŁUPY ALE JUŻ
+                W MORDĘ JEŻA DODAJ(zbieraj_bledy, [b[0], kol, NO JAK NIE JAK TAK b[0] TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0 A PROSZĘ BARDZO "A to nie tak! W " BABKA DAWAJ RENTĘ sciezka BABKA DAWAJ RENTĘ ": " BABKA DAWAJ RENTĘ b[1] BABKA DAWAJ RENTĘ "." A DUPA TAM "A to nie tak! W " BABKA DAWAJ RENTĘ sciezka BABKA DAWAJ RENTĘ ", linia " BABKA DAWAJ RENTĘ b[0] BABKA DAWAJ RENTĘ ": " BABKA DAWAJ RENTĘ b[1] BABKA DAWAJ RENTĘ "."])
+            A ROBIĆ NI MA KOMU
+            I JA INFORMUJĘ ŻE WYCHODZĘ ["Program", []]
+        DO CHAŁUPY ALE JUŻ
         O KARWASZ TWARZ W MORDĘ JEŻA POSKŁADAJ KANAPĘ(W MORDĘ JEŻA JAKO_TABLICA(teksty), "\nA fe! ")
     DO CHAŁUPY ALE JUŻ
     I JA INFORMUJĘ ŻE WYCHODZĘ program
@@ -257,6 +287,9 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO tekst, sciezka
         TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA linie_wszystkie(t)
         CYCU PRZYNIEŚ NO typo
         TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK e[4] JA JESTEM PONAD TO 1 PIWO I TELEWIZOR e[4] ŁYSA PAŁA W MORDĘ JEŻA ILE NA WERSALCE(linie) BABKA DAWAJ RENTĘ 1 A PROSZĘ BARDZO W MORDĘ JEŻA literowka(linie[e[4] PASZOŁ WON 1]) A DUPA TAM ""
+        NO JAK NIE JAK TAK zbieraj_bledy PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+            W MORDĘ JEŻA DODAJ(zbieraj_bledy, [e[1], e[2], e[6] BABKA DAWAJ RENTĘ typo])
+        DO CHAŁUPY ALE JUŻ
         W MORDĘ JEŻA DODAJ(bledy, e[6] BABKA DAWAJ RENTĘ typo BABKA DAWAJ RENTĘ W MORDĘ JEŻA znaczek(oryginal, e[1], e[2]))
         RYM CYM CYM wycięcie: od początku instrukcji do linii błędu (gdy błąd wyszedł na początku następnej - bez niej)
         CYCU PRZYNIEŚ NO pierwsza, ostatnia
@@ -285,6 +318,9 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO tekst, sciezka
         A ROBIĆ NI MA KOMU
         O KURDE MAM POMYSŁA t A PROSZĘ BARDZO W MORDĘ JEŻA POSKŁADAJ KANAPĘ(linie, "\n") NO I GITARA
     A ROBIĆ NI MA KOMU
+    NO JAK NIE JAK TAK zbieraj_bledy PAN TU NIE MIESZKASZ W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+        I JA INFORMUJĘ ŻE WYCHODZĘ ["Program", []]
+    DO CHAŁUPY ALE JUŻ
     O KARWASZ TWARZ W MORDĘ JEŻA POSKŁADAJ KANAPĘ(W MORDĘ JEŻA JAKO_TABLICA(bledy), "\nA fe! ")
 DO WIDZENIA PANU
 
@@ -420,6 +456,12 @@ NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO wejscie, wyjscie, sam_asm
         O KURDE MAM POMYSŁA zaladowane A PROSZĘ BARDZO W MORDĘ JEŻA OTWÓRZ SZAFKĘ() NO I GITARA
         CYCU PRZYNIEŚ NO deklaracje
         TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA NOWA_LISTA()
+        NO JAK NIE JAK TAK tryb_debug
+            RYM CYM CYM debugger dołączony przed programem (jego zmienne gotowe przed pierwszym hakiem)
+            O KURDE MAM POMYSŁA katalog_debugera A PROSZĘ BARDZO dom BABKA DAWAJ RENTĘ "ferdek0/" NO I GITARA
+            O KURDE MAM POMYSŁA zaladowane[dom BABKA DAWAJ RENTĘ "ferdek0/debuger.ferdek"] A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+            W MORDĘ JEŻA dolacz(dom BABKA DAWAJ RENTĘ "ferdek0/debuger.ferdek", deklaracje)
+        DO CHAŁUPY ALE JUŻ
         O KURDE MAM POMYSŁA zaladowane[wejscie] A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
         W MORDĘ JEŻA dolacz(wejscie, deklaracje)
         CYCU PRZYNIEŚ NO sciezka_rt
@@ -477,6 +519,9 @@ ALE WIE PAN JA ZASADNICZO pomoc
     PANIE SENSACJA REWELACJA "  --fmt <plik>            Wypisz program z uporządkowanymi wcięciami."
     PANIE SENSACJA REWELACJA "  --fmt-check <plik>      Sprawdź, że formatowanie jest stabilne."
     PANIE SENSACJA REWELACJA "  --repl                  Pogadaj sobie z Ferdkiem (tryb interaktywny)."
+    PANIE SENSACJA REWELACJA "  --lsp                   Serwer LSP dla edytorów: definicje, użycia, zmiana nazwy."
+    PANIE SENSACJA REWELACJA "  --debug <plik>          Debugger: krok po kroku, punkty zatrzymania, podgląd zmiennych."
+    PANIE SENSACJA REWELACJA "  --dap                   Debugger dla edytorów (Debug Adapter Protocol, np. VS Code)."
     PANIE SENSACJA REWELACJA ""
     PANIE SENSACJA REWELACJA "Więcej głupot (i dokumentacji): https://github.com/kupolak/ferdek"
 DO WIDZENIA PANU
@@ -554,6 +599,89 @@ ALE WIE PAN JA ZASADNICZO a_fe
 NA TAKIE TEMATY NIE ROZMAWIAM NA SUCHO msg
     PANIE SENSACJA REWELACJA "A fe! " BABKA DAWAJ RENTĘ msg
     W MORDĘ JEŻA ZAMYKAM INTERES(1)
+DO WIDZENIA PANU
+
+RYM CYM CYM ============ ferdek --dap: adapter ============
+RYM CYM CYM Do launch rozmawia sam; potem kompiluje program z debuggerem i uruchamia go z tym samym stdin (protokół),
+RYM CYM CYM deskryptorem 3 = stdout (protokół) i wyjściem programu do pliku - dalej rozmawia program (debuger.ferdek).
+RYM CYM CYM Po jego końcu: reszta wyjścia, exited, terminated i czekanie na disconnect.
+ALE WIE PAN JA ZASADNICZO adapter_dap
+NO DOBRZE ALE CO JA Z TEGO BĘDĘ MIAŁ
+    O KURDE MAM POMYSŁA dbg_seq A PROSZĘ BARDZO 0 NO I GITARA
+    CHLUŚNIEM BO UŚNIEM A ŻEBYŚ PAN WIEDZIAŁ
+        CYCU PRZYNIEŚ NO req
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA DAP_CZYTAJ()
+        NO JAK NIE JAK TAK req TO PANU SIĘ CHCE WTEDY KIEDY MNIE W TYM KRAJU NIE MA PRACY DLA LUDZI Z MOIM WYKSZTAŁCENIEM
+            I JA INFORMUJĘ ŻE WYCHODZĘ 0
+        DO CHAŁUPY ALE JUŻ
+        CYCU PRZYNIEŚ NO args
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA WYJMIJ Z SZAFKI(req, "arguments")
+        NO JAK NIE JAK TAK W MORDĘ JEŻA CO TO ZA TYP(args) PAN TU NIE MIESZKASZ "SZAFKA"
+            O KURDE MAM POMYSŁA args A PROSZĘ BARDZO W MORDĘ JEŻA OTWÓRZ SZAFKĘ() NO I GITARA
+        DO CHAŁUPY ALE JUŻ
+        CYCU PRZYNIEŚ NO cmd
+        TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA WYJMIJ Z SZAFKI(req, "command")
+        NO JAK NIE JAK TAK cmd TO PANU SIĘ CHCE WTEDY KIEDY MNIE "initialize"
+            W MORDĘ JEŻA DAP_ODPOWIEDZ(1, req, A ŻEBYŚ PAN WIEDZIAŁ, W MORDĘ JEŻA OTWÓRZ SZAFKĘ("supportsConfigurationDoneRequest", A ŻEBYŚ PAN WIEDZIAŁ, "supportsEvaluateForHovers", A ŻEBYŚ PAN WIEDZIAŁ))
+            W MORDĘ JEŻA DAP_ZDARZENIE(1, "initialized", W MORDĘ JEŻA OTWÓRZ SZAFKĘ())
+        AAA TO ZMIENIA POSTAĆ RZECZY cmd TO PANU SIĘ CHCE WTEDY KIEDY MNIE "launch"
+            CYCU PRZYNIEŚ NO program
+            TO NIE SĄ TANIE RZECZY "" BABKA DAWAJ RENTĘ W MORDĘ JEŻA WYJMIJ Z SZAFKI(args, "program")
+            CYCU PRZYNIEŚ NO tmp
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA WYTRZEP KANAPĘ(W MORDĘ JEŻA SYSTEM("mktemp \"${TMPDIR:-/tmp}/ferdek_dap.XXXXXX\""))
+            RYM CYM CYM wejście programu: tekst albo plik z konfiguracji; bez nich CO TAM U PANA SŁYCHAĆ zgłasza błąd
+            CYCU PRZYNIEŚ NO wejscie
+            TO NIE SĄ TANIE RZECZY ""
+            NO JAK NIE JAK TAK W MORDĘ JEŻA CO TO ZA TYP(W MORDĘ JEŻA WYJMIJ Z SZAFKI(args, "input")) TO PANU SIĘ CHCE WTEDY KIEDY MNIE "TEKST"
+                O KURDE MAM POMYSŁA wejscie A PROSZĘ BARDZO tmp BABKA DAWAJ RENTĘ ".in" NO I GITARA
+                W MORDĘ JEŻA zapisz_plik(wejscie, args["input"])
+            AAA TO ZMIENIA POSTAĆ RZECZY W MORDĘ JEŻA CO TO ZA TYP(W MORDĘ JEŻA WYJMIJ Z SZAFKI(args, "inputFile")) TO PANU SIĘ CHCE WTEDY KIEDY MNIE "TEKST"
+                O KURDE MAM POMYSŁA wejscie A PROSZĘ BARDZO args["inputFile"] NO I GITARA
+            DO CHAŁUPY ALE JUŻ
+            O KURDE MAM POMYSŁA tryb_debug A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+            CYCU PRZYNIEŚ NO blad
+            TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA kompiluj(program, tmp, GÓWNO PRAWDA)
+            NO JAK NIE JAK TAK blad PAN TU NIE MIESZKASZ ""
+                W MORDĘ JEŻA DAP_ZDARZENIE(1, "output", W MORDĘ JEŻA OTWÓRZ SZAFKĘ("category", "stderr", "output", blad BABKA DAWAJ RENTĘ "\n"))
+                W MORDĘ JEŻA DAP_ODPOWIEDZ(1, req, GÓWNO PRAWDA, W MORDĘ JEŻA OTWÓRZ SZAFKĘ())
+            A DUPA TAM
+                W MORDĘ JEŻA DAP_ODPOWIEDZ(1, req, A ŻEBYŚ PAN WIEDZIAŁ, W MORDĘ JEŻA OTWÓRZ SZAFKĘ())
+                CYCU PRZYNIEŚ NO wyj, stan
+                TO NIE SĄ TANIE RZECZY [tmp BABKA DAWAJ RENTĘ ".out", tmp BABKA DAWAJ RENTĘ ".stan"]
+                W MORDĘ JEŻA zapisz_plik(wyj, "")
+                W MORDĘ JEŻA zapisz_plik(stan, dbg_seq BABKA DAWAJ RENTĘ " 0")
+                CYCU PRZYNIEŚ NO stop
+                TO NIE SĄ TANIE RZECZY NO JAK NIE JAK TAK W MORDĘ JEŻA WYJMIJ Z SZAFKI(args, "stopOnEntry") TO PANU SIĘ CHCE WTEDY KIEDY MNIE A ŻEBYŚ PAN WIEDZIAŁ A PROSZĘ BARDZO "1" A DUPA TAM "0"
+                CYCU PRZYNIEŚ NO rc
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA odpal("FERDEK_DAP=1 FERDEK_DAP_SEQ=" BABKA DAWAJ RENTĘ dbg_seq BABKA DAWAJ RENTĘ " FERDEK_DAP_STOP=" BABKA DAWAJ RENTĘ stop BABKA DAWAJ RENTĘ " FERDEK_DAP_WYJSCIE=" BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(wyj) BABKA DAWAJ RENTĘ " FERDEK_DAP_STAN=" BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(stan) BABKA DAWAJ RENTĘ " FERDEK_DAP_WEJSCIE=" BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(wejscie) BABKA DAWAJ RENTĘ " " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(tmp) BABKA DAWAJ RENTĘ " 3>&1 1>" BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(wyj) BABKA DAWAJ RENTĘ " 2>&1")
+                CYCU PRZYNIEŚ NO st
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA linie(W MORDĘ JEŻA PODMIEŃ NA KANAPIE(W MORDĘ JEŻA czytaj_caly(stan), " ", "\n"))
+                O KURDE MAM POMYSŁA dbg_seq A PROSZĘ BARDZO W MORDĘ JEŻA ZRÓB DŁUGI(st[0]) NO I GITARA
+                CYCU PRZYNIEŚ NO wyslane
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA ZRÓB DŁUGI(st[1])
+                CYCU PRZYNIEŚ NO reszta
+                TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA od_bajtu(W MORDĘ JEŻA czytaj_caly(wyj), wyslane)
+                W MORDĘ JEŻA SYSTEM("rm -f " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(tmp) BABKA DAWAJ RENTĘ " " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(tmp BABKA DAWAJ RENTĘ ".s") BABKA DAWAJ RENTĘ " " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(wyj) BABKA DAWAJ RENTĘ " " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(stan) BABKA DAWAJ RENTĘ " " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(tmp BABKA DAWAJ RENTĘ ".in"))
+                RYM CYM CYM 98: edytor rozłączył się w trakcie
+                NO JAK NIE JAK TAK rc TO PANU SIĘ CHCE WTEDY KIEDY MNIE 98
+                    I JA INFORMUJĘ ŻE WYCHODZĘ 0
+                DO CHAŁUPY ALE JUŻ
+                NO JAK NIE JAK TAK reszta PAN TU NIE MIESZKASZ ""
+                    W MORDĘ JEŻA DAP_ZDARZENIE(1, "output", W MORDĘ JEŻA OTWÓRZ SZAFKĘ("category", "stdout", "output", reszta))
+                DO CHAŁUPY ALE JUŻ
+                W MORDĘ JEŻA DAP_ZDARZENIE(1, "exited", W MORDĘ JEŻA OTWÓRZ SZAFKĘ("exitCode", rc))
+                W MORDĘ JEŻA DAP_ZDARZENIE(1, "terminated", W MORDĘ JEŻA OTWÓRZ SZAFKĘ())
+            DO CHAŁUPY ALE JUŻ
+        AAA TO ZMIENIA POSTAĆ RZECZY cmd TO PANU SIĘ CHCE WTEDY KIEDY MNIE "disconnect" ALBO JUTRO U ADWOKATA cmd TO PANU SIĘ CHCE WTEDY KIEDY MNIE "terminate"
+            W MORDĘ JEŻA DAP_ODPOWIEDZ(1, req, A ŻEBYŚ PAN WIEDZIAŁ, W MORDĘ JEŻA OTWÓRZ SZAFKĘ())
+            I JA INFORMUJĘ ŻE WYCHODZĘ 0
+        AAA TO ZMIENIA POSTAĆ RZECZY cmd TO PANU SIĘ CHCE WTEDY KIEDY MNIE "configurationDone"
+            W MORDĘ JEŻA DAP_ODPOWIEDZ(1, req, A ŻEBYŚ PAN WIEDZIAŁ, W MORDĘ JEŻA OTWÓRZ SZAFKĘ())
+            W MORDĘ JEŻA DAP_ZDARZENIE(1, "terminated", W MORDĘ JEŻA OTWÓRZ SZAFKĘ())
+        A DUPA TAM
+            W MORDĘ JEŻA DAP_ODPOWIEDZ(1, req, A ŻEBYŚ PAN WIEDZIAŁ, W MORDĘ JEŻA OTWÓRZ SZAFKĘ())
+        DO CHAŁUPY ALE JUŻ
+    A ROBIĆ NI MA KOMU
 DO WIDZENIA PANU
 
 RYM CYM CYM ============ REPL ============
@@ -777,6 +905,38 @@ NO JAK NIE JAK TAK pierwszy TO PANU SIĘ CHCE WTEDY KIEDY MNIE "--fmt" ALBO JUTR
         W MORDĘ JEŻA a_fe("Użycie: ferdek " BABKA DAWAJ RENTĘ pierwszy BABKA DAWAJ RENTĘ " plik.ferdek")
     DO CHAŁUPY ALE JUŻ
     W MORDĘ JEŻA ZAMYKAM INTERES(W MORDĘ JEŻA FORMATUJ_PLIK(argumenty[1], pierwszy TO PANU SIĘ CHCE WTEDY KIEDY MNIE "--fmt-check"))
+DO CHAŁUPY ALE JUŻ
+NO JAK NIE JAK TAK pierwszy TO PANU SIĘ CHCE WTEDY KIEDY MNIE "--debug"
+    NO JAK NIE JAK TAK n_arg ŁYSA PAŁA 2
+        W MORDĘ JEŻA a_fe("Użycie: ferdek --debug plik.ferdek")
+    DO CHAŁUPY ALE JUŻ
+    PANIE SENSACJA REWELACJA "Debugger Ferdka - h pokaże polecenia. Zatrzymuję się przed pierwszą instrukcją."
+    O KURDE MAM POMYSŁA tryb_debug A PROSZĘ BARDZO A ŻEBYŚ PAN WIEDZIAŁ NO I GITARA
+    CYCU PRZYNIEŚ NO tmp
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA WYTRZEP KANAPĘ(W MORDĘ JEŻA SYSTEM("mktemp \"${TMPDIR:-/tmp}/ferdek_debug.XXXXXX\""))
+    CYCU PRZYNIEŚ NO blad
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA kompiluj(argumenty[1], tmp, GÓWNO PRAWDA)
+    NO JAK NIE JAK TAK blad PAN TU NIE MIESZKASZ ""
+        W MORDĘ JEŻA SYSTEM("rm -f " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(tmp) BABKA DAWAJ RENTĘ " " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(tmp BABKA DAWAJ RENTĘ ".s"))
+        W MORDĘ JEŻA a_fe(blad)
+    DO CHAŁUPY ALE JUŻ
+    CYCU PRZYNIEŚ NO rc
+    TO NIE SĄ TANIE RZECZY W MORDĘ JEŻA odpal(W MORDĘ JEŻA cudzyslow(tmp))
+    W MORDĘ JEŻA SYSTEM("rm -f " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(tmp) BABKA DAWAJ RENTĘ " " BABKA DAWAJ RENTĘ W MORDĘ JEŻA cudzyslow(tmp BABKA DAWAJ RENTĘ ".s"))
+    RYM CYM CYM 99: przerwane poleceniem q (komunikat wypisał debugger)
+    NO JAK NIE JAK TAK rc TO PANU SIĘ CHCE WTEDY KIEDY MNIE 99
+        W MORDĘ JEŻA ZAMYKAM INTERES(0)
+    DO CHAŁUPY ALE JUŻ
+    NO JAK NIE JAK TAK rc TO PANU SIĘ CHCE WTEDY KIEDY MNIE 0
+        PANIE SENSACJA REWELACJA "Program zakończony pomyślnie. Piwo dla Pana!"
+    DO CHAŁUPY ALE JUŻ
+    W MORDĘ JEŻA ZAMYKAM INTERES(rc)
+DO CHAŁUPY ALE JUŻ
+NO JAK NIE JAK TAK pierwszy TO PANU SIĘ CHCE WTEDY KIEDY MNIE "--dap"
+    W MORDĘ JEŻA ZAMYKAM INTERES(W MORDĘ JEŻA adapter_dap())
+DO CHAŁUPY ALE JUŻ
+NO JAK NIE JAK TAK pierwszy TO PANU SIĘ CHCE WTEDY KIEDY MNIE "--lsp"
+    W MORDĘ JEŻA ZAMYKAM INTERES(W MORDĘ JEŻA LSP())
 DO CHAŁUPY ALE JUŻ
 NO JAK NIE JAK TAK pierwszy TO PANU SIĘ CHCE WTEDY KIEDY MNIE "--repl"
     W MORDĘ JEŻA ZAMYKAM INTERES(W MORDĘ JEŻA repl())

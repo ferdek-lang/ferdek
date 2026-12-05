@@ -173,6 +173,11 @@
   themselves end with an error (`Porównanie: za głęboko`) that `HELENA MAM ZAWAŁ` can catch. Before, the
   program crashed with a stack overflow.
 
+### Ferdek written in Ferdek (ferdek0)
+- `ferdek0/` is a native compiler (macOS ARM64, Linux x86-64) written in Ferdek that builds itself from
+  the seed in `ferdek0/ziarno/`. Its binary is the whole `ferdek` command: run, `-c`, `--check`, `--fmt`,
+  `test`, `nowy`, `--repl`, `--lsp`, `--debug` and `--dap`, without OCaml or a C compiler.
+
 ### Compiler to C
 - Fix: with the garbage collector, a compiled program could lose a live array or map and stop with
   "to nie liczba" or read someone else's data (seen on large WAD files). clang -O2 copied a value from
