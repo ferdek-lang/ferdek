@@ -66,6 +66,38 @@ def keywords():
     return found
 
 
+# Preprocesor: dyrektywy po polsku i w stylu C, nazwa makra po nich
+DIRECTIVES = ["PAŹDZIOCH KRADNIE", "PAZDZIOCH KRADNIE", "PAŹDZIOCH ODDAJ", "PAZDZIOCH ODDAJ", "JEŚLI JEST", "JESLI JEST",
+              "JEŚLI NIE MA", "JESLI NIE MA", "A MOŻE TAK", "A MOZE TAK", "KONIEC PRZEKRĘTU", "KONIEC PRZEKRETU",
+              "define", "undef", "ifdef", "ifndef", "else", "endif"]
+# Słowo, po którym stoi nazwa (funkcji albo typu); nazwa funkcji może mieć kilka słów (EDZIO GET)
+NAMED = [("storage.type.ferdek", "entity.name.function.ferdek", ["ALE WIE PAN JA ZASADNICZO"], r"[^\n(/]*?(?=\s*$)"),
+         ("keyword.other.ferdek", "entity.name.function.call.ferdek", ["W MORDĘ JEŻA", "W MORDE JEZA"], r"[^\n(]*?(?=\s*\()"),
+         ("storage.type.ferdek", "entity.name.type.ferdek",
+          ["ALE JAJA", "MEBEL", "WCHODZIMY DO UNII", "PANIE LISTA", "ZMONTUJ MEBEL", "WEJDŹ DO UNII", "WEJDZ DO UNII",
+           "DZIAD ZDZIADZIAŁY JEDEN"], r"[\p{L}_][\p{L}\p{N}_]*")]
+
+
+def named_patterns():
+    """Dyrektywy preprocesora i nazwy po ALE WIE PAN JA ZASADNICZO, W MORDĘ JEŻA, MEBEL... Idą przed słowami kluczowymi;
+    wbudowana funkcja w nazwie (W MORDĘ JEŻA ILE NA WERSALCE) dalej ma swój kolor."""
+    alt = lambda words: "|".join(re.escape(w) for w in sorted(words, key=len, reverse=True))
+    found = [{"match": rf"^\s*(#(?:{alt(DIRECTIVES)}))(?!{W})(?:\s+([\p{{L}}_][\p{{L}}\p{{N}}_]*))?",
+              "captures": {"1": {"name": "keyword.control.directive.ferdek"},
+                           "2": {"name": "entity.name.function.preprocessor.ferdek"}}}]
+    for keyword, name, words, rest in NAMED:
+        found.append({"match": rf"(?<!{W})({alt(words)})\s+(?!RYM CYM CYM)({rest})",
+                      "captures": {"1": {"name": keyword}, "2": {"name": name, "patterns": [{"include": "$self"}]}}})
+    return found
+
+
+def builtin_words(kws):
+    """Wbudowane funkcje z jednego słowa (OKNO_OTWORZ, PIKSEL_MALUJ...): lekser ich nie zna, są tylko w opisach."""
+    names = {m.group(1) for _, words in SECTIONS for sig in words
+             if (m := re.match(r"([A-ZĄĆĘŁŃÓŚŹŻ][A-ZĄĆĘŁŃÓŚŹŻ0-9_]*)\(", sig))} - set(kws)
+    return [{"name": BUILTIN_SCOPE, "match": f"(?<!{W}){re.escape(n)}(?!{W})"} for n in sorted(names, key=lambda n: (-len(n), n))]
+
+
 def grammar():
     kws = keywords()
     # Najdłuższe najpierw: przy tej samej pozycji wygrywa pierwszy wzorzec,
@@ -79,9 +111,11 @@ def grammar():
         "comment": "Wygenerowane przez scripts/vscode_grammar.py w repo ferdek - nie edytuj ręcznie",
         "patterns": [
             {"name": "comment.line.ferdek", "match": "RYM CYM CYM.*$"},
+            *named_patterns(),
             {"name": "string.quoted.double.ferdek", "begin": '"', "end": '"',
              "patterns": [{"name": "constant.character.escape.ferdek", "match": r"\\."}]},
             *patterns,
+            *builtin_words(kws),
             {"name": "constant.numeric.float.ferdek", "match": rf"(?<!{W})-?\d+\.\d+(?!{W})"},
             {"name": "constant.numeric.integer.ferdek", "match": rf"(?<!{W})-?\d+(?!{W})"},
             {"name": "entity.name.module.ferdek", "match": r"\bKLAMOTY/[\p{L}_/]+"},
@@ -448,7 +482,7 @@ def snippet_programs(body):
 
 
 def check_snippets(path):
-    ferdek = ROOT / "_build" / "default" / "src" / "ferdek.exe"
+    ferdek = ROOT / ".build" / "ferdek"    # kompilator w Ferdku (make)
     if not ferdek.exists():
         print("Pomijam sprawdzanie snippetów - najpierw zbuduj ferdka (make)")
         return
@@ -460,9 +494,10 @@ def check_snippets(path):
                 f.write(prog)
             r = subprocess.run([str(ferdek), "--check", f.name], capture_output=True, text=True)
             os.unlink(f.name)
-            if not re.search("Parsowania|Leksera|Preprocesora", r.stderr):
+            out = r.stdout + r.stderr    # kompilator w Ferdku pisze błędy na stdout
+            if not re.search("Parsowania|Leksera|Preprocesora", out):
                 break
-            errors.append(r.stderr.strip().splitlines()[0])
+            errors.append(out.strip().splitlines()[0])
         else:
             broken.append(f"{name}: {errors[0]}")
     if broken:
